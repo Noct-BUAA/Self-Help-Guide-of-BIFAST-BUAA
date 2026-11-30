@@ -990,20 +990,37 @@ Par définition, le prolongement par continuité de \(f\) en \(a\) est donc cont
     \implies \exists c \in [a, b],\ f(c) = 0.
     \]
 
-    <strong>Démonstration.</strong> À faire en cours en supposant \(f(a) \leqslant 0 \leqslant f(b)\) et en posant :
+    <strong>Démonstration.</strong> Quitte à remplacer \(f\) par \(-f\), on suppose \(f(a) \leqslant 0 \leqslant f(b)\). On pose \((a_0, b_0) = (a, b)\) et, pour tout \(n \geqslant 0\) :
 
-    <strong>证明.</strong> 课上完成：设 \(f(a) \leqslant 0 \leqslant f(b)\)，并令：
+    <strong>证明.</strong> 不妨用 \(-f\) 代替 \(f\)，设 \(f(a) \leqslant 0 \leqslant f(b)\)。令 \((a_0, b_0) = (a, b)\)，并对一切 \(n \geqslant 0\) 令：
     {: .zh }
 
     \[
-    (a_0, b_0) = (a, b)
-    \quad\text{et}\quad
-    \forall n \geqslant 0,\ (a_{n+1}, b_{n+1}) =
+    (a_{n+1}, b_{n+1}) =
     \begin{cases}
     \left(a_n, \dfrac{a_n + b_n}{2}\right) & \text{si } f\left(\dfrac{a_n + b_n}{2}\right) \geqslant 0,\\[8pt]
     \left(\dfrac{a_n + b_n}{2}, b_n\right) & \text{sinon.}
     \end{cases}
     \]
+
+    Une récurrence immédiate montre que, pour tout \(n \geqslant 0\) :
+
+    简单的归纳证明：对一切 \(n \geqslant 0\)，有：
+    {: .zh }
+
+    \[
+    a \leqslant a_n \leqslant b_n \leqslant b,\qquad f(a_n) \leqslant 0 \leqslant f(b_n),\qquad b_n - a_n = \frac{b-a}{2^n}.
+    \]
+
+    En particulier, \((a_n)\) est croissante, \((b_n)\) est décroissante et \(b_n - a_n \to 0\). D'après le théorème des suites adjacentes, elles convergent vers un même réel \(c \in [a, b]\).
+
+    特别地，\((a_n)\) 递增，\((b_n)\) 递减，且 \(b_n - a_n \to 0\)。由相邻数列定理，它们收敛到同一个实数 \(c \in [a, b]\)。
+    {: .zh }
+
+    Par continuité de \(f\) en \(c\), on a \(f(a_n) \to f(c)\) et \(f(b_n) \to f(c)\). Comme \(f(a_n) \leqslant 0 \leqslant f(b_n)\) pour tout \(n\), le passage à la limite donne \(f(c) \leqslant 0 \leqslant f(c)\), donc \(f(c) = 0\).
+
+    由 \(f\) 在 \(c\) 处的连续性，\(f(a_n) \to f(c)\)，\(f(b_n) \to f(c)\)。又因对一切 \(n\) 都有 \(f(a_n) \leqslant 0 \leqslant f(b_n)\)，取极限得 \(f(c) \leqslant 0 \leqslant f(c)\)，从而 \(f(c) = 0\)。
+    {: .zh }
 
     <p class="cqfd">∎</p>
 
@@ -1014,9 +1031,19 @@ Par définition, le prolongement par continuité de \(f\) en \(a\) est donc cont
     设 \(a \in \overline{\mathbb{R}}\)，\(b \in \overline{\mathbb{R}}\)，\(a < b\)，\(f :\, ]a, b[\, \to \mathbb{R}\) 是 \(]a, b[\) 上的连续函数，且在 \(a\) 与 \(b\) 处有极限 \(\alpha = \lim\limits_{x\to a^+} f(x) \in \overline{\mathbb{R}}\) 与 \(\beta = \lim\limits_{x\to b^-} f(x) \in \overline{\mathbb{R}}\)。则对任意介于 \(\alpha\) 与 \(\beta\) 之间的值 \(\gamma\)，存在 \(c \in\, ]a, b[\) 使得 \(f(c) = \gamma\)。
     {: .zh }
 
-    <strong>Démonstration.</strong> À faire en cours.
+    <strong>Démonstration.</strong> Quitte à remplacer \(f\) par \(-f\), on suppose \(\alpha < \gamma < \beta\). (Si \(\gamma\) est égal à l'une des bornes, le résultat peut être faux : par exemple \(f(x) = x\) sur \(]0, 1[\), \(\alpha = 0\), \(\beta = 1\), \(\gamma = 0\).)
 
-    <strong>证明.</strong> 课上完成。
+    <strong>证明.</strong> 不妨用 \(-f\) 代替 \(f\)，设 \(\alpha < \gamma < \beta\)。（若 \(\gamma\) 等于某个端点极限值，结论可能不成立：例如 \(f(x) = x\) 在 \(]0, 1[\) 上，\(\alpha = 0\)，\(\beta = 1\)，\(\gamma = 0\)。）
+    {: .zh }
+
+    Puisque \(\lim\limits_{x\to a^+} f(x) = \alpha < \gamma\), il existe \(u \in\, ]a, b[\) tel que \(f(u) < \gamma\) ; puisque \(\lim\limits_{x\to b^-} f(x) = \beta > \gamma\), il existe \(v \in\, ]u, b[\) tel que \(f(v) > \gamma\) (on choisit \(u\) d'abord, puis \(v\) assez proche de \(b\)).
+
+    由于 \(\lim\limits_{x\to a^+} f(x) = \alpha < \gamma\)，存在 \(u \in\, ]a, b[\) 使得 \(f(u) < \gamma\)；由于 \(\lim\limits_{x\to b^-} f(x) = \beta > \gamma\)，存在 \(v \in\, ]u, b[\) 使得 \(f(v) > \gamma\)（先取 \(u\)，再取 \(v\) 充分接近 \(b\)）。
+    {: .zh }
+
+    La fonction \(g = f - \gamma\) est continue sur \([u, v]\) et vérifie \(g(u) < 0 < g(v)\). D'après le théorème 6.1 (méthode de dichotomie), il existe \(c \in [u, v]\) tel que \(g(c) = 0\), c'est-à-dire \(f(c) = \gamma\). Comme \(g(u) \neq 0\) et \(g(v) \neq 0\), on a en fait \(c \in\, ]u, v[\, \subset\, ]a, b[\).
+
+    函数 \(g = f - \gamma\) 在 \([u, v]\) 上连续，且 \(g(u) < 0 < g(v)\)。由定理 6.1（二分法），存在 \(c \in [u, v]\) 使得 \(g(c) = 0\)，即 \(f(c) = \gamma\)。由于 \(g(u) \neq 0\) 且 \(g(v) \neq 0\)，实际上 \(c \in\, ]u, v[\, \subset\, ]a, b[\)。
     {: .zh }
 
     <p class="cqfd">∎</p>
@@ -1028,9 +1055,24 @@ Par définition, le prolongement par continuité de \(f\) en \(a\) est donc cont
     设 \(f : I \to \mathbb{R}\) 是区间 \(I \subset \mathbb{R}\) 上的连续函数。则 \(f(I)\) 是区间。
     {: .zh }
 
-    <strong>Démonstration.</strong> À faire en cours.
+    <strong>Démonstration.</strong> Soient \(y_1, y_2 \in f(I)\) avec \(y_1 < y_2\), et \(y \in\, ]y_1, y_2[\). Il s'agit de montrer que \(y \in f(I)\).
 
-    <strong>证明.</strong> 课上完成。
+    <strong>证明.</strong> 设 \(y_1, y_2 \in f(I)\)，\(y_1 < y_2\)，且 \(y \in\, ]y_1, y_2[\)。要证 \(y \in f(I)\)。
+    {: .zh }
+
+    Il existe \(x_1, x_2 \in I\) tels que \(f(x_1) = y_1\) et \(f(x_2) = y_2\). Comme \(y_1 < y_2\), on a \(x_1 \neq x_2\) ; quitte à les échanger, on suppose \(x_1 < x_2\). Puisque \(I\) est un intervalle, \([x_1, x_2] \subset I\).
+
+    存在 \(x_1, x_2 \in I\) 使得 \(f(x_1) = y_1\)，\(f(x_2) = y_2\)。由于 \(y_1 < y_2\)，有 \(x_1 \neq x_2\)；必要时交换两者，可设 \(x_1 < x_2\)。由于 \(I\) 是区间，\([x_1, x_2] \subset I\)。
+    {: .zh }
+
+    La fonction \(g = f - y\) est continue sur \([x_1, x_2]\) et vérifie \(g(x_1) = y_1 - y < 0 < y_2 - y = g(x_2)\). D'après le théorème 6.1, il existe \(c \in [x_1, x_2]\) tel que \(g(c) = 0\), donc \(f(c) = y\). Ainsi \(y \in f(I)\).
+
+    函数 \(g = f - y\) 在 \([x_1, x_2]\) 上连续，且 \(g(x_1) = y_1 - y < 0 < y_2 - y = g(x_2)\)。由定理 6.1，存在 \(c \in [x_1, x_2]\) 使得 \(g(c) = 0\)，即 \(f(c) = y\)。因此 \(y \in f(I)\)。
+    {: .zh }
+
+    On a montré que \(f(I)\) contient tout point compris entre deux de ses points : c'est exactement dire que \(f(I)\) est un intervalle.
+
+    我们证明了 \(f(I)\) 包含其任意两点之间的所有点，这正好说明 \(f(I)\) 是区间。
     {: .zh }
 
     <p class="cqfd">∎</p>
@@ -1069,9 +1111,29 @@ Dans la méthode de dichotomie et le théorème des valeurs intermédiaires, on 
     设 \(f : I \to \mathbb{R}\) 是区间 \(I \subset \mathbb{R}\) 上连续且严格单调的函数。则 \(J = f(I)\) 是区间，映射 \(f : I \to J\) 是双射，其逆双射 \(f^{-1} : J \to I\) 在 \(J\) 上连续且严格单调（与 \(f\) 的单调性相同）。
     {: .zh }
 
-    <strong>Démonstration.</strong> À faire en cours.
+    <strong>Démonstration.</strong> Si \(I\) est un singleton, le résultat est immédiat. On suppose donc \(I\) non réduit à un point. Supposons \(f\) strictement croissante (le cas décroissant se traite de façon analogue, ou en remplaçant \(f\) par \(-f\)).
 
-    <strong>证明.</strong> 课上完成。
+    <strong>证明.</strong> 若 \(I\) 是单点集，结论显然。以下设 \(I\) 不是单点集。设 \(f\) 严格递增（递减情形类似，或用 \(-f\) 代替 \(f\)）。
+    {: .zh }
+
+    L'application \(f : I \to J = f(I)\) est surjective par définition de \(J\), et injective car si \(x \neq x'\), disons \(x < x'\), alors \(f(x) < f(x')\). C'est donc une bijection.
+
+    映射 \(f : I \to J = f(I)\) 按 \(J\) 的定义是满射；又若 \(x \neq x'\)，不妨设 \(x < x'\)，则 \(f(x) < f(x')\)，故为单射。因此它是双射。
+    {: .zh }
+
+    Montrons que \(f^{-1}\) est strictement croissante. Soient \(y_1 < y_2\) dans \(J\), et \(x_i = f^{-1}(y_i)\). Si \(x_1 \geqslant x_2\), alors \(f(x_1) \geqslant f(x_2)\) (car \(f\) est croissante), c'est-à-dire \(y_1 \geqslant y_2\), contradiction. Donc \(x_1 < x_2\), c'est-à-dire \(f^{-1}(y_1) < f^{-1}(y_2)\).
+
+    证明 \(f^{-1}\) 严格递增。设 \(y_1 < y_2\) 属于 \(J\)，\(x_i = f^{-1}(y_i)\)。若 \(x_1 \geqslant x_2\)，则由 \(f\) 递增得 \(f(x_1) \geqslant f(x_2)\)，即 \(y_1 \geqslant y_2\)，矛盾。故 \(x_1 < x_2\)，即 \(f^{-1}(y_1) < f^{-1}(y_2)\)。
+    {: .zh }
+
+    Montrons enfin que \(f^{-1}\) est continue sur \(J\). Soit \(y_0 = f(x_0) \in J\) et \(\varepsilon > 0\). Supposons d'abord \(x_0\) intérieur à \(I\). Il existe \(x_1, x_2 \in I\) tels que \(x_0 - \varepsilon < x_1 < x_0 < x_2 < x_0 + \varepsilon\). On a \(f(x_1) < y_0 < f(x_2)\). Posons \(\eta = \min(y_0 - f(x_1), f(x_2) - y_0) > 0\). Pour tout \(y \in J\) tel que \(|y - y_0| < \eta\), on a \(f(x_1) < y < f(x_2)\), donc, par croissance de \(f^{-1}\), \(x_1 < f^{-1}(y) < x_2\), et en particulier \(|f^{-1}(y) - x_0| < \varepsilon\). Ainsi \(f^{-1}\) est continue en \(y_0\).
+
+    最后证明 \(f^{-1}\) 在 \(J\) 上连续。设 \(y_0 = f(x_0) \in J\)，\(\varepsilon > 0\)。先设 \(x_0\) 是 \(I\) 的内点。存在 \(x_1, x_2 \in I\) 使得 \(x_0 - \varepsilon < x_1 < x_0 < x_2 < x_0 + \varepsilon\)，于是 \(f(x_1) < y_0 < f(x_2)\)。令 \(\eta = \min(y_0 - f(x_1), f(x_2) - y_0) > 0\)。对一切满足 \(|y - y_0| < \eta\) 的 \(y \in J\)，有 \(f(x_1) < y < f(x_2)\)，由 \(f^{-1}\) 递增得 \(x_1 < f^{-1}(y) < x_2\)，特别地 \(|f^{-1}(y) - x_0| < \varepsilon\)。故 \(f^{-1}\) 在 \(y_0\) 处连续。
+    {: .zh }
+
+    Si \(x_0\) est une extrémité de \(I\), le même argument avec un seul point \(x_1\) (ou \(x_2\)) montre la continuité unilatérale correspondante de \(f^{-1}\) en \(y_0\). La fonction \(f^{-1}\) est donc continue sur \(J\).
+
+    若 \(x_0\) 是 \(I\) 的端点，则只用一侧的点 \(x_1\)（或 \(x_2\)）作同样论证，便得到 \(f^{-1}\) 在 \(y_0\) 处相应的单侧连续性。因此 \(f^{-1}\) 在 \(J\) 上连续。
     {: .zh }
 
     <p class="cqfd">∎</p>
@@ -1092,9 +1154,24 @@ En particulier, si \(f \in \mathcal{C}^0([a, b], \mathbb{R})\) alors \(f([a, b])
 特别地，若 \(f \in \mathcal{C}^0([a, b], \mathbb{R})\)，则 \(f([a, b]) = [f(x_{\min}), f(x_{\max})]\)。
 {: .zh }
 
-<strong>Démonstration.</strong> À faire en cours.
+<strong>Démonstration.</strong> Montrons d'abord que \(f\) est bornée. Supposons par l'absurde que \(f\) ne soit pas majorée sur \([a, b]\). On construit des segments emboîtés \([a_n, b_n]\) sur lesquels \(f\) n'est pas majorée : on pose \([a_0, b_0] = [a, b]\) et, \([a_n, b_n]\) étant construit, on le coupe en son milieu \(m_n = (a_n + b_n)/2\) ; l'une au moins des deux moitiés \([a_n, m_n]\) et \([m_n, b_n]\) est telle que \(f\) n'y est pas majorée, et on la choisit pour \([a_{n+1}, b_{n+1}]\).
 
-<strong>证明.</strong> 课上完成。
+<strong>证明.</strong> 先证 \(f\) 有界。反设 \(f\) 在 \([a, b]\) 上无上界。构造 \(f\) 在其上无上界的嵌套区间 \([a_n, b_n]\)：令 \([a_0, b_0] = [a, b]\)；设 \([a_n, b_n]\) 已构造，取其中点 \(m_n = (a_n + b_n)/2\)，两半 \([a_n, m_n]\) 与 \([m_n, b_n]\) 中至少有一半使 \(f\) 在其上无上界，取它为 \([a_{n+1}, b_{n+1}]\)。
+{: .zh }
+
+Les suites \((a_n)\) et \((b_n)\) sont adjacentes : \((a_n)\) est croissante, \((b_n)\) est décroissante et \(b_n - a_n = (b-a)/2^n \to 0\). Elles convergent donc vers un même réel \(c \in [a, b]\). Pour chaque \(n\), comme \(f\) n'est pas majorée sur \([a_n, b_n]\), il existe \(x_n \in [a_n, b_n]\) tel que \(f(x_n) > n\). Or \(|x_n - c| \leqslant b_n - a_n \to 0\), donc \(x_n \to c\). Par continuité de \(f\) en \(c\), \(f(x_n) \to f(c)\), ce qui contredit \(f(x_n) > n \to +\infty\). Ainsi \(f\) est majorée sur \([a, b]\). En appliquant le même raisonnement à \(-f\), \(f\) est aussi minorée.
+
+数列 \((a_n)\) 与 \((b_n)\) 相邻：\((a_n)\) 递增，\((b_n)\) 递减，且 \(b_n - a_n = (b-a)/2^n \to 0\)。故它们收敛到同一个实数 \(c \in [a, b]\)。对每个 \(n\)，由于 \(f\) 在 \([a_n, b_n]\) 上无上界，存在 \(x_n \in [a_n, b_n]\) 使得 \(f(x_n) > n\)。而 \(|x_n - c| \leqslant b_n - a_n \to 0\)，故 \(x_n \to c\)。由 \(f\) 在 \(c\) 处的连续性，\(f(x_n) \to f(c)\)，这与 \(f(x_n) > n \to +\infty\) 矛盾。因此 \(f\) 在 \([a, b]\) 上有上界。对 \(-f\) 作同样论证，可知 \(f\) 也有下界。
+{: .zh }
+
+Notons \(M = \sup_{x\in[a,b]} f(x) \in \mathbb{R}\). Montrons que \(M\) est atteint. On construit de même des segments emboîtés \([a_n, b_n]\) tels que \(\sup_{x\in[a_n,b_n]} f(x) = M\) : on part de \([a, b]\) et, à chaque étape, on choisit une moitié dont le supremum de \(f\) vaut encore \(M\) (l'une des deux le vérifie, car le supremum sur la réunion est le maximum des deux suprema).
+
+记 \(M = \sup_{x\in[a,b]} f(x) \in \mathbb{R}\)。证明 \(M\) 能取到。同样构造嵌套区间 \([a_n, b_n]\)，使得 \(\sup_{x\in[a_n,b_n]} f(x) = M\)：从 \([a, b]\) 出发，每一步取 \(f\) 的上确界仍为 \(M\) 的那一半（两半中必有一半满足，因为并集上的上确界等于两个上确界的最大值）。
+{: .zh }
+
+Les suites \((a_n)\) et \((b_n)\) sont encore adjacentes et convergent vers un réel \(c \in [a, b]\). Pour chaque \(n \geqslant 1\), par définition du supremum, il existe \(x_n \in [a_n, b_n]\) tel que \(f(x_n) > M - 1/n\). Comme \(x_n \to c\), la continuité de \(f\) donne \(f(c) = \lim\limits_{n\to+\infty} f(x_n) = M\). Ainsi \(f\) atteint son maximum en \(c\). En appliquant ce qui précède à \(-f\), \(f\) atteint aussi son minimum.
+
+数列 \((a_n)\) 与 \((b_n)\) 仍相邻，收敛到某个 \(c \in [a, b]\)。对每个 \(n \geqslant 1\)，由上确界的定义，存在 \(x_n \in [a_n, b_n]\) 使得 \(f(x_n) > M - 1/n\)。由于 \(x_n \to c\)，由连续性得 \(f(c) = \lim\limits_{n\to+\infty} f(x_n) = M\)。因此 \(f\) 在 \(c\) 处取到最大值。对 \(-f\) 应用前述结论，\(f\) 也取到最小值。
 {: .zh }
 
 <p class="cqfd">∎</p>
@@ -1114,3 +1191,6 @@ En particulier, si \(f \in \mathcal{C}^0([a, b], \mathbb{R})\) alors \(f([a, b])
     - <strong>de signe constant</strong>：符号不变
     - <strong>racine réelle</strong>：实根
     - <strong>courbe représentative</strong>：函数图像
+    - <strong>suites adjacentes</strong>：相邻数列
+    - <strong>segments emboîtés</strong>：嵌套区间
+    - <strong>supremum (borne supérieure)</strong>：上确界
