@@ -7488,7 +7488,20 @@ x^2 + \sin(x) &amp; \text{si } x &lt; 0\\[4pt]
 \dfrac{\ln(x)}{x - 1} &amp; \text{si } x &gt; 1
 \end{cases}.
 \]</div>
-<p class="zh">（原讲义只给出题目，解答留作课堂练习。）</p>
+<p><strong>Solution.</strong> La fonction <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(]-\infty, 0[\)</span>, sur <span class="arithmatex">\(]0, 1[\)</span> et sur <span class="arithmatex">\(]1, +\infty[\)</span> comme somme, composée et quotient de fonctions continues.</p>
+<p class="zh">解. 函数 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]-\infty, 0[\)</span>、<span class="arithmatex">\(]0, 1[\)</span> 与 <span class="arithmatex">\(]1, +\infty[\)</span> 上连续，因为它是连续函数的和、复合与商。</p>
+<ul>
+<li>
+<p>En <span class="arithmatex">\(0\)</span> : <span class="arithmatex">\(f(0) = \sqrt{e^0 - 1} = 0\)</span> et <span class="arithmatex">\(\lim\limits_{x\to 0^-} f(x) = \lim\limits_{x\to 0^-} \left(x^2 + \sin(x)\right) = 0\)</span>, donc <span class="arithmatex">\(f\)</span> est continue en <span class="arithmatex">\(0\)</span>.</p>
+<p class="zh">在 <span class="arithmatex">\(0\)</span> 处：<span class="arithmatex">\(f(0) = \sqrt{e^0 - 1} = 0\)</span>，且 <span class="arithmatex">\(\lim\limits_{x\to 0^-} f(x) = \lim\limits_{x\to 0^-} (x^2 + \sin x) = 0\)</span>，故 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(0\)</span> 处连续。</p>
+</li>
+<li>
+<p>En <span class="arithmatex">\(1\)</span> : <span class="arithmatex">\(f(1) = \sqrt{e - 1}\)</span> et <span class="arithmatex">\(\lim\limits_{x\to 1^-} f(x) = \sqrt{e - 1} = f(1)\)</span>, donc <span class="arithmatex">\(f\)</span> est continue à gauche en <span class="arithmatex">\(1\)</span>. Mais, en posant <span class="arithmatex">\(h = x - 1 \to 0^+\)</span>, on a <span class="arithmatex">\(\lim\limits_{x\to 1^+} \dfrac{\ln(x)}{x - 1} = \lim\limits_{h\to 0^+} \dfrac{\ln(1+h)}{h} = 1 \neq \sqrt{e - 1} = f(1)\)</span>, donc <span class="arithmatex">\(f\)</span> n'est pas continue en <span class="arithmatex">\(1\)</span>.</p>
+<p class="zh">在 <span class="arithmatex">\(1\)</span> 处：<span class="arithmatex">\(f(1) = \sqrt{e - 1}\)</span>，且 <span class="arithmatex">\(\lim\limits_{x\to 1^-} f(x) = \sqrt{e - 1} = f(1)\)</span>，故 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(1\)</span> 处左连续。但令 <span class="arithmatex">\(h = x - 1 \to 0^+\)</span>，有 <span class="arithmatex">\(\lim\limits_{x\to 1^+} \frac{\ln x}{x - 1} = \lim\limits_{h\to 0^+} \frac{\ln(1+h)}{h} = 1 \neq \sqrt{e - 1} = f(1)\)</span>，故 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(1\)</span> 处不连续。</p>
+</li>
+</ul>
+<p>En conclusion, <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(\mathbb{R} \setminus \{1\}\)</span> et continue à gauche en <span class="arithmatex">\(1\)</span>, mais pas continue en <span class="arithmatex">\(1\)</span>.</p>
+<p class="zh">综上，<span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(\mathbb{R} \setminus \{1\}\)</span> 上连续，在 <span class="arithmatex">\(1\)</span> 处左连续但不连续。</p>
 </div>
 <div class="admonition danger">
 <p class="admonition-title">Propriété 5.4 : caractérisation séquentielle de la continuité<br><span class='zh-title'>性质 5.4：连续性的序列刻画（caractérisation séquentielle de la continuité）</span></p>
