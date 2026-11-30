@@ -920,7 +920,24 @@ Par définition, le prolongement par continuité de \(f\) en \(a\) est donc cont
     \end{cases}.
     \]
 
-    （原讲义只给出题目，解答留作课堂练习。）
+    <strong>Solution.</strong> La fonction \(f\) est continue sur \(]-\infty, 0[\), sur \(]0, 1[\) et sur \(]1, +\infty[\) comme somme, composée et quotient de fonctions continues.
+
+    解. 函数 \(f\) 在 \(]-\infty, 0[\)、\(]0, 1[\) 与 \(]1, +\infty[\) 上连续，因为它是连续函数的和、复合与商。
+    {: .zh }
+
+    - En \(0\) : \(f(0) = \sqrt{e^0 - 1} = 0\) et \(\lim\limits_{x\to 0^-} f(x) = \lim\limits_{x\to 0^-} \left(x^2 + \sin(x)\right) = 0\), donc \(f\) est continue en \(0\).
+
+        在 \(0\) 处：\(f(0) = \sqrt{e^0 - 1} = 0\)，且 \(\lim\limits_{x\to 0^-} f(x) = \lim\limits_{x\to 0^-} (x^2 + \sin x) = 0\)，故 \(f\) 在 \(0\) 处连续。
+        {: .zh }
+
+    - En \(1\) : \(f(1) = \sqrt{e - 1}\) et \(\lim\limits_{x\to 1^-} f(x) = \sqrt{e - 1} = f(1)\), donc \(f\) est continue à gauche en \(1\). Mais, en posant \(h = x - 1 \to 0^+\), on a \(\lim\limits_{x\to 1^+} \dfrac{\ln(x)}{x - 1} = \lim\limits_{h\to 0^+} \dfrac{\ln(1+h)}{h} = 1 \neq \sqrt{e - 1} = f(1)\), donc \(f\) n'est pas continue en \(1\).
+
+        在 \(1\) 处：\(f(1) = \sqrt{e - 1}\)，且 \(\lim\limits_{x\to 1^-} f(x) = \sqrt{e - 1} = f(1)\)，故 \(f\) 在 \(1\) 处左连续。但令 \(h = x - 1 \to 0^+\)，有 \(\lim\limits_{x\to 1^+} \frac{\ln x}{x - 1} = \lim\limits_{h\to 0^+} \frac{\ln(1+h)}{h} = 1 \neq \sqrt{e - 1} = f(1)\)，故 \(f\) 在 \(1\) 处不连续。
+        {: .zh }
+
+    En conclusion, \(f\) est continue sur \(\mathbb{R} \setminus \{1\}\) et continue à gauche en \(1\), mais pas continue en \(1\).
+
+    综上，\(f\) 在 \(\mathbb{R} \setminus \{1\}\) 上连续，在 \(1\) 处左连续但不连续。
     {: .zh }
 
 !!! danger "Propriété 5.4 : caractérisation séquentielle de la continuité<br><span class='zh-title'>性质 5.4：连续性的序列刻画（caractérisation séquentielle de la continuité）</span>"
