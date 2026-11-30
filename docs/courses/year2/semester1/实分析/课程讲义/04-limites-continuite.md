@@ -831,6 +831,44 @@ En particulier, toute fonction monotone sur \(]a, b[\) admet des limites (dans \
         \(x \mapsto \lfloor x \rfloor\) 在 \(n \in \mathbb{Z}\) 处不连续，因为 \(\lim\limits_{x\to n^-} \lfloor x \rfloor = n - 1 \neq n = \lim\limits_{x\to n^+} \lfloor x \rfloor\)。
         {: .zh }
 
+!!! success "Définition 4.4 : prolongement par continuité<br><span class='zh-title'>定义 4.4：连续延拓（prolongement par continuité）</span>"
+
+    Soient \(f : \mathscr{D} \to \mathbb{R}\) et \(a \in \mathbb{R} \setminus \mathscr{D}\). On dit que \(f\) est <strong>prolongeable par continuité</strong> en \(a\) lorsque \(f\) admet une limite finie en \(a\). On définit alors le <strong>prolongement par continuité</strong> de \(f\) en \(a\) par :
+
+    设 \(f : \mathscr{D} \to \mathbb{R}\)，\(a \in \mathbb{R} \setminus \mathscr{D}\)。若 \(f\) 在 \(a\) 处有有限极限，则称 \(f\) 在 \(a\) 处<strong>可连续延拓</strong>（prolongeable par continuité）。此时如下定义 \(f\) 在 \(a\) 处的<strong>连续延拓</strong>（prolongement par continuité）：
+    {: .zh }
+
+    \[
+    f : \mathscr{D} \cup \{a\} \to \mathbb{R},\ x \mapsto
+    \begin{cases}
+    f(x) & \text{si } x \neq a\\
+    \ell & \text{si } x = a
+    \end{cases}
+    \qquad \text{où } \ell = \lim_{x\to a} f(x) \in \mathbb{R}.
+    \]
+
+Par définition, le prolongement par continuité de \(f\) en \(a\) est donc continue en \(a\).
+
+按定义，\(f\) 在 \(a\) 处的连续延拓在 \(a\) 处连续。
+{: .zh }
+
+!!! info "Exemple 4.5<br><span class='zh-title'>例 4.5</span>"
+
+    - La fonction \(f : x \mapsto \dfrac{\sin(x)}{x}\) définie sur \(\mathbb{R}^*\) se prolonge par continuité en \(0\) en posant \(f(0) = 1\).
+
+        函数 \(f : x \mapsto \frac{\sin(x)}{x}\) 定义在 \(\mathbb{R}^*\) 上，令 \(f(0) = 1\) 即可将其连续延拓到 \(0\)。
+        {: .zh }
+
+    - La fonction \(f : x \mapsto x\cos\left(\dfrac{1}{x}\right)\) définie sur \(\mathbb{R}^*\) se prolonge par continuité en \(0\) en posant \(f(0) = 0\).
+
+        函数 \(f : x \mapsto x\cos\left(\frac{1}{x}\right)\) 定义在 \(\mathbb{R}^*\) 上，令 \(f(0) = 0\) 即可将其连续延拓到 \(0\)。
+        {: .zh }
+
+    - La fonction \(f : x \mapsto \dfrac{x^2 - 1}{x - 1}\) définie sur \(\mathbb{R} \setminus \{1\}\) se prolonge par continuité en \(1\). Son prolongement par continuité en \(1\) est la fonction \(f : x \mapsto x + 1\) définie sur \(\mathbb{R}\).
+
+        函数 \(f : x \mapsto \frac{x^2 - 1}{x - 1}\) 定义在 \(\mathbb{R} \setminus \{1\}\) 上，可在 \(1\) 处连续延拓。它在 \(1\) 处的连续延拓是定义在 \(\mathbb{R}\) 上的函数 \(f : x \mapsto x + 1\)。
+        {: .zh }
+
 !!! warning "Vocabulaire clé<br><span class='zh-title'>第 4 节核心术语</span>"
 
     - <strong>continue en \(a\)</strong>：在 \(a\) 处连续
@@ -840,15 +878,239 @@ En particulier, toute fonction monotone sur \(]a, b[\) admet des limites (dans \
     - <strong>\(\arccos\)</strong>：反余弦函数
     - <strong>définie au voisinage à gauche / à droite</strong>：在左 / 右邻域上有定义
     - <strong>plus précisément</strong>：更精确地说
-    - <strong>prolongement par continuité</strong>：连续延拓（第 5 节标题）
+    - <strong>prolongement par continuité</strong>：连续延拓
+    - <strong>prolongeable par continuité</strong>：可连续延拓
+    - <strong>se prolonge par continuité en \(0\)</strong>：在 \(0\) 处可连续延拓
+    - <strong>en posant \(f(0) = \dots\)</strong>：令 \(f(0) = \dots\)
 
-## 5　Prolongement par continuité <span class="heading-zh">连续延拓</span>
+## 5　Propriétés des fonctions continues <span class="heading-zh">连续函数的性质</span>
 
-## 6　Propriétés des fonctions continues <span class="heading-zh">连续函数的性质</span>
+!!! success "Définition 5.1 : continuité sur une partie<br><span class='zh-title'>定义 5.1：在集合上的连续性（continuité sur une partie）</span>"
 
-## 7　Théorèmes de continuité <span class="heading-zh">连续性定理</span>
+    Soient \(f : \mathscr{D} \to \mathbb{R}\) et \(A \subset \mathscr{D}\). On dit que \(f\) est <strong>continue sur</strong> \(A\) lorsque, pour tout \(a \in A\), \(f\) est continue en \(a\). On note \(\mathcal{C}^0(A, \mathbb{R})\) l'ensemble des fonctions continues sur \(A\).
 
-!!! warning "Remarque<br><span class='zh-title'>注（Remarque）</span>"
-
-    原讲义第 5、6、7 节目前仅有标题，正文尚待任课教师补充。
+    设 \(f : \mathscr{D} \to \mathbb{R}\)，\(A \subset \mathscr{D}\)。若对一切 \(a \in A\)，\(f\) 都在 \(a\) 处连续，则称 \(f\) 在 \(A\) 上<strong>连续</strong>（continue sur \(A\)）。记 \(\mathcal{C}^0(A, \mathbb{R})\) 为 \(A\) 上连续函数的集合。
     {: .zh }
+
+!!! danger "Propriété 5.2<br><span class='zh-title'>性质 5.2</span>"
+
+    - Toutes les fonctions usuelles sont continues sur leur ensemble de définition, sauf la fonction partie entière \(x \mapsto \lfloor x \rfloor\).
+
+        所有常用函数（fonctions usuelles）都在其定义域上连续，取整函数 \(x \mapsto \lfloor x \rfloor\) 除外。
+        {: .zh }
+
+    - Les sommes, produits, quotients et composées de fonctions continues sont continues sur leur ensemble de définition.
+
+        连续函数的和、积、商与复合仍在其定义域上连续。
+        {: .zh }
+
+!!! info "Exemple 5.3<br><span class='zh-title'>例 5.3</span>"
+
+    Étudier la continuité de la fonction :
+
+    研究下列函数的连续性：
+    {: .zh }
+
+    \[
+    f : x \mapsto
+    \begin{cases}
+    x^2 + \sin(x) & \text{si } x < 0\\[4pt]
+    \sqrt{e^x - 1} & \text{si } x \in [0, 1]\\[4pt]
+    \dfrac{\ln(x)}{x - 1} & \text{si } x > 1
+    \end{cases}.
+    \]
+
+    （原讲义只给出题目，解答留作课堂练习。）
+    {: .zh }
+
+!!! danger "Propriété 5.4 : caractérisation séquentielle de la continuité<br><span class='zh-title'>性质 5.4：连续性的序列刻画（caractérisation séquentielle de la continuité）</span>"
+
+    Soient \(f : \mathscr{D} \to \mathbb{R}\) et \(A \subset \mathscr{D}\). \(f\) est continue sur \(A\) si et seulement si, pour toute suite \((a_n)\) dont les termes appartiennent à \(\mathscr{D}\) et qui tend vers \(a \in A\), la suite \((f(a_n))\) tend vers \(f(a)\) :
+
+    设 \(f : \mathscr{D} \to \mathbb{R}\)，\(A \subset \mathscr{D}\)。\(f\) 在 \(A\) 上连续，当且仅当：对任意各项属于 \(\mathscr{D}\) 且趋于 \(a \in A\) 的数列 \((a_n)\)，数列 \((f(a_n))\) 都趋于 \(f(a)\)：
+    {: .zh }
+
+    \[
+    \lim_{x\to a} f(x) = f(a)
+    \iff
+    \left(\forall (a_n) \in \mathscr{D}^{\mathbb{N}},\ \lim_{n\to+\infty} a_n = a \in A \implies \lim_{n\to+\infty} f(a_n) = f(a)\right).
+    \]
+
+!!! info "Exemple 5.5<br><span class='zh-title'>例 5.5</span>"
+
+    - Pour tout \(\theta \in \mathbb{R}\), \(\lim\limits_{n\to+\infty} \cos\left(\dfrac{n\theta}{n+1}\right) = \cos(\theta)\) par continuité de la fonction cosinus.
+
+        对一切 \(\theta \in \mathbb{R}\)，由余弦函数的连续性，\(\lim\limits_{n\to+\infty} \cos\left(\frac{n\theta}{n+1}\right) = \cos(\theta)\)。
+        {: .zh }
+
+    - Puisque la partie entière n'est pas continue en \(1\), on remarque que :
+
+        由于取整函数在 \(1\) 处不连续，注意到：
+        {: .zh }
+
+        \[
+        \lim_{n\to+\infty} \left\lfloor 1 + \frac{1}{n} \right\rfloor = 1 = \left\lfloor \lim_{n\to+\infty} 1 + \frac{1}{n} \right\rfloor
+        \qquad\text{et}\qquad
+        \lim_{n\to+\infty} \left\lfloor 1 - \frac{1}{n} \right\rfloor = 0 \neq 1 = \left\lfloor \lim_{n\to+\infty} 1 - \frac{1}{n} \right\rfloor.
+        \]
+
+!!! danger "Propriété 5.6<br><span class='zh-title'>性质 5.6</span>"
+
+    Soient \(f : \mathscr{D} \to \mathbb{R}\) une fonction continue sur \(A \subset \mathscr{D}\) et \(a \in A\). Si \(f(a) > 0\) alors \(f\) est strictement positive au voisinage de \(a\).
+
+    设 \(f : \mathscr{D} \to \mathbb{R}\) 是 \(A \subset \mathscr{D}\) 上的连续函数，\(a \in A\)。若 \(f(a) > 0\)，则 \(f\) 在 \(a\) 的某邻域内严格为正。
+    {: .zh }
+
+!!! warning "Vocabulaire clé<br><span class='zh-title'>第 5 节核心术语</span>"
+
+    - <strong>continuité sur une partie</strong>：在集合上的连续性
+    - <strong>fonction usuelle</strong>：常用函数
+    - <strong>ensemble de définition</strong>：定义域
+    - <strong>fonction partie entière \(x \mapsto \lfloor x \rfloor\)</strong>：取整函数 \(x \mapsto \lfloor x \rfloor\)
+    - <strong>sommes, produits, quotients et composées</strong>：和、积、商与复合
+    - <strong>caractérisation séquentielle de la continuité</strong>：连续性的序列刻画
+    - <strong>par continuité de la fonction cosinus</strong>：由余弦函数的连续性
+    - <strong>être strictement positive au voisinage de \(a\)</strong>：在 \(a\) 的邻域内严格为正
+    - <strong>fonction continue sur \(A\)</strong>：在 \(A\) 上连续的函数
+
+## 6　Continuité sur un intervalle <span class="heading-zh">区间上的连续性</span>
+
+!!! danger "Théorème 6.1 : méthode de dichotomie<br><span class='zh-title'>定理 6.1：二分法（méthode de dichotomie）</span>"
+
+    Soit \(f : [a, b] \to \mathbb{R}\) une fonction continue sur \([a, b]\) où \(a < b\) sont deux nombres réels. Si \(f(a)\) et \(f(b)\) sont de signes opposés, c'est-à-dire si \(f(a)f(b) \leqslant 0\), alors l'équation \(f(x) = 0\) d'inconnue \(x \in [a, b]\) admet au moins une solution :
+
+    设 \(f : [a, b] \to \mathbb{R}\) 是 \([a, b]\) 上的连续函数，其中 \(a < b\) 为实数。若 \(f(a)\) 与 \(f(b)\) 异号，即 \(f(a)f(b) \leqslant 0\)，则关于 \(x \in [a, b]\) 的方程 \(f(x) = 0\) 至少有一个解：
+    {: .zh }
+
+    \[
+    \begin{cases}
+    f \in \mathcal{C}^0([a, b], \mathbb{R})\\
+    f(a)f(b) \leqslant 0
+    \end{cases}
+    \implies \exists c \in [a, b],\ f(c) = 0.
+    \]
+
+    <strong>Démonstration.</strong> À faire en cours en supposant \(f(a) \leqslant 0 \leqslant f(b)\) et en posant :
+
+    <strong>证明.</strong> 课上完成：设 \(f(a) \leqslant 0 \leqslant f(b)\)，并令：
+    {: .zh }
+
+    \[
+    (a_0, b_0) = (a, b)
+    \quad\text{et}\quad
+    \forall n \geqslant 0,\ (a_{n+1}, b_{n+1}) =
+    \begin{cases}
+    \left(a_n, \dfrac{a_n + b_n}{2}\right) & \text{si } f\left(\dfrac{a_n + b_n}{2}\right) \geqslant 0,\\[8pt]
+    \left(\dfrac{a_n + b_n}{2}, b_n\right) & \text{sinon.}
+    \end{cases}
+    \]
+
+    <p class="cqfd">∎</p>
+
+!!! danger "Théorème 6.2 : théorème des valeurs intermédiaires<br><span class='zh-title'>定理 6.2：介值定理（théorème des valeurs intermédiaires）</span>"
+
+    Soient \(a \in \overline{\mathbb{R}}\) et \(b \in \overline{\mathbb{R}}\) tels que \(a < b\), et \(f :\, ]a, b[\, \to \mathbb{R}\) une fonction continue sur \(]a, b[\) qui admet des limites en \(a\) et \(b\) notées \(\alpha = \lim\limits_{x\to a^+} f(x) \in \overline{\mathbb{R}}\) et \(\beta = \lim\limits_{x\to b^-} f(x) \in \overline{\mathbb{R}}\). Alors pour tout toute valeur \(\gamma\) comprise entre \(\alpha\) et \(\beta\), il existe \(c \in\, ]a, b[\) tel que \(f(c) = \gamma\).
+
+    设 \(a \in \overline{\mathbb{R}}\)，\(b \in \overline{\mathbb{R}}\)，\(a < b\)，\(f :\, ]a, b[\, \to \mathbb{R}\) 是 \(]a, b[\) 上的连续函数，且在 \(a\) 与 \(b\) 处有极限 \(\alpha = \lim\limits_{x\to a^+} f(x) \in \overline{\mathbb{R}}\) 与 \(\beta = \lim\limits_{x\to b^-} f(x) \in \overline{\mathbb{R}}\)。则对任意介于 \(\alpha\) 与 \(\beta\) 之间的值 \(\gamma\)，存在 \(c \in\, ]a, b[\) 使得 \(f(c) = \gamma\)。
+    {: .zh }
+
+    <strong>Démonstration.</strong> À faire en cours.
+
+    <strong>证明.</strong> 课上完成。
+    {: .zh }
+
+    <p class="cqfd">∎</p>
+
+!!! danger "Corollaire 6.3<br><span class='zh-title'>推论 6.3</span>"
+
+    Soit \(f : I \to \mathbb{R}\) une fonction continue sur un intervalle \(I \subset \mathbb{R}\). Alors \(f(I)\) est un intervalle.
+
+    设 \(f : I \to \mathbb{R}\) 是区间 \(I \subset \mathbb{R}\) 上的连续函数。则 \(f(I)\) 是区间。
+    {: .zh }
+
+    <strong>Démonstration.</strong> À faire en cours.
+
+    <strong>证明.</strong> 课上完成。
+    {: .zh }
+
+    <p class="cqfd">∎</p>
+
+!!! warning "Important<br><span class='zh-title'>要点（Important）</span>"
+
+    Le théorème des valeurs intermédiaires a de nombreuses conséquences et applications :
+
+    介值定理有许多推论与应用：
+    {: .zh }
+
+    - La courbe représentative d'une fonction <u>continue</u> sur un <u>intervalle</u> peut être tracé sans lever le .
+
+        区间上<u>连续</u>函数的图像可以“不抬笔”地画出（原文此句作 “sans lever le .”，疑漏 crayon 一词）。
+        {: .zh }
+
+    - Une fonction continue sur un intervalle qui ne s'annule pas est de signe constant.
+
+        区间上不取零值的连续函数保持恒定符号。
+        {: .zh }
+
+    - Une fonction réelle polynomiale de degré impair admet au moins une racine réelle.
+
+        实系数奇次多项式至少有一个实根。
+        {: .zh }
+
+Dans la méthode de dichotomie et le théorème des valeurs intermédiaires, on remarque que si on suppose de plus que la fonction est strictement monotone, alors le point \(c\) est unique. Plus généralement, on a le résultat suivant :
+
+在二分法与介值定理中，注意到：若再假设函数严格单调，则点 \(c\) 唯一。更一般地，有如下结果：
+{: .zh }
+
+!!! danger "Théorème 6.4 : théorème de la bijection<br><span class='zh-title'>定理 6.4：双射定理（théorème de la bijection）</span>"
+
+    Soit \(f : I \to \mathbb{R}\) une fonction continue et strictement monotone sur un invervalle \(I \subset \mathbb{R}\). Alors \(J = f(I)\) est un intervalle, l'application \(f : I \to J\) est bijective et sa bijection réciproque \(f^{-1} : J \to I\) est continue et strictement monotone sur \(J\) (de même monotonie que \(f\)).
+
+    设 \(f : I \to \mathbb{R}\) 是区间 \(I \subset \mathbb{R}\) 上连续且严格单调的函数。则 \(J = f(I)\) 是区间，映射 \(f : I \to J\) 是双射，其逆双射 \(f^{-1} : J \to I\) 在 \(J\) 上连续且严格单调（与 \(f\) 的单调性相同）。
+    {: .zh }
+
+    <strong>Démonstration.</strong> À faire en cours.
+
+    <strong>证明.</strong> 课上完成。
+    {: .zh }
+
+    <p class="cqfd">∎</p>
+
+!!! danger "Théorème 6.5 : théorème des bornes atteintes<br><span class='zh-title'>定理 6.5：最值定理（théorème des bornes atteintes）</span>"
+
+    Soit \(f : [a, b] \to \mathbb{R}\) une fonction continue sur \([a, b]\) où \(a < b\) sont deux nombres réels. Alors \(f\) est bornée sur \([a, b]\) et atteint ses bornes :
+
+    设 \(f : [a, b] \to \mathbb{R}\) 是 \([a, b]\) 上的连续函数，其中 \(a < b\) 为实数。则 \(f\) 在 \([a, b]\) 上有界，并且取到其界值：
+    {: .zh }
+
+    \[
+    \exists (x_{\min}, x_{\max}) \in [a, b]^2,\ \forall x \in [a, b],\ f(x_{\min}) \leqslant f(x) \leqslant f(x_{\max}).
+    \]
+
+En particulier, si \(f \in \mathcal{C}^0([a, b], \mathbb{R})\) alors \(f([a, b]) = [f(x_{\min}), f(x_{\max})]\).
+
+特别地，若 \(f \in \mathcal{C}^0([a, b], \mathbb{R})\)，则 \(f([a, b]) = [f(x_{\min}), f(x_{\max})]\)。
+{: .zh }
+
+<strong>Démonstration.</strong> À faire en cours.
+
+<strong>证明.</strong> 课上完成。
+{: .zh }
+
+<p class="cqfd">∎</p>
+
+!!! warning "Vocabulaire clé<br><span class='zh-title'>第 6 节核心术语</span>"
+
+    - <strong>méthode de dichotomie</strong>：二分法
+    - <strong>théorème des valeurs intermédiaires</strong>：介值定理
+    - <strong>valeur comprise entre \(\alpha\) et \(\beta\)</strong>：介于 \(\alpha\) 与 \(\beta\) 之间的值
+    - <strong>corollaire</strong>：推论
+    - <strong>image \(f(I)\)</strong>：像集 \(f(I)\)
+    - <strong>fonction strictement monotone</strong>：严格单调函数
+    - <strong>théorème de la bijection</strong>：双射定理
+    - <strong>bijection réciproque \(f^{-1}\)</strong>：逆双射（反函数）\(f^{-1}\)
+    - <strong>théorème des bornes atteintes</strong>：最值定理（界值可达定理）
+    - <strong>atteindre ses bornes</strong>：取到其界值
+    - <strong>de signe constant</strong>：符号不变
+    - <strong>racine réelle</strong>：实根
+    - <strong>courbe représentative</strong>：函数图像
