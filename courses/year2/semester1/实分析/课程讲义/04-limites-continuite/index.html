@@ -2877,10 +2877,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-prolongement-par-continuite" class="md-nav__link">
+  <a href="#5-proprietes-des-fonctions-continues" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5 Prolongement par continuité 连续延拓
+        5 Propriétés des fonctions continues 连续函数的性质
       
     </span>
   </a>
@@ -2888,21 +2888,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#6-proprietes-des-fonctions-continues" class="md-nav__link">
+  <a href="#6-continuite-sur-un-intervalle" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6 Propriétés des fonctions continues 连续函数的性质
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#7-theoremes-de-continuite" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7 Théorèmes de continuité 连续性定理
+        6 Continuité sur un intervalle 区间上的连续性
       
     </span>
   </a>
@@ -6716,10 +6705,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-prolongement-par-continuite" class="md-nav__link">
+  <a href="#5-proprietes-des-fonctions-continues" class="md-nav__link">
     <span class="md-ellipsis">
       
-        5 Prolongement par continuité 连续延拓
+        5 Propriétés des fonctions continues 连续函数的性质
       
     </span>
   </a>
@@ -6727,21 +6716,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#6-proprietes-des-fonctions-continues" class="md-nav__link">
+  <a href="#6-continuite-sur-un-intervalle" class="md-nav__link">
     <span class="md-ellipsis">
       
-        6 Propriétés des fonctions continues 连续函数的性质
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#7-theoremes-de-continuite" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        7 Théorèmes de continuité 连续性定理
+        6 Continuité sur un intervalle 区间上的连续性
       
     </span>
   </a>
@@ -7431,6 +7409,38 @@ f \text{ est continue en } a \iff \lim_{x\to a^+} f(x) = f(a).
 </li>
 </ul>
 </div>
+<div class="admonition success">
+<p class="admonition-title">Définition 4.4 : prolongement par continuité<br><span class='zh-title'>定义 4.4：连续延拓（prolongement par continuité）</span></p>
+<p>Soient <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span> et <span class="arithmatex">\(a \in \mathbb{R} \setminus \mathscr{D}\)</span>. On dit que <span class="arithmatex">\(f\)</span> est <strong>prolongeable par continuité</strong> en <span class="arithmatex">\(a\)</span> lorsque <span class="arithmatex">\(f\)</span> admet une limite finie en <span class="arithmatex">\(a\)</span>. On définit alors le <strong>prolongement par continuité</strong> de <span class="arithmatex">\(f\)</span> en <span class="arithmatex">\(a\)</span> par :</p>
+<p class="zh">设 <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span>，<span class="arithmatex">\(a \in \mathbb{R} \setminus \mathscr{D}\)</span>。若 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(a\)</span> 处有有限极限，则称 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(a\)</span> 处<strong>可连续延拓</strong>（prolongeable par continuité）。此时如下定义 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(a\)</span> 处的<strong>连续延拓</strong>（prolongement par continuité）：</p>
+<div class="arithmatex">\[
+f : \mathscr{D} \cup \{a\} \to \mathbb{R},\ x \mapsto
+\begin{cases}
+f(x) &amp; \text{si } x \neq a\\
+\ell &amp; \text{si } x = a
+\end{cases}
+\qquad \text{où } \ell = \lim_{x\to a} f(x) \in \mathbb{R}.
+\]</div>
+</div>
+<p>Par définition, le prolongement par continuité de <span class="arithmatex">\(f\)</span> en <span class="arithmatex">\(a\)</span> est donc continue en <span class="arithmatex">\(a\)</span>.</p>
+<p class="zh">按定义，<span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(a\)</span> 处的连续延拓在 <span class="arithmatex">\(a\)</span> 处连续。</p>
+<div class="admonition info">
+<p class="admonition-title">Exemple 4.5<br><span class='zh-title'>例 4.5</span></p>
+<ul>
+<li>
+<p>La fonction <span class="arithmatex">\(f : x \mapsto \dfrac{\sin(x)}{x}\)</span> définie sur <span class="arithmatex">\(\mathbb{R}^*\)</span> se prolonge par continuité en <span class="arithmatex">\(0\)</span> en posant <span class="arithmatex">\(f(0) = 1\)</span>.</p>
+<p class="zh">函数 <span class="arithmatex">\(f : x \mapsto \frac{\sin(x)}{x}\)</span> 定义在 <span class="arithmatex">\(\mathbb{R}^*\)</span> 上，令 <span class="arithmatex">\(f(0) = 1\)</span> 即可将其连续延拓到 <span class="arithmatex">\(0\)</span>。</p>
+</li>
+<li>
+<p>La fonction <span class="arithmatex">\(f : x \mapsto x\cos\left(\dfrac{1}{x}\right)\)</span> définie sur <span class="arithmatex">\(\mathbb{R}^*\)</span> se prolonge par continuité en <span class="arithmatex">\(0\)</span> en posant <span class="arithmatex">\(f(0) = 0\)</span>.</p>
+<p class="zh">函数 <span class="arithmatex">\(f : x \mapsto x\cos\left(\frac{1}{x}\right)\)</span> 定义在 <span class="arithmatex">\(\mathbb{R}^*\)</span> 上，令 <span class="arithmatex">\(f(0) = 0\)</span> 即可将其连续延拓到 <span class="arithmatex">\(0\)</span>。</p>
+</li>
+<li>
+<p>La fonction <span class="arithmatex">\(f : x \mapsto \dfrac{x^2 - 1}{x - 1}\)</span> définie sur <span class="arithmatex">\(\mathbb{R} \setminus \{1\}\)</span> se prolonge par continuité en <span class="arithmatex">\(1\)</span>. Son prolongement par continuité en <span class="arithmatex">\(1\)</span> est la fonction <span class="arithmatex">\(f : x \mapsto x + 1\)</span> définie sur <span class="arithmatex">\(\mathbb{R}\)</span>.</p>
+<p class="zh">函数 <span class="arithmatex">\(f : x \mapsto \frac{x^2 - 1}{x - 1}\)</span> 定义在 <span class="arithmatex">\(\mathbb{R} \setminus \{1\}\)</span> 上，可在 <span class="arithmatex">\(1\)</span> 处连续延拓。它在 <span class="arithmatex">\(1\)</span> 处的连续延拓是定义在 <span class="arithmatex">\(\mathbb{R}\)</span> 上的函数 <span class="arithmatex">\(f : x \mapsto x + 1\)</span>。</p>
+</li>
+</ul>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>第 4 节核心术语</span></p>
 <ul>
@@ -7441,15 +7451,193 @@ f \text{ est continue en } a \iff \lim_{x\to a^+} f(x) = f(a).
 <li><strong><span class="arithmatex">\(\arccos\)</span></strong>：反余弦函数</li>
 <li><strong>définie au voisinage à gauche / à droite</strong>：在左 / 右邻域上有定义</li>
 <li><strong>plus précisément</strong>：更精确地说</li>
-<li><strong>prolongement par continuité</strong>：连续延拓（第 5 节标题）</li>
+<li><strong>prolongement par continuité</strong>：连续延拓</li>
+<li><strong>prolongeable par continuité</strong>：可连续延拓</li>
+<li><strong>se prolonge par continuité en <span class="arithmatex">\(0\)</span></strong>：在 <span class="arithmatex">\(0\)</span> 处可连续延拓</li>
+<li><strong>en posant <span class="arithmatex">\(f(0) = \dots\)</span></strong>：令 <span class="arithmatex">\(f(0) = \dots\)</span></li>
 </ul>
 </div>
-<h2 id="5-prolongement-par-continuite">5　Prolongement par continuité <span class="heading-zh">连续延拓</span><a class="headerlink" href="#5-prolongement-par-continuite" title="Permanent link">&para;</a></h2>
-<h2 id="6-proprietes-des-fonctions-continues">6　Propriétés des fonctions continues <span class="heading-zh">连续函数的性质</span><a class="headerlink" href="#6-proprietes-des-fonctions-continues" title="Permanent link">&para;</a></h2>
-<h2 id="7-theoremes-de-continuite">7　Théorèmes de continuité <span class="heading-zh">连续性定理</span><a class="headerlink" href="#7-theoremes-de-continuite" title="Permanent link">&para;</a></h2>
+<h2 id="5-proprietes-des-fonctions-continues">5　Propriétés des fonctions continues <span class="heading-zh">连续函数的性质</span><a class="headerlink" href="#5-proprietes-des-fonctions-continues" title="Permanent link">&para;</a></h2>
+<div class="admonition success">
+<p class="admonition-title">Définition 5.1 : continuité sur une partie<br><span class='zh-title'>定义 5.1：在集合上的连续性（continuité sur une partie）</span></p>
+<p>Soient <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span> et <span class="arithmatex">\(A \subset \mathscr{D}\)</span>. On dit que <span class="arithmatex">\(f\)</span> est <strong>continue sur</strong> <span class="arithmatex">\(A\)</span> lorsque, pour tout <span class="arithmatex">\(a \in A\)</span>, <span class="arithmatex">\(f\)</span> est continue en <span class="arithmatex">\(a\)</span>. On note <span class="arithmatex">\(\mathcal{C}^0(A, \mathbb{R})\)</span> l'ensemble des fonctions continues sur <span class="arithmatex">\(A\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span>，<span class="arithmatex">\(A \subset \mathscr{D}\)</span>。若对一切 <span class="arithmatex">\(a \in A\)</span>，<span class="arithmatex">\(f\)</span> 都在 <span class="arithmatex">\(a\)</span> 处连续，则称 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(A\)</span> 上<strong>连续</strong>（continue sur <span class="arithmatex">\(A\)</span>）。记 <span class="arithmatex">\(\mathcal{C}^0(A, \mathbb{R})\)</span> 为 <span class="arithmatex">\(A\)</span> 上连续函数的集合。</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Propriété 5.2<br><span class='zh-title'>性质 5.2</span></p>
+<ul>
+<li>
+<p>Toutes les fonctions usuelles sont continues sur leur ensemble de définition, sauf la fonction partie entière <span class="arithmatex">\(x \mapsto \lfloor x \rfloor\)</span>.</p>
+<p class="zh">所有常用函数（fonctions usuelles）都在其定义域上连续，取整函数 <span class="arithmatex">\(x \mapsto \lfloor x \rfloor\)</span> 除外。</p>
+</li>
+<li>
+<p>Les sommes, produits, quotients et composées de fonctions continues sont continues sur leur ensemble de définition.</p>
+<p class="zh">连续函数的和、积、商与复合仍在其定义域上连续。</p>
+</li>
+</ul>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Exemple 5.3<br><span class='zh-title'>例 5.3</span></p>
+<p>Étudier la continuité de la fonction :</p>
+<p class="zh">研究下列函数的连续性：</p>
+<div class="arithmatex">\[
+f : x \mapsto
+\begin{cases}
+x^2 + \sin(x) &amp; \text{si } x &lt; 0\\[4pt]
+\sqrt{e^x - 1} &amp; \text{si } x \in [0, 1]\\[4pt]
+\dfrac{\ln(x)}{x - 1} &amp; \text{si } x &gt; 1
+\end{cases}.
+\]</div>
+<p class="zh">（原讲义只给出题目，解答留作课堂练习。）</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Propriété 5.4 : caractérisation séquentielle de la continuité<br><span class='zh-title'>性质 5.4：连续性的序列刻画（caractérisation séquentielle de la continuité）</span></p>
+<p>Soient <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span> et <span class="arithmatex">\(A \subset \mathscr{D}\)</span>. <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(A\)</span> si et seulement si, pour toute suite <span class="arithmatex">\((a_n)\)</span> dont les termes appartiennent à <span class="arithmatex">\(\mathscr{D}\)</span> et qui tend vers <span class="arithmatex">\(a \in A\)</span>, la suite <span class="arithmatex">\((f(a_n))\)</span> tend vers <span class="arithmatex">\(f(a)\)</span> :</p>
+<p class="zh">设 <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span>，<span class="arithmatex">\(A \subset \mathscr{D}\)</span>。<span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(A\)</span> 上连续，当且仅当：对任意各项属于 <span class="arithmatex">\(\mathscr{D}\)</span> 且趋于 <span class="arithmatex">\(a \in A\)</span> 的数列 <span class="arithmatex">\((a_n)\)</span>，数列 <span class="arithmatex">\((f(a_n))\)</span> 都趋于 <span class="arithmatex">\(f(a)\)</span>：</p>
+<div class="arithmatex">\[
+\lim_{x\to a} f(x) = f(a)
+\iff
+\left(\forall (a_n) \in \mathscr{D}^{\mathbb{N}},\ \lim_{n\to+\infty} a_n = a \in A \implies \lim_{n\to+\infty} f(a_n) = f(a)\right).
+\]</div>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Exemple 5.5<br><span class='zh-title'>例 5.5</span></p>
+<ul>
+<li>
+<p>Pour tout <span class="arithmatex">\(\theta \in \mathbb{R}\)</span>, <span class="arithmatex">\(\lim\limits_{n\to+\infty} \cos\left(\dfrac{n\theta}{n+1}\right) = \cos(\theta)\)</span> par continuité de la fonction cosinus.</p>
+<p class="zh">对一切 <span class="arithmatex">\(\theta \in \mathbb{R}\)</span>，由余弦函数的连续性，<span class="arithmatex">\(\lim\limits_{n\to+\infty} \cos\left(\frac{n\theta}{n+1}\right) = \cos(\theta)\)</span>。</p>
+</li>
+<li>
+<p>Puisque la partie entière n'est pas continue en <span class="arithmatex">\(1\)</span>, on remarque que :</p>
+<p class="zh">由于取整函数在 <span class="arithmatex">\(1\)</span> 处不连续，注意到：</p>
+<div class="arithmatex">\[
+\lim_{n\to+\infty} \left\lfloor 1 + \frac{1}{n} \right\rfloor = 1 = \left\lfloor \lim_{n\to+\infty} 1 + \frac{1}{n} \right\rfloor
+\qquad\text{et}\qquad
+\lim_{n\to+\infty} \left\lfloor 1 - \frac{1}{n} \right\rfloor = 0 \neq 1 = \left\lfloor \lim_{n\to+\infty} 1 - \frac{1}{n} \right\rfloor.
+\]</div>
+</li>
+</ul>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Propriété 5.6<br><span class='zh-title'>性质 5.6</span></p>
+<p>Soient <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span> une fonction continue sur <span class="arithmatex">\(A \subset \mathscr{D}\)</span> et <span class="arithmatex">\(a \in A\)</span>. Si <span class="arithmatex">\(f(a) &gt; 0\)</span> alors <span class="arithmatex">\(f\)</span> est strictement positive au voisinage de <span class="arithmatex">\(a\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(f : \mathscr{D} \to \mathbb{R}\)</span> 是 <span class="arithmatex">\(A \subset \mathscr{D}\)</span> 上的连续函数，<span class="arithmatex">\(a \in A\)</span>。若 <span class="arithmatex">\(f(a) &gt; 0\)</span>，则 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(a\)</span> 的某邻域内严格为正。</p>
+</div>
 <div class="admonition warning">
-<p class="admonition-title">Remarque<br><span class='zh-title'>注（Remarque）</span></p>
-<p class="zh">原讲义第 5、6、7 节目前仅有标题，正文尚待任课教师补充。</p>
+<p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>第 5 节核心术语</span></p>
+<ul>
+<li><strong>continuité sur une partie</strong>：在集合上的连续性</li>
+<li><strong>fonction usuelle</strong>：常用函数</li>
+<li><strong>ensemble de définition</strong>：定义域</li>
+<li><strong>fonction partie entière <span class="arithmatex">\(x \mapsto \lfloor x \rfloor\)</span></strong>：取整函数 <span class="arithmatex">\(x \mapsto \lfloor x \rfloor\)</span></li>
+<li><strong>sommes, produits, quotients et composées</strong>：和、积、商与复合</li>
+<li><strong>caractérisation séquentielle de la continuité</strong>：连续性的序列刻画</li>
+<li><strong>par continuité de la fonction cosinus</strong>：由余弦函数的连续性</li>
+<li><strong>être strictement positive au voisinage de <span class="arithmatex">\(a\)</span></strong>：在 <span class="arithmatex">\(a\)</span> 的邻域内严格为正</li>
+<li><strong>fonction continue sur <span class="arithmatex">\(A\)</span></strong>：在 <span class="arithmatex">\(A\)</span> 上连续的函数</li>
+</ul>
+</div>
+<h2 id="6-continuite-sur-un-intervalle">6　Continuité sur un intervalle <span class="heading-zh">区间上的连续性</span><a class="headerlink" href="#6-continuite-sur-un-intervalle" title="Permanent link">&para;</a></h2>
+<div class="admonition danger">
+<p class="admonition-title">Théorème 6.1 : méthode de dichotomie<br><span class='zh-title'>定理 6.1：二分法（méthode de dichotomie）</span></p>
+<p>Soit <span class="arithmatex">\(f : [a, b] \to \mathbb{R}\)</span> une fonction continue sur <span class="arithmatex">\([a, b]\)</span> où <span class="arithmatex">\(a &lt; b\)</span> sont deux nombres réels. Si <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f(b)\)</span> sont de signes opposés, c'est-à-dire si <span class="arithmatex">\(f(a)f(b) \leqslant 0\)</span>, alors l'équation <span class="arithmatex">\(f(x) = 0\)</span> d'inconnue <span class="arithmatex">\(x \in [a, b]\)</span> admet au moins une solution :</p>
+<p class="zh">设 <span class="arithmatex">\(f : [a, b] \to \mathbb{R}\)</span> 是 <span class="arithmatex">\([a, b]\)</span> 上的连续函数，其中 <span class="arithmatex">\(a &lt; b\)</span> 为实数。若 <span class="arithmatex">\(f(a)\)</span> 与 <span class="arithmatex">\(f(b)\)</span> 异号，即 <span class="arithmatex">\(f(a)f(b) \leqslant 0\)</span>，则关于 <span class="arithmatex">\(x \in [a, b]\)</span> 的方程 <span class="arithmatex">\(f(x) = 0\)</span> 至少有一个解：</p>
+<div class="arithmatex">\[
+\begin{cases}
+f \in \mathcal{C}^0([a, b], \mathbb{R})\\
+f(a)f(b) \leqslant 0
+\end{cases}
+\implies \exists c \in [a, b],\ f(c) = 0.
+\]</div>
+<p><strong>Démonstration.</strong> À faire en cours en supposant <span class="arithmatex">\(f(a) \leqslant 0 \leqslant f(b)\)</span> et en posant :</p>
+<p class="zh"><strong>证明.</strong> 课上完成：设 <span class="arithmatex">\(f(a) \leqslant 0 \leqslant f(b)\)</span>，并令：</p>
+<div class="arithmatex">\[
+(a_0, b_0) = (a, b)
+\quad\text{et}\quad
+\forall n \geqslant 0,\ (a_{n+1}, b_{n+1}) =
+\begin{cases}
+\left(a_n, \dfrac{a_n + b_n}{2}\right) &amp; \text{si } f\left(\dfrac{a_n + b_n}{2}\right) \geqslant 0,\\[8pt]
+\left(\dfrac{a_n + b_n}{2}, b_n\right) &amp; \text{sinon.}
+\end{cases}
+\]</div>
+<p><p class="cqfd">∎</p></p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Théorème 6.2 : théorème des valeurs intermédiaires<br><span class='zh-title'>定理 6.2：介值定理（théorème des valeurs intermédiaires）</span></p>
+<p>Soient <span class="arithmatex">\(a \in \overline{\mathbb{R}}\)</span> et <span class="arithmatex">\(b \in \overline{\mathbb{R}}\)</span> tels que <span class="arithmatex">\(a &lt; b\)</span>, et <span class="arithmatex">\(f :\, ]a, b[\, \to \mathbb{R}\)</span> une fonction continue sur <span class="arithmatex">\(]a, b[\)</span> qui admet des limites en <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span> notées <span class="arithmatex">\(\alpha = \lim\limits_{x\to a^+} f(x) \in \overline{\mathbb{R}}\)</span> et <span class="arithmatex">\(\beta = \lim\limits_{x\to b^-} f(x) \in \overline{\mathbb{R}}\)</span>. Alors pour tout toute valeur <span class="arithmatex">\(\gamma\)</span> comprise entre <span class="arithmatex">\(\alpha\)</span> et <span class="arithmatex">\(\beta\)</span>, il existe <span class="arithmatex">\(c \in\, ]a, b[\)</span> tel que <span class="arithmatex">\(f(c) = \gamma\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(a \in \overline{\mathbb{R}}\)</span>，<span class="arithmatex">\(b \in \overline{\mathbb{R}}\)</span>，<span class="arithmatex">\(a &lt; b\)</span>，<span class="arithmatex">\(f :\, ]a, b[\, \to \mathbb{R}\)</span> 是 <span class="arithmatex">\(]a, b[\)</span> 上的连续函数，且在 <span class="arithmatex">\(a\)</span> 与 <span class="arithmatex">\(b\)</span> 处有极限 <span class="arithmatex">\(\alpha = \lim\limits_{x\to a^+} f(x) \in \overline{\mathbb{R}}\)</span> 与 <span class="arithmatex">\(\beta = \lim\limits_{x\to b^-} f(x) \in \overline{\mathbb{R}}\)</span>。则对任意介于 <span class="arithmatex">\(\alpha\)</span> 与 <span class="arithmatex">\(\beta\)</span> 之间的值 <span class="arithmatex">\(\gamma\)</span>，存在 <span class="arithmatex">\(c \in\, ]a, b[\)</span> 使得 <span class="arithmatex">\(f(c) = \gamma\)</span>。</p>
+<p><strong>Démonstration.</strong> À faire en cours.</p>
+<p class="zh"><strong>证明.</strong> 课上完成。</p>
+<p><p class="cqfd">∎</p></p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Corollaire 6.3<br><span class='zh-title'>推论 6.3</span></p>
+<p>Soit <span class="arithmatex">\(f : I \to \mathbb{R}\)</span> une fonction continue sur un intervalle <span class="arithmatex">\(I \subset \mathbb{R}\)</span>. Alors <span class="arithmatex">\(f(I)\)</span> est un intervalle.</p>
+<p class="zh">设 <span class="arithmatex">\(f : I \to \mathbb{R}\)</span> 是区间 <span class="arithmatex">\(I \subset \mathbb{R}\)</span> 上的连续函数。则 <span class="arithmatex">\(f(I)\)</span> 是区间。</p>
+<p><strong>Démonstration.</strong> À faire en cours.</p>
+<p class="zh"><strong>证明.</strong> 课上完成。</p>
+<p><p class="cqfd">∎</p></p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Important<br><span class='zh-title'>要点（Important）</span></p>
+<p>Le théorème des valeurs intermédiaires a de nombreuses conséquences et applications :</p>
+<p class="zh">介值定理有许多推论与应用：</p>
+<ul>
+<li>
+<p>La courbe représentative d'une fonction <u>continue</u> sur un <u>intervalle</u> peut être tracé sans lever le .</p>
+<p class="zh">区间上<u>连续</u>函数的图像可以“不抬笔”地画出（原文此句作 “sans lever le .”，疑漏 crayon 一词）。</p>
+</li>
+<li>
+<p>Une fonction continue sur un intervalle qui ne s'annule pas est de signe constant.</p>
+<p class="zh">区间上不取零值的连续函数保持恒定符号。</p>
+</li>
+<li>
+<p>Une fonction réelle polynomiale de degré impair admet au moins une racine réelle.</p>
+<p class="zh">实系数奇次多项式至少有一个实根。</p>
+</li>
+</ul>
+</div>
+<p>Dans la méthode de dichotomie et le théorème des valeurs intermédiaires, on remarque que si on suppose de plus que la fonction est strictement monotone, alors le point <span class="arithmatex">\(c\)</span> est unique. Plus généralement, on a le résultat suivant :</p>
+<p class="zh">在二分法与介值定理中，注意到：若再假设函数严格单调，则点 <span class="arithmatex">\(c\)</span> 唯一。更一般地，有如下结果：</p>
+<div class="admonition danger">
+<p class="admonition-title">Théorème 6.4 : théorème de la bijection<br><span class='zh-title'>定理 6.4：双射定理（théorème de la bijection）</span></p>
+<p>Soit <span class="arithmatex">\(f : I \to \mathbb{R}\)</span> une fonction continue et strictement monotone sur un invervalle <span class="arithmatex">\(I \subset \mathbb{R}\)</span>. Alors <span class="arithmatex">\(J = f(I)\)</span> est un intervalle, l'application <span class="arithmatex">\(f : I \to J\)</span> est bijective et sa bijection réciproque <span class="arithmatex">\(f^{-1} : J \to I\)</span> est continue et strictement monotone sur <span class="arithmatex">\(J\)</span> (de même monotonie que <span class="arithmatex">\(f\)</span>).</p>
+<p class="zh">设 <span class="arithmatex">\(f : I \to \mathbb{R}\)</span> 是区间 <span class="arithmatex">\(I \subset \mathbb{R}\)</span> 上连续且严格单调的函数。则 <span class="arithmatex">\(J = f(I)\)</span> 是区间，映射 <span class="arithmatex">\(f : I \to J\)</span> 是双射，其逆双射 <span class="arithmatex">\(f^{-1} : J \to I\)</span> 在 <span class="arithmatex">\(J\)</span> 上连续且严格单调（与 <span class="arithmatex">\(f\)</span> 的单调性相同）。</p>
+<p><strong>Démonstration.</strong> À faire en cours.</p>
+<p class="zh"><strong>证明.</strong> 课上完成。</p>
+<p><p class="cqfd">∎</p></p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">Théorème 6.5 : théorème des bornes atteintes<br><span class='zh-title'>定理 6.5：最值定理（théorème des bornes atteintes）</span></p>
+<p>Soit <span class="arithmatex">\(f : [a, b] \to \mathbb{R}\)</span> une fonction continue sur <span class="arithmatex">\([a, b]\)</span> où <span class="arithmatex">\(a &lt; b\)</span> sont deux nombres réels. Alors <span class="arithmatex">\(f\)</span> est bornée sur <span class="arithmatex">\([a, b]\)</span> et atteint ses bornes :</p>
+<p class="zh">设 <span class="arithmatex">\(f : [a, b] \to \mathbb{R}\)</span> 是 <span class="arithmatex">\([a, b]\)</span> 上的连续函数，其中 <span class="arithmatex">\(a &lt; b\)</span> 为实数。则 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\([a, b]\)</span> 上有界，并且取到其界值：</p>
+<div class="arithmatex">\[
+\exists (x_{\min}, x_{\max}) \in [a, b]^2,\ \forall x \in [a, b],\ f(x_{\min}) \leqslant f(x) \leqslant f(x_{\max}).
+\]</div>
+</div>
+<p>En particulier, si <span class="arithmatex">\(f \in \mathcal{C}^0([a, b], \mathbb{R})\)</span> alors <span class="arithmatex">\(f([a, b]) = [f(x_{\min}), f(x_{\max})]\)</span>.</p>
+<p class="zh">特别地，若 <span class="arithmatex">\(f \in \mathcal{C}^0([a, b], \mathbb{R})\)</span>，则 <span class="arithmatex">\(f([a, b]) = [f(x_{\min}), f(x_{\max})]\)</span>。</p>
+<p><strong>Démonstration.</strong> À faire en cours.</p>
+<p class="zh"><strong>证明.</strong> 课上完成。</p>
+<p class="cqfd">∎</p>
+
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>第 6 节核心术语</span></p>
+<ul>
+<li><strong>méthode de dichotomie</strong>：二分法</li>
+<li><strong>théorème des valeurs intermédiaires</strong>：介值定理</li>
+<li><strong>valeur comprise entre <span class="arithmatex">\(\alpha\)</span> et <span class="arithmatex">\(\beta\)</span></strong>：介于 <span class="arithmatex">\(\alpha\)</span> 与 <span class="arithmatex">\(\beta\)</span> 之间的值</li>
+<li><strong>corollaire</strong>：推论</li>
+<li><strong>image <span class="arithmatex">\(f(I)\)</span></strong>：像集 <span class="arithmatex">\(f(I)\)</span></li>
+<li><strong>fonction strictement monotone</strong>：严格单调函数</li>
+<li><strong>théorème de la bijection</strong>：双射定理</li>
+<li><strong>bijection réciproque <span class="arithmatex">\(f^{-1}\)</span></strong>：逆双射（反函数）<span class="arithmatex">\(f^{-1}\)</span></li>
+<li><strong>théorème des bornes atteintes</strong>：最值定理（界值可达定理）</li>
+<li><strong>atteindre ses bornes</strong>：取到其界值</li>
+<li><strong>de signe constant</strong>：符号不变</li>
+<li><strong>racine réelle</strong>：实根</li>
+<li><strong>courbe représentative</strong>：函数图像</li>
+</ul>
 </div>
 
 
