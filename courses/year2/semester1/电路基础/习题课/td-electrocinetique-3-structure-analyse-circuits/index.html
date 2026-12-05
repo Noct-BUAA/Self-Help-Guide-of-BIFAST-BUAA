@@ -1,0 +1,7322 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="北京航空航天大学中法未来科技学院（杭州）学习生活自助指南 — 汇集课程学习资料、重难点解析与校园生活实用信息
+">
+      
+      
+        <meta name="author" content="Noct-BUAA">
+      
+      
+        <link rel="canonical" href="https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/%E4%B9%A0%E9%A2%98%E8%AF%BE/td-electrocinetique-3-structure-analyse-circuits/">
+      
+      
+        <link rel="prev" href="../td-electrocinetique-2-circuits/">
+      
+      
+        <link rel="next" href="../../%E8%AF%8D%E6%B1%87%E8%A1%A8/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../../../assets/images/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>动电学 TD3 电路的结构与分析解答 - 北航中法未来科技学院自助指南</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M64%20480c-35.3%200-64-28.7-64-64V96c0-35.3%2028.7-64%2064-64h320c35.3%200%2064%2028.7%2064%2064v213.5c0%2017-6.7%2033.3-18.7%2045.3L322.7%20461.3c-12%2012-28.3%2018.7-45.3%2018.7zm325.5-176H296c-13.3%200-24%2010.7-24%2024v93.5z%22/%3E%3C/svg%3E');--md-admonition-icon--abstract:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M384%20512H96c-53%200-96-43-96-96V96C0%2043%2043%200%2096%200h304c26.5%200%2048%2021.5%2048%2048v288c0%2020.9-13.4%2038.7-32%2045.3V448c17.7%200%2032%2014.3%2032%2032s-14.3%2032-32%2032zM96%20384c-17.7%200-32%2014.3-32%2032s14.3%2032%2032%2032h256v-64zm32-232c0%2013.3%2010.7%2024%2024%2024h176c13.3%200%2024-10.7%2024-24s-10.7-24-24-24H152c-13.3%200-24%2010.7-24%2024m24%2072c-13.3%200-24%2010.7-24%2024s10.7%2024%2024%2024h176c13.3%200%2024-10.7%2024-24s-10.7-24-24-24z%22/%3E%3C/svg%3E');--md-admonition-icon--info:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M256%20512a256%20256%200%201%200%200-512%20256%20256%200%201%200%200%20512m-32-352a32%2032%200%201%201%2064%200%2032%2032%200%201%201-64%200m-8%2064h48c13.3%200%2024%2010.7%2024%2024v88h8c13.3%200%2024%2010.7%2024%2024s-10.7%2024-24%2024h-80c-13.3%200-24-10.7-24-24s10.7-24%2024-24h24v-64h-24c-13.3%200-24-10.7-24-24s10.7-24%2024-24%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M461.2%2018.9C472.7%2024%20480%2035.4%20480%2048v416c0%2012.6-7.3%2024-18.8%2029.1s-24.8%203.2-34.3-5.1l-46.6-40.7c-43.6-38.1-98.7-60.3-156.4-63V480c0%2017.7-14.3%2032-32%2032h-32c-17.7%200-32-14.3-32-32v-96C57.3%20384%200%20326.7%200%20256s57.3-128%20128-128h84.5c61.8-.2%20121.4-22.7%20167.9-63.3L427%2024c9.4-8.3%2022.9-10.2%2034.3-5.1zM224%20320v.2c70.3%202.7%20137.8%2028.5%20192%2073.4V118.3c-54.2%2044.9-121.7%2070.7-192%2073.4z%22/%3E%3C/svg%3E');--md-admonition-icon--success:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M434.8%2070.1c14.3%2010.4%2017.5%2030.4%207.1%2044.7l-256%20352c-5.5%207.6-14%2012.3-23.4%2013.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8%200-45.3s32.8-12.5%2045.3%200l101.5%20101.5%20234-321.7c10.4-14.3%2030.4-17.5%2044.7-7.1z%22/%3E%3C/svg%3E');--md-admonition-icon--question:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M256%20512a256%20256%200%201%200%200-512%20256%20256%200%201%200%200%20512m0-336c-17.7%200-32%2014.3-32%2032%200%2013.3-10.7%2024-24%2024s-24-10.7-24-24c0-44.2%2035.8-80%2080-80s80%2035.8%2080%2080c0%2047.2-36%2067.2-56%2074.5v3.8c0%2013.3-10.7%2024-24%2024s-24-10.7-24-24v-8.1c0-20.5%2014.8-35.2%2030.1-40.2%206.4-2.1%2013.2-5.5%2018.2-10.3%204.3-4.2%207.7-10%207.7-19.6%200-17.7-14.3-32-32-32zm-32%20192a32%2032%200%201%201%2064%200%2032%2032%200%201%201-64%200%22/%3E%3C/svg%3E');--md-admonition-icon--warning:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M256%200c14.7%200%2028.2%208.1%2035.2%2021l216%20400c6.7%2012.4%206.4%2027.4-.8%2039.5S486.1%20480%20472%20480H40c-14.1%200-27.2-7.4-34.4-19.5s-7.5-27.1-.8-39.5l216-400c7-12.9%2020.5-21%2035.2-21m0%20352a32%2032%200%201%200%200%2064%2032%2032%200%201%200%200-64m0-192c-18.2%200-32.7%2015.5-31.4%2033.7l7.4%20104c.9%2012.5%2011.4%2022.3%2023.9%2022.3%2012.6%200%2023-9.7%2023.9-22.3l7.4-104c1.3-18.2-13.1-33.7-31.4-33.7z%22/%3E%3C/svg%3E');--md-admonition-icon--failure:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20576%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M480-16c6.9%200%2013%204.4%2015.2%2010.9l13.5%2040.4%2040.4%2013.5C555.6%2051%20560%2057.1%20560%2064s-4.4%2013-10.9%2015.2l-40.4%2013.5-13.5%2040.4c-2.2%206.5-8.3%2010.9-15.2%2010.9s-13-4.4-15.2-10.9l-13.5-40.4-40.4-13.5C404.4%2077%20400%2070.9%20400%2064s4.4-13%2010.9-15.2l40.4-13.5%2013.5-40.4C467-11.6%20473.1-16%20480-16M321.4%2097.4c12.5-12.5%2032.8-12.5%2045.3%200l80%2080c12.5%2012.5%2012.5%2032.8%200%2045.3l-10.9%2010.9c7.9%2022%2012.2%2045.7%2012.2%2070.5%200%20114.9-93.1%20208-208%20208S32%20418.9%2032%20304%20125.1%2096%20240%2096c24.7%200%2048.5%204.3%2070.5%2012.3zM144%20304c0-53%2043-96%2096-96%2013.3%200%2024-10.7%2024-24s-10.7-24-24-24c-79.5%200-144%2064.5-144%20144%200%2013.3%2010.7%2024%2024%2024s24-10.7%2024-24%22/%3E%3C/svg%3E');--md-admonition-icon--danger:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M416%20427.4c58.5-44%2096-111.6%2096-187.4C512%20107.5%20397.4%200%20256%200S0%20107.5%200%20240c0%2075.8%2037.5%20143.4%2096%20187.4V464c0%2026.5%2021.5%2048%2048%2048h32v-40c0-13.3%2010.7-24%2024-24s24%2010.7%2024%2024v40h64v-40c0-13.3%2010.7-24%2024-24s24%2010.7%2024%2024v40h32c26.5%200%2048-21.5%2048-48zM96%20256a64%2064%200%201%201%20128%200%2064%2064%200%201%201-128%200m256-64a64%2064%200%201%201%200%20128%2064%2064%200%201%201%200-128%22/%3E%3C/svg%3E');--md-admonition-icon--bug:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M352%200c0-17.7-14.3-32-32-32s-32%2014.3-32%2032v64h-96c-53%200-96%2043-96%2096v224c0%2053%2043%2096%2096%2096h256c53%200%2096-43%2096-96V160c0-53-43-96-96-96h-96zM160%20368c0-13.3%2010.7-24%2024-24h32c13.3%200%2024%2010.7%2024%2024s-10.7%2024-24%2024h-32c-13.3%200-24-10.7-24-24m120%200c0-13.3%2010.7-24%2024-24h32c13.3%200%2024%2010.7%2024%2024s-10.7%2024-24%2024h-32c-13.3%200-24-10.7-24-24m120%200c0-13.3%2010.7-24%2024-24h32c13.3%200%2024%2010.7%2024%2024s-10.7%2024-24%2024h-32c-13.3%200-24-10.7-24-24M224%20176a48%2048%200%201%201%200%2096%2048%2048%200%201%201%200-96m144%2048a48%2048%200%201%201%2096%200%2048%2048%200%201%201-96%200m-304%200c0-17.7-14.3-32-32-32S0%20206.3%200%20224v96c0%2017.7%2014.3%2032%2032%2032s32-14.3%2032-32zm544-32c-17.7%200-32%2014.3-32%2032v96c0%2017.7%2014.3%2032%2032%2032s32-14.3%2032-32v-96c0-17.7-14.3-32-32-32%22/%3E%3C/svg%3E');--md-admonition-icon--example:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M288%200H128c-17.7%200-32%2014.3-32%2032s14.3%2032%2032%2032v151.5L7.5%20426.3C2.6%20435%200%20444.7%200%20454.7%200%20486.4%2025.6%20512%2057.3%20512h333.4c31.6%200%2057.3-25.6%2057.3-57.3%200-10-2.6-19.8-7.5-28.4L320%20215.5V64c17.7%200%2032-14.3%2032-32S337.7%200%20320%200zm-96%20215.5V64h64v151.5c0%2011.1%202.9%2022.1%208.4%2031.8L306%20320H142l41.6-72.7c5.5-9.7%208.4-20.6%208.4-31.8%22/%3E%3C/svg%3E');--md-admonition-icon--quote:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20512%22%3E%3C%21--%21%20Font%20Awesome%20Free%207.1.0%20by%20%40fontawesome%20-%20https%3A//fontawesome.com%20License%20-%20https%3A//fontawesome.com/license/free%20%28Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License%29%20Copyright%202025%20Fonticons%2C%20Inc.--%3E%3Cpath%20d%3D%22M0%20216C0%20149.7%2053.7%2096%20120%2096h8c17.7%200%2032%2014.3%2032%2032s-14.3%2032-32%2032h-8c-30.9%200-56%2025.1-56%2056v8h64c35.3%200%2064%2028.7%2064%2064v64c0%2035.3-28.7%2064-64%2064H64c-35.3%200-64-28.7-64-64zm256%200c0-66.3%2053.7-120%20120-120h8c17.7%200%2032%2014.3%2032%2032s-14.3%2032-32%2032h-8c-30.9%200-56%2025.1-56%2056v8h64c35.3%200%2064%2028.7%2064%2064v64c0%2035.3-28.7%2064-64%2064h-64c-35.3%200-64-28.7-64-64z%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../../assets/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#td-3" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../../../../../.." title="北航中法未来科技学院自助指南" class="md-header__button md-logo" aria-label="北航中法未来科技学院自助指南" data-md-component="logo">
+      
+  <img src="../../../../../../assets/images/buaa-emblem-blue.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            北航中法未来科技学院自助指南
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              动电学 TD3 电路的结构与分析解答
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="切换至暗色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换至暗色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="amber"  aria-label="切换至亮色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换至亮色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="分享" aria-label="分享" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../../../year1/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  课程学习资料
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../campus-life/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  校园生活指南
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../../postscript/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  后记
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../../.." title="北航中法未来科技学院自助指南" class="md-nav__button md-logo" aria-label="北航中法未来科技学院自助指南" data-md-component="logo">
+      
+  <img src="../../../../../../assets/images/buaa-emblem-blue.png" alt="logo">
+
+    </a>
+    北航中法未来科技学院自助指南
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程学习资料
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程学习资料
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大一学年
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1" id="__nav_2_1_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大一学年
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester1/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大一上学期
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_2" id="__nav_2_1_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大一上学期
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础数学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_2_2" id="__nav_2_1_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_1_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    基础数学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_2_2_2" id="__nav_2_1_2_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_1_2_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-logic-sets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    逻辑与集合
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-maps-relations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    映射与等价关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-trig-complex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三角函数与复数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-induction-sequences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学归纳法与数列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-sums-products-counting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    求和求积与计数原理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/06-divisibility/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    整除关系
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大学计算机基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_2_3" id="__nav_2_1_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_1_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大学计算机基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_2_3_2" id="__nav_2_1_2_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程作业
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_1_2_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程作业
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第三次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第四次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E4%BA%94%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第五次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E5%85%AD%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第六次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E5%A4%A7%E5%AD%A6%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/%E8%AF%BE%E7%A8%8B%E4%BD%9C%E4%B8%9A/%E7%AC%AC%E4%B8%83%E6%AC%A1%E4%BD%9C%E4%B8%9A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第七次作业
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E6%95%B0%E7%90%86%E5%9F%BA%E7%A1%80%E6%B3%95%E8%AF%AD%EF%BC%881%EF%BC%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础法语（1）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester1/%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%EF%BC%881%EF%BC%89/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    综合法语（1）
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_2_5" id="__nav_2_1_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_1_2_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    综合法语（1）
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_2_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_1_2_5_2" id="__nav_2_1_2_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_1_2_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_2_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%EF%BC%881%EF%BC%89/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/09-production-orale-a1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    口语考试指南
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%EF%BC%881%EF%BC%89/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/10-precis-grammatical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    语法概要
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester1/%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E6%A6%82%E8%AE%BA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    航空航天概论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester2/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大一下学期
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_3" id="__nav_2_1_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大一下学期
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E4%B8%AD%E5%9B%BD%E8%BF%91%E7%8E%B0%E4%BB%A3%E5%8F%B2%E7%BA%B2%E8%A6%81/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中国近现代史纲要
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    人工智能导论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%8A%9B%E5%AD%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    力学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%AD%EF%BC%882%EF%BC%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础英语（2）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_1_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大学化学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_1_3_6" id="__nav_2_1_3_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_1_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_1_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大学化学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/01-states-of-matter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第1章 物质的状态与转化
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/02-atomic-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第2章 原子结构和元素周期律
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/03-molecular-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第3章 分子结构和共价键理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/04-crystal-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第4章 晶体结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/05-thermodynamics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第5章 化学热力学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/06-reaction-rate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第6章 化学反应速率
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/07-chemical-equilibrium/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第7章 化学平衡
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/08-acid-base/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第8章 酸碱平衡
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/09-precipitation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第9章 沉淀溶解平衡
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E5%A4%A7%E5%AD%A6%E5%8C%96%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/chapters/10-redox-electrochemistry/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第10章 氧化还原反应与电化学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%EF%BC%881%EF%BC%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学分析（1）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E6%95%B0%E7%90%86%E5%9F%BA%E7%A1%80%E6%B3%95%E8%AF%AD%EF%BC%882%EF%BC%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数理基础法语（2）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../year1/semester2/%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%EF%BC%882%EF%BC%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    综合法语（2）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大二学年
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2" id="__nav_2_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大二学年
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大二上学期
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2" id="__nav_2_2_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大二上学期
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中考试信息与复习建议
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    实分析
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2_3" id="__nav_2_2_2_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_2_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    实分析
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E5%AE%9A%E4%B9%89%E6%80%A7%E8%B4%A8%E5%AE%9A%E7%90%86%E5%90%88%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定义·性质·定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E8%A7%A3%E7%AD%94/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中考试参考解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_3_4" id="__nav_2_2_2_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-topologie-de-r/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 章 拓扑学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-suites-numeriques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 章 数列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-series-numeriques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 章 数项级数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-limites-continuite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 章 函数的极限与连续性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_3_5" id="__nav_2_2_2_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    习题课讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    习题课讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td1-topologie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD1 拓扑学解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td2-suites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD2 数列解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td3-limites-suites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD3 数列极限解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td4-suites-comparees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD4 数列比较解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td5-equivalents-suites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD5 数列等价解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td6-intro-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD6 级数引论解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td7-convergence-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD7 级数收敛解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td8-criteres-series/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD8 级数判别法解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td9-limites-fonctions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD9 函数的极限解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AE%9E%E5%88%86%E6%9E%90/%E4%B9%A0%E9%A2%98%E8%AF%BE/td10-continuite/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD10 连续性解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工程数学
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2_4" id="__nav_2_2_2_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_2_2_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    工程数学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E5%AE%9A%E4%B9%89%E6%80%A7%E8%B4%A8%E5%AE%9A%E7%90%86%E5%90%88%E9%9B%86/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    定义·性质·定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E8%A7%A3%E7%AD%94/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中考试参考解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_4_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_4_4" id="__nav_2_2_2_4_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_4_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_4_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-nombres-complexes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 章 复数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-trigonometrie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 章 三角学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-polynomes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 章 多项式
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 章 矩阵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-systemes-lineaires/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 5 章 线性方程组
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-fiche5-suites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fiche 5 研究实数列
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_4_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_4_5" id="__nav_2_2_2_4_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    习题课讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_4_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_4_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    习题课讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td1-nombres-complexes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD1 复数解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td2-trigonometrie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD2 三角学解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td3-fonctions-reciproques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD3 反三角函数解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td4-polynomes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD4 多项式解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td5-racines-polynomes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD5 多项式的根解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td6-elements-simples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD6 部分分式分解解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td7-introduction-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD7 矩阵初步解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td8-matrices-speciales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD8 特殊矩阵解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td9-problemes-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD9 矩阵问题解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%B7%A5%E7%A8%8B%E6%95%B0%E5%AD%A6/%E4%B9%A0%E9%A2%98%E8%AF%BE/td10-rang-matrices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD10 矩阵的秩解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    电路基础
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2_5" id="__nav_2_2_2_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_2_2_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2_2_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    电路基础
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E6%9C%9F%E4%B8%AD%E5%86%B2%E5%88%BA%E8%AE%B2%E4%B9%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中冲刺讲义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E9%9D%99%E7%94%B5%E5%AD%A6%C2%B7%E5%AE%9A%E4%B9%89%E4%B8%8E%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    静电学 · 定义与公式速查
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E5%AE%9A%E4%B9%89%E4%B8%8E%E5%85%AC%E5%BC%8F%E9%80%9F%E6%9F%A5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学与电路 · 定义与公式速查
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_5_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_5_5" id="__nav_2_2_2_5_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_5_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_5_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/00-fondements-de-la-physique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    绪论 物理课程基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_5_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_5_5_2" id="__nav_2_2_2_5_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第一部分 静电学
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="6" aria-labelledby="__nav_2_2_2_5_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_5_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    第一部分 静电学
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/es-01-force-champ-electrostatique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 章 力与静电场
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/es-02-theoreme-de-gauss/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 章 高斯定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/es-03-conducteurs-condensateurs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 章 导体与电容器
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/es-04-dipoles-electrostatiques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 章 电偶极子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_5_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_5_5_3" id="__nav_2_2_2_5_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第二部分 动电学与电路
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="6" aria-labelledby="__nav_2_2_2_5_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_5_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    第二部分 动电学与电路
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/00-constantes-unites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    物理常量与单位
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-transport-de-charges/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 章 电荷输运
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-fondements-des-circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 章 电路基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-dissipation-energie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 章 能量耗散
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-structure-des-circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 章 电路结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-methodes-analyse-circuits-lineaires/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 5 章 线性电路的分析方法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_5_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_5_6" id="__nav_2_2_2_5_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    习题课讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_5_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_2_2_5_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    习题课讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td1-corrige/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    静电学 TD1 详细解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td2-corrige/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    静电学 TD2 详细解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td3-conducteurs-condensateurs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    静电学 TD3 详细解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td1-2-dimensions-incertitudes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    TD1–TD2 量纲与不确定度
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td-electrocinetique-1-transport/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学 TD1 电荷输运解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../td-electrocinetique-2-circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学 TD2 电路基础解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学 TD3 电路的结构与分析解答
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学 TD3 电路的结构与分析解答
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="页面目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      页面目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-1-questions-de-cours-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 1 : Questions de cours 练习 1：课程思考题
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-2-resistance-equivalente-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 2 : Résistance équivalente 练习 2：等效电阻
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-3-conception-dun-diviseur-de-tension-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 3 : Conception d'un diviseur de tension 练习 3：分压器的设计
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-4-etude-de-circuit-en-t-et-en-4t" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 4 : Étude de circuit en T et en Π 练习 4：T 形与 Π 形电路的研究
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-5-le-pont-de-wheatstone-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 5 : Le pont de Wheatstone 练习 5：惠斯通电桥
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../%E8%AF%8D%E6%B1%87%E8%A1%A8/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    动电学词汇表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    学术英语阅读与写作
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2_6" id="__nav_2_2_2_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_2_2_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    学术英语阅读与写作
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_6_2" id="__nav_2_2_2_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/00-academic-english-writing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 0 学术英语写作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-what-is-data/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 1 数据与数据分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-python-dataframes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 2 Python 数据框
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-data-visualization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 3 数据可视化
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-basic-techniques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 4 基本数据分析技术
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-regression/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 5 回归
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/06-finding-and-using-sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 6 查找与使用文献
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/07-classification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 7 分类
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0%E8%AE%B2%E4%B9%89/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1 期中复习讲义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_6_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_6_4" id="__nav_2_2_2_6_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中复习
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_6_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    期中复习
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0/01-vocabulary-cloze/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 词汇填空与释义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0/02-reading1-sustainable-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 Reading 1 对照翻译
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0/03-reading2-ai-writing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 Reading 2 对照翻译
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB%E4%B8%8E%E5%86%99%E4%BD%9C/%E6%9C%9F%E4%B8%AD%E5%A4%8D%E4%B9%A0/04-section-c-academic-writing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 Section C 学术写作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    综合法语实训
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_2_2_7" id="__nav_2_2_2_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_2_2_2_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    综合法语实训
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_2_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2_2_7_2" id="__nav_2_2_2_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程讲义
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="5" aria-labelledby="__nav_2_2_2_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_2_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    课程讲义
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/01-voitures-electriques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 课 电动汽车
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/02-voiture-electrique-ecologique/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 课 电动汽车真的更环保吗
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/03-vehicules-autonomes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 课 自动驾驶汽车
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/04-voiture-autonome-peur/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 课 自动驾驶汽车，该害怕吗
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/05-economie-basse-altitude/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 5 课 中国与低空经济
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89/06-drones-quotidien/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 6 课 服务日常生活的无人机
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E5%86%99%E4%BD%9C%E5%A4%87%E8%80%83%E6%89%8B%E5%86%8C/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Échanger 写作备考手册
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../%E7%BB%BC%E5%90%88%E6%B3%95%E8%AF%AD%E5%AE%9E%E8%AE%AD/%E4%BD%9C%E6%96%87%E8%80%83%E5%89%8D%E9%80%9F%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    作文考前速记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../semester2/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大二下学期
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_2_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大二下学期
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../../resources/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    专题资料
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    专题资料
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../resources/party-school/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    党校学习资料
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../../campus-life/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    校园生活指南
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    校园生活指南
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/campus-services/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    校园服务
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/dining/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    餐饮指南
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/housing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    住宿指南
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/sports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    体育设施
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    图书馆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/daily-life/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    商贸与生活服务
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/medical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    医疗服务
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/transportation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    交通出行
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/neighborhood/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15 分钟生活圈
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../campus-life/contacts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常用信息与地图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../../../../postscript/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    后记
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    后记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../../announcements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    公告归档
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="页面目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      页面目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-1-questions-de-cours-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 1 : Questions de cours 练习 1：课程思考题
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-2-resistance-equivalente-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 2 : Résistance équivalente 练习 2：等效电阻
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-3-conception-dun-diviseur-de-tension-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 3 : Conception d'un diviseur de tension 练习 3：分压器的设计
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-4-etude-de-circuit-en-t-et-en-4t" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 4 : Étude de circuit en T et en Π 练习 4：T 形与 Π 形电路的研究
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-5-le-pont-de-wheatstone-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exercice 5 : Le pont de Wheatstone 练习 5：惠斯通电桥
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="td-3">动电学 <abbr title="Travaux Dirigés — 习题课 / 辅导课">TD</abbr> 3　电路的结构与分析<a class="headerlink" href="#td-3" title="Permanent link">&para;</a></h1>
+<div class="lecture-hero">
+<p class="lecture-hero__fr">TD 3 — Structure et analyse des circuits électriques · Corrigé</p>
+<p class="lecture-badge">CORRIGÉ · 参考解答</p>
+<p class="lecture-hero__meta">中法对照讲义 · 动电学与电路</p>
+</div>
+
+<div class="admonition info">
+<p class="admonition-title">阅读说明</p>
+<p>本页是动电学部分 TD3 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。电路图由 LaTeX 源文件中的 circuitikz 绘制。</p>
+</div>
+<h2 id="exercice-1-questions-de-cours-1">Exercice 1 : Questions de cours <span class="heading-zh">练习 1：课程思考题</span><a class="headerlink" href="#exercice-1-questions-de-cours-1" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p>Dans un circuit simple constitué d'une source de tension et d'une résistance, l'intensité du courant est plus élevée avant le passage de la résistance et elle chute après. Vrai ou faux ?</p>
+<p class="zh">在仅由电压源和电阻构成的简单电路中，电流强度在电阻之前较大，经过电阻之后会下降。对还是错？</p>
+</li>
+<li>
+<p>On peut appliquer la loi des mailles uniquement aux circuits contenant des résistances. Vrai ou faux ?</p>
+<p class="zh">回路定律只能用于含有电阻的电路。对还是错？</p>
+</li>
+<li>
+<p>Le théorème de superposition peut être utilisé dans tous les circuits électriques. Vrai ou faux ?</p>
+<p class="zh">叠加定理可用于所有电路。对还是错？</p>
+</li>
+<li>
+<p>Comment neutraliser une source de tension idéale ? Et une source de courant idéale ?</p>
+<p class="zh">如何将理想电压源置零？理想电流源呢？</p>
+</li>
+<li>
+<p>On peut transformer un générateur de Norton en générateur de Thévenin. Vrai ou faux ?</p>
+<p class="zh">可以把诺顿电源变换为戴维南电源。对还是错？</p>
+</li>
+<li>
+<p>Comment déterminer la tension équivalente et la résistance équivalente de Thévenin d'un circuit ?</p>
+<p class="zh">如何确定一个电路的戴维南等效电压和等效电阻？</p>
+</li>
+<li>
+<p>Peut-on utiliser les lois de Kirchhoff et le théorème de superposition dans un même circuit ?</p>
+<p class="zh">可以在同一个电路中同时使用基尔霍夫定律和叠加定理吗？</p>
+</li>
+</ol>
+<div class="admonition sol">
+<ol>
+<li>
+<p><strong>Faux.</strong> Dans un circuit série (une seule maille), l'intensité du courant est la même en tout point du circuit : avant la résistance, à travers elle et après elle. La charge ne s'accumule pas (loi des nœuds). Ce qui « chute » aux bornes de la résistance, c'est la tension (le potentiel), et non le courant : <span class="arithmatex">\(U_R=RI\)</span>.</p>
+<p class="zh">在串联电路（单一回路）中，电流强度在电路各点相同：电阻之前、通过电阻、电阻之后都一样。电荷不会堆积（节点定律）。在电阻两端「下降」的是电压（电势），而不是电流：<span class="arithmatex">\(U_R=RI\)</span>。</p>
+</li>
+<li>
+<p><strong>Faux.</strong> La loi des mailles (loi de Kirchhoff pour les tensions) s'applique à toute maille d'un circuit à constantes localisées, quels que soient les composants : résistances, condensateurs, bobines, sources... Elle traduit la conservation de l'énergie (ou le caractère conservatif du champ électrique en régime quasi stationnaire) et n'a rien de spécifique aux résistances.</p>
+<p class="zh"><strong>错。</strong>回路定律（基尔霍夫电压定律）适用于任何集中参数电路的任一回路，无论元件是电阻、电容、电感还是电源……它体现能量守恒（准静态下电场的保守性），并非电阻电路所特有。</p>
+</li>
+<li>
+<p><strong>Faux.</strong> Le théorème de superposition n'est valable que pour les circuits <strong>linéaires</strong> (dipôles linéaires et sources indépendantes). Il tombe en défaut dès qu'un composant est non linéaire (diode, transistor...) ou lorsque les paramètres dépendent du signal. De plus, on ne peut superposer que les grandeurs linéaires (tensions, courants) : la puissance, proportionnelle au carré du courant, ne se superpose pas.</p>
+<p class="zh"><strong>错。</strong>叠加定理只适用于<strong>线性</strong>电路（线性二端元件与独立源）。一旦含有非线性元件（二极管、晶体管……），或元件参数随信号变化，就不再成立。此外只能叠加线性量（电压、电流）；功率与电流的平方成正比，不能叠加。</p>
+</li>
+<li>
+<p>Source de tension idéale : la remplacer par un <strong>court-circuit</strong> (un fil), car sa tension est nulle lorsqu'elle est éteinte. Source de courant idéale : la remplacer par un <strong>circuit ouvert</strong> (la retirer), car son courant est nul. Dit autrement : la résistance interne d'une source de tension idéale est nulle (court-circuit), celle d'une source de courant idéale est infinie (circuit ouvert).</p>
+<p class="zh">理想电压源：用<strong>短路</strong>（导线）代替，因为置零后其电压为零。理想电流源：用<strong>开路</strong>（将其移去）代替，因为置零后其电流为零。换言之，理想电压源的内阻为零（短路），理想电流源的内阻为无穷大（开路）。</p>
+</li>
+<li>
+<p><strong>Vrai.</strong> Un générateur de Norton réel (courant <span class="arithmatex">\(I_N\)</span> en parallèle avec <span class="arithmatex">\(R_N\)</span>) est équivalent à un générateur de Thévenin réel (f.é.m. <span class="arithmatex">\(E_{\mathrm{Th}}=R_NI_N\)</span> en série avec <span class="arithmatex">\(R_{\mathrm{Th}}=R_N\)</span>), et réciproquement. La transformation n'est pas définie pour les sources idéales prises isolément : une source de courant idéale (<span class="arithmatex">\(R_N\to\infty\)</span>) n'a pas d'équivalent de Thévenin fini, et une source de tension idéale (<span class="arithmatex">\(R_N=0\)</span>) n'a pas d'équivalent de Norton fini.</p>
+<p class="zh"><strong>对。</strong>实际的诺顿电源（电流 <span class="arithmatex">\(I_N\)</span> 与 <span class="arithmatex">\(R_N\)</span> 并联）等效于实际的戴维南电源（电动势 <span class="arithmatex">\(E_{\mathrm{Th}}=R_NI_N\)</span> 与 <span class="arithmatex">\(R_{\mathrm{Th}}=R_N\)</span> 串联），反之亦然。但对理想源本身，该变换没有定义：理想电流源（<span class="arithmatex">\(R_N\to\infty\)</span>）没有有限的戴维南等效，理想电压源（<span class="arithmatex">\(R_N=0\)</span>）没有有限的诺顿等效。</p>
+</li>
+<li>
+<p>La tension équivalente de Thévenin <span class="arithmatex">\(E_{\mathrm{Th}}\)</span> est la <strong>tension à vide</strong> entre les bornes <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> (circuit ouvert, aucune charge). La résistance équivalente <span class="arithmatex">\(R_{\mathrm{Th}}\)</span> est la résistance vue entre <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> lorsqu'on éteint toutes les sources indépendantes (sources de tension <span class="arithmatex">\(\to\)</span> court-circuit, sources de courant <span class="arithmatex">\(\to\)</span> circuit ouvert). On peut aussi la déduire de <span class="arithmatex">\(R_{\mathrm{Th}}=E_{\mathrm{Th}}/I_{\mathrm{cc}}\)</span>, où <span class="arithmatex">\(I_{\mathrm{cc}}\)</span> est le courant de court-circuit entre <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>. En présence de sources liées, on applique la méthode de la source auxiliaire (source de test).</p>
+<p class="zh">戴维南等效电压 <span class="arithmatex">\(E_{\mathrm{Th}}\)</span> 就是端子 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 之间的<strong>开路电压</strong>（空载电压）。等效电阻 <span class="arithmatex">\(R_{\mathrm{Th}}\)</span> 则是关断所有独立源后（电压源→短路，电流源→开路），从 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 两端看进去的电阻。也可由 <span class="arithmatex">\(R_{\mathrm{Th}}=E_{\mathrm{Th}}/I_{\mathrm{cc}}\)</span> 求出，其中 <span class="arithmatex">\(I_{\mathrm{cc}}\)</span> 为 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 间的短路电流。若电路含受控源，则采用外加测试电源法。</p>
+</li>
+<li>
+<p><strong>Oui</strong>, à condition que le circuit soit linéaire. Les lois de Kirchhoff s'appliquent à tout circuit à constantes localisées ; le théorème de superposition, lui, exige la linéarité. On peut donc décomposer le circuit en sous-circuits ne contenant qu'une seule source indépendante, puis résoudre chaque sous-circuit par les lois de Kirchhoff et additionner les résultats. En revanche, on n'applique pas la superposition aux puissances.</p>
+<p class="zh"><strong>可以</strong>，但电路必须是线性的。基尔霍夫定律适用于任何集中参数电路；叠加定理则要求线性。因此可将电路分解为只含一个独立源的子电路，用基尔霍夫定律逐一求解，再把各响应相加。但功率不能叠加。</p>
+</li>
+</ol>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 1 核心术语</span></p>
+<ul>
+<li><strong>loi des mailles</strong>：回路电压定律（基尔霍夫电压定律）</li>
+<li><strong>loi des nœuds</strong>：节点电流定律（基尔霍夫电流定律）</li>
+<li><strong>source de tension / de courant idéale</strong>：理想电压源 / 理想电流源</li>
+<li><strong>court-circuit / circuit ouvert</strong>：短路 / 开路</li>
+<li><strong>théorème de superposition</strong>：叠加定理</li>
+<li><strong>générateur de Thévenin / de Norton</strong>：戴维南电源 / 诺顿电源</li>
+<li><strong>tension à vide</strong>：开路电压（空载电压）</li>
+<li><strong>courant de court-circuit</strong>：短路电流</li>
+<li><strong>source liée (ou dépendante)</strong>：受控源</li>
+<li><strong>circuit linéaire</strong>：线性电路</li>
+</ul>
+</div>
+<h2 id="exercice-2-resistance-equivalente-2">Exercice 2 : Résistance équivalente <span class="heading-zh">练习 2：等效电阻</span><a class="headerlink" href="#exercice-2-resistance-equivalente-2" title="Permanent link">&para;</a></h2>
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-01.svg" alt="电阻 R 的联结"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-01-dark.svg" alt="电阻 R 的联结"></span></p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.1</em> — Association de résistances \(R\).</span><br>图 3.1：电阻 \(R\) 的联结。</p>
+
+<p>La résistance équivalente à l'association représentée par la figure 3.1 est <span class="arithmatex">\(R_{\mathrm{eq}}=50~\Omega\)</span>. Quelle est la valeur de <span class="arithmatex">\(R\)</span> ?</p>
+<p class="zh">图 3.1 所示电阻组合的等效电阻为 <span class="arithmatex">\(R_{\mathrm{eq}}=50~\Omega\)</span>。求 <span class="arithmatex">\(R\)</span> 的值。</p>
+<div class="admonition sol">
+<p>Notons <span class="arithmatex">\(P\)</span> la borne d'entrée (à gauche) et <span class="arithmatex">\(Q\)</span> la borne de sortie (à droite). Le fil vertical central relie le nœud supérieur médian au nœud inférieur médian : ces deux points constituent donc un seul et même nœud, que nous notons <span class="arithmatex">\(M\)</span>.</p>
+<p class="zh">记左侧输入端子为 <span class="arithmatex">\(P\)</span>，右侧输出端子为 <span class="arithmatex">\(Q\)</span>。中间的竖直导线把上方中点和下方中点连接起来，因此这两点是同一个节点，记为 <span class="arithmatex">\(M\)</span>。</p>
+<p>Les trois résistances du côté gauche — branche supérieure, branche diagonale et branche inférieure — sont toutes connectées entre <span class="arithmatex">\(P\)</span> et <span class="arithmatex">\(M\)</span> : elles sont donc en parallèle.</p>
+<p class="zh">左侧的三个电阻——上支路、对角支路和下支路——都连接在 <span class="arithmatex">\(P\)</span> 与 <span class="arithmatex">\(M\)</span> 之间，因此三者并联。</p>
+<div class="arithmatex">\[
+R_{PM}=\frac{R}{3}.
+\]</div>
+<p>Les deux résistances du côté droit sont, elles, connectées entre <span class="arithmatex">\(M\)</span> et <span class="arithmatex">\(Q\)</span> : elles sont en parallèle.</p>
+<p class="zh">右侧的两个电阻则连接在 <span class="arithmatex">\(M\)</span> 与 <span class="arithmatex">\(Q\)</span> 之间，二者并联。</p>
+<div class="arithmatex">\[
+R_{MQ}=\frac{R}{2}.
+\]</div>
+<p>Enfin, ces deux groupes sont en série entre <span class="arithmatex">\(P\)</span> et <span class="arithmatex">\(Q\)</span> :</p>
+<p class="zh">最后，这两组电阻在 <span class="arithmatex">\(P\)</span> 与 <span class="arithmatex">\(Q\)</span> 之间串联：</p>
+<div class="arithmatex">\[
+R_{\mathrm{eq}}=R_{PM}+R_{MQ}=\frac{R}{3}+\frac{R}{2}=\frac{5R}{6}.
+\]</div>
+<p>On en déduit la valeur de <span class="arithmatex">\(R\)</span> :</p>
+<p class="zh">由此解出 <span class="arithmatex">\(R\)</span>：</p>
+<div class="arithmatex">\[
+R=\frac{6}{5}R_{\mathrm{eq}}=\frac{6\times50}{5}=60~\Omega.
+\]</div>
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-02.svg" alt="P 与 Q 之间的等效电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-02-dark.svg" alt="P 与 Q 之间的等效电路"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Schéma équivalent</em> — Entre <span class="arithmatex">\(P\)</span> et <span class="arithmatex">\(Q\)</span>.</span><br>等效电路：<span class="arithmatex">\(P\)</span> 与 <span class="arithmatex">\(Q\)</span> 之间。</p></p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 2 核心术语</span></p>
+<ul>
+<li><strong>résistance équivalente</strong>：等效电阻</li>
+<li><strong>association en série</strong>：串联</li>
+<li><strong>association en parallèle</strong>：并联</li>
+<li><strong>nœud</strong>：节点</li>
+<li><strong>branche</strong>：支路</li>
+<li><strong>borne d'entrée / de sortie</strong>：输入端子 / 输出端子</li>
+<li><strong>schéma équivalent</strong>：等效电路</li>
+</ul>
+</div>
+<h2 id="exercice-3-conception-dun-diviseur-de-tension-3">Exercice 3 : Conception d'un diviseur de tension <span class="heading-zh">练习 3：分压器的设计</span><a class="headerlink" href="#exercice-3-conception-dun-diviseur-de-tension-3" title="Permanent link">&para;</a></h2>
+<p>À partir d'une source de tension idéale <span class="arithmatex">\(U_E=5\)</span>&nbsp;V, on souhaite créer un diviseur de tension pour obtenir une tension <span class="arithmatex">\(U_S=1\)</span>&nbsp;V. Or, on ne peut utiliser que des résistances <span class="arithmatex">\(R=10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>. Proposer un circuit diviseur de tension permettant d'obtenir la tension <span class="arithmatex">\(U_S\)</span> à partir de <span class="arithmatex">\(U_E\)</span>, en utilisant le moins de composants possible.</p>
+<p class="zh">由理想电压源 <span class="arithmatex">\(U_E=5\)</span>&nbsp;V 出发，希望用分压器得到电压 <span class="arithmatex">\(U_S=1\)</span>&nbsp;V。但手头只有 <span class="arithmatex">\(R=10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span> 的电阻。请提出一个分压电路，由 <span class="arithmatex">\(U_E\)</span> 得到 <span class="arithmatex">\(U_S\)</span>，并要求所用元件数最少。</p>
+<div class="admonition sol">
+<p>Pour un diviseur de tension à vide (sans charge), la tension de sortie s'écrit</p>
+<p class="zh">对于空载（无负载）分压器，输出电压为</p>
+<div class="arithmatex">\[
+U_S=U_E\,\frac{R_2}{R_1+R_2}.
+\]</div>
+<p>Il faut donc</p>
+<p class="zh">因此要求</p>
+<div class="arithmatex">\[
+\frac{U_S}{U_E}=\frac{1}{5}
+\quad\Longrightarrow\quad
+\frac{R_2}{R_1+R_2}=\frac{1}{5}
+\quad\Longrightarrow\quad
+R_1=4R_2.
+\]</div>
+<p>Avec des résistances toutes égales à <span class="arithmatex">\(R=10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>, on réalise <span class="arithmatex">\(R_1=2R=20\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span> en mettant <strong>deux <span class="arithmatex">\(R\)</span> en série</strong>, et <span class="arithmatex">\(R_2=R/2=5\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span> en mettant <strong>deux <span class="arithmatex">\(R\)</span> en parallèle</strong>. Le montage utilise donc <strong>quatre résistances</strong> au total.</p>
+<p class="zh">由于所有电阻均为 <span class="arithmatex">\(R=10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>，可将<strong>两个 <span class="arithmatex">\(R\)</span> 串联</strong>得到 <span class="arithmatex">\(R_1=2R=20\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>，将<strong>两个 <span class="arithmatex">\(R\)</span> 并联</strong>得到 <span class="arithmatex">\(R_2=R/2=5\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>。整个电路共使用<strong>四个电阻</strong>。</p>
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-03.svg" alt="用四个电阻 R 实现的分压器"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-03-dark.svg" alt="用四个电阻 R 实现的分压器"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure</em> — Diviseur de tension réalisé avec quatre résistances <span class="arithmatex">\(R\)</span>.</span><br>图：用四个电阻 <span class="arithmatex">\(R\)</span> 实现的分压器。</p></p>
+<p>Vérification :</p>
+<p class="zh">验证：</p>
+<div class="arithmatex">\[
+U_S=5\times\frac{5}{20+5}=5\times\frac{1}{5}=1~\mathrm{V}.
+\]</div>
+<p><strong>Minimalité.</strong> Trois résistances ne suffisent pas : avec trois résistances égales, les rapports de division accessibles sont <span class="arithmatex">\(1/3\)</span>, <span class="arithmatex">\(1/2\)</span> et <span class="arithmatex">\(2/3\)</span> (ou <span class="arithmatex">\(1\)</span>), jamais <span class="arithmatex">\(1/5\)</span>. Quatre résistances sont donc nécessaires, et le montage proposé en utilise exactement quatre : il est optimal.</p>
+<p class="zh"><strong>最少性。</strong>三个电阻不够：用三个等值电阻，只能得到 <span class="arithmatex">\(1/3\)</span>、<span class="arithmatex">\(1/2\)</span>、<span class="arithmatex">\(2/3\)</span>（或 <span class="arithmatex">\(1\)</span>）的分压比，无法得到 <span class="arithmatex">\(1/5\)</span>。因此至少需要四个电阻；上述电路恰好用四个，故为最优。</p>
+<p><strong>Remarque.</strong> Le montage naïf <span class="arithmatex">\(R_1=4R\)</span> (quatre résistances en série) et <span class="arithmatex">\(R_2=R\)</span> utiliserait cinq résistances ; il est donc moins économique.</p>
+<p class="zh"><strong>注。</strong>若采用 <span class="arithmatex">\(R_1=4R\)</span>（四个电阻串联）与 <span class="arithmatex">\(R_2=R\)</span> 的简单方案，则需要五个电阻，不如上述方案经济。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 3 核心术语</span></p>
+<ul>
+<li><strong>diviseur de tension</strong>：分压器</li>
+<li><strong>tension d'entrée / de sortie</strong>：输入电压 / 输出电压</li>
+<li><strong>rapport de division</strong>：分压比</li>
+<li><strong>résistances en série / en parallèle</strong>：串联电阻 / 并联电阻</li>
+<li><strong>à vide</strong>：空载</li>
+<li><strong>composant</strong>：元件</li>
+<li><strong>montage optimal</strong>：最优电路方案</li>
+</ul>
+</div>
+<h2 id="exercice-4-etude-de-circuit-en-t-et-en-4t">Exercice 4 : Étude de circuit en T et en Π <span class="heading-zh">练习 4：T 形与 Π 形电路的研究</span><a class="headerlink" href="#exercice-4-etude-de-circuit-en-t-et-en-4t" title="Permanent link">&para;</a></h2>
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-04.svg" alt="T 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-04-dark.svg" alt="T 形电路"></span></p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.2 (a)</em> — Montage en T.</span><br>图 3.2（a）：T 形电路。</p>
+
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-05.svg" alt="Π 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-05-dark.svg" alt="Π 形电路"></span></p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.2 (b)</em> — Montage en \(\Pi\).</span><br>图 3.2（b）：Π 形电路。</p>
+
+<p>On considère les deux circuits de la figure 3.2. En utilisant le théorème de Thévenin ou de Norton :</p>
+<p class="zh">考虑图 3.2 中的两个电路。利用戴维南或诺顿定理：</p>
+<ol>
+<li>
+<p>Démontrer que la tension <span class="arithmatex">\(U_L\)</span> aux bornes de la résistance <span class="arithmatex">\(R_L\)</span> du circuit en T de la figure 3.2a ne dépend pas de la résistance <span class="arithmatex">\(R_2\)</span>.</p>
+<p class="zh">证明图 3.2a 的 T 形电路中，电阻 <span class="arithmatex">\(R_L\)</span> 两端的电压 <span class="arithmatex">\(U_L\)</span> 与电阻 <span class="arithmatex">\(R_2\)</span> 无关。</p>
+</li>
+<li>
+<p>Démontrer que le courant <span class="arithmatex">\(I_L\)</span> traversant la résistance <span class="arithmatex">\(R_L\)</span> du circuit de la figure 3.2b ne dépend pas de la résistance <span class="arithmatex">\(R_1\)</span>.</p>
+<p class="zh">证明图 3.2b 电路中流过电阻 <span class="arithmatex">\(R_L\)</span> 的电流 <span class="arithmatex">\(I_L\)</span> 与电阻 <span class="arithmatex">\(R_1\)</span> 无关。</p>
+</li>
+</ol>
+<div class="admonition sol">
+<p><strong>1. Circuit en T.</strong> Appelons <span class="arithmatex">\(M\)</span> le nœud central (entre <span class="arithmatex">\(R_1\)</span>, <span class="arithmatex">\(R_2\)</span> et <span class="arithmatex">\(R_L\)</span>) et <span class="arithmatex">\(B\)</span> le nœud de droite (entre <span class="arithmatex">\(R_2\)</span> et la source de courant).</p>
+<p class="zh"><strong>1. T 形电路。</strong>记中央节点（连接 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span>、<span class="arithmatex">\(R_L\)</span>）为 <span class="arithmatex">\(M\)</span>，右侧节点（连接 <span class="arithmatex">\(R_2\)</span> 与电流源）为 <span class="arithmatex">\(B\)</span>。</p>
+<p>Le nœud <span class="arithmatex">\(B\)</span> n'est relié qu'à <span class="arithmatex">\(R_2\)</span> et à la source de courant idéale <span class="arithmatex">\(I_2\)</span> : la loi des nœuds en <span class="arithmatex">\(B\)</span> impose donc que le courant traversant <span class="arithmatex">\(R_2\)</span> (de <span class="arithmatex">\(M\)</span> vers <span class="arithmatex">\(B\)</span>) soit exactement <span class="arithmatex">\(I_2\)</span>, quelle que soit la valeur de <span class="arithmatex">\(R_2\)</span>.</p>
+<p class="zh">节点 <span class="arithmatex">\(B\)</span> 只与 <span class="arithmatex">\(R_2\)</span> 和理想电流源 <span class="arithmatex">\(I_2\)</span> 相连：由 <span class="arithmatex">\(B\)</span> 点的节点定律，流过 <span class="arithmatex">\(R_2\)</span>（从 <span class="arithmatex">\(M\)</span> 到 <span class="arithmatex">\(B\)</span>）的电流恒等于 <span class="arithmatex">\(I_2\)</span>，与 <span class="arithmatex">\(R_2\)</span> 的取值无关。</p>
+<p>Autrement dit, du point de vue du reste du circuit, la branche formée par <span class="arithmatex">\(R_2\)</span> en série avec la source de courant idéale est équivalente à la seule source de courant <span class="arithmatex">\(I_2\)</span> : la résistance <span class="arithmatex">\(R_2\)</span> n'intervient pas. C'est l'équivalent de Norton de cette branche (une source de courant idéale en série avec une résistance impose son courant à l'ensemble).</p>
+<p class="zh">换言之，从电路其余部分看，由 <span class="arithmatex">\(R_2\)</span> 与理想电流源串联构成的支路，等效于单独的电流源 <span class="arithmatex">\(I_2\)</span>：<span class="arithmatex">\(R_2\)</span> 不起作用。这就是该支路的诺顿等效（理想电流源与电阻串联时，电流由电流源决定）。</p>
+<p>En appliquant la loi des nœuds en <span class="arithmatex">\(M\)</span> :</p>
+<p class="zh">对节点 <span class="arithmatex">\(M\)</span> 应用节点定律：</p>
+<div class="arithmatex">\[
+\frac{V_M-U_1}{R_1}+\frac{V_M}{R_L}+I_2=0.
+\]</div>
+<p>d'où l'on tire</p>
+<p class="zh">由此得到</p>
+<div class="arithmatex">\[
+U_L=V_M=\frac{U_1/R_1-I_2}{1/R_1+1/R_L}
+=\frac{R_L\,(U_1-R_1I_2)}{R_1+R_L}.
+\]</div>
+<p>Cette expression ne contient pas <span class="arithmatex">\(R_2\)</span> : la tension <span class="arithmatex">\(U_L\)</span> est donc indépendante de <span class="arithmatex">\(R_2\)</span>.</p>
+<p class="zh">该表达式中不含 <span class="arithmatex">\(R_2\)</span>：因此电压 <span class="arithmatex">\(U_L\)</span> 与 <span class="arithmatex">\(R_2\)</span> 无关。<span class="arithmatex">\(\qquad\square\)</span></p>
+<p><strong>2. Circuit en <span class="arithmatex">\(\Pi\)</span>.</strong> Le nœud de gauche <span class="arithmatex">\(A\)</span> est relié directement aux bornes de la source de tension idéale <span class="arithmatex">\(U_1\)</span> : sa tension est donc fixée, <span class="arithmatex">\(V_A=U_1\)</span>, quelle que soit la résistance <span class="arithmatex">\(R_1\)</span>.</p>
+<p class="zh"><strong>2. Π 形电路。</strong>左侧节点 <span class="arithmatex">\(A\)</span> 直接接在理想电压源 <span class="arithmatex">\(U_1\)</span> 的两端：因此无论 <span class="arithmatex">\(R_1\)</span> 取何值，其电压都被固定为 <span class="arithmatex">\(V_A=U_1\)</span>。</p>
+<p>La résistance <span class="arithmatex">\(R_1\)</span>, branchée en parallèle sur une source de tension idéale, ne modifie que le courant débité par la source ; elle ne change ni les tensions ni les courants du reste du circuit. Le dipôle <span class="arithmatex">\(\{U_1\parallel R_1\}\)</span> est équivalent à la source <span class="arithmatex">\(U_1\)</span> seule.</p>
+<p class="zh">电阻 <span class="arithmatex">\(R_1\)</span> 并联在理想电压源两端，只会改变电源输出的电流，不会改变电路其余部分的电压和电流。二端网络 <span class="arithmatex">\(\{U_1\parallel R_1\}\)</span> 等效于单独的电压源 <span class="arithmatex">\(U_1\)</span>。</p>
+<p>En appliquant la loi des nœuds au nœud de droite <span class="arithmatex">\(B\)</span> :</p>
+<p class="zh">对右侧节点 <span class="arithmatex">\(B\)</span> 应用节点定律：</p>
+<div class="arithmatex">\[
+\frac{V_B-U_1}{R_L}+\frac{V_B}{R_2}+I_2=0.
+\]</div>
+<p>On en déduit</p>
+<p class="zh">由此得到</p>
+<div class="arithmatex">\[
+V_B=\frac{U_1/R_L-I_2}{1/R_L+1/R_2},
+\]</div>
+<p>puis, comme <span class="arithmatex">\(I_L=(U_1-V_B)/R_L\)</span> :</p>
+<p class="zh">再代入 <span class="arithmatex">\(I_L=(U_1-V_B)/R_L\)</span>：</p>
+<div class="arithmatex">\[
+I_L=\frac{U_1+R_2I_2}{R_L+R_2}.
+\]</div>
+<p>Cette expression ne contient pas <span class="arithmatex">\(R_1\)</span> : le courant <span class="arithmatex">\(I_L\)</span> est donc indépendant de <span class="arithmatex">\(R_1\)</span>.</p>
+<p class="zh">该表达式中不含 <span class="arithmatex">\(R_1\)</span>：因此电流 <span class="arithmatex">\(I_L\)</span> 与 <span class="arithmatex">\(R_1\)</span> 无关。<span class="arithmatex">\(\qquad\square\)</span></p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 4 核心术语</span></p>
+<ul>
+<li><strong>montage en T / en <span class="arithmatex">\(\Pi\)</span></strong>：T 形电路 / Π 形电路</li>
+<li><strong>théorème de Thévenin / de Norton</strong>：戴维南定理 / 诺顿定理</li>
+<li><strong>dipôle équivalent</strong>：等效二端网络</li>
+<li><strong>loi des nœuds</strong>：节点定律</li>
+<li><strong>courant imposé</strong>：强制电流</li>
+<li><strong>source de courant idéale</strong>：理想电流源</li>
+<li><strong>branche en série / en parallèle</strong>：串联支路 / 并联支路</li>
+</ul>
+</div>
+<h2 id="exercice-5-le-pont-de-wheatstone-5">Exercice 5 : Le pont de Wheatstone <span class="heading-zh">练习 5：惠斯通电桥</span><a class="headerlink" href="#exercice-5-le-pont-de-wheatstone-5" title="Permanent link">&para;</a></h2>
+<p>On considère le circuit de la figure 3.3, appelé pont de Wheatstone. Il est composé d'une source de tension idéale <span class="arithmatex">\(U_E\)</span>, de trois résistances connues <span class="arithmatex">\(R_1\)</span>, <span class="arithmatex">\(R_2\)</span> et <span class="arithmatex">\(R_3\)</span>, et d'une résistance <span class="arithmatex">\(R_x\)</span> qu'on souhaite mesurer. On note <span class="arithmatex">\(U_S\)</span> la tension entre les points <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>.</p>
+<p class="zh">考虑图 3.3 所示的电路，称为惠斯通电桥。它由理想电压源 <span class="arithmatex">\(U_E\)</span>、三个已知电阻 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span>、<span class="arithmatex">\(R_3\)</span> 以及待测电阻 <span class="arithmatex">\(R_x\)</span> 组成。记 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 两点之间的电压为 <span class="arithmatex">\(U_S\)</span>。</p>
+<p><span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-06.svg" alt="惠斯通电桥"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-06-dark.svg" alt="惠斯通电桥"></span></p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.3</em> — Pont de Wheatstone.</span><br>图 3.3：惠斯通电桥。</p>
+
+<p><strong>1.</strong> Déterminer l'expression de <span class="arithmatex">\(U_S\)</span> en fonction de <span class="arithmatex">\(R_1\)</span>, <span class="arithmatex">\(R_2\)</span>, <span class="arithmatex">\(R_3\)</span>, <span class="arithmatex">\(R_x\)</span> et <span class="arithmatex">\(U_E\)</span>.</p>
+<p class="zh"><strong>1.</strong> 求 <span class="arithmatex">\(U_S\)</span> 关于 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span>、<span class="arithmatex">\(R_3\)</span>、<span class="arithmatex">\(R_x\)</span> 和 <span class="arithmatex">\(U_E\)</span> 的表达式。</p>
+<p>La valeur de <span class="arithmatex">\(R_x\)</span> varie autour d'une valeur nominale qu'on note <span class="arithmatex">\(R_0\)</span>. On note donc <span class="arithmatex">\(R_x=R_0+\Delta R_x\)</span>.</p>
+<p class="zh"><span class="arithmatex">\(R_x\)</span> 在其标称值 <span class="arithmatex">\(R_0\)</span> 附近变化，故记 <span class="arithmatex">\(R_x=R_0+\Delta R_x\)</span>。</p>
+<p><strong>2.</strong> On considère le circuit à l'équilibre lorsque la tension <span class="arithmatex">\(U_S=0\)</span>. On souhaite être à l'équilibre lorsque <span class="arithmatex">\(R_x=R_0\)</span> (valeur nominale). Déterminer la relation entre les quatre résistances permettant d'obtenir l'équilibre.</p>
+<p class="zh"><strong>2.</strong> 当电压 <span class="arithmatex">\(U_S=0\)</span> 时，称电桥平衡。希望在 <span class="arithmatex">\(R_x=R_0\)</span>（标称值）时达到平衡。求四个电阻之间满足的平衡关系。</p>
+<p><strong>3.</strong> On souhaite utiliser le pont de Wheatstone pour mesurer la valeur de la résistance <span class="arithmatex">\(R_x\)</span> qui est inconnue (<span class="arithmatex">\(R_0\)</span> est connue, et <span class="arithmatex">\(\Delta R_x\)</span> est inconnue). Démontrer que la sensibilité <span class="arithmatex">\(S\)</span> du circuit est maximale lorsque <span class="arithmatex">\(R_3=R_0\)</span>. L'expression de la sensibilité <span class="arithmatex">\(S\)</span> est :</p>
+<p class="zh"><strong>3.</strong> 希望用惠斯通电桥测量未知电阻 <span class="arithmatex">\(R_x\)</span> 的值（<span class="arithmatex">\(R_0\)</span> 已知，<span class="arithmatex">\(\Delta R_x\)</span> 未知）。证明当 <span class="arithmatex">\(R_3=R_0\)</span> 时，电路的灵敏度 <span class="arithmatex">\(S\)</span> 最大。灵敏度的定义为：</p>
+<div class="arithmatex">\[
+S=\left|\frac{dU_S}{dR_x}\right|.
+\]</div>
+<p><strong>4.</strong> En déduire la sensibilité <span class="arithmatex">\(S\)</span> du circuit pour <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>. Faire l'application numérique pour <span class="arithmatex">\(U_E=3{,}3\)</span>&nbsp;V et <span class="arithmatex">\(R_0=100~\Omega\)</span>. On suppose <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>.</p>
+<p class="zh"><strong>4.</strong> 由此求 <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span> 时电路的灵敏度 <span class="arithmatex">\(S\)</span>。取 <span class="arithmatex">\(U_E=3{,}3\)</span>&nbsp;V、<span class="arithmatex">\(R_0=100~\Omega\)</span> 进行数值计算。假设 <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>。</p>
+<p>On remplace la résistance <span class="arithmatex">\(R_x\)</span> par un capteur de température de type PT100, dont la résistance varie en fonction de la température :</p>
+<p class="zh">将电阻 <span class="arithmatex">\(R_x\)</span> 替换为 PT100 型温度传感器，其电阻随温度变化：</p>
+<div class="arithmatex">\[
+R(T)=R_0(1+\alpha T).
+\]</div>
+<p><strong>5.</strong> Déterminer l'expression de la température <span class="arithmatex">\(T\)</span> en fonction de <span class="arithmatex">\(U_S\)</span>. On utilise <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>.</p>
+<p class="zh"><strong>5.</strong> 求温度 <span class="arithmatex">\(T\)</span> 关于 <span class="arithmatex">\(U_S\)</span> 的表达式。取 <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>。</p>
+<p><strong>6.</strong> Déterminer la sensibilité <span class="arithmatex">\(S_T\)</span> du circuit par rapport à la température. En déduire la sensibilité au voisinage de <span class="arithmatex">\(T=0\)</span>&nbsp;°C, avec <span class="arithmatex">\(R_0=100~\Omega\)</span> et <span class="arithmatex">\(\alpha=3{,}85\times10^{-3}\)</span>&nbsp;°C<span class="arithmatex">\(^{-1}\)</span>.</p>
+<p class="zh"><strong>6.</strong> 求电路对温度的灵敏度 <span class="arithmatex">\(S_T\)</span>。由此求出 <span class="arithmatex">\(T=0\)</span>&nbsp;°C 附近的灵敏度，已知 <span class="arithmatex">\(R_0=100~\Omega\)</span>、<span class="arithmatex">\(\alpha=3{,}85\times10^{-3}\)</span>&nbsp;°C<span class="arithmatex">\(^{-1}\)</span>。</p>
+<p>On utilise un appareil de mesure avec une résistance interne <span class="arithmatex">\(R_L\)</span> pour mesurer la tension <span class="arithmatex">\(U_S\)</span>. Cela est équivalent à brancher une charge <span class="arithmatex">\(R_L\)</span> entre les points <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> du circuit.</p>
+<p class="zh">测量 <span class="arithmatex">\(U_S\)</span> 的仪器具有内阻 <span class="arithmatex">\(R_L\)</span>，这等效于在电路的 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 两点之间接入负载 <span class="arithmatex">\(R_L\)</span>。</p>
+<p><strong>7.</strong> Utiliser le théorème de Thévenin pour déterminer l'influence de la résistance <span class="arithmatex">\(R_L\)</span> sur la mesure de la tension <span class="arithmatex">\(U_S\)</span>. On rappelle que <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>.</p>
+<p class="zh"><strong>7.</strong> 利用戴维南定理，确定电阻 <span class="arithmatex">\(R_L\)</span> 对电压 <span class="arithmatex">\(U_S\)</span> 测量的影响。已知 <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>。</p>
+<p><strong>8.</strong> Quelle condition doit vérifier <span class="arithmatex">\(R_L\)</span> pour que l'erreur relative de mesure soit inférieure à <span class="arithmatex">\(1\)</span>&nbsp;% ?</p>
+<p class="zh"><strong>8.</strong> <span class="arithmatex">\(R_L\)</span> 应满足什么条件，才能使测量的相对误差小于 <span class="arithmatex">\(1\)</span>&nbsp;%？</p>
+<div class="admonition sol">
+<p><strong>1.</strong> La branche de gauche est un diviseur de tension <span class="arithmatex">\(R_1\)</span>–<span class="arithmatex">\(R_2\)</span>, la branche de droite un diviseur <span class="arithmatex">\(R_3\)</span>–<span class="arithmatex">\(R_x\)</span>. Avec la convention de la figure (<span class="arithmatex">\(U_S=V_A-V_B\)</span>) :</p>
+<p class="zh"><strong>1.</strong> 左支路是 <span class="arithmatex">\(R_1\)</span>–<span class="arithmatex">\(R_2\)</span> 分压器，右支路是 <span class="arithmatex">\(R_3\)</span>–<span class="arithmatex">\(R_x\)</span> 分压器。按图中的取向（<span class="arithmatex">\(U_S=V_A-V_B\)</span>）：</p>
+<div class="arithmatex">\[
+V_A=U_E\,\frac{R_2}{R_1+R_2},
+\qquad
+V_B=U_E\,\frac{R_x}{R_3+R_x},
+\]</div>
+<div class="arithmatex">\[
+\boxed{\;U_S=V_A-V_B
+=U_E\left(\frac{R_2}{R_1+R_2}-\frac{R_x}{R_3+R_x}\right)\;}
+\]</div>
+<p><strong>2.</strong> L'équilibre correspond à <span class="arithmatex">\(U_S=0\)</span>, c'est-à-dire</p>
+<p class="zh"><strong>2.</strong> 平衡对应 <span class="arithmatex">\(U_S=0\)</span>，即</p>
+<div class="arithmatex">\[
+\frac{R_2}{R_1+R_2}=\frac{R_x}{R_3+R_x}.
+\]</div>
+<p>En faisant les produits en croix :</p>
+<p class="zh">交叉相乘：</p>
+<div class="arithmatex">\[
+R_2(R_3+R_x)=R_x(R_1+R_2)
+\quad\Longrightarrow\quad
+R_1R_x=R_2R_3.
+\]</div>
+<p>Pour <span class="arithmatex">\(R_x=R_0\)</span>, la condition d'équilibre s'écrit donc</p>
+<p class="zh">当 <span class="arithmatex">\(R_x=R_0\)</span> 时，平衡条件为</p>
+<div class="arithmatex">\[
+\boxed{\;R_1R_0=R_2R_3\;}
+\qquad\text{soit}\qquad
+R_0=\frac{R_2R_3}{R_1}
+\qquad\text{ou encore}\qquad
+\frac{R_1}{R_2}=\frac{R_3}{R_0}.
+\]</div>
+<p><strong>3.</strong> La tension <span class="arithmatex">\(U_S\)</span> ne dépend de <span class="arithmatex">\(R_x\)</span> que par le second terme :</p>
+<p class="zh"><strong>3.</strong> <span class="arithmatex">\(U_S\)</span> 只通过第二项依赖于 <span class="arithmatex">\(R_x\)</span>：</p>
+<div class="arithmatex">\[
+\frac{dU_S}{dR_x}
+=-U_E\,\frac{d}{dR_x}\left(\frac{R_x}{R_3+R_x}\right)
+=-U_E\,\frac{R_3}{(R_3+R_x)^2}.
+\]</div>
+<p>À l'équilibre (<span class="arithmatex">\(R_x=R_0\)</span>), la sensibilité vaut donc</p>
+<p class="zh">在平衡点（<span class="arithmatex">\(R_x=R_0\)</span>）处，灵敏度为</p>
+<div class="arithmatex">\[
+S=\left|\frac{dU_S}{dR_x}\right|
+=\frac{U_E\,R_3}{(R_3+R_0)^2}.
+\]</div>
+<p>Cette expression ne dépend que de <span class="arithmatex">\(R_3\)</span> (à <span class="arithmatex">\(U_E\)</span> et <span class="arithmatex">\(R_0\)</span> fixés), et non de <span class="arithmatex">\(R_1\)</span> ou <span class="arithmatex">\(R_2\)</span> ; la condition d'équilibre <span class="arithmatex">\(R_1R_0=R_2R_3\)</span> permet ensuite de choisir <span class="arithmatex">\(R_1\)</span> et <span class="arithmatex">\(R_2\)</span> pour toute valeur de <span class="arithmatex">\(R_3\)</span>. Dérivons par rapport à <span class="arithmatex">\(R_3\)</span> :</p>
+<p class="zh">该式（在 <span class="arithmatex">\(U_E\)</span>、<span class="arithmatex">\(R_0\)</span> 固定时）只依赖于 <span class="arithmatex">\(R_3\)</span>，与 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span> 无关；而平衡条件 <span class="arithmatex">\(R_1R_0=R_2R_3\)</span> 允许对任意 <span class="arithmatex">\(R_3\)</span> 选取相应的 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span>。对 <span class="arithmatex">\(R_3\)</span> 求导：</p>
+<div class="arithmatex">\[
+\frac{dS}{dR_3}
+=U_E\,\frac{(R_3+R_0)^2-2R_3(R_3+R_0)}{(R_3+R_0)^4}
+=U_E\,\frac{R_0-R_3}{(R_3+R_0)^3}.
+\]</div>
+<p>Cette dérivée s'annule pour <span class="arithmatex">\(R_3=R_0\)</span>, en changeant de signe (positive pour <span class="arithmatex">\(R_3&lt;R_0\)</span>, négative pour <span class="arithmatex">\(R_3&gt;R_0\)</span>) : la sensibilité est donc <strong>maximale pour <span class="arithmatex">\(R_3=R_0\)</span></strong>. La condition d'équilibre donne alors <span class="arithmatex">\(R_1=R_2\)</span>, et la sensibilité maximale vaut</p>
+<p class="zh">该导数在 <span class="arithmatex">\(R_3=R_0\)</span> 处为零且变号（<span class="arithmatex">\(R_3&lt;R_0\)</span> 时为正，<span class="arithmatex">\(R_3&gt;R_0\)</span> 时为负）：因此灵敏度在 <strong><span class="arithmatex">\(R_3=R_0\)</span> 时最大</strong>。此时平衡条件给出 <span class="arithmatex">\(R_1=R_2\)</span>，最大灵敏度为</p>
+<div class="arithmatex">\[
+S_{\max}=\frac{U_E\,R_0}{(2R_0)^2}=\frac{U_E}{4R_0}.
+\]</div>
+<p><strong>4.</strong> Pour <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>, le pont est équilibré à <span class="arithmatex">\(R_x=R_0\)</span> et la sensibilité vaut</p>
+<p class="zh"><strong>4.</strong> 当 <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span> 时，电桥在 <span class="arithmatex">\(R_x=R_0\)</span> 处平衡，灵敏度为</p>
+<div class="arithmatex">\[
+S=\frac{U_E}{4R_0}
+=\frac{3{,}3}{4\times100}
+=8{,}25\times10^{-3}~\mathrm{V}/\Omega
+=8{,}25~\mathrm{mV}/\Omega.
+\]</div>
+<p>En effet, pour <span class="arithmatex">\(\Delta R_x\ll R_0\)</span>, on peut linéariser :</p>
+<p class="zh">事实上，当 <span class="arithmatex">\(\Delta R_x\ll R_0\)</span> 时，可作线性化：</p>
+<div class="arithmatex">\[
+U_S=\frac{U_E(R_0-R_x)}{2(R_0+R_x)}
+=-\frac{U_E\,\Delta R_x}{2(2R_0+\Delta R_x)}
+\approx-\frac{U_E}{4R_0}\,\Delta R_x.
+\]</div>
+<p><strong>5.</strong> Avec <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>, l'expression de la question 1 devient</p>
+<p class="zh"><strong>5.</strong> 当 <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span> 时，第 1 题的表达式化为</p>
+<div class="arithmatex">\[
+U_S=\frac{U_E}{2}-\frac{U_E\,R_x}{R_0+R_x}
+=\frac{U_E(R_0-R_x)}{2(R_0+R_x)}.
+\]</div>
+<p>En remplaçant <span class="arithmatex">\(R_x=R_0(1+\alpha T)\)</span> :</p>
+<p class="zh">代入 <span class="arithmatex">\(R_x=R_0(1+\alpha T)\)</span>：</p>
+<div class="arithmatex">\[
+U_S=\frac{U_E\,[R_0-R_0(1+\alpha T)]}{2[R_0+R_0(1+\alpha T)]}
+=-\frac{U_E\,\alpha T}{2(2+\alpha T)}.
+\]</div>
+<p>On inverse cette relation :</p>
+<p class="zh">将上式反解：</p>
+<div class="arithmatex">\[
+2U_S(2+\alpha T)=-U_E\,\alpha T
+\quad\Longrightarrow\quad
+T=-\frac{4U_S}{\alpha\,(U_E+2U_S)}.
+\]</div>
+<p>Comme <span class="arithmatex">\(|U_S|\ll U_E\)</span>, on peut négliger <span class="arithmatex">\(2U_S\)</span> devant <span class="arithmatex">\(U_E\)</span> :</p>
+<p class="zh">由于 <span class="arithmatex">\(|U_S|\ll U_E\)</span>，可忽略分母中的 <span class="arithmatex">\(2U_S\)</span>：</p>
+<div class="arithmatex">\[
+T\approx-\frac{4U_S}{\alpha\,U_E}.
+\]</div>
+<p>Avec les valeurs numériques, <span class="arithmatex">\(T\approx-315\,U_S\)</span> (<span class="arithmatex">\(U_S\)</span> en V, <span class="arithmatex">\(T\)</span> en °C). Avec l'orientation de la figure, <span class="arithmatex">\(U_S&lt;0\)</span> lorsque <span class="arithmatex">\(T&gt;0\)</span> : la tension de sortie est négative aux températures positives.</p>
+<p class="zh">代入数值，<span class="arithmatex">\(T\approx-315\,U_S\)</span>（<span class="arithmatex">\(U_S\)</span> 以 V 为单位，<span class="arithmatex">\(T\)</span> 以 °C 为单位）。按图中的取向，<span class="arithmatex">\(T&gt;0\)</span> 时 <span class="arithmatex">\(U_S&lt;0\)</span>：正温度对应负的输出电压。</p>
+<p><strong>6.</strong> La sensibilité en température est</p>
+<p class="zh"><strong>6.</strong> 温度灵敏度为</p>
+<div class="arithmatex">\[
+S_T=\left|\frac{dU_S}{dT}\right|
+=\left|-\frac{U_E\,\alpha}{2}\cdot\frac{(2+\alpha T)-\alpha T}{(2+\alpha T)^2}\right|
+=\frac{U_E\,\alpha}{(2+\alpha T)^2}.
+\]</div>
+<p>Au voisinage de <span class="arithmatex">\(T=0\)</span>&nbsp;°C :</p>
+<p class="zh">在 <span class="arithmatex">\(T=0\)</span>&nbsp;°C 附近：</p>
+<div class="arithmatex">\[
+S_T(0)=\frac{U_E\,\alpha}{4}
+=\frac{3{,}3\times3{,}85\times10^{-3}}{4}
+=3{,}18\times10^{-3}~\mathrm{V/^\circ C}
+=3{,}18~\mathrm{mV/^\circ C}.
+\]</div>
+<p><strong>7.</strong> Déterminons l'équivalent de Thévenin du pont entre <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>. La tension équivalente est la tension à vide, c'est-à-dire <span class="arithmatex">\(U_S\)</span> calculée plus haut (avec <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>) :</p>
+<p class="zh"><strong>7.</strong> 求电桥在 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 之间的戴维南等效。等效电压就是开路电压，即前面算出的 <span class="arithmatex">\(U_S\)</span>（取 <span class="arithmatex">\(R_1=R_2=R_3=R_0\)</span>）：</p>
+<div class="arithmatex">\[
+E_{\mathrm{Th}}=U_S^{(\text{vide})}
+\approx-\frac{U_E\,\Delta R_x}{4R_0}.
+\]</div>
+<p>Pour la résistance équivalente, on éteint la source <span class="arithmatex">\(U_E\)</span> (court-circuit entre les deux rails). Vue de <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>, la résistance <span class="arithmatex">\(R_1\)</span> est en parallèle avec <span class="arithmatex">\(R_2\)</span>, et <span class="arithmatex">\(R_3\)</span> en parallèle avec <span class="arithmatex">\(R_x\)</span> ; ces deux groupes sont en série :</p>
+<p class="zh">求等效电阻时，将 <span class="arithmatex">\(U_E\)</span> 置零（两轨之间短路）。从 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 看进去，<span class="arithmatex">\(R_1\)</span> 与 <span class="arithmatex">\(R_2\)</span> 并联，<span class="arithmatex">\(R_3\)</span> 与 <span class="arithmatex">\(R_x\)</span> 并联，然后两组串联：</p>
+<div class="arithmatex">\[
+R_{\mathrm{Th}}=(R_1\parallel R_2)+(R_3\parallel R_x)
+=\frac{R_0}{2}+\frac{R_0}{2}=R_0=100~\Omega,
+\]</div>
+<p>où l'on a utilisé <span class="arithmatex">\(R_x\approx R_0\)</span> (car <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>). En branchant <span class="arithmatex">\(R_L\)</span>, la tension réellement mesurée est donc</p>
+<p class="zh">其中利用了 <span class="arithmatex">\(R_x\approx R_0\)</span>（因为 <span class="arithmatex">\(R_0\gg\Delta R_x\)</span>）。接入 <span class="arithmatex">\(R_L\)</span> 后，实际测得的电压为</p>
+<div class="arithmatex">\[
+U_S^{(\text{mes})}
+=E_{\mathrm{Th}}\,\frac{R_L}{R_{\mathrm{Th}}+R_L}.
+\]</div>
+<p>La résistance <span class="arithmatex">\(R_L\)</span> forme un diviseur avec <span class="arithmatex">\(R_{\mathrm{Th}}\)</span> : la mesure est d'autant plus fidèle que <span class="arithmatex">\(R_L\gg R_{\mathrm{Th}}\)</span>. L'erreur relative vaut</p>
+<p class="zh">电阻 <span class="arithmatex">\(R_L\)</span> 与 <span class="arithmatex">\(R_{\mathrm{Th}}\)</span> 构成分压：<span class="arithmatex">\(R_L\gg R_{\mathrm{Th}}\)</span> 时测量越准确。相对误差为</p>
+<div class="arithmatex">\[
+\varepsilon=\frac{U_S^{(\text{mes})}-E_{\mathrm{Th}}}{E_{\mathrm{Th}}}
+=-\frac{R_{\mathrm{Th}}}{R_{\mathrm{Th}}+R_L}
+=-\frac{R_0}{R_0+R_L}.
+\]</div>
+<p>Le signe « moins » traduit une sous-estimation de la tension : le voltmètre « tire » du courant et fait chuter la tension à ses bornes.</p>
+<p class="zh">负号表示电压被低估：电压表会汲取电流，使其两端电压下降。</p>
+<p><strong>8.</strong> On veut <span class="arithmatex">\(|\varepsilon|&lt;1\)</span>&nbsp;% :</p>
+<p class="zh"><strong>8.</strong> 要求 <span class="arithmatex">\(|\varepsilon|&lt;1\)</span>&nbsp;%：</p>
+<div class="arithmatex">\[
+\frac{R_0}{R_0+R_L}&lt;10^{-2}
+\quad\Longleftrightarrow\quad
+R_0+R_L&gt;100\,R_0
+\quad\Longleftrightarrow\quad
+R_L&gt;99\,R_0.
+\]</div>
+<p>Numériquement, avec <span class="arithmatex">\(R_0=100~\Omega\)</span> :</p>
+<p class="zh">代入 <span class="arithmatex">\(R_0=100~\Omega\)</span>：</p>
+<div class="arithmatex">\[
+\boxed{\;R_L&gt;9{,}9~\mathrm{k}\Omega\;}
+\]</div>
+<p>Il faut donc un voltmètre de résistance interne très grande devant <span class="arithmatex">\(100~\Omega\)</span> (par exemple <span class="arithmatex">\(\geqslant10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>, et en pratique les multimètres usuels ont <span class="arithmatex">\(10\)</span>&nbsp;M<span class="arithmatex">\(\Omega\)</span>, ce qui rend l'erreur négligeable).</p>
+<p class="zh">因此电压表的内阻应远大于 <span class="arithmatex">\(100~\Omega\)</span>（例如不小于 <span class="arithmatex">\(10\)</span>&nbsp;k<span class="arithmatex">\(\Omega\)</span>；常用数字万用表的内阻约为 <span class="arithmatex">\(10\)</span>&nbsp;M<span class="arithmatex">\(\Omega\)</span>，误差可忽略）。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 5 核心术语</span></p>
+<ul>
+<li><strong>pont de Wheatstone</strong>：惠斯通电桥</li>
+<li><strong>équilibre du pont</strong>：电桥平衡</li>
+<li><strong>valeur nominale</strong>：标称值</li>
+<li><strong>sensibilité</strong>：灵敏度</li>
+<li><strong>produits en croix</strong>：交叉相乘</li>
+<li><strong>capteur PT100</strong>：PT100 温度传感器</li>
+<li><strong>résistance interne</strong>：内阻</li>
+<li><strong>erreur relative</strong>：相对误差</li>
+<li><strong>charge</strong>：负载</li>
+<li><strong>tension à vide</strong>：开路电压</li>
+</ul>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+<h2 id="__comments">评论</h2>
+<script src="https://giscus.app/client.js"
+  data-repo="Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA"
+  data-repo-id="R_kgDOTFxXaw"
+  data-category="General"
+  data-category-id="DIC_kwDOTFxXa84DAMmT"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="top"
+  data-theme="light"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+<script>
+  var giscus = document.querySelector("script[src*='giscus']");
+  var palette = __md_get("__palette");
+  if (palette && typeof palette.color === "object") {
+    var theme = palette.color.scheme === "slate" ? "transparent_dark" : "light";
+    giscus.setAttribute("data-theme", theme);
+  }
+  document.addEventListener("DOMContentLoaded", function() {
+    var ref = document.querySelector("[data-md-component='palette']");
+    if (ref) {
+      ref.addEventListener("change", function() {
+        var palette = __md_get("__palette");
+        if (palette && typeof palette.color === "object") {
+          var theme = palette.color.scheme === "slate" ? "transparent_dark" : "light";
+          var frame = document.querySelector(".giscus-frame");
+          if (frame && frame.contentWindow) {
+            frame.contentWindow.postMessage(
+              { giscus: { setConfig: { theme: theme } } },
+              "https://giscus.app"
+            );
+          }
+        }
+      });
+    }
+  });
+</script>
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Noct-BUAA
+
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../../../..", "features": ["header.autohide", "navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.indexes", "navigation.tracking", "content.code.copy", "content.code.annotate", "search.suggest", "search.highlight", "search.share"], "search": "../../../../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../../../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/mathjax.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/gsap.min.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/hero-scroll.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/extra.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/announcement-scroll.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/text-type.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/party-quiz.js"></script>
+      
+        <script src="../../../../../../assets/javascripts/party-fill.js"></script>
+      
+    
+  </body>
+</html>
