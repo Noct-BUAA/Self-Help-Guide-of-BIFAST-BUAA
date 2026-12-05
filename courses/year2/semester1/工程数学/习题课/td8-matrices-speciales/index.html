@@ -6887,26 +6887,31 @@
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">预备习题</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
-<p class="exo-type">produit de matrices symétriques　对称矩阵的乘积</p>
+<p class="exo-type">Produit de matrices symétriques　对称矩阵的乘积</p>
 
 <p class="fr-exo">Trouver une condition nécessaire et suffisante pour que le produit de deux matrices symétriques soit symétrique.</p>
 <p class="zh">求两个对称矩阵之积为对称矩阵的一个充分必要条件。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Soient <span class="arithmatex">\(A,B\in\mathcal{M}_n(\mathbb{R})\)</span> deux matrices symétriques, c'est-à-dire <span class="arithmatex">\(A^T=A\)</span> et <span class="arithmatex">\(B^T=B\)</span>. Le produit <span class="arithmatex">\(AB\)</span> est symétrique si et seulement si <span class="arithmatex">\((AB)^T=AB\)</span>. Or la transposée d'un produit renverse l'ordre des facteurs :</p>
-<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(A,B\in\mathcal{M}_n(\mathbb{R})\)</span> 为两个对称矩阵，即 <span class="arithmatex">\(A^T=A\)</span>、<span class="arithmatex">\(B^T=B\)</span>。乘积 <span class="arithmatex">\(AB\)</span> 为对称矩阵，当且仅当 <span class="arithmatex">\((AB)^T=AB\)</span>。而乘积的转置会颠倒因子的顺序：</p>
+<p><strong>Solution.</strong> Soient <span class="arithmatex">\(A,B\in\mathcal{M}_n(\mathbb{R})\)</span> deux matrices symétriques. Alors</p>
+<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(A,B\in\mathcal{M}_n(\mathbb{R})\)</span> 为两个对称矩阵。则</p>
 <div class="arithmatex">\[
-(AB)^T=B^T A^T=BA.
+(AB)^T=B^TA^T=BA.
 \]</div>
-<p>Ainsi <span class="arithmatex">\((AB)^T=AB\)</span> équivaut à <span class="arithmatex">\(BA=AB\)</span> : le produit est symétrique si et seulement si les deux matrices commutent.</p>
-<p class="zh">因此 <span class="arithmatex">\((AB)^T=AB\)</span> 等价于 <span class="arithmatex">\(BA=AB\)</span>：乘积为对称矩阵，当且仅当两个矩阵可交换。</p>
+<p>Ainsi,</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{AB\ \text{est symétrique}\iff AB=BA.}
+AB\ \text{est symétrique}\iff (AB)^T=AB\iff BA=AB.
 \]</div>
-<p>La condition cherchée est donc que <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> commutent. Elle est évidemment satisfaite lorsque <span class="arithmatex">\(B\)</span> est un polynôme en <span class="arithmatex">\(A\)</span> (par exemple <span class="arithmatex">\(B=A^2\)</span>, ou <span class="arithmatex">\(B=A^{-1}\)</span> si <span class="arithmatex">\(A\)</span> est inversible).</p>
-<p class="zh">所求条件即为 <span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(B\)</span> 可交换。当 <span class="arithmatex">\(B\)</span> 是 <span class="arithmatex">\(A\)</span> 的多项式时（例如 <span class="arithmatex">\(B=A^2\)</span>，或当 <span class="arithmatex">\(A\)</span> 可逆时 <span class="arithmatex">\(B=A^{-1}\)</span>），该条件显然满足。</p>
+<p>La condition nécessaire et suffisante est donc</p>
+<p class="zh">充分必要条件因此为</p>
+<div class="arithmatex">\[
+\boxed{AB=BA.}
+\]</div>
+<p>Autrement dit, le produit de deux matrices symétriques est symétrique si et seulement si elles commutent.</p>
+<p class="zh">换言之，两个对称矩阵之积为对称矩阵，当且仅当它们可交换。</p>
 </div>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
-<p class="exo-type">puissances négatives　负幂</p>
+<p class="exo-type">Puissances négatives　负幂</p>
 
 <p class="fr-exo">Soit</p>
 <p class="zh">设</p>
@@ -6918,25 +6923,24 @@ M=\begin{pmatrix}2&amp;-2&amp;1\\2&amp;-3&amp;2\\-1&amp;2&amp;0\end{pmatrix}.
 <p class="fr-exo">Calculer <span class="arithmatex">\(M^2+2M-3I_3\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(M^2+2M-3I_3\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On calcule d'abord <span class="arithmatex">\(M^2\)</span> :</p>
-<p class="zh"><strong>解答。</strong>先计算 <span class="arithmatex">\(M^2\)</span>：</p>
+<p><strong>Solution.</strong> On calcule</p>
+<p class="zh"><strong>解答。</strong>计算得</p>
 <div class="arithmatex">\[
-M^2=\begin{pmatrix}2&amp;-2&amp;1\\2&amp;-3&amp;2\\-1&amp;2&amp;0\end{pmatrix}^{2}
-=\begin{pmatrix}-1&amp;4&amp;-2\\-4&amp;9&amp;-4\\2&amp;-4&amp;3\end{pmatrix}.
+M^2=\begin{pmatrix}-1&amp;4&amp;-2\\-4&amp;9&amp;-4\\2&amp;-4&amp;3\end{pmatrix}.
 \]</div>
-<p>puis</p>
-<p class="zh">于是</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 M^2+2M-3I_3
 =\begin{pmatrix}-1&amp;4&amp;-2\\-4&amp;9&amp;-4\\2&amp;-4&amp;3\end{pmatrix}
-+2\begin{pmatrix}2&amp;-2&amp;1\\2&amp;-3&amp;2\\-1&amp;2&amp;0\end{pmatrix}
--3\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\\0&amp;0&amp;1\end{pmatrix}
++\begin{pmatrix}4&amp;-4&amp;2\\4&amp;-6&amp;4\\-2&amp;4&amp;0\end{pmatrix}
+-\begin{pmatrix}3&amp;0&amp;0\\0&amp;3&amp;0\\0&amp;0&amp;3\end{pmatrix}
 =\begin{pmatrix}0&amp;0&amp;0\\0&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix}.
 \]</div>
-<p>On obtient donc la relation fondamentale</p>
-<p class="zh">因此得到基本关系式</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{M^2+2M-3I_3=0_3,\qquad\text{c'est-à-dire}\qquad M^2=3I_3-2M.}
+\boxed{M^2+2M-3I_3=0.}
 \]</div>
 </div>
 </li>
@@ -6944,66 +6948,61 @@ M^2+2M-3I_3
 <p class="fr-exo">En déduire pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>, <span class="arithmatex">\(M^n\)</span> en fonction de <span class="arithmatex">\(M\)</span> et de <span class="arithmatex">\(I_3\)</span>.</p>
 <p class="zh">由此推出对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，<span class="arithmatex">\(M^n\)</span> 关于 <span class="arithmatex">\(M\)</span> 与 <span class="arithmatex">\(I_3\)</span> 的表达式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> L'identité précédente s'écrit <span class="arithmatex">\(M^2=3I_3-2M\)</span>. Cherchons <span class="arithmatex">\(M^n\)</span> sous la forme <span class="arithmatex">\(M^n=a_nM+b_nI_3\)</span>, avec <span class="arithmatex">\(a_n,b_n\in\mathbb{R}\)</span>.</p>
-<p class="zh"><strong>解答。</strong>上式可写为 <span class="arithmatex">\(M^2=3I_3-2M\)</span>。我们寻求形如 <span class="arithmatex">\(M^n=a_nM+b_nI_3\)</span> 的表达式，其中 <span class="arithmatex">\(a_n,b_n\in\mathbb{R}\)</span>。</p>
-<p>En multipliant par <span class="arithmatex">\(M\)</span> et en remplaçant <span class="arithmatex">\(M^2\)</span> par <span class="arithmatex">\(3I_3-2M\)</span>,</p>
-<p class="zh">两边乘以 <span class="arithmatex">\(M\)</span> 并把 <span class="arithmatex">\(M^2\)</span> 换成 <span class="arithmatex">\(3I_3-2M\)</span>，</p>
+<p><strong>Solution.</strong> Le polynôme <span class="arithmatex">\(X^2+2X-3=(X-1)(X+3)\)</span> a pour racines <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-3\)</span>. En réduisant <span class="arithmatex">\(X^n\)</span> modulo <span class="arithmatex">\((X-1)(X+3)\)</span>, on obtient</p>
+<p class="zh"><strong>解答。</strong>多项式 <span class="arithmatex">\(X^2+2X-3=(X-1)(X+3)\)</span> 的根为 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(-3\)</span>。将 <span class="arithmatex">\(X^n\)</span> 对 <span class="arithmatex">\((X-1)(X+3)\)</span> 取模（即作欧几里得除法），得</p>
 <div class="arithmatex">\[
-M^{n+1}=a_nM^2+b_nM=a_n(3I_3-2M)+b_nM=(b_n-2a_n)M+3a_nI_3.
+X^n=a_nX+b_n,
 \]</div>
-<p>Par identification,</p>
-<p class="zh">比较系数得</p>
+<p>avec</p>
+<p class="zh">其中</p>
 <div class="arithmatex">\[
-a_{n+1}=b_n-2a_n,\qquad b_{n+1}=3a_n.
+a_n=\frac{1-(-3)^n}{4},\qquad b_n=\frac{3+(-3)^n}{4}.
 \]</div>
-<p>En reportant <span class="arithmatex">\(b_n=3a_{n-1}\)</span> dans la première relation, la suite <span class="arithmatex">\((a_n)\)</span> vérifie</p>
-<p class="zh">将 <span class="arithmatex">\(b_n=3a_{n-1}\)</span> 代入第一式，数列 <span class="arithmatex">\((a_n)\)</span> 满足</p>
-<div class="arithmatex">\[
-a_{n+2}+2a_{n+1}-3a_n=0.
-\]</div>
-<p>L'équation caractéristique <span class="arithmatex">\(r^2+2r-3=0\)</span> a pour racines <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-3\)</span>, donc <span class="arithmatex">\(a_n=\lambda+\mu(-3)^n\)</span>. Les conditions initiales <span class="arithmatex">\(a_0=0\)</span> (car <span class="arithmatex">\(M^0=I_3\)</span>) et <span class="arithmatex">\(a_1=1\)</span> donnent <span class="arithmatex">\(\lambda+\mu=0\)</span> et <span class="arithmatex">\(\lambda-3\mu=1\)</span>, d'où <span class="arithmatex">\(\lambda=\frac14\)</span> et <span class="arithmatex">\(\mu=-\frac14\)</span>.</p>
-<p class="zh">特征方程 <span class="arithmatex">\(r^2+2r-3=0\)</span> 的根为 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(-3\)</span>，故 <span class="arithmatex">\(a_n=\lambda+\mu(-3)^n\)</span>。由初始条件 <span class="arithmatex">\(a_0=0\)</span>（因为 <span class="arithmatex">\(M^0=I_3\)</span>）与 <span class="arithmatex">\(a_1=1\)</span> 得 <span class="arithmatex">\(\lambda+\mu=0\)</span>、<span class="arithmatex">\(\lambda-3\mu=1\)</span>，从而 <span class="arithmatex">\(\lambda=\frac14\)</span>、<span class="arithmatex">\(\mu=-\frac14\)</span>。</p>
-<p>Ainsi <span class="arithmatex">\(a_n=\dfrac{1-(-3)^n}{4}\)</span>, puis <span class="arithmatex">\(b_n=a_{n+1}+2a_n=\dfrac{3+(-3)^n}{4}\)</span>. Pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
-<p class="zh">于是 <span class="arithmatex">\(a_n=\dfrac{1-(-3)^n}{4}\)</span>，进而 <span class="arithmatex">\(b_n=a_{n+1}+2a_n=\dfrac{3+(-3)^n}{4}\)</span>。对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，</p>
+<p>Donc, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
+<p class="zh">因此对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，</p>
 <div class="arithmatex">\[
 \boxed{M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3.}
 \]</div>
-<p>Sous forme explicite, en notant <span class="arithmatex">\(t=(-3)^n\)</span>,</p>
-<p class="zh">记 <span class="arithmatex">\(t=(-3)^n\)</span>，显式地，</p>
-<div class="arithmatex">\[
-M^n=\frac14\begin{pmatrix}
-5-t &amp; 2t-2 &amp; 1-t\\
-2-2t &amp; 4t &amp; 2-2t\\
-t-1 &amp; 2-2t &amp; 3+t
-\end{pmatrix}.
-\]</div>
-<p>Vérification : pour <span class="arithmatex">\(n=0\)</span>, on trouve <span class="arithmatex">\(M^0=I_3\)</span> ; pour <span class="arithmatex">\(n=1\)</span>, <span class="arithmatex">\(M^1=M\)</span> ; pour <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(M^2=3I_3-2M\)</span>, ce qui est bien l'identité de la question 1.</p>
-<p class="zh">验证：当 <span class="arithmatex">\(n=0\)</span> 时得 <span class="arithmatex">\(M^0=I_3\)</span>；当 <span class="arithmatex">\(n=1\)</span> 时得 <span class="arithmatex">\(M^1=M\)</span>；当 <span class="arithmatex">\(n=2\)</span> 时得 <span class="arithmatex">\(M^2=3I_3-2M\)</span>，正是第 1 问的恒等式。</p>
+<p>En particulier, la formule donne bien <span class="arithmatex">\(M^0=I_3\)</span> et <span class="arithmatex">\(M^1=M\)</span>.</p>
+<p class="zh">特别地，该公式确实给出 <span class="arithmatex">\(M^0=I_3\)</span> 与 <span class="arithmatex">\(M^1=M\)</span>。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo">Cette formule peut-elle être étendue à <span class="arithmatex">\(n\in\mathbb{Z}\)</span> ?</p>
 <p class="zh">该公式能否推广到 <span class="arithmatex">\(n\in\mathbb{Z}\)</span>？</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Oui. L'identité <span class="arithmatex">\(M^2+2M-3I_3=0\)</span> s'écrit <span class="arithmatex">\(M(M+2I_3)=3I_3\)</span>, donc <span class="arithmatex">\(M\)</span> est inversible et</p>
-<p class="zh"><strong>解答。</strong>可以。恒等式 <span class="arithmatex">\(M^2+2M-3I_3=0\)</span> 可写为 <span class="arithmatex">\(M(M+2I_3)=3I_3\)</span>，故 <span class="arithmatex">\(M\)</span> 可逆，且</p>
+<p><strong>Solution.</strong> Oui. La matrice <span class="arithmatex">\(M\)</span> est inversible, car <span class="arithmatex">\(M(M+2I_3)=3I_3\)</span>. La formule</p>
+<p class="zh"><strong>解答。</strong>可以。矩阵 <span class="arithmatex">\(M\)</span> 可逆，因为 <span class="arithmatex">\(M(M+2I_3)=3I_3\)</span>。公式</p>
 <div class="arithmatex">\[
-\boxed{M^{-1}=\frac{M+2I_3}{3}
-=\frac13\begin{pmatrix}4&amp;-2&amp;1\\2&amp;-1&amp;2\\-1&amp;2&amp;2\end{pmatrix}.}
+M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3
 \]</div>
-<p>Pour <span class="arithmatex">\(n\in\mathbb{Z}\)</span>, la quantité <span class="arithmatex">\((-3)^n\)</span> est bien définie (pour <span class="arithmatex">\(n=-k\)</span>, on a <span class="arithmatex">\((-3)^{-k}=1/(-3)^k\)</span>). La relation de récurrence <span class="arithmatex">\(M^{n+1}=M\,M^n\)</span> et l'initialisation <span class="arithmatex">\(M^0=I_3\)</span> restent valables pour tout <span class="arithmatex">\(n\in\mathbb{Z}\)</span>, donc la même formule donne <span class="arithmatex">\(M^n\)</span> pour tout entier relatif :</p>
-<p class="zh">对 <span class="arithmatex">\(n\in\mathbb{Z}\)</span>，<span class="arithmatex">\((-3)^n\)</span> 有定义（当 <span class="arithmatex">\(n=-k\)</span> 时，<span class="arithmatex">\((-3)^{-k}=1/(-3)^k\)</span>）。递推关系 <span class="arithmatex">\(M^{n+1}=M\,M^n\)</span> 与初始条件 <span class="arithmatex">\(M^0=I_3\)</span> 对一切 <span class="arithmatex">\(n\in\mathbb{Z}\)</span> 仍成立，因此同一公式给出任意整数 <span class="arithmatex">\(n\)</span> 的 <span class="arithmatex">\(M^n\)</span>：</p>
+<p>garde un sens pour tout <span class="arithmatex">\(n\in\mathbb{Z}\)</span>, avec <span class="arithmatex">\((-3)^n\)</span> défini pour <span class="arithmatex">\(n\)</span> négatif.</p>
+<p class="zh">对一切 <span class="arithmatex">\(n\in\mathbb{Z}\)</span> 仍有意义，其中 <span class="arithmatex">\((-3)^n\)</span> 对负整数 <span class="arithmatex">\(n\)</span> 有定义。</p>
+<p>De plus on vérifie que pour <span class="arithmatex">\(n\in\mathbb{N}\)</span>, comme <span class="arithmatex">\(M^2+2M-3I_3=0\)</span>,</p>
+<p class="zh">此外可验证：对 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，由于 <span class="arithmatex">\(M^2+2M-3I_3=0\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3
-\quad\text{pour tout }n\in\mathbb{Z}.}
+\begin{aligned}
+M^{-n}M^n&amp;=\left(\frac{1-(-3)^{-n}}{4}M+\frac{3+(-3)^{-n}}{4}I_3\right)
+\left(\frac{1-(-3)^{n}}{4}M+\frac{3+(-3)^{n}}{4}I_3\right)\\
+&amp;=\frac{1}{16}\Big[\big(1-(-3)^{-n}-(-3)^n+1\big)M^2\\
+&amp;\qquad+\big(3+(-3)^{-n}-3(-3)^n-1+3+(-3)^n-3(-3)^{-n}-1\big)M\\
+&amp;\qquad+(9+3(-3)^n+3(-3)^{-n}+1)I_3\Big]\\
+&amp;=\frac{1}{16}\Big[\big(2-(-3)^{-n}-(-3)^n\big)M^2
++2\big(2-(-3)^{-n}-(-3)^n\big)M\\
+&amp;\qquad-3\big(2-(-3)^n-(-3)^{-n}\big)I_3\Big]+I_3\\
+&amp;=I_3.
+\end{aligned}
 \]</div>
-<p>En particulier, pour <span class="arithmatex">\(n=-1\)</span>, on retrouve bien <span class="arithmatex">\(M^{-1}\)</span> : <span class="arithmatex">\(\frac{1-(-1/3)}{4}=\frac13\)</span> et <span class="arithmatex">\(\frac{3-1/3}{4}=\frac23\)</span>, d'où <span class="arithmatex">\(M^{-1}=\frac13M+\frac23I_3=\frac{M+2I_3}{3}\)</span>.</p>
-<p class="zh">特别地，当 <span class="arithmatex">\(n=-1\)</span> 时确实得到 <span class="arithmatex">\(M^{-1}\)</span>：<span class="arithmatex">\(\frac{1-(-1/3)}{4}=\frac13\)</span>、<span class="arithmatex">\(\frac{3-1/3}{4}=\frac23\)</span>，故 <span class="arithmatex">\(M^{-1}=\frac13M+\frac23I_3=\frac{M+2I_3}{3}\)</span>。</p>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{\text{la formule s'étend à tout }n\in\mathbb{Z}.}
+\]</div>
 </div>
 </li>
 </ol>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrice nilpotente　幂零矩阵</p>
+<p class="exo-type">Matrice nilpotente　幂零矩阵</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(N\in\mathcal{M}_n(\mathbb{R})\)</span> une matrice nilpotente, c'est-à-dire telle que <span class="arithmatex">\(N^n=0_n\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(N\in\mathcal{M}_n(\mathbb{R})\)</span> 为幂零矩阵，即满足 <span class="arithmatex">\(N^n=0_n\)</span>。</p>
@@ -7012,15 +7011,15 @@ t-1 &amp; 2-2t &amp; 3+t
 <p class="fr-exo">Développer le polynôme <span class="arithmatex">\((1-X)\sum\limits_{k=0}^{n-1}X^k\)</span>.</p>
 <p class="zh">展开多项式 <span class="arithmatex">\((1-X)\sum\limits_{k=0}^{n-1}X^k\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En développant et en regroupant les termes,</p>
-<p class="zh"><strong>解答。</strong>展开并合并同类项，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
 (1-X)\sum_{k=0}^{n-1}X^k
 =\sum_{k=0}^{n-1}X^k-\sum_{k=0}^{n-1}X^{k+1}
 =1-X^n.
 \]</div>
-<p>Les termes intermédiaires se télescopent (se compensent deux à deux). Donc</p>
-<p class="zh">中间各项两两相消（télescopage）。因此</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{(1-X)\sum_{k=0}^{n-1}X^k=1-X^n.}
 \]</div>
@@ -7030,15 +7029,20 @@ t-1 &amp; 2-2t &amp; 3+t
 <p class="fr-exo">En déduire que la matrice <span class="arithmatex">\(I_n-N\)</span> est inversible et préciser son inverse.</p>
 <p class="zh">由此推出矩阵 <span class="arithmatex">\(I_n-N\)</span> 可逆，并写出其逆矩阵。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En substituant <span class="arithmatex">\(X=N\)</span> dans l'identité précédente,</p>
-<p class="zh"><strong>解答。</strong>在上式中令 <span class="arithmatex">\(X=N\)</span>，</p>
+<p><strong>Solution.</strong> En évaluant l'identité précédente en <span class="arithmatex">\(X=N\)</span>, on obtient</p>
+<p class="zh"><strong>解答。</strong>在上式中令 <span class="arithmatex">\(X=N\)</span>，得</p>
 <div class="arithmatex">\[
-(I_n-N)\left(I_n+N+\cdots+N^{n-1}\right)=I_n-N^n=I_n,
+(I_n-N)\sum_{k=0}^{n-1}N^k=I_n-N^n=I_n,
 \]</div>
-<p>car <span class="arithmatex">\(N^n=0_n\)</span>. Les deux facteurs sont des polynômes en <span class="arithmatex">\(N\)</span>, donc ils commutent ; le produit dans l'autre ordre vaut également <span class="arithmatex">\(I_n\)</span>. Ainsi <span class="arithmatex">\(I_n-N\)</span> est inversible et</p>
-<p class="zh">因为 <span class="arithmatex">\(N^n=0_n\)</span>。两个因子都是 <span class="arithmatex">\(N\)</span> 的多项式，故可交换；反序乘积也等于 <span class="arithmatex">\(I_n\)</span>。因此 <span class="arithmatex">\(I_n-N\)</span> 可逆，且</p>
+<p>car <span class="arithmatex">\(N^n=0_n\)</span>. Comme <span class="arithmatex">\(I_n\)</span> et <span class="arithmatex">\(N\)</span> commutent, on a aussi</p>
+<p class="zh">因为 <span class="arithmatex">\(N^n=0_n\)</span>。由于 <span class="arithmatex">\(I_n\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，还有</p>
 <div class="arithmatex">\[
-\boxed{(I_n-N)^{-1}=I_n+N+N^2+\cdots+N^{n-1}=\sum_{k=0}^{n-1}N^k.}
+\left(\sum_{k=0}^{n-1}N^k\right)(I_n-N)=I_n.
+\]</div>
+<p>Ainsi <span class="arithmatex">\(I_n-N\)</span> est inversible et</p>
+<p class="zh">因此 <span class="arithmatex">\(I_n-N\)</span> 可逆，且</p>
+<div class="arithmatex">\[
+\boxed{(I_n-N)^{-1}=\sum_{k=0}^{n-1}N^k.}
 \]</div>
 </div>
 </li>
@@ -7051,31 +7055,27 @@ M=\begin{pmatrix}1&amp;1&amp;1&amp;1\\0&amp;1&amp;1&amp;1\\0&amp;0&amp;1&amp;1\\
 <p class="fr-exo">Montrer que <span class="arithmatex">\(M\)</span> est inversible et calculer son inverse.</p>
 <p class="zh">证明 <span class="arithmatex">\(M\)</span> 可逆并计算其逆矩阵。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Écrivons <span class="arithmatex">\(M=I_4+N\)</span> avec</p>
-<p class="zh"><strong>解答。</strong>将 <span class="arithmatex">\(M\)</span> 写成 <span class="arithmatex">\(M=I_4+N\)</span>，其中</p>
+<p><strong>Solution.</strong> On écrit <span class="arithmatex">\(M=I_4-(-N)\)</span>, avec</p>
+<p class="zh"><strong>解答。</strong>写成 <span class="arithmatex">\(M=I_4-(-N)\)</span>，其中</p>
 <div class="arithmatex">\[
 N=\begin{pmatrix}0&amp;1&amp;1&amp;1\\0&amp;0&amp;1&amp;1\\0&amp;0&amp;0&amp;1\\0&amp;0&amp;0&amp;0\end{pmatrix}.
 \]</div>
-<p>La matrice <span class="arithmatex">\(N\)</span> est strictement triangulaire supérieure, donc nilpotente ; un calcul direct donne</p>
-<p class="zh"><span class="arithmatex">\(N\)</span> 为严格上三角矩阵，故幂零；直接计算得</p>
+<p>La matrice <span class="arithmatex">\(N\)</span> est strictement triangulaire supérieure, donc nilpotente. On calcule</p>
+<p class="zh"><span class="arithmatex">\(N\)</span> 是严格上三角矩阵，故幂零。计算得</p>
 <div class="arithmatex">\[
 N^2=\begin{pmatrix}0&amp;0&amp;1&amp;2\\0&amp;0&amp;0&amp;1\\0&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;0\end{pmatrix},
 \qquad
 N^3=\begin{pmatrix}0&amp;0&amp;0&amp;1\\0&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;0\\0&amp;0&amp;0&amp;0\end{pmatrix},
 \qquad
-N^4=0_4.
+N^4=0_n.
 \]</div>
-<p>Comme <span class="arithmatex">\(M=I_4-(-N)\)</span>, la question 2 appliquée à <span class="arithmatex">\(-N\)</span> donne</p>
-<p class="zh">由于 <span class="arithmatex">\(M=I_4-(-N)\)</span>，对 <span class="arithmatex">\(-N\)</span> 应用第 2 问得</p>
+<p>D'après la question précédente,</p>
+<p class="zh">由上一问，</p>
 <div class="arithmatex">\[
-M^{-1}=I_4-N+N^2-N^3
-=\begin{pmatrix}
-1&amp;-1&amp;0&amp;0\\
-0&amp;1&amp;-1&amp;0\\
-0&amp;0&amp;1&amp;-1\\
-0&amp;0&amp;0&amp;1
-\end{pmatrix}.
+M^{-1}=I_4-N+N^2-N^3.
 \]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{M^{-1}=
 \begin{pmatrix}
@@ -7083,15 +7083,13 @@ M^{-1}=I_4-N+N^2-N^3
 0&amp;1&amp;-1&amp;0\\
 0&amp;0&amp;1&amp;-1\\
 0&amp;0&amp;0&amp;1
-\end{pmatrix}}
+\end{pmatrix}.}
 \]</div>
-<p>On vérifie directement que <span class="arithmatex">\(MM^{-1}=I_4\)</span>.</p>
-<p class="zh">可直接验证 <span class="arithmatex">\(MM^{-1}=I_4\)</span>。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrice diagonale　对角矩阵</p>
+<p class="exo-type">Matrice diagonale　对角矩阵</p>
 
 <p class="fr-exo">Soient</p>
 <p class="zh">设</p>
@@ -7115,34 +7113,30 @@ PQ=
 \begin{pmatrix}0&amp;1&amp;1\\2&amp;-1&amp;2\\1&amp;-1&amp;1\end{pmatrix}
 =\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\\0&amp;0&amp;1\end{pmatrix}=I_3.
 \]</div>
-<p>Comme <span class="arithmatex">\(P\)</span> et <span class="arithmatex">\(Q\)</span> sont des matrices carrées de même taille et que <span class="arithmatex">\(PQ=I_3\)</span>, <span class="arithmatex">\(P\)</span> est inversible et <span class="arithmatex">\(P^{-1}=Q\)</span> (on a de même <span class="arithmatex">\(QP=I_3\)</span>).</p>
-<p class="zh">由于 <span class="arithmatex">\(P\)</span>、<span class="arithmatex">\(Q\)</span> 为同阶方阵且 <span class="arithmatex">\(PQ=I_3\)</span>，故 <span class="arithmatex">\(P\)</span> 可逆，且 <span class="arithmatex">\(P^{-1}=Q\)</span>（同样有 <span class="arithmatex">\(QP=I_3\)</span>）。</p>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{PQ=I_3,\qquad P^{-1}=Q.}
+\]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo">Calculer <span class="arithmatex">\(P^{-1}AP\)</span> et vérifier que c'est une matrice diagonale.</p>
 <p class="zh">计算 <span class="arithmatex">\(P^{-1}AP\)</span>，并验证它是对角矩阵。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Calculons d'abord <span class="arithmatex">\(AP\)</span> :</p>
-<p class="zh"><strong>解答。</strong>先计算 <span class="arithmatex">\(AP\)</span>：</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-AP=
+P^{-1}AP=
+\begin{pmatrix}0&amp;1&amp;1\\2&amp;-1&amp;2\\1&amp;-1&amp;1\end{pmatrix}
 \begin{pmatrix}5&amp;-2&amp;4\\2&amp;0&amp;2\\-2&amp;1&amp;-1\end{pmatrix}
 \begin{pmatrix}-1&amp;2&amp;-3\\0&amp;1&amp;-2\\1&amp;-1&amp;2\end{pmatrix}
-=\begin{pmatrix}-1&amp;4&amp;-3\\0&amp;2&amp;-2\\1&amp;-2&amp;2\end{pmatrix}.
-\]</div>
-<p>puis</p>
-<p class="zh">再算</p>
-<div class="arithmatex">\[
-P^{-1}AP=QAP
-=\begin{pmatrix}0&amp;1&amp;1\\2&amp;-1&amp;2\\1&amp;-1&amp;1\end{pmatrix}
-\begin{pmatrix}-1&amp;4&amp;-3\\0&amp;2&amp;-2\\1&amp;-2&amp;2\end{pmatrix}
 =\begin{pmatrix}1&amp;0&amp;0\\0&amp;2&amp;0\\0&amp;0&amp;1\end{pmatrix}.
 \]</div>
 <p>C'est bien une matrice diagonale :</p>
 <p class="zh">这确实是对角矩阵：</p>
 <div class="arithmatex">\[
-\boxed{P^{-1}AP=D=\operatorname{diag}(1,2,1).}
+\boxed{D=\begin{pmatrix}1&amp;0&amp;0\\0&amp;2&amp;0\\0&amp;0&amp;1\end{pmatrix}.}
 \]</div>
 </div>
 </li>
@@ -7150,34 +7144,28 @@ P^{-1}AP=QAP
 <p class="fr-exo">En déduire <span class="arithmatex">\(A^n\)</span> en fonction de <span class="arithmatex">\(n\in\mathbb{Z}\)</span>.</p>
 <p class="zh">由此推出 <span class="arithmatex">\(A^n\)</span> 关于 <span class="arithmatex">\(n\in\mathbb{Z}\)</span> 的表达式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> De <span class="arithmatex">\(P^{-1}AP=D\)</span> on déduit <span class="arithmatex">\(A=PDP^{-1}=PDQ\)</span>. Donc, pour tout <span class="arithmatex">\(n\in\mathbb{Z}\)</span>,</p>
-<p class="zh"><strong>解答。</strong>由 <span class="arithmatex">\(P^{-1}AP=D\)</span> 得 <span class="arithmatex">\(A=PDP^{-1}=PDQ\)</span>。因此对一切 <span class="arithmatex">\(n\in\mathbb{Z}\)</span>，</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(P^{-1}AP=D\)</span>, on a</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(P^{-1}AP=D\)</span>，有</p>
 <div class="arithmatex">\[
-A^n=PD^nQ=P\begin{pmatrix}1&amp;0&amp;0\\0&amp;2^n&amp;0\\0&amp;0&amp;1\end{pmatrix}Q.
+A^n=PD^nP^{-1}=P\begin{pmatrix}1&amp;0&amp;0\\0&amp;2^n&amp;0\\0&amp;0&amp;1\end{pmatrix}P^{-1}.
 \]</div>
-<p>Cette expression a un sens pour <span class="arithmatex">\(n\in\mathbb{Z}\)</span> car <span class="arithmatex">\(D\)</span> est inversible (ses coefficients diagonaux <span class="arithmatex">\(1,2,1\)</span> sont non nuls). Ainsi</p>
-<p class="zh">由于 <span class="arithmatex">\(D\)</span> 可逆（其对角系数 <span class="arithmatex">\(1,2,1\)</span> 均非零），该表达式对 <span class="arithmatex">\(n\in\mathbb{Z}\)</span> 有意义。因此</p>
-<div class="arithmatex">\[
-\boxed{A^n=P\begin{pmatrix}1&amp;0&amp;0\\0&amp;2^n&amp;0\\0&amp;0&amp;1\end{pmatrix}Q
-\qquad(n\in\mathbb{Z}).}
-\]</div>
-<p>Sous forme explicite,</p>
-<p class="zh">显式地，</p>
+<p>Un calcul donne, pour tout <span class="arithmatex">\(n\in\mathbb{Z}\)</span>,</p>
+<p class="zh">计算得，对一切 <span class="arithmatex">\(n\in\mathbb{Z}\)</span>，</p>
 <div class="arithmatex">\[
 \boxed{A^n=
 \begin{pmatrix}
 2^{n+2}-3 &amp; 2-2^{n+1} &amp; 2^{n+2}-4\\[2pt]
 2^{n+1}-2 &amp; 2-2^n &amp; 2^{n+1}-2\\[2pt]
 2-2^{n+1} &amp; 2^n-1 &amp; 3-2^{n+1}
-\end{pmatrix}\qquad(n\in\mathbb{Z}).}
+\end{pmatrix}.}
 \]</div>
-<p>Vérification : pour <span class="arithmatex">\(n=0\)</span> on retrouve <span class="arithmatex">\(I_3\)</span> ; pour <span class="arithmatex">\(n=1\)</span> on retrouve <span class="arithmatex">\(A\)</span>.</p>
-<p class="zh">验证：当 <span class="arithmatex">\(n=0\)</span> 时得 <span class="arithmatex">\(I_3\)</span>；当 <span class="arithmatex">\(n=1\)</span> 时得 <span class="arithmatex">\(A\)</span>。</p>
+<p>En particulier, pour <span class="arithmatex">\(n=0\)</span>, on retrouve bien <span class="arithmatex">\(I_3\)</span>.</p>
+<p class="zh">特别地，当 <span class="arithmatex">\(n=0\)</span> 时确实得到 <span class="arithmatex">\(I_3\)</span>。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrice à paramètres　含参数的矩阵</p>
+<p class="exo-type">Matrice à paramètres　含参数的矩阵</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(U\)</span> la matrice suivante :</p>
 <p class="zh">设 <span class="arithmatex">\(U\)</span> 为下列矩阵：</p>
@@ -7191,12 +7179,20 @@ U=\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}.
 <p class="fr-exo">Calculer <span class="arithmatex">\(U^p\)</span> en fonction de <span class="arithmatex">\(p\geqslant1\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(U^p\)</span>（<span class="arithmatex">\(p\geqslant1\)</span>）。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme toutes les colonnes de <span class="arithmatex">\(U\)</span> sont égales à <span class="arithmatex">\((1,1,1)^T\)</span>, chaque coefficient de <span class="arithmatex">\(U^2\)</span> vaut <span class="arithmatex">\(1\cdot1+1\cdot1+1\cdot1=3\)</span>, donc <span class="arithmatex">\(U^2=3U\)</span>.</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(U\)</span> 的各列都等于 <span class="arithmatex">\((1,1,1)^T\)</span>，<span class="arithmatex">\(U^2\)</span> 的每个系数都等于 <span class="arithmatex">\(1\cdot1+1\cdot1+1\cdot1=3\)</span>，故 <span class="arithmatex">\(U^2=3U\)</span>。</p>
+<p><strong>Solution.</strong> On remarque que</p>
+<p class="zh"><strong>解答。</strong>注意</p>
+<div class="arithmatex">\[
+U^2=3U.
+\]</div>
 <p>Par récurrence, pour tout <span class="arithmatex">\(p\geqslant1\)</span>,</p>
 <p class="zh">由递推，对一切 <span class="arithmatex">\(p\geqslant1\)</span>，</p>
 <div class="arithmatex">\[
 \boxed{U^p=3^{p-1}U.}
+\]</div>
+<p>En effet, si <span class="arithmatex">\(U^p=3^{p-1}U\)</span>, alors</p>
+<p class="zh">事实上，若 <span class="arithmatex">\(U^p=3^{p-1}U\)</span>，则</p>
+<div class="arithmatex">\[
+U^{p+1}=U^pU=3^{p-1}U^2=3^{p-1}\cdot3U=3^pU.
 \]</div>
 </div>
 </li>
@@ -7204,19 +7200,28 @@ U=\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}.
 <p class="fr-exo">Trouver <span class="arithmatex">\((\alpha,\beta)\in\mathbb{R}^2\)</span> tel que <span class="arithmatex">\(A^2=\alpha A+\beta I_3\)</span>.</p>
 <p class="zh">求 <span class="arithmatex">\((\alpha,\beta)\in\mathbb{R}^2\)</span>，使得 <span class="arithmatex">\(A^2=\alpha A+\beta I_3\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(I_3\)</span> et <span class="arithmatex">\(U\)</span> commutent,</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(I_3\)</span> 与 <span class="arithmatex">\(U\)</span> 可交换，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-A^2=(aI_3+bU)^2=a^2I_3+2abU+b^2U^2
-=a^2I_3+(2ab+3b^2)U.
+A^2=(aI_3+bU)^2=a^2I_3+2abU+b^2U^2=a^2I_3+(2ab+3b^2)U.
 \]</div>
-<p>On cherche <span class="arithmatex">\((\alpha,\beta)\)</span> tel que <span class="arithmatex">\(A^2=\alpha A+\beta I_3\)</span>, c'est-à-dire</p>
-<p class="zh">寻求 <span class="arithmatex">\((\alpha,\beta)\)</span> 使 <span class="arithmatex">\(A^2=\alpha A+\beta I_3\)</span>，即</p>
+<p>On cherche <span class="arithmatex">\(\alpha,\beta\)</span> tels que</p>
+<p class="zh">寻求 <span class="arithmatex">\(\alpha,\beta\)</span> 使</p>
 <div class="arithmatex">\[
-a^2I_3+(2ab+3b^2)U=(\alpha a+\beta)I_3+\alpha bU.
+A^2=\alpha A+\beta I_3=\alpha(aI_3+bU)+\beta I_3=(\alpha a+\beta)I_3+\alpha bU.
 \]</div>
-<p>Par identification, <span class="arithmatex">\(\alpha=2a+3b\)</span> et <span class="arithmatex">\(\beta=a^2-\alpha a=-a(a+3b)\)</span>. On a donc, pour tout <span class="arithmatex">\((a,b)\in\mathbb{R}^2\)</span>,</p>
-<p class="zh">比较系数得 <span class="arithmatex">\(\alpha=2a+3b\)</span>，<span class="arithmatex">\(\beta=a^2-\alpha a=-a(a+3b)\)</span>。因此对一切 <span class="arithmatex">\((a,b)\in\mathbb{R}^2\)</span>，</p>
+<p>Par identification,</p>
+<p class="zh">比较系数得</p>
+<div class="arithmatex">\[
+\alpha b=2ab+3b^2,\qquad \alpha a+\beta=a^2.
+\]</div>
+<p>On peut prendre</p>
+<p class="zh">可取</p>
+<div class="arithmatex">\[
+\boxed{\alpha=2a+3b,\qquad \beta=-a(a+3b).}
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{A^2=(2a+3b)A-a(a+3b)I_3.}
 \]</div>
@@ -7226,29 +7231,27 @@ a^2I_3+(2ab+3b^2)U=(\alpha a+\beta)I_3+\alpha bU.
 <p class="fr-exo">En déduire une condition nécessaire et suffisante pour que <span class="arithmatex">\(A\)</span> soit inversible et calculer cet inverse.</p>
 <p class="zh">由此推出 <span class="arithmatex">\(A\)</span> 可逆的一个充分必要条件，并计算其逆矩阵。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> L'identité précédente s'écrit</p>
-<p class="zh"><strong>解答。</strong>上式可写为</p>
+<p><strong>Solution.</strong> Si <span class="arithmatex">\(a(a+3b)\neq0\)</span> alors <span class="arithmatex">\(A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3\)</span> indique que <span class="arithmatex">\(A\)</span> est inversible.</p>
+<p class="zh"><strong>解答。</strong>若 <span class="arithmatex">\(a(a+3b)\neq0\)</span>，则 <span class="arithmatex">\(A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3\)</span> 表明 <span class="arithmatex">\(A\)</span> 可逆。</p>
+<p>Si <span class="arithmatex">\(a(a+3b)=0\)</span> alors <span class="arithmatex">\(A\bigl(A-(2a+3b)I_3\bigr)=0_3\)</span>.</p>
+<p class="zh">若 <span class="arithmatex">\(a(a+3b)=0\)</span>，则 <span class="arithmatex">\(A\bigl(A-(2a+3b)I_3\bigr)=0_3\)</span>。</p>
+<p>Si par l'absurde on suppose que <span class="arithmatex">\(A\)</span> est inversible alors <span class="arithmatex">\(A=(2a+3b)I_3\)</span> avec <span class="arithmatex">\(2a+3b\neq0\)</span>. Or cela implique <span class="arithmatex">\(b=0\)</span> d'où <span class="arithmatex">\(a^2=0\)</span>, ce qui contredit <span class="arithmatex">\(2a+3b\neq0\)</span>.</p>
+<p class="zh">反设 <span class="arithmatex">\(A\)</span> 可逆，则 <span class="arithmatex">\(A=(2a+3b)I_3\)</span> 且 <span class="arithmatex">\(2a+3b\neq0\)</span>。但这推出 <span class="arithmatex">\(b=0\)</span>，进而 <span class="arithmatex">\(a^2=0\)</span>，与 <span class="arithmatex">\(2a+3b\neq0\)</span> 矛盾。</p>
+<p>Ainsi <span class="arithmatex">\(A\)</span> est inversible si et seulement si</p>
+<p class="zh">因此 <span class="arithmatex">\(A\)</span> 可逆当且仅当</p>
 <div class="arithmatex">\[
-A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3.
+\boxed{a\neq0\quad\text{et}\quad a+3b\neq0.}
 \]</div>
-<p>Si <span class="arithmatex">\(a(a+3b)\neq0\)</span>, la matrice <span class="arithmatex">\(A\)</span> est inversible et</p>
-<p class="zh">若 <span class="arithmatex">\(a(a+3b)\neq0\)</span>，则 <span class="arithmatex">\(A\)</span> 可逆，且</p>
+<p>Sous cette condition, la relation</p>
+<p class="zh">在此条件下，关系式</p>
 <div class="arithmatex">\[
-A^{-1}=-\frac{A-(2a+3b)I_3}{a(a+3b)}
-=\frac{(a+3b)I_3-bU}{a(a+3b)}.
+A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3
 \]</div>
-<p>Réciproquement, si <span class="arithmatex">\(a(a+3b)=0\)</span>, montrons que <span class="arithmatex">\(A\)</span> n'est pas inversible. Si <span class="arithmatex">\(a=0\)</span>, alors <span class="arithmatex">\(A=bU\)</span> et <span class="arithmatex">\(U\)</span> n'est pas inversible (par exemple <span class="arithmatex">\(U(1,-1,0)^T=0\)</span>), donc <span class="arithmatex">\(A\)</span> ne l'est pas non plus. Si <span class="arithmatex">\(a=-3b\)</span> avec <span class="arithmatex">\(a\neq0\)</span>, alors <span class="arithmatex">\(A=b(U-3I_3)\)</span> et <span class="arithmatex">\((U-3I_3)(1,1,1)^T=0\)</span>, donc <span class="arithmatex">\(A\)</span> n'est pas inversible.</p>
-<p class="zh">反之，若 <span class="arithmatex">\(a(a+3b)=0\)</span>，证明 <span class="arithmatex">\(A\)</span> 不可逆。若 <span class="arithmatex">\(a=0\)</span>，则 <span class="arithmatex">\(A=bU\)</span>，而 <span class="arithmatex">\(U\)</span> 不可逆（例如 <span class="arithmatex">\(U(1,-1,0)^T=0\)</span>），故 <span class="arithmatex">\(A\)</span> 也不可逆。若 <span class="arithmatex">\(a=-3b\)</span> 且 <span class="arithmatex">\(a\neq0\)</span>，则 <span class="arithmatex">\(A=b(U-3I_3)\)</span>，且 <span class="arithmatex">\((U-3I_3)(1,1,1)^T=0\)</span>，故 <span class="arithmatex">\(A\)</span> 不可逆。</p>
-<p>Ainsi <span class="arithmatex">\(A\)</span> est inversible si et seulement si <span class="arithmatex">\(a\neq0\)</span> et <span class="arithmatex">\(a+3b\neq0\)</span>. Sous cette condition,</p>
-<p class="zh">因此 <span class="arithmatex">\(A\)</span> 可逆当且仅当 <span class="arithmatex">\(a\neq0\)</span> 且 <span class="arithmatex">\(a+3b\neq0\)</span>。在此条件下，</p>
+<p>donne</p>
+<p class="zh">给出</p>
 <div class="arithmatex">\[
-\boxed{A^{-1}=\frac{(a+3b)I_3-bU}{a(a+3b)}
-=\frac{1}{a(a+3b)}
-\begin{pmatrix}
-a+2b&amp;-b&amp;-b\\
--b&amp;a+2b&amp;-b\\
--b&amp;-b&amp;a+2b
-\end{pmatrix}.}
+\boxed{A^{-1}=\frac{(2a+3b)I_3-A}{a(a+3b)}
+=\frac{(a+3b)I_3-bU}{a(a+3b)}.}
 \]</div>
 </div>
 </li>
@@ -7276,7 +7279,7 @@ a+2b&amp;-b&amp;-b\\
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充习题</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-6-6">Exercice 6 <span class="heading-zh">练习 6</span><a class="headerlink" href="#exercice-6-6" title="Permanent link">&para;</a></h3>
-<p class="exo-type">inverses　逆矩阵</p>
+<p class="exo-type">Inverses　逆矩阵</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(A\in\mathcal{M}_n(\mathbb{R})\)</span> tel que <span class="arithmatex">\(I_n+A\)</span> soit inversible. On considère <span class="arithmatex">\(B=(I_n-A)(I_n+A)^{-1}\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(A\in\mathcal{M}_n(\mathbb{R})\)</span> 使得 <span class="arithmatex">\(I_n+A\)</span> 可逆。考虑 <span class="arithmatex">\(B=(I_n-A)(I_n+A)^{-1}\)</span>。</p>
@@ -7285,13 +7288,23 @@ a+2b&amp;-b&amp;-b\\
 <p class="fr-exo">Montrer que <span class="arithmatex">\(B=(I_n+A)^{-1}(I_n-A)\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(B=(I_n+A)^{-1}(I_n-A)\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Posons <span class="arithmatex">\(C=I_n+A\)</span>, qui est inversible. Alors <span class="arithmatex">\(I_n-A=2I_n-C\)</span>, donc</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(C=I_n+A\)</span>，它可逆。则 <span class="arithmatex">\(I_n-A=2I_n-C\)</span>，故</p>
+<p><strong>Solution.</strong> Les matrices <span class="arithmatex">\(I_n-A\)</span> et <span class="arithmatex">\(I_n+A\)</span> commutent. Donc</p>
+<p class="zh"><strong>解答。</strong>矩阵 <span class="arithmatex">\(I_n-A\)</span> 与 <span class="arithmatex">\(I_n+A\)</span> 可交换。因此</p>
 <div class="arithmatex">\[
-(I_n-A)C^{-1}=(2I_n-C)C^{-1}=2C^{-1}-I_n=C^{-1}(2I_n-C)=C^{-1}(I_n-A).
+(I_n-A)(I_n+A)=(I_n+A)(I_n-A).
 \]</div>
-<p>C'est-à-dire</p>
-<p class="zh">即</p>
+<p>En multipliant à droite par <span class="arithmatex">\((I_n+A)^{-1}\)</span>, on obtient</p>
+<p class="zh">右乘 <span class="arithmatex">\((I_n+A)^{-1}\)</span>，得</p>
+<div class="arithmatex">\[
+(I_n-A)=(I_n+A)(I_n-A)(I_n+A)^{-1}.
+\]</div>
+<p>En multipliant à gauche par <span class="arithmatex">\((I_n+A)^{-1}\)</span>,</p>
+<p class="zh">左乘 <span class="arithmatex">\((I_n+A)^{-1}\)</span>，得</p>
+<div class="arithmatex">\[
+(I_n+A)^{-1}(I_n-A)=(I_n-A)(I_n+A)^{-1}.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{B=(I_n-A)(I_n+A)^{-1}=(I_n+A)^{-1}(I_n-A).}
 \]</div>
@@ -7301,17 +7314,17 @@ a+2b&amp;-b&amp;-b\\
 <p class="fr-exo">Montrer que <span class="arithmatex">\(I_n+B\)</span> est inversible et exprimer <span class="arithmatex">\(A\)</span> en fonction de <span class="arithmatex">\(B\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(I_n+B\)</span> 可逆，并用 <span class="arithmatex">\(B\)</span> 表示 <span class="arithmatex">\(A\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En utilisant l'expression symétrique de <span class="arithmatex">\(B\)</span>,</p>
-<p class="zh"><strong>解答。</strong>利用 <span class="arithmatex">\(B\)</span> 的对称表达式，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
 \begin{aligned}
 I_n+B&amp;=I_n+(I_n-A)(I_n+A)^{-1}\\
-&amp;=\bigl[(I_n+A)+(I_n-A)\bigr](I_n+A)^{-1}
+&amp;=\bigl((I_n+A)+(I_n-A)\bigr)(I_n+A)^{-1}
 =2I_n(I_n+A)^{-1}=2(I_n+A)^{-1}.
 \end{aligned}
 \]</div>
-<p>Comme <span class="arithmatex">\(I_n+A\)</span> est inversible, <span class="arithmatex">\(2(I_n+A)^{-1}\)</span> l'est aussi ; donc <span class="arithmatex">\(I_n+B\)</span> est inversible et</p>
-<p class="zh">由于 <span class="arithmatex">\(I_n+A\)</span> 可逆，<span class="arithmatex">\(2(I_n+A)^{-1}\)</span> 也可逆；故 <span class="arithmatex">\(I_n+B\)</span> 可逆，且</p>
+<p>Donc <span class="arithmatex">\(I_n+B\)</span> est inversible et</p>
+<p class="zh">因此 <span class="arithmatex">\(I_n+B\)</span> 可逆，且</p>
 <div class="arithmatex">\[
 (I_n+B)^{-1}=\frac12(I_n+A).
 \]</div>
@@ -7320,18 +7333,16 @@ I_n+B&amp;=I_n+(I_n-A)(I_n+A)^{-1}\\
 <div class="arithmatex">\[
 \boxed{A=2(I_n+B)^{-1}-I_n.}
 \]</div>
-<p>De façon équivalente, en utilisant <span class="arithmatex">\(I_n-B=2A(I_n+A)^{-1}\)</span> et <span class="arithmatex">\(I_n+B=2(I_n+A)^{-1}\)</span>,</p>
-<p class="zh">等价地，利用 <span class="arithmatex">\(I_n-B=2A(I_n+A)^{-1}\)</span> 与 <span class="arithmatex">\(I_n+B=2(I_n+A)^{-1}\)</span>，</p>
+<p>On peut aussi écrire</p>
+<p class="zh">也可写成</p>
 <div class="arithmatex">\[
 \boxed{A=(I_n-B)(I_n+B)^{-1}.}
 \]</div>
-<p>La transformation <span class="arithmatex">\(A\mapsto B\)</span> est appelée transformation de Cayley.</p>
-<p class="zh">变换 <span class="arithmatex">\(A\mapsto B\)</span> 称为 Cayley 变换（transformation de Cayley）。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-7-7">Exercice 7 <span class="heading-zh">练习 7</span><a class="headerlink" href="#exercice-7-7" title="Permanent link">&para;</a></h3>
-<p class="exo-type">série de matrices　矩阵级数</p>
+<p class="exo-type">Série de matrices　矩阵级数</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\)</span> telle que</p>
 <p class="zh">设 <span class="arithmatex">\(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\)</span> 满足</p>
@@ -7343,28 +7354,27 @@ I_n+B&amp;=I_n+(I_n-A)(I_n+A)^{-1}\\
 <p class="fr-exo">Soit <span class="arithmatex">\(\alpha=\max\limits_{1\leqslant i,j\leqslant n}|a_{ij}|\)</span>. On note <span class="arithmatex">\(A^p=\bigl(a_{ij}^{(p)}\bigr)\)</span>, <span class="arithmatex">\(p\in\mathbb{N}^*\)</span>. Montrer par récurrence sur <span class="arithmatex">\(p\in\mathbb{N}^*\)</span> que <span class="arithmatex">\(\max\limits_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(\alpha=\max\limits_{1\leqslant i,j\leqslant n}|a_{ij}|\)</span>。记 <span class="arithmatex">\(A^p=\bigl(a_{ij}^{(p)}\bigr)\)</span>，<span class="arithmatex">\(p\in\mathbb{N}^*\)</span>。对 <span class="arithmatex">\(p\in\mathbb{N}^*\)</span> 用递推证明 <span class="arithmatex">\(\max\limits_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Notons <span class="arithmatex">\(A^p=(a_{ij}^{(p)})\)</span>. Pour <span class="arithmatex">\(p=1\)</span>, on a <span class="arithmatex">\(a_{ij}^{(1)}=a_{ij}\)</span>, donc</p>
-<p class="zh"><strong>解答。</strong>记 <span class="arithmatex">\(A^p=(a_{ij}^{(p)})\)</span>。当 <span class="arithmatex">\(p=1\)</span> 时，<span class="arithmatex">\(a_{ij}^{(1)}=a_{ij}\)</span>，故</p>
+<p><strong>Solution.</strong> Pour <span class="arithmatex">\(p=1\)</span>, on a</p>
+<p class="zh"><strong>解答。</strong>当 <span class="arithmatex">\(p=1\)</span> 时，有</p>
 <div class="arithmatex">\[
-\max_{1\leqslant i,j\leqslant n}|a_{ij}^{(1)}|=\alpha\leqslant n\alpha=(n\alpha)^1.
+\max_{i,j}|a_{ij}^{(1)}|=\max_{i,j}|a_{ij}|=\alpha\leqslant n\alpha=(n\alpha)^1.
 \]</div>
-<p>Supposons la propriété vraie au rang <span class="arithmatex">\(p\geqslant1\)</span>. Pour tout <span class="arithmatex">\((i,j)\)</span>, la formule du produit matriciel donne</p>
-<p class="zh">设性质在第 <span class="arithmatex">\(p\geqslant1\)</span> 步成立。对任意 <span class="arithmatex">\((i,j)\)</span>，矩阵乘积公式给出</p>
+<p>Supposons le résultat vrai au rang <span class="arithmatex">\(p\)</span>. Alors</p>
+<p class="zh">设结果在第 <span class="arithmatex">\(p\)</span> 步成立。则</p>
 <div class="arithmatex">\[
 a_{ij}^{(p+1)}=\sum_{k=1}^{n}a_{ik}^{(p)}a_{kj}.
 \]</div>
-<p>En majorant chaque terme par <span class="arithmatex">\((n\alpha)^p\cdot\alpha\)</span> et en sommant sur les <span class="arithmatex">\(n\)</span> indices <span class="arithmatex">\(k\)</span>,</p>
-<p class="zh">将每一项放大为 <span class="arithmatex">\((n\alpha)^p\cdot\alpha\)</span>，再对 <span class="arithmatex">\(n\)</span> 个指标 <span class="arithmatex">\(k\)</span> 求和，</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-|a_{ij}^{(p+1)}|
-\leqslant\sum_{k=1}^{n}|a_{ik}^{(p)}|\,|a_{kj}|
-\leqslant n\,(n\alpha)^p\,\alpha=(n\alpha)^{p+1}.
+|a_{ij}^{(p+1)}|\leqslant\sum_{k=1}^{n}|a_{ik}^{(p)}|\,|a_{kj}|
+\leqslant n(n\alpha)^p\alpha=(n\alpha)^{p+1}.
 \]</div>
-<p>La propriété est donc vraie au rang <span class="arithmatex">\(p+1\)</span>. Par récurrence,</p>
-<p class="zh">故性质在第 <span class="arithmatex">\(p+1\)</span> 步也成立。由递推，</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{\max_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p,
-\qquad p\in\mathbb{N}^*.}
+\boxed{\max_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p
+\qquad(p\geqslant1).}
 \]</div>
 </div>
 </li>
@@ -7372,16 +7382,15 @@ a_{ij}^{(p+1)}=\sum_{k=1}^{n}a_{ik}^{(p)}a_{kj}.
 <p class="fr-exo">En déduire que <span class="arithmatex">\(\forall(i,j)\in[\![1,n]\!]^2\)</span>, la série <span class="arithmatex">\(\sum\limits_{p\geqslant0}(-1)^p a_{ij}^{(p)}\)</span> est absolument convergente.</p>
 <p class="zh">由此推出：对一切 <span class="arithmatex">\((i,j)\in[\![1,n]\!]^2\)</span>，级数 <span class="arithmatex">\(\sum\limits_{p\geqslant0}(-1)^p a_{ij}^{(p)}\)</span> 绝对收敛。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Pour <span class="arithmatex">\((i,j)\)</span> fixé, le terme général de la série s'écrit <span class="arithmatex">\((-1)^p a_{ij}^{(p)}\)</span>. D'après la question 1,</p>
-<p class="zh"><strong>解答。</strong>固定 <span class="arithmatex">\((i,j)\)</span>，级数的通项为 <span class="arithmatex">\((-1)^p a_{ij}^{(p)}\)</span>。由第 1 问，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-|(-1)^p a_{ij}^{(p)}|=|a_{ij}^{(p)}|\leqslant(n\alpha)^p.
+|(-1)^pa_{ij}^{(p)}|=|a_{ij}^{(p)}|\leqslant(n\alpha)^p.
 \]</div>
-<p>Pour <span class="arithmatex">\(p=0\)</span>, on a <span class="arithmatex">\(a_{ij}^{(0)}=\delta_{ij}\)</span>, donc <span class="arithmatex">\(|a_{ij}^{(0)}|\leqslant1=(n\alpha)^0\)</span> : l'inégalité vaut encore. Or <span class="arithmatex">\(\alpha&lt;1/n\)</span> par hypothèse, donc <span class="arithmatex">\(n\alpha&lt;1\)</span> et la série géométrique <span class="arithmatex">\(\sum(n\alpha)^p\)</span> converge. Par comparaison, la série <span class="arithmatex">\(\sum(-1)^p a_{ij}^{(p)}\)</span> est absolument convergente.</p>
-<p class="zh">当 <span class="arithmatex">\(p=0\)</span> 时，<span class="arithmatex">\(a_{ij}^{(0)}=\delta_{ij}\)</span>，故 <span class="arithmatex">\(|a_{ij}^{(0)}|\leqslant1=(n\alpha)^0\)</span>：不等式仍然成立。又由假设 <span class="arithmatex">\(\alpha&lt;1/n\)</span>，故 <span class="arithmatex">\(n\alpha&lt;1\)</span>，几何级数 <span class="arithmatex">\(\sum(n\alpha)^p\)</span> 收敛。由比较判别法，级数 <span class="arithmatex">\(\sum(-1)^p a_{ij}^{(p)}\)</span> 绝对收敛。</p>
+<p>Or <span class="arithmatex">\(\alpha&lt;1/n\)</span>, donc <span class="arithmatex">\(n\alpha&lt;1\)</span>. La série géométrique <span class="arithmatex">\(\sum(n\alpha)^p\)</span> converge. Par comparaison de séries à termes positifs, la série <span class="arithmatex">\(\sum(-1)^pa_{ij}^{(p)}\)</span> est absolument convergente.</p>
+<p class="zh">而 <span class="arithmatex">\(\alpha&lt;1/n\)</span>，故 <span class="arithmatex">\(n\alpha&lt;1\)</span>。几何级数 <span class="arithmatex">\(\sum(n\alpha)^p\)</span> 收敛。由正项级数的比较判别法，级数 <span class="arithmatex">\(\sum(-1)^pa_{ij}^{(p)}\)</span> 绝对收敛。</p>
 <div class="arithmatex">\[
-\boxed{\forall(i,j)\in[\![1,n]\!]^2,\qquad
-\sum_{p\geqslant0}(-1)^p a_{ij}^{(p)}\ \text{converge absolument}.}
+\boxed{\forall(i,j),\qquad \sum_{p\geqslant0}(-1)^pa_{ij}^{(p)}\ \text{est absolument convergente}.}
 \]</div>
 </div>
 </li>
@@ -7389,18 +7398,13 @@ a_{ij}^{(p+1)}=\sum_{k=1}^{n}a_{ik}^{(p)}a_{kj}.
 <p class="fr-exo">Soit <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>. Développer <span class="arithmatex">\((1+X)\sum\limits_{p=0}^{2N}(-X)^p\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>。展开 <span class="arithmatex">\((1+X)\sum\limits_{p=0}^{2N}(-X)^p\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En développant, les termes se télescopent :</p>
-<p class="zh"><strong>解答。</strong>展开后各项两两相消：</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-(1+X)\sum_{p=0}^{2N}(-X)^p
-=\sum_{p=0}^{2N}(-X)^p+\sum_{p=0}^{2N}(-X)^{p+1}
-=\sum_{p=0}^{2N}(-X)^p-\sum_{p=1}^{2N+1}(-X)^p,
+(1+X)\sum_{p=0}^{2N}(-X)^p=\sum_{p=0}^{2N}(-X)^p+X\sum_{p=0}^{2N}(-X)^p.
 \]</div>
-<p>d'où</p>
-<p class="zh">故</p>
-<div class="arithmatex">\[
-(1+X)\sum_{p=0}^{2N}(-X)^p=1-(-X)^{2N+1}=1+X^{2N+1}.
-\]</div>
+<p>Les termes intermédiaires se télescopent et il reste</p>
+<p class="zh">中间各项两两相消，剩下</p>
 <div class="arithmatex">\[
 \boxed{(1+X)\sum_{p=0}^{2N}(-X)^p=1+X^{2N+1}.}
 \]</div>
@@ -7410,33 +7414,41 @@ a_{ij}^{(p+1)}=\sum_{k=1}^{n}a_{ik}^{(p)}a_{kj}.
 <p class="fr-exo">En déduire que <span class="arithmatex">\(I_n+A\)</span> est inversible et calculer son inverse comme somme d'une série.</p>
 <p class="zh">由此推出 <span class="arithmatex">\(I_n+A\)</span> 可逆，并将它的逆矩阵表示为级数的和。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Substituons <span class="arithmatex">\(X=A\)</span> dans l'identité polynomiale de la question 3 :</p>
-<p class="zh"><strong>解答。</strong>在第 3 问的多项式恒等式中令 <span class="arithmatex">\(X=A\)</span>：</p>
+<p><strong>Solution.</strong> En évaluant l'identité précédente en <span class="arithmatex">\(X=A\)</span>, on obtient</p>
+<p class="zh"><strong>解答。</strong>在上式中令 <span class="arithmatex">\(X=A\)</span>，得</p>
 <div class="arithmatex">\[
 (I_n+A)\sum_{p=0}^{2N}(-A)^p=I_n+A^{2N+1}.
 \]</div>
-<p>D'après la question 1 appliquée à <span class="arithmatex">\(p=2N+1\)</span>, chaque coefficient de <span class="arithmatex">\(A^{2N+1}\)</span> est majoré en module par <span class="arithmatex">\((n\alpha)^{2N+1}\)</span>, quantité qui tend vers <span class="arithmatex">\(0\)</span> car <span class="arithmatex">\(n\alpha&lt;1\)</span>. Donc <span class="arithmatex">\(A^{2N+1}\to0_n\)</span> coefficient par coefficient.</p>
-<p class="zh">由第 1 问应用于 <span class="arithmatex">\(p=2N+1\)</span>，<span class="arithmatex">\(A^{2N+1}\)</span> 的每个系数在模下都不超过 <span class="arithmatex">\((n\alpha)^{2N+1}\)</span>；由于 <span class="arithmatex">\(n\alpha&lt;1\)</span>，该量趋于 <span class="arithmatex">\(0\)</span>。故 <span class="arithmatex">\(A^{2N+1}\to0_n\)</span>（按系数收敛）。</p>
-<p>La série <span class="arithmatex">\(\sum\limits_{p\geqslant0}(-A)^p\)</span> converge donc coefficient par coefficient (absolument, d'après la question 2). En passant à la limite <span class="arithmatex">\(N\to+\infty\)</span> dans l'identité précédente, on obtient</p>
-<p class="zh">因此级数 <span class="arithmatex">\(\sum\limits_{p\geqslant0}(-A)^p\)</span> 按系数绝对收敛（由第 2 问）。在上述恒等式中令 <span class="arithmatex">\(N\to+\infty\)</span> 取极限，得</p>
+<p>Comme les coefficients de <span class="arithmatex">\(A^m\)</span> sont majorés par <span class="arithmatex">\((n\alpha)^m\)</span> et que <span class="arithmatex">\(n\alpha&lt;1\)</span>, on a</p>
+<p class="zh">由于 <span class="arithmatex">\(A^m\)</span> 的系数都不超过 <span class="arithmatex">\((n\alpha)^m\)</span>，且 <span class="arithmatex">\(n\alpha&lt;1\)</span>，有</p>
 <div class="arithmatex">\[
-(I_n+A)\,S=I_n,
-\qquad
-S=\sum_{p=0}^{+\infty}(-A)^p=\sum_{p=0}^{+\infty}(-1)^pA^p.
+A^{2N+1}\longrightarrow0\qquad(N\to+\infty).
 \]</div>
-<p>Le même argument avec la somme à gauche donne <span class="arithmatex">\(S(I_n+A)=I_n\)</span> (en dimension finie, l'égalité <span class="arithmatex">\((I_n+A)S=I_n\)</span> suffit déjà). Ainsi <span class="arithmatex">\(I_n+A\)</span> est inversible et</p>
-<p class="zh">用左乘的同一论证还给出 <span class="arithmatex">\(S(I_n+A)=I_n\)</span>（在有限维情形，<span class="arithmatex">\((I_n+A)S=I_n\)</span> 已足够）。因此 <span class="arithmatex">\(I_n+A\)</span> 可逆，且</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{(I_n+A)^{-1}=\sum_{p=0}^{+\infty}(-1)^pA^p
-=\sum_{p=0}^{+\infty}(-A)^p.}
+(I_n+A)\sum_{p=0}^{2N}(-A)^p\longrightarrow I_n.
 \]</div>
-<p>Ce développement généralise la formule de la somme géométrique ; il montre que <span class="arithmatex">\(I_n+A\)</span> est inversible dès que la « norme » de <span class="arithmatex">\(A\)</span> est assez petite.</p>
-<p class="zh">该展开推广了几何级数求和公式；它表明只要 <span class="arithmatex">\(A\)</span> 的「范数」足够小，<span class="arithmatex">\(I_n+A\)</span> 就可逆。</p>
+<p>La série matricielle <span class="arithmatex">\(\sum_{p\geqslant0}(-A)^p\)</span> converge absolument coefficient par coefficient. En passant à la limite,</p>
+<p class="zh">矩阵级数 <span class="arithmatex">\(\sum_{p\geqslant0}(-A)^p\)</span> 按系数绝对收敛。取极限得</p>
+<div class="arithmatex">\[
+(I_n+A)\sum_{p=0}^{+\infty}(-A)^p=I_n.
+\]</div>
+<p>De même, comme <span class="arithmatex">\(A\)</span> commute avec ses puissances,</p>
+<p class="zh">同样，由于 <span class="arithmatex">\(A\)</span> 与其各次幂可交换，</p>
+<div class="arithmatex">\[
+\left(\sum_{p=0}^{+\infty}(-A)^p\right)(I_n+A)=I_n.
+\]</div>
+<p>Ainsi <span class="arithmatex">\(I_n+A\)</span> est inversible et</p>
+<p class="zh">因此 <span class="arithmatex">\(I_n+A\)</span> 可逆，且</p>
+<div class="arithmatex">\[
+\boxed{(I_n+A)^{-1}=\sum_{p=0}^{+\infty}(-A)^p=\sum_{p=0}^{+\infty}(-1)^pA^p.}
+\]</div>
 </div>
 </li>
 </ol>
 <h3 id="exercice-8-8">Exercice 8 <span class="heading-zh">练习 8</span><a class="headerlink" href="#exercice-8-8" title="Permanent link">&para;</a></h3>
-<p class="exo-type">inversion d'une matrice　矩阵求逆</p>
+<p class="exo-type">Inversion d'une matrice　矩阵求逆</p>
 
 <p class="fr-exo">Soit</p>
 <p class="zh">设</p>
@@ -7451,17 +7463,10 @@ A=\begin{pmatrix}
 <p class="fr-exo">Calculer <span class="arithmatex">\(A^2\)</span>, <span class="arithmatex">\(A^2-I_4\)</span> et <span class="arithmatex">\(A^3-A\)</span> puis en déduire <span class="arithmatex">\(A^{-1}\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(A^2\)</span>、<span class="arithmatex">\(A^2-I_4\)</span> 与 <span class="arithmatex">\(A^3-A\)</span>，然后由此推出 <span class="arithmatex">\(A^{-1}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Un calcul direct donne</p>
-<p class="zh"><strong>解答。</strong>直接计算得</p>
+<p><strong>Solution.</strong> On calcule</p>
+<p class="zh"><strong>解答。</strong>计算得</p>
 <div class="arithmatex">\[
 A^2=
-\begin{pmatrix}
-3&amp;0&amp;-2&amp;2\\
-4&amp;-1&amp;-2&amp;2\\
-4&amp;2&amp;-4&amp;5\\
-0&amp;2&amp;-1&amp;2
-\end{pmatrix}^{2}
-=
 \begin{pmatrix}
 1&amp;0&amp;0&amp;0\\
 0&amp;1&amp;0&amp;0\\
@@ -7469,8 +7474,8 @@ A^2=
 4&amp;0&amp;-2&amp;3
 \end{pmatrix}.
 \]</div>
-<p>d'où</p>
-<p class="zh">从而</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 A^2-I_4=
 \begin{pmatrix}
@@ -7480,32 +7485,41 @@ A^2-I_4=
 4&amp;0&amp;-2&amp;2
 \end{pmatrix}.
 \]</div>
-<p>Ensuite, en multipliant <span class="arithmatex">\(A^2-I_4\)</span> par <span class="arithmatex">\(A\)</span>,</p>
-<p class="zh">接着，用 <span class="arithmatex">\(A\)</span> 左乘 <span class="arithmatex">\(A^2-I_4\)</span>，</p>
+<p>On calcule ensuite</p>
+<p class="zh">接着计算</p>
 <div class="arithmatex">\[
-A^3-A=A(A^2-I_4)=
+A^3-A=
 \begin{pmatrix}
 0&amp;0&amp;0&amp;0\\
 0&amp;0&amp;0&amp;0\\
 4&amp;0&amp;-2&amp;2\\
 4&amp;0&amp;-2&amp;2
-\end{pmatrix}
-=A^2-I_4.
+\end{pmatrix}.
 \]</div>
-<p>On a donc <span class="arithmatex">\(A^3-A^2-A+I_4=0_4\)</span>, c'est-à-dire</p>
-<p class="zh">因此 <span class="arithmatex">\(A^3-A^2-A+I_4=0_4\)</span>，即</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-A(A^2-A-I_4)=-I_4.
+A^3-A=A^2-I_4,
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(-1\)</span>,</p>
-<p class="zh">两边乘以 <span class="arithmatex">\(-1\)</span>，</p>
+<p>c'est-à-dire</p>
+<p class="zh">即</p>
 <div class="arithmatex">\[
-A(I_4+A-A^2)=I_4.
+A^3-A^2-A+I_4=0.
 \]</div>
-<p>Ainsi <span class="arithmatex">\(A\)</span> est inversible et</p>
-<p class="zh">因此 <span class="arithmatex">\(A\)</span> 可逆，且</p>
+<p>De</p>
+<p class="zh">由</p>
 <div class="arithmatex">\[
-\boxed{A^{-1}=I_4+A-A^2=
+A(A^2-A-I_4)=-I_4
+\]</div>
+<p>on tire</p>
+<p class="zh">得到</p>
+<div class="arithmatex">\[
+A^{-1}=A+I_4-A^2.
+\]</div>
+<p>Finalement,</p>
+<p class="zh">最终</p>
+<div class="arithmatex">\[
+\boxed{A^{-1}=
 \begin{pmatrix}
 3&amp;0&amp;-2&amp;2\\
 4&amp;-1&amp;-2&amp;2\\
@@ -7513,8 +7527,6 @@ A(I_4+A-A^2)=I_4.
 -4&amp;2&amp;1&amp;0
 \end{pmatrix}.}
 \]</div>
-<p>Vérification : le produit <span class="arithmatex">\(A(I_4+A-A^2)\)</span> redonne bien <span class="arithmatex">\(I_4\)</span>. On peut aussi remarquer que l'identité <span class="arithmatex">\(A^3-A^2-A+I_4=0_4\)</span> se factorise en <span class="arithmatex">\((A-I_4)^2(A+I_4)=0_4\)</span>.</p>
-<p class="zh">验证：乘积 <span class="arithmatex">\(A(I_4+A-A^2)\)</span> 确实等于 <span class="arithmatex">\(I_4\)</span>。还可注意恒等式 <span class="arithmatex">\(A^3-A^2-A+I_4=0_4\)</span> 可分解为 <span class="arithmatex">\((A-I_4)^2(A+I_4)=0_4\)</span>。</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>重点词汇</span></p>

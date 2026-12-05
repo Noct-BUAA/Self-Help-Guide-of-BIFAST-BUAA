@@ -6799,7 +6799,7 @@
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">预备习题</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrices 2×2　2×2 矩阵</p>
+<p class="exo-type">Matrices 2×2　2×2 矩阵</p>
 
 <p class="fr-exo">On considère <span class="arithmatex">\(M=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\in\mathcal{M}_2(\mathbb{R})\)</span> telle que <span class="arithmatex">\(\delta=ad-bc&lt;0\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(M=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\in\mathcal{M}_2(\mathbb{R})\)</span>，满足 <span class="arithmatex">\(\delta=ad-bc&lt;0\)</span>。</p>
@@ -6810,35 +6810,28 @@
 <p class="fr-exo">Montrer que <span class="arithmatex">\(P(M)=O_2\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(P(M)=O_2\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On calcule <span class="arithmatex">\(M^2\)</span>, puis on forme <span class="arithmatex">\(P(M)=M^2-\tau M+\delta I_2\)</span> coefficient par coefficient.</p>
-<p><strong>解答。</strong>先计算 <span class="arithmatex">\(M^2\)</span>，再逐系数计算 <span class="arithmatex">\(P(M)=M^2-\tau M+\delta I_2\)</span>。</p>
+<p><strong>Solution.</strong> On calcule directement :</p>
+<p class="zh"><strong>解答。</strong>直接计算：</p>
 <div class="arithmatex">\[
-M^2=
-\begin{pmatrix}
-a^2+bc &amp; ab+bd\\
-ac+cd &amp; bc+d^2
-\end{pmatrix}.
+M^2=\begin{pmatrix}a^2+bc&amp;ab+bd\\ac+cd&amp;bc+d^2\end{pmatrix}.
 \]</div>
-<p>En développant chaque coefficient,</p>
-<p class="zh">展开每个系数，</p>
+<p>D'une part,</p>
+<p class="zh">一方面，</p>
 <div class="arithmatex">\[
-\begin{aligned}
-P(M)&amp;=M^2-(a+d)M+(ad-bc)I_2\\
-&amp;=
-\begin{pmatrix}a^2+bc &amp; ab+bd\\ ac+cd &amp; bc+d^2\end{pmatrix}
--(a+d)\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}
-+(ad-bc)\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}\\
-&amp;=
-\begin{pmatrix}
-a^2+bc-a^2-ad+ad-bc &amp; ab+bd-ab-bd\\
-ac+cd-ac-cd &amp; bc+d^2-ad-d^2+ad-bc
-\end{pmatrix}\\
-&amp;=
-\begin{pmatrix}0&amp;0\\0&amp;0\end{pmatrix}=O_2.
-\end{aligned}
+\tau M=(a+d)M=\begin{pmatrix}a^2+ad&amp;ab+bd\\ac+cd&amp;ad+d^2\end{pmatrix},
 \]</div>
-<p>On peut aussi reconnaître l'identité de Cayley–Hamilton pour une matrice <span class="arithmatex">\(2\times2\)</span> : <span class="arithmatex">\(M^2-(\operatorname{tr}M)M+(\det M)I_2=O_2\)</span>, avec <span class="arithmatex">\(\operatorname{tr}M=\tau\)</span> et <span class="arithmatex">\(\det M=\delta\)</span>.</p>
-<p class="zh">也可识别为 <span class="arithmatex">\(2\times2\)</span> 矩阵的 Cayley–Hamilton 恒等式：<span class="arithmatex">\(M^2-(\operatorname{tr}M)M+(\det M)I_2=O_2\)</span>，其中 <span class="arithmatex">\(\operatorname{tr}M=\tau\)</span>、<span class="arithmatex">\(\det M=\delta\)</span>。</p>
+<p>et</p>
+<p class="zh">且</p>
+<div class="arithmatex">\[
+\delta I_2=(ad-bc)I_2=\begin{pmatrix}ad-bc&amp;0\\0&amp;ad-bc\end{pmatrix}.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+M^2-\tau M+\delta I_2=\begin{pmatrix}0&amp;0\\0&amp;0\end{pmatrix}.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
 \boxed{P(M)=O_2.}
 \]</div>
@@ -6848,46 +6841,59 @@ ac+cd-ac-cd &amp; bc+d^2-ad-d^2+ad-bc
 <p class="fr-exo">Montrer qu'il existe deux réels <span class="arithmatex">\(\lambda,\mu\)</span> distincts tels que <span class="arithmatex">\(\lambda+\mu=\tau\)</span> et <span class="arithmatex">\(\lambda\mu=\delta\)</span>.</p>
 <p class="zh">证明存在两个互异实数 <span class="arithmatex">\(\lambda,\mu\)</span>，使 <span class="arithmatex">\(\lambda+\mu=\tau\)</span> 且 <span class="arithmatex">\(\lambda\mu=\delta\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Les réels <span class="arithmatex">\(\lambda\)</span> et <span class="arithmatex">\(\mu\)</span> cherchés sont les racines du polynôme <span class="arithmatex">\(x^2-\tau x+\delta\)</span>, dont le discriminant vaut</p>
-<p class="zh"><strong>解答。</strong>所求实数 <span class="arithmatex">\(\lambda,\mu\)</span> 是多项式 <span class="arithmatex">\(x^2-\tau x+\delta\)</span> 的根，其判别式为</p>
+<p><strong>Solution.</strong> Les réels <span class="arithmatex">\(\lambda\)</span> et <span class="arithmatex">\(\mu\)</span> cherchés sont les racines du polynôme <span class="arithmatex">\(X^2-\tau X+\delta\)</span>. Son discriminant vaut</p>
+<p class="zh"><strong>解答。</strong>所求实数 <span class="arithmatex">\(\lambda,\mu\)</span> 是多项式 <span class="arithmatex">\(X^2-\tau X+\delta\)</span> 的根。其判别式为</p>
 <div class="arithmatex">\[
 \Delta=\tau^2-4\delta.
 \]</div>
-<p>Comme <span class="arithmatex">\(\delta&lt;0\)</span>, on a <span class="arithmatex">\(-4\delta&gt;0\)</span>, donc <span class="arithmatex">\(\Delta=\tau^2-4\delta&gt;0\)</span> : le polynôme admet deux racines réelles distinctes</p>
-<p class="zh">由于 <span class="arithmatex">\(\delta&lt;0\)</span>，有 <span class="arithmatex">\(-4\delta&gt;0\)</span>，故 <span class="arithmatex">\(\Delta=\tau^2-4\delta&gt;0\)</span>：多项式有两个互异实根</p>
+<p>Or <span class="arithmatex">\(\delta&lt;0\)</span>, donc <span class="arithmatex">\(-4\delta&gt;0\)</span>, et par suite</p>
+<p class="zh">由于 <span class="arithmatex">\(\delta&lt;0\)</span>，故 <span class="arithmatex">\(-4\delta&gt;0\)</span>，从而</p>
 <div class="arithmatex">\[
-\boxed{\lambda=\frac{\tau+\sqrt{\Delta}}{2},\qquad \mu=\frac{\tau-\sqrt{\Delta}}{2},\qquad \Delta=\tau^2-4\delta&gt;0.}
+\Delta=\tau^2-4\delta&gt;0.
 \]</div>
-<p>Par les relations entre coefficients et racines, elles vérifient bien <span class="arithmatex">\(\lambda+\mu=\tau\)</span> et <span class="arithmatex">\(\lambda\mu=\delta\)</span>. De plus <span class="arithmatex">\(\lambda\neq\mu\)</span> car <span class="arithmatex">\(\sqrt{\Delta}&gt;0\)</span>.</p>
-<p class="zh">由根与系数的关系，它们确实满足 <span class="arithmatex">\(\lambda+\mu=\tau\)</span>、<span class="arithmatex">\(\lambda\mu=\delta\)</span>。又因 <span class="arithmatex">\(\sqrt{\Delta}&gt;0\)</span>，故 <span class="arithmatex">\(\lambda\neq\mu\)</span>。</p>
+<p>Le polynôme admet donc deux racines réelles distinctes <span class="arithmatex">\(\lambda\)</span> et <span class="arithmatex">\(\mu\)</span>, et l'on a</p>
+<p class="zh">因此该多项式有两个互异实根 <span class="arithmatex">\(\lambda\)</span> 与 <span class="arithmatex">\(\mu\)</span>，且</p>
+<div class="arithmatex">\[
+\boxed{\lambda+\mu=\tau,\qquad \lambda\mu=\delta,\qquad \lambda\neq\mu.}
+\]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo">Par la suite, on considère <span class="arithmatex">\(A=M-\lambda I_2\)</span> et <span class="arithmatex">\(B=M-\mu I_2\)</span>. Montrer que <span class="arithmatex">\(AB=O_2\)</span>. Les matrices <span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span> sont-elles inversibles ?</p>
 <p class="zh">以下设 <span class="arithmatex">\(A=M-\lambda I_2\)</span>、<span class="arithmatex">\(B=M-\mu I_2\)</span>。证明 <span class="arithmatex">\(AB=O_2\)</span>。矩阵 <span class="arithmatex">\(A\)</span> 或 <span class="arithmatex">\(B\)</span> 可逆吗？</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Par distributivité, et comme <span class="arithmatex">\(I_2\)</span> commute avec <span class="arithmatex">\(M\)</span>,</p>
-<p class="zh"><strong>解答。</strong>由分配律，且 <span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(M\)</span> 可交换，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
 AB=(M-\lambda I_2)(M-\mu I_2)=M^2-(\lambda+\mu)M+\lambda\mu I_2
 =M^2-\tau M+\delta I_2=P(M)=O_2.
 \]</div>
-<p>Pour l'inversibilité, le polynôme caractéristique de <span class="arithmatex">\(M\)</span> est</p>
-<p class="zh">关于可逆性，<span class="arithmatex">\(M\)</span> 的特征多项式为</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\det(M-xI_2)=x^2-\tau x+\delta=P(x).
+\boxed{AB=O_2.}
 \]</div>
-<p>Comme <span class="arithmatex">\(P(\lambda)=P(\mu)=0\)</span>, on en déduit</p>
-<p class="zh">由于 <span class="arithmatex">\(P(\lambda)=P(\mu)=0\)</span>，可得</p>
+<p>Montrons que <span class="arithmatex">\(A\)</span> n'est pas inversible. Supposons <span class="arithmatex">\(A\)</span> inversible. Alors, en multipliant <span class="arithmatex">\(AB=O_2\)</span> à gauche par <span class="arithmatex">\(A^{-1}\)</span>, on obtient <span class="arithmatex">\(B=O_2\)</span>. Donc</p>
+<p class="zh">证明 <span class="arithmatex">\(A\)</span> 不可逆。设 <span class="arithmatex">\(A\)</span> 可逆，则在 <span class="arithmatex">\(AB=O_2\)</span> 左边乘以 <span class="arithmatex">\(A^{-1}\)</span>，得 <span class="arithmatex">\(B=O_2\)</span>。于是</p>
 <div class="arithmatex">\[
-\det A=\det(M-\lambda I_2)=P(\lambda)=0,
-\qquad
-\det B=\det(M-\mu I_2)=P(\mu)=0.
+M-\mu I_2=O_2,
 \]</div>
-<p>Ainsi <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> ne sont pas inversibles. Elles sont de plus non nulles : si <span class="arithmatex">\(A=O_2\)</span>, alors <span class="arithmatex">\(M=\lambda I_2\)</span> et <span class="arithmatex">\(\delta=\lambda^2\geqslant0\)</span> ; si <span class="arithmatex">\(B=O_2\)</span>, alors <span class="arithmatex">\(M=\mu I_2\)</span> et <span class="arithmatex">\(\delta=\mu^2\geqslant0\)</span> ; dans les deux cas on contredit <span class="arithmatex">\(\delta&lt;0\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(B\)</span> 都不可逆。它们还都非零：若 <span class="arithmatex">\(A=O_2\)</span>，则 <span class="arithmatex">\(M=\lambda I_2\)</span>，从而 <span class="arithmatex">\(\delta=\lambda^2\geqslant0\)</span>；若 <span class="arithmatex">\(B=O_2\)</span>，则 <span class="arithmatex">\(M=\mu I_2\)</span>，从而 <span class="arithmatex">\(\delta=\mu^2\geqslant0\)</span>；两种情形都与 <span class="arithmatex">\(\delta&lt;0\)</span> 矛盾。</p>
+<p>c'est-à-dire <span class="arithmatex">\(M=\mu I_2\)</span>. Mais alors</p>
+<p class="zh">即 <span class="arithmatex">\(M=\mu I_2\)</span>。但此时</p>
 <div class="arithmatex">\[
-\boxed{AB=O_2,\qquad A\ \text{et}\ B\ \text{ne sont pas inversibles (et sont non nulles).}}
+\delta=\mu^2\geqslant0,
+\]</div>
+<p>ce qui contredit <span class="arithmatex">\(\delta&lt;0\)</span>. Donc <span class="arithmatex">\(A\)</span> n'est pas inversible.</p>
+<p class="zh">这与 <span class="arithmatex">\(\delta&lt;0\)</span> 矛盾。故 <span class="arithmatex">\(A\)</span> 不可逆。</p>
+<p>De même, si <span class="arithmatex">\(B\)</span> était inversible, alors <span class="arithmatex">\(A=O_2\)</span>, donc <span class="arithmatex">\(M=\lambda I_2\)</span>, et</p>
+<p class="zh">同样，若 <span class="arithmatex">\(B\)</span> 可逆，则 <span class="arithmatex">\(A=O_2\)</span>，故 <span class="arithmatex">\(M=\lambda I_2\)</span>，且</p>
+<div class="arithmatex">\[
+\delta=\lambda^2\geqslant0,
+\]</div>
+<p>ce qui est encore impossible. Donc <span class="arithmatex">\(B\)</span> n'est pas inversible.</p>
+<p class="zh">这仍不可能。故 <span class="arithmatex">\(B\)</span> 不可逆。</p>
+<div class="arithmatex">\[
+\boxed{A\ \text{et}\ B\ \text{ne sont pas inversibles.}}
 \]</div>
 </div>
 </li>
@@ -6895,20 +6901,30 @@ AB=(M-\lambda I_2)(M-\mu I_2)=M^2-(\lambda+\mu)M+\lambda\mu I_2
 <p class="fr-exo">Montrer que <span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>, <span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span>. Déterminer une expression similaire pour <span class="arithmatex">\(B^n\)</span>, <span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>，<span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span>。求 <span class="arithmatex">\(B^n\)</span>（<span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>）的类似表达式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> D'après <span class="arithmatex">\(AB=O_2\)</span> et <span class="arithmatex">\(M=A+\lambda I_2\)</span>,</p>
-<p class="zh"><strong>解答。</strong>由 <span class="arithmatex">\(AB=O_2\)</span> 及 <span class="arithmatex">\(M=A+\lambda I_2\)</span>，</p>
+<p><strong>Solution.</strong> De <span class="arithmatex">\(AB=O_2\)</span>, on déduit</p>
+<p class="zh"><strong>解答。</strong>由 <span class="arithmatex">\(AB=O_2\)</span>，推出</p>
 <div class="arithmatex">\[
-O_2=AB=A(M-\mu I_2)=A\bigl(A+(\lambda-\mu)I_2\bigr)=A^2+(\lambda-\mu)A,
+A(M-\mu I_2)=O_2,
 \]</div>
-<p>donc <span class="arithmatex">\(A^2=(\mu-\lambda)A\)</span>. On montre par récurrence sur <span class="arithmatex">\(n\geqslant1\)</span> que <span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span> : la propriété est vraie pour <span class="arithmatex">\(n=1\)</span>, et si <span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span>, alors</p>
-<p class="zh">故 <span class="arithmatex">\(A^2=(\mu-\lambda)A\)</span>。对 <span class="arithmatex">\(n\geqslant1\)</span> 归纳证明 <span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span>：<span class="arithmatex">\(n=1\)</span> 时成立；若 <span class="arithmatex">\(A^n=(\mu-\lambda)^{n-1}A\)</span>，则</p>
+<p>donc</p>
+<p class="zh">故</p>
 <div class="arithmatex">\[
-A^{n+1}=A\cdot A^n=(\mu-\lambda)^{n-1}A^2=(\mu-\lambda)^{n}A.
+AM=\mu A.
 \]</div>
-<p>De même, <span class="arithmatex">\(BA=O_2\)</span> donne <span class="arithmatex">\(B(M-\lambda I_2)=O_2\)</span>, d'où <span class="arithmatex">\(B^2=(\lambda-\mu)B\)</span>, puis par récurrence</p>
-<p class="zh">同样，由 <span class="arithmatex">\(BA=O_2\)</span> 得 <span class="arithmatex">\(B(M-\lambda I_2)=O_2\)</span>，从而 <span class="arithmatex">\(B^2=(\lambda-\mu)B\)</span>，再归纳得</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{\forall n\in\mathbb{N}^*,\qquad A^n=(\mu-\lambda)^{n-1}A,\qquad B^n=(\lambda-\mu)^{n-1}B.}
+A^2=A(M-\lambda I_2)=AM-\lambda A=(\mu-\lambda)A.
+\]</div>
+<p>Par récurrence, pour tout <span class="arithmatex">\(n\geqslant1\)</span>,</p>
+<p class="zh">由递推，对一切 <span class="arithmatex">\(n\geqslant1\)</span>，</p>
+<div class="arithmatex">\[
+\boxed{A^n=(\mu-\lambda)^{n-1}A.}
+\]</div>
+<p>De même, en échangeant <span class="arithmatex">\(\lambda\)</span> et <span class="arithmatex">\(\mu\)</span>,</p>
+<p class="zh">同样，交换 <span class="arithmatex">\(\lambda\)</span> 与 <span class="arithmatex">\(\mu\)</span>，</p>
+<div class="arithmatex">\[
+\boxed{B^n=(\lambda-\mu)^{n-1}B\qquad(n\geqslant1).}
 \]</div>
 </div>
 </li>
@@ -6916,21 +6932,21 @@ A^{n+1}=A\cdot A^n=(\mu-\lambda)^{n-1}A^2=(\mu-\lambda)^{n}A.
 <p class="fr-exo">Trouver <span class="arithmatex">\(\alpha,\beta\in\mathbb{R}\)</span> tels que <span class="arithmatex">\(M=\alpha A+\beta B\)</span>. On exprimera <span class="arithmatex">\(\alpha\)</span> et <span class="arithmatex">\(\beta\)</span> en fonction de <span class="arithmatex">\(\lambda\)</span> et <span class="arithmatex">\(\mu\)</span>.</p>
 <p class="zh">求 <span class="arithmatex">\(\alpha,\beta\in\mathbb{R}\)</span> 使 <span class="arithmatex">\(M=\alpha A+\beta B\)</span>。用 <span class="arithmatex">\(\lambda\)</span> 与 <span class="arithmatex">\(\mu\)</span> 表示 <span class="arithmatex">\(\alpha\)</span>、<span class="arithmatex">\(\beta\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En remplaçant <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> par leurs expressions,</p>
-<p class="zh"><strong>解答。</strong>将 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 的表达式代入，</p>
+<p><strong>Solution.</strong> On cherche <span class="arithmatex">\(\alpha,\beta\)</span> tels que</p>
+<p class="zh"><strong>解答。</strong>寻求 <span class="arithmatex">\(\alpha,\beta\)</span> 使</p>
 <div class="arithmatex">\[
-M=\alpha(M-\lambda I_2)+\beta(M-\mu I_2)=(\alpha+\beta)M-(\alpha\lambda+\beta\mu)I_2.
+M=\alpha(M-\lambda I_2)+\beta(M-\mu I_2).
 \]</div>
-<p>Comme <span class="arithmatex">\(M\)</span> n'est pas une matrice scalaire (sinon <span class="arithmatex">\(M=cI_2\)</span> et <span class="arithmatex">\(\delta=c^2\geqslant0\)</span>), les matrices <span class="arithmatex">\(M\)</span> et <span class="arithmatex">\(I_2\)</span> sont linéairement indépendantes. Par identification,</p>
-<p class="zh">由于 <span class="arithmatex">\(M\)</span> 不是数量矩阵（否则 <span class="arithmatex">\(M=cI_2\)</span>，<span class="arithmatex">\(\delta=c^2\geqslant0\)</span>），<span class="arithmatex">\(M\)</span> 与 <span class="arithmatex">\(I_2\)</span> 线性无关。比较系数得</p>
+<p>En identifiant,</p>
+<p class="zh">比较系数得</p>
 <div class="arithmatex">\[
 \alpha+\beta=1,\qquad \alpha\lambda+\beta\mu=0.
 \]</div>
-<p>On résout ce système : <span class="arithmatex">\(\beta=-\dfrac{\lambda}{\mu-\lambda}\)</span> et <span class="arithmatex">\(\alpha=1-\beta=\dfrac{\mu}{\mu-\lambda}\)</span>.</p>
-<p class="zh">解此方程组：<span class="arithmatex">\(\beta=-\dfrac{\lambda}{\mu-\lambda}\)</span>，<span class="arithmatex">\(\alpha=1-\beta=\dfrac{\mu}{\mu-\lambda}\)</span>。</p>
+<p>On obtient</p>
+<p class="zh">解得</p>
 <div class="arithmatex">\[
-\boxed{\alpha=\frac{\mu}{\mu-\lambda},\qquad \beta=-\frac{\lambda}{\mu-\lambda},\qquad
-M=\frac{\mu A-\lambda B}{\mu-\lambda}.}
+\boxed{\alpha=\frac{\mu}{\mu-\lambda},\qquad
+\beta=\frac{\lambda}{\lambda-\mu}.}
 \]</div>
 </div>
 </li>
@@ -6938,15 +6954,15 @@ M=\frac{\mu A-\lambda B}{\mu-\lambda}.}
 <p class="fr-exo">En utilisant le binôme de Newton, montrer que <span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>, <span class="arithmatex">\(M^n=(\alpha A)^n+(\beta B)^n\)</span>.</p>
 <p class="zh">利用牛顿二项式公式证明 <span class="arithmatex">\(\forall n\in\mathbb{N}^*\)</span>，<span class="arithmatex">\(M^n=(\alpha A)^n+(\beta B)^n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(AB=BA=O_2\)</span>, les matrices <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> commutent. La formule du binôme de Newton s'applique :</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(AB=BA=O_2\)</span>，<span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(B\)</span> 可交换，故牛顿二项式公式适用：</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> commutent et que <span class="arithmatex">\(AB=O_2\)</span>, la formule du binôme donne</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(B\)</span> 可交换且 <span class="arithmatex">\(AB=O_2\)</span>，二项式公式给出</p>
 <div class="arithmatex">\[
-(\alpha A+\beta B)^n=\sum_{k=0}^{n}\binom{n}{k}(\alpha A)^k(\beta B)^{n-k}.
+M^n=(\alpha A+\beta B)^n=\sum_{k=0}^{n}\binom{n}{k}(\alpha A)^k(\beta B)^{n-k}.
 \]</div>
-<p>Pour <span class="arithmatex">\(1\leqslant k\leqslant n-1\)</span>, le terme contient le produit <span class="arithmatex">\(A^kB^{n-k}=A^{k-1}(AB)B^{n-k-1}=O_2\)</span>. Seuls subsistent les termes <span class="arithmatex">\(k=0\)</span> et <span class="arithmatex">\(k=n\)</span> :</p>
-<p class="zh">当 <span class="arithmatex">\(1\leqslant k\leqslant n-1\)</span> 时，该项含乘积 <span class="arithmatex">\(A^kB^{n-k}=A^{k-1}(AB)B^{n-k-1}=O_2\)</span>。因此只剩 <span class="arithmatex">\(k=0\)</span> 与 <span class="arithmatex">\(k=n\)</span> 两项：</p>
+<p>Tous les termes avec <span class="arithmatex">\(1\leqslant k\leqslant n-1\)</span> contiennent un facteur <span class="arithmatex">\(AB\)</span> et sont donc nuls. Il reste</p>
+<p class="zh">一切满足 <span class="arithmatex">\(1\leqslant k\leqslant n-1\)</span> 的项都含有因子 <span class="arithmatex">\(AB\)</span>，故为零。剩下</p>
 <div class="arithmatex">\[
-\boxed{\forall n\in\mathbb{N}^*,\qquad M^n=(\alpha A+\beta B)^n=(\alpha A)^n+(\beta B)^n.}
+\boxed{M^n=(\alpha A)^n+(\beta B)^n=\alpha^nA^n+\beta^nB^n.}
 \]</div>
 </div>
 </li>
@@ -6954,52 +6970,48 @@ M=\frac{\mu A-\lambda B}{\mu-\lambda}.}
 <p class="fr-exo">En déduire que, pour tout <span class="arithmatex">\(n\geqslant1\)</span>, <span class="arithmatex">\(M^n\)</span> est de la forme <span class="arithmatex">\(x_nM+y_nI_2\)</span> où les réels <span class="arithmatex">\(x_n,y_n\)</span> s'expriment en fonction de <span class="arithmatex">\(\lambda\)</span>, <span class="arithmatex">\(\mu\)</span> et <span class="arithmatex">\(n\)</span>.</p>
 <p class="zh">由此推出：对一切 <span class="arithmatex">\(n\geqslant1\)</span>，<span class="arithmatex">\(M^n\)</span> 形如 <span class="arithmatex">\(x_nM+y_nI_2\)</span>，其中实数 <span class="arithmatex">\(x_n,y_n\)</span> 用 <span class="arithmatex">\(\lambda\)</span>、<span class="arithmatex">\(\mu\)</span> 与 <span class="arithmatex">\(n\)</span> 表示。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En combinant les questions 4 et 6,</p>
-<p class="zh"><strong>解答。</strong>结合第 4、6 问，</p>
+<p><strong>Solution.</strong> D'après les questions précédentes,</p>
+<p class="zh"><strong>解答。</strong>由前几问，</p>
 <div class="arithmatex">\[
 M^n=\alpha^n(\mu-\lambda)^{n-1}A+\beta^n(\lambda-\mu)^{n-1}B.
 \]</div>
 <p>Or</p>
 <p class="zh">而</p>
 <div class="arithmatex">\[
-\alpha^n(\mu-\lambda)^{n-1}
-=\left(\frac{\mu}{\mu-\lambda}\right)^n(\mu-\lambda)^{n-1}
-=\frac{\mu^n}{\mu-\lambda},
-\]</div>
-<p>et, comme <span class="arithmatex">\((\lambda-\mu)^{n-1}=(-1)^{n-1}(\mu-\lambda)^{n-1}\)</span>,</p>
-<p class="zh">且由于 <span class="arithmatex">\((\lambda-\mu)^{n-1}=(-1)^{n-1}(\mu-\lambda)^{n-1}\)</span>，</p>
-<div class="arithmatex">\[
-\beta^n(\lambda-\mu)^{n-1}
-=\left(-\frac{\lambda}{\mu-\lambda}\right)^n(\lambda-\mu)^{n-1}
-=-\frac{\lambda^n}{\mu-\lambda}.
+A=M-\lambda I_2,\qquad B=M-\mu I_2.
 \]</div>
 <p>Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-M^n=\frac{\mu^nA-\lambda^nB}{\mu-\lambda}
-=\frac{\mu^n(M-\lambda I_2)-\lambda^n(M-\mu I_2)}{\mu-\lambda}.
+M^n=x_nM+y_nI_2,
 \]</div>
-<p>En regroupant les termes en <span class="arithmatex">\(M\)</span> et en <span class="arithmatex">\(I_2\)</span>,</p>
-<p class="zh">合并 <span class="arithmatex">\(M\)</span> 与 <span class="arithmatex">\(I_2\)</span> 的项，</p>
+<p>avec</p>
+<p class="zh">其中</p>
 <div class="arithmatex">\[
-M^n=\frac{\mu^n-\lambda^n}{\mu-\lambda}M
-+\frac{\lambda^n\mu-\lambda\mu^n}{\mu-\lambda}I_2.
+x_n=\alpha^n(\mu-\lambda)^{n-1}+\beta^n(\lambda-\mu)^{n-1},
 \]</div>
-<p>Comme <span class="arithmatex">\(\lambda\mu=\delta\)</span>, on obtient, pour tout <span class="arithmatex">\(n\geqslant1\)</span>,</p>
-<p class="zh">由于 <span class="arithmatex">\(\lambda\mu=\delta\)</span>，对一切 <span class="arithmatex">\(n\geqslant1\)</span> 得到</p>
+<p>et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-\boxed{
-M^n=x_nM+y_nI_2,\qquad
-x_n=\frac{\mu^n-\lambda^n}{\mu-\lambda},\qquad
-y_n=\frac{\delta\left(\lambda^{n-1}-\mu^{n-1}\right)}{\mu-\lambda}.}
+y_n=-\lambda\alpha^n(\mu-\lambda)^{n-1}-\mu\beta^n(\lambda-\mu)^{n-1}.
 \]</div>
-<p>Vérification : pour <span class="arithmatex">\(n=1\)</span>, <span class="arithmatex">\(x_1=1\)</span> et <span class="arithmatex">\(y_1=0\)</span> ; pour <span class="arithmatex">\(n=2\)</span>, <span class="arithmatex">\(x_2=\tau\)</span> et <span class="arithmatex">\(y_2=-\delta\)</span>, ce qui redonne <span class="arithmatex">\(M^2=\tau M-\delta I_2\)</span>.</p>
-<p class="zh">验证：<span class="arithmatex">\(n=1\)</span> 时 <span class="arithmatex">\(x_1=1\)</span>、<span class="arithmatex">\(y_1=0\)</span>；<span class="arithmatex">\(n=2\)</span> 时 <span class="arithmatex">\(x_2=\tau\)</span>、<span class="arithmatex">\(y_2=-\delta\)</span>，正是 <span class="arithmatex">\(M^2=\tau M-\delta I_2\)</span>。</p>
+<p>Avec <span class="arithmatex">\(\alpha=\dfrac{\mu}{\mu-\lambda}\)</span> et <span class="arithmatex">\(\beta=\dfrac{\lambda}{\lambda-\mu}\)</span>, on obtient</p>
+<p class="zh">代入 <span class="arithmatex">\(\alpha=\dfrac{\mu}{\mu-\lambda}\)</span> 与 <span class="arithmatex">\(\beta=\dfrac{\lambda}{\lambda-\mu}\)</span>，得</p>
+<div class="arithmatex">\[
+\boxed{x_n=\frac{\lambda^n-\mu^n}{\lambda-\mu},\qquad
+y_n=\frac{\lambda\mu^n-\mu\lambda^n}{\lambda-\mu}.}
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{M^n=\frac{\lambda^n-\mu^n}{\lambda-\mu}\,M
++\frac{\lambda\mu^n-\mu\lambda^n}{\lambda-\mu}\,I_2\qquad(n\geqslant1).}
+\]</div>
 </div>
 </li>
 </ol>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
-<p class="exo-type">équation matricielle　矩阵方程</p>
+<p class="exo-type">Équation sur les matrices　矩阵方程</p>
 
 <p class="fr-exo">On veut résoudre l'équation matricielle</p>
 <p class="zh">求解矩阵方程</p>
@@ -7013,8 +7025,11 @@ y_n=\frac{\delta\left(\lambda^{n-1}-\mu^{n-1}\right)}{\mu-\lambda}.}
 <p class="fr-exo">Justifier que <span class="arithmatex">\(X\in\mathcal{M}_2(\mathbb{R})\)</span>.</p>
 <p class="zh">说明 <span class="arithmatex">\(X\in\mathcal{M}_2(\mathbb{R})\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> L'équation ne fait intervenir que des puissances de <span class="arithmatex">\(X\)</span> et la matrice <span class="arithmatex">\(U\in\mathcal{M}_2(\mathbb{R})\)</span>. Pour que <span class="arithmatex">\(X^{n+1}\)</span> et <span class="arithmatex">\(X^n\)</span> soient définies, <span class="arithmatex">\(X\)</span> doit être une matrice carrée ; leur somme, qui a la taille de <span class="arithmatex">\(X\)</span>, doit être égale à <span class="arithmatex">\(U\)</span>, donc <span class="arithmatex">\(X\in\mathcal{M}_2(\mathbb{R})\)</span>.</p>
-<p class="zh"><strong>解答。</strong>方程只涉及 <span class="arithmatex">\(X\)</span> 的幂与矩阵 <span class="arithmatex">\(U\in\mathcal{M}_2(\mathbb{R})\)</span>。要使 <span class="arithmatex">\(X^{n+1}\)</span>、<span class="arithmatex">\(X^n\)</span> 有定义，<span class="arithmatex">\(X\)</span> 必须是方阵；而它们的和与 <span class="arithmatex">\(X\)</span> 同阶，又必须等于 <span class="arithmatex">\(U\)</span>，故 <span class="arithmatex">\(X\in\mathcal{M}_2(\mathbb{R})\)</span>。</p>
+<p><strong>Solution.</strong> La matrice <span class="arithmatex">\(X\)</span> doit être carrée pour que <span class="arithmatex">\(X^n\)</span> et <span class="arithmatex">\(X^{n+1}\)</span> soient définies. Si <span class="arithmatex">\(X\in\mathcal{M}_p(\mathbb{R})\)</span>, alors <span class="arithmatex">\(X^{n+1}+X^n\)</span> est une matrice <span class="arithmatex">\(p\times p\)</span>. Or cette matrice est égale à <span class="arithmatex">\(U\in\mathcal{M}_2(\mathbb{R})\)</span>. Donc <span class="arithmatex">\(p=2\)</span>, c'est-à-dire</p>
+<p class="zh"><strong>解答。</strong>要使 <span class="arithmatex">\(X^n\)</span> 与 <span class="arithmatex">\(X^{n+1}\)</span> 有定义，<span class="arithmatex">\(X\)</span> 必须是方阵。若 <span class="arithmatex">\(X\in\mathcal{M}_p(\mathbb{R})\)</span>，则 <span class="arithmatex">\(X^{n+1}+X^n\)</span> 是 <span class="arithmatex">\(p\times p\)</span> 矩阵。而该矩阵等于 <span class="arithmatex">\(U\in\mathcal{M}_2(\mathbb{R})\)</span>。故 <span class="arithmatex">\(p=2\)</span>，即</p>
+<div class="arithmatex">\[
+\boxed{X\in\mathcal{M}_2(\mathbb{R}).}
+\]</div>
 </div>
 </li>
 <li>
@@ -7023,302 +7038,331 @@ y_n=\frac{\delta\left(\lambda^{n-1}-\mu^{n-1}\right)}{\mu-\lambda}.}
 <div class="arithmatex">\[
 (E'_n)\quad Y^{n+1}+Y^n=D
 \]</div>
-<p class="fr-exo"><strong>(a)</strong> Calculer <span class="arithmatex">\(P^2\)</span>. En déduire que <span class="arithmatex">\(P\)</span> est inversible et donner son inverse.</p>
-<p class="zh"><strong>(a)</strong> 计算 <span class="arithmatex">\(P^2\)</span>。由此推出 <span class="arithmatex">\(P\)</span> 可逆并求出其逆。</p>
+<ol>
+<li>
+<p class="fr-exo">Calculer <span class="arithmatex">\(P^2\)</span>. En déduire que <span class="arithmatex">\(P\)</span> est inversible et donner son inverse.</p>
+<p class="zh">计算 <span class="arithmatex">\(P^2\)</span>。由此推出 <span class="arithmatex">\(P\)</span> 可逆并求出其逆。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong></p>
-<p class="zh"><strong>解答。</strong></p>
+<p><strong>Solution.</strong> On calcule</p>
+<p class="zh"><strong>解答。</strong>计算得</p>
 <div class="arithmatex">\[
-P^2=
+P^2=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
 \begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-=
-\begin{pmatrix}2&amp;0\\0&amp;2\end{pmatrix}
-=2I_2.
+=\begin{pmatrix}2&amp;0\\0&amp;2\end{pmatrix}=2I_2.
 \]</div>
-<p>On en déduit <span class="arithmatex">\(P\cdot\frac12P=I_2=\frac12P\cdot P\)</span>, donc <span class="arithmatex">\(P\)</span> est inversible et</p>
-<p class="zh">由此 <span class="arithmatex">\(P\cdot\frac12P=I_2=\frac12P\cdot P\)</span>，故 <span class="arithmatex">\(P\)</span> 可逆，且</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{P^{-1}=\frac12P=
-\begin{pmatrix}\frac12&amp;\frac12\\[3pt]\frac12&amp;-\frac12\end{pmatrix}.}
+\boxed{P^{-1}=\frac12P.}
+\]</div>
+<p>En particulier, <span class="arithmatex">\(P\)</span> est inversible.</p>
+<p class="zh">特别地，<span class="arithmatex">\(P\)</span> 可逆。</p>
+</div>
+</li>
+<li>
+<p class="fr-exo">Calculer <span class="arithmatex">\(P^{-1}UP\)</span>.</p>
+<p class="zh">计算 <span class="arithmatex">\(P^{-1}UP\)</span>。</p>
+<div class="admonition sol">
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
+<div class="arithmatex">\[
+P^{-1}UP=\frac12PUP.
+\]</div>
+<p>Or</p>
+<p class="zh">而</p>
+<div class="arithmatex">\[
+UP=\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}
+\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
+=\begin{pmatrix}2&amp;0\\2&amp;0\end{pmatrix},
+\]</div>
+<p>donc</p>
+<p class="zh">故</p>
+<div class="arithmatex">\[
+PUP=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
+\begin{pmatrix}2&amp;0\\2&amp;0\end{pmatrix}
+=\begin{pmatrix}4&amp;0\\0&amp;0\end{pmatrix}.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{P^{-1}UP=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}=D.}
 \]</div>
 </div>
-<p class="fr-exo"><strong>(b)</strong> Calculer <span class="arithmatex">\(P^{-1}UP\)</span>.</p>
-<p class="zh"><strong>(b)</strong> 计算 <span class="arithmatex">\(P^{-1}UP\)</span>。</p>
+</li>
+<li>
+<p class="fr-exo">Montrer que toutes les solutions de <span class="arithmatex">\((E_n)\)</span> sont de la forme <span class="arithmatex">\(X=PYP^{-1}\)</span> où <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>.</p>
+<p class="zh">证明 <span class="arithmatex">\((E_n)\)</span> 的所有解都可写成 <span class="arithmatex">\(X=PYP^{-1}\)</span>，其中 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En utilisant <span class="arithmatex">\(P^{-1}=\frac12P\)</span>,</p>
-<p class="zh"><strong>解答。</strong>利用 <span class="arithmatex">\(P^{-1}=\frac12P\)</span>，</p>
+<p><strong>Solution.</strong> Soit <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span> et posons <span class="arithmatex">\(X=PYP^{-1}\)</span>. Alors</p>
+<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>，令 <span class="arithmatex">\(X=PYP^{-1}\)</span>。则</p>
 <div class="arithmatex">\[
-P^{-1}UP=\frac12PUP
-=\frac12
-\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}
-\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-=\frac12
-\begin{pmatrix}4&amp;0\\0&amp;0\end{pmatrix}
-=
-\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}.
+X^{n+1}+X^n=P(Y^{n+1}+Y^n)P^{-1}=PDP^{-1}=U,
 \]</div>
+<p>car <span class="arithmatex">\(D=P^{-1}UP\)</span>. Donc <span class="arithmatex">\(X\)</span> est solution de <span class="arithmatex">\((E_n)\)</span>.</p>
+<p class="zh">因为 <span class="arithmatex">\(D=P^{-1}UP\)</span>。故 <span class="arithmatex">\(X\)</span> 是 <span class="arithmatex">\((E_n)\)</span> 的解。</p>
+<p>Réciproquement, si <span class="arithmatex">\(X\)</span> est solution de <span class="arithmatex">\((E_n)\)</span>, posons <span class="arithmatex">\(Y=P^{-1}XP\)</span>. Alors</p>
+<p class="zh">反之，若 <span class="arithmatex">\(X\)</span> 是 <span class="arithmatex">\((E_n)\)</span> 的解，令 <span class="arithmatex">\(Y=P^{-1}XP\)</span>。则</p>
 <div class="arithmatex">\[
-\boxed{P^{-1}UP=D.}
+Y^{n+1}+Y^n=P^{-1}(X^{n+1}+X^n)P=P^{-1}UP=D.
+\]</div>
+<p>Donc <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span> et <span class="arithmatex">\(X=PYP^{-1}\)</span>. Ainsi,</p>
+<p class="zh">故 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span> 且 <span class="arithmatex">\(X=PYP^{-1}\)</span>。因此</p>
+<div class="arithmatex">\[
+\boxed{\text{les solutions de }(E_n)\text{ sont exactement les }X=PYP^{-1},\ Y\in\mathcal{S}'_n.}
 \]</div>
 </div>
-<p class="fr-exo"><strong>(c)</strong> Montrer que toutes les solutions de <span class="arithmatex">\((E_n)\)</span> sont de la forme <span class="arithmatex">\(X=PYP^{-1}\)</span> où <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>.</p>
-<p class="zh"><strong>(c)</strong> 证明 <span class="arithmatex">\((E_n)\)</span> 的所有解都可写成 <span class="arithmatex">\(X=PYP^{-1}\)</span>，其中 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>。</p>
-<div class="admonition sol">
-<p><strong>Solution.</strong> Soit <span class="arithmatex">\(X\)</span> une solution de <span class="arithmatex">\((E_n)\)</span> et posons <span class="arithmatex">\(Y=P^{-1}XP\)</span>, c'est-à-dire <span class="arithmatex">\(X=PYP^{-1}\)</span>. Pour tout <span class="arithmatex">\(k\in\mathbb{N}\)</span>, <span class="arithmatex">\(X^k=PY^kP^{-1}\)</span>, donc</p>
-<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(X\)</span> 为 <span class="arithmatex">\((E_n)\)</span> 的解，令 <span class="arithmatex">\(Y=P^{-1}XP\)</span>，即 <span class="arithmatex">\(X=PYP^{-1}\)</span>。对任意 <span class="arithmatex">\(k\in\mathbb{N}\)</span>，<span class="arithmatex">\(X^k=PY^kP^{-1}\)</span>，故</p>
-<div class="arithmatex">\[
-P\left(Y^{n+1}+Y^n\right)P^{-1}=X^{n+1}+X^n=U.
-\]</div>
-<p>En multipliant à gauche par <span class="arithmatex">\(P^{-1}\)</span> et à droite par <span class="arithmatex">\(P\)</span>,</p>
-<p class="zh">左乘 <span class="arithmatex">\(P^{-1}\)</span>、右乘 <span class="arithmatex">\(P\)</span>，</p>
-<div class="arithmatex">\[
-Y^{n+1}+Y^n=P^{-1}UP=D,
-\]</div>
-<p>donc <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>. Réciproquement, si <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>, alors <span class="arithmatex">\(X=PYP^{-1}\)</span> vérifie <span class="arithmatex">\(X^{n+1}+X^n=PDP^{-1}=U\)</span> car <span class="arithmatex">\(U=PDP^{-1}\)</span>. Les solutions de <span class="arithmatex">\((E_n)\)</span> sont donc exactement les <span class="arithmatex">\(X=PYP^{-1}\)</span> avec <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>.</p>
-<p class="zh">故 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>。反之，若 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>，则 <span class="arithmatex">\(X=PYP^{-1}\)</span> 满足 <span class="arithmatex">\(X^{n+1}+X^n=PDP^{-1}=U\)</span>，因为 <span class="arithmatex">\(U=PDP^{-1}\)</span>。因此 <span class="arithmatex">\((E_n)\)</span> 的解恰为所有 <span class="arithmatex">\(X=PYP^{-1}\)</span>（<span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>）。</p>
-<div class="arithmatex">\[
-\boxed{\text{Les solutions de }(E_n)\text{ sont les }X=PYP^{-1},\ Y\in\mathcal{S}'_n.}
-\]</div>
-</div>
+</li>
+</ol>
 </li>
 <li>
 <p class="fr-exo">On fixe <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>, et on pose <span class="arithmatex">\(\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=Y\)</span>.</p>
 <p class="zh">固定 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>，并记 <span class="arithmatex">\(\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}=Y\)</span>。</p>
-<p class="fr-exo"><strong>(a)</strong> Justifier que <span class="arithmatex">\(Y\)</span> et <span class="arithmatex">\(D\)</span> commutent.</p>
-<p class="zh"><strong>(a)</strong> 说明 <span class="arithmatex">\(Y\)</span> 与 <span class="arithmatex">\(D\)</span> 可交换。</p>
+<ol>
+<li>
+<p class="fr-exo">Justifier que <span class="arithmatex">\(Y\)</span> et <span class="arithmatex">\(D\)</span> commutent.</p>
+<p class="zh">说明 <span class="arithmatex">\(Y\)</span> 与 <span class="arithmatex">\(D\)</span> 可交换。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>,</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(Y\in\mathcal{S}'_n\)</span>，</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-D=Y^{n+1}+Y^n=Y^n(Y+I_2)=(Y+I_2)Y^n.
+D=Y^{n+1}+Y^n.
 \]</div>
-<p>La matrice <span class="arithmatex">\(D\)</span> est donc un polynôme en <span class="arithmatex">\(Y\)</span> ; elle commute avec <span class="arithmatex">\(Y\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(D\)</span> 是 <span class="arithmatex">\(Y\)</span> 的多项式，故与 <span class="arithmatex">\(Y\)</span> 可交换。</p>
+<p>Donc <span class="arithmatex">\(D\)</span> est un polynôme en <span class="arithmatex">\(Y\)</span>, et par conséquent <span class="arithmatex">\(D\)</span> commute avec <span class="arithmatex">\(Y\)</span> :</p>
+<p class="zh">故 <span class="arithmatex">\(D\)</span> 是 <span class="arithmatex">\(Y\)</span> 的多项式，因此 <span class="arithmatex">\(D\)</span> 与 <span class="arithmatex">\(Y\)</span> 可交换：</p>
 <div class="arithmatex">\[
 \boxed{YD=DY.}
 \]</div>
 </div>
-<p class="fr-exo"><strong>(b)</strong> En déduire que <span class="arithmatex">\(b=c=0\)</span>.</p>
-<p class="zh"><strong>(b)</strong> 由此推出 <span class="arithmatex">\(b=c=0\)</span>。</p>
+</li>
+<li>
+<p class="fr-exo">En déduire que <span class="arithmatex">\(b=c=0\)</span>.</p>
+<p class="zh">由此推出 <span class="arithmatex">\(b=c=0\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En écrivant <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\)</span> et <span class="arithmatex">\(D=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}\)</span>,</p>
-<p class="zh"><strong>解答。</strong>写出 <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}\)</span>、<span class="arithmatex">\(D=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}\)</span>，</p>
+<p><strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解答。</strong>写出</p>
 <div class="arithmatex">\[
-YD=
-\begin{pmatrix}2a&amp;0\\2c&amp;0\end{pmatrix},
-\qquad
-DY=
-\begin{pmatrix}2a&amp;2b\\0&amp;0\end{pmatrix}.
+Y=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix},\qquad D=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}.
 \]</div>
-<p>L'égalité <span class="arithmatex">\(YD=DY\)</span> impose <span class="arithmatex">\(2b=0\)</span> et <span class="arithmatex">\(2c=0\)</span>, donc <span class="arithmatex">\(b=c=0\)</span>. Ainsi <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}\)</span> est diagonale.</p>
-<p class="zh">由 <span class="arithmatex">\(YD=DY\)</span> 得 <span class="arithmatex">\(2b=0\)</span>、<span class="arithmatex">\(2c=0\)</span>，故 <span class="arithmatex">\(b=c=0\)</span>。因此 <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}\)</span> 为对角矩阵。</p>
+<p>Alors</p>
+<p class="zh">则</p>
+<div class="arithmatex">\[
+YD=\begin{pmatrix}2a&amp;0\\2c&amp;0\end{pmatrix},\qquad
+DY=\begin{pmatrix}2a&amp;2b\\0&amp;0\end{pmatrix}.
+\]</div>
+<p>L'égalité <span class="arithmatex">\(YD=DY\)</span> donne</p>
+<p class="zh">等式 <span class="arithmatex">\(YD=DY\)</span> 给出</p>
+<div class="arithmatex">\[
+2b=0,\qquad 2c=0,
+\]</div>
+<p>donc</p>
+<p class="zh">故</p>
 <div class="arithmatex">\[
 \boxed{b=c=0.}
 \]</div>
+<p>Ainsi <span class="arithmatex">\(Y\)</span> est diagonale.</p>
+<p class="zh">因此 <span class="arithmatex">\(Y\)</span> 为对角矩阵。</p>
 </div>
-<p class="fr-exo"><strong>(c)</strong> Montrer que <span class="arithmatex">\(a\)</span> est solution de <span class="arithmatex">\((E''_n)\quad x^{n+1}+x^n=2\)</span>.</p>
-<p class="zh"><strong>(c)</strong> 证明 <span class="arithmatex">\(a\)</span> 是方程 <span class="arithmatex">\((E''_n)\quad x^{n+1}+x^n=2\)</span> 的解。</p>
+</li>
+<li>
+<p class="fr-exo">Montrer que <span class="arithmatex">\(a\)</span> est solution de <span class="arithmatex">\((E''_n)\quad x^{n+1}+x^n=2\)</span>.</p>
+<p class="zh">证明 <span class="arithmatex">\(a\)</span> 是方程 <span class="arithmatex">\((E''_n)\quad x^{n+1}+x^n=2\)</span> 的解。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Pour <span class="arithmatex">\(Y=\operatorname{Diag}(a,d)\)</span>, on a <span class="arithmatex">\(Y^k=\operatorname{Diag}(a^k,d^k)\)</span>, donc</p>
-<p class="zh"><strong>解答。</strong>对 <span class="arithmatex">\(Y=\operatorname{Diag}(a,d)\)</span>，有 <span class="arithmatex">\(Y^k=\operatorname{Diag}(a^k,d^k)\)</span>，故</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}\)</span>, on a</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}\)</span>，有</p>
 <div class="arithmatex">\[
-Y^{n+1}+Y^n=\operatorname{Diag}\left(a^{n+1}+a^n,\ d^{n+1}+d^n\right)=D=\operatorname{Diag}(2,0).
+Y^{n+1}+Y^n=\begin{pmatrix}a^{n+1}+a^n&amp;0\\0&amp;d^{n+1}+d^n\end{pmatrix}.
 \]</div>
-<p>En identifiant le premier coefficient,</p>
-<p class="zh">比较第一个系数，</p>
+<p>Or cette matrice est égale à <span class="arithmatex">\(D=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}\)</span>. Donc</p>
+<p class="zh">而该矩阵等于 <span class="arithmatex">\(D=\begin{pmatrix}2&amp;0\\0&amp;0\end{pmatrix}\)</span>。故</p>
 <div class="arithmatex">\[
-\boxed{a^{n+1}+a^n=2.}
+a^{n+1}+a^n=2.
 \]</div>
-</div>
-<p class="fr-exo"><strong>(d)</strong> Quelles sont les valeurs possibles pour <span class="arithmatex">\(d\)</span> ?</p>
-<p class="zh"><strong>(d)</strong> <span class="arithmatex">\(d\)</span> 可能取哪些值？</p>
-<div class="admonition sol">
-<p><strong>Solution.</strong> En identifiant le second coefficient,</p>
-<p class="zh"><strong>解答。</strong>比较第二个系数，</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-d^{n+1}+d^n=0\iff d^n(d+1)=0.
-\]</div>
-<p>Comme <span class="arithmatex">\(n\geqslant1\)</span>, on en déduit <span class="arithmatex">\(d=0\)</span> ou <span class="arithmatex">\(d=-1\)</span>.</p>
-<p class="zh">由于 <span class="arithmatex">\(n\geqslant1\)</span>，故 <span class="arithmatex">\(d=0\)</span> 或 <span class="arithmatex">\(d=-1\)</span>。</p>
-<div class="arithmatex">\[
-\boxed{d\in\{0,-1\}.}
+\boxed{a\ \text{est solution de }(E''_n):\ x^{n+1}+x^n=2.}
 \]</div>
 </div>
 </li>
 <li>
+<p class="fr-exo">Quelles sont les valeurs possibles pour <span class="arithmatex">\(d\)</span> ?</p>
+<p class="zh"><span class="arithmatex">\(d\)</span> 可能取哪些值？</p>
+<div class="admonition sol">
+<p><strong>Solution.</strong> On a également</p>
+<p class="zh"><strong>解答。</strong>同样有</p>
+<div class="arithmatex">\[
+d^{n+1}+d^n=0,
+\]</div>
+<p>c'est-à-dire</p>
+<p class="zh">即</p>
+<div class="arithmatex">\[
+d^n(d+1)=0.
+\]</div>
+<p>Comme <span class="arithmatex">\(n\geqslant1\)</span>, on en déduit</p>
+<p class="zh">由于 <span class="arithmatex">\(n\geqslant1\)</span>，推出</p>
+<div class="arithmatex">\[
+\boxed{d=0\quad\text{ou}\quad d=-1.}
+\]</div>
+</div>
+</li>
+</ol>
+</li>
+<li>
 <p class="fr-exo">On considère la fonction <span class="arithmatex">\(f_n:x\mapsto x^{n+1}+x^n\)</span>.</p>
 <p class="zh">考虑函数 <span class="arithmatex">\(f_n:x\mapsto x^{n+1}+x^n\)</span>。</p>
-<p class="fr-exo"><strong>(a)</strong> Étudier la fonction <span class="arithmatex">\(f_n\)</span> selon la parité de <span class="arithmatex">\(n\)</span>.</p>
-<p class="zh"><strong>(a)</strong> 按 <span class="arithmatex">\(n\)</span> 的奇偶性研究函数 <span class="arithmatex">\(f_n\)</span>。</p>
+<ol>
+<li>
+<p class="fr-exo">Étudier la fonction <span class="arithmatex">\(f_n\)</span> selon la parité de <span class="arithmatex">\(n\)</span>.</p>
+<p class="zh">按 <span class="arithmatex">\(n\)</span> 的奇偶性研究函数 <span class="arithmatex">\(f_n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> La fonction <span class="arithmatex">\(f_n(x)=x^n(x+1)\)</span> est définie et dérivable sur <span class="arithmatex">\(\mathbb{R}\)</span>, et</p>
-<p class="zh"><strong>解答。</strong>函数 <span class="arithmatex">\(f_n(x)=x^n(x+1)\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上可导，且</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-f_n'(x)=(n+1)x^n+nx^{n-1}=x^{n-1}\bigl((n+1)x+n\bigr).
+f_n(x)=x^n(x+1),\qquad f_n'(x)=x^{n-1}\bigl((n+1)x+n\bigr).
 \]</div>
-<p>Les points critiques sont <span class="arithmatex">\(x=0\)</span> et <span class="arithmatex">\(x=-\dfrac{n}{n+1}\)</span>. Le signe de <span class="arithmatex">\(f_n'\)</span> dépend de la parité de <span class="arithmatex">\(n-1\)</span>.</p>
-<p class="zh">临界点为 <span class="arithmatex">\(x=0\)</span> 与 <span class="arithmatex">\(x=-\dfrac{n}{n+1}\)</span>。<span class="arithmatex">\(f_n'\)</span> 的符号取决于 <span class="arithmatex">\(n-1\)</span> 的奇偶性。</p>
-<p><strong>Cas <span class="arithmatex">\(n\)</span> pair.</strong> Alors <span class="arithmatex">\(n-1\)</span> est impair : <span class="arithmatex">\(x^{n-1}\)</span> est du signe de <span class="arithmatex">\(x\)</span>. On obtient :</p>
-<p class="zh"><strong>情形 <span class="arithmatex">\(n\)</span> 为偶数。</strong> 此时 <span class="arithmatex">\(n-1\)</span> 为奇数：<span class="arithmatex">\(x^{n-1}\)</span> 与 <span class="arithmatex">\(x\)</span> 同号。可得：</p>
-<ul>
-<li>sur <span class="arithmatex">\(\left]-\infty,-\frac{n}{n+1}\right]\)</span>, <span class="arithmatex">\(f_n\)</span> croît de <span class="arithmatex">\(-\infty\)</span> à <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}\)</span> ;</li>
-</ul>
-<p class="zh">在 <span class="arithmatex">\(\left]-\infty,-\frac{n}{n+1}\right]\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(-\infty\)</span> 递增到 <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}\)</span>；</p>
-<ul>
-<li>sur <span class="arithmatex">\(\left[-\frac{n}{n+1},0\right]\)</span>, <span class="arithmatex">\(f_n\)</span> décroît de <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}\)</span> à <span class="arithmatex">\(0\)</span> ;</li>
-</ul>
-<p class="zh">在 <span class="arithmatex">\(\left[-\frac{n}{n+1},0\right]\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}\)</span> 递减到 <span class="arithmatex">\(0\)</span>；</p>
-<ul>
-<li>sur <span class="arithmatex">\([0,+\infty[\)</span>, <span class="arithmatex">\(f_n\)</span> croît de <span class="arithmatex">\(0\)</span> à <span class="arithmatex">\(+\infty\)</span>.</li>
-</ul>
-<p class="zh">在 <span class="arithmatex">\([0,+\infty[\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(0\)</span> 递增到 <span class="arithmatex">\(+\infty\)</span>。</p>
-<p>Le maximum local vaut <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}=\left(\frac{n}{n+1}\right)^n\frac{1}{n+1}&lt;1&lt;2\)</span>. La fonction ne prend donc la valeur <span class="arithmatex">\(2\)</span> que sur <span class="arithmatex">\([0,+\infty[\)</span>, où elle est strictement croissante.</p>
-<p class="zh">局部最大值为 <span class="arithmatex">\(\frac{n^n}{(n+1)^{n+1}}=\left(\frac{n}{n+1}\right)^n\frac{1}{n+1}&lt;1&lt;2\)</span>。因此 <span class="arithmatex">\(f_n\)</span> 只在 <span class="arithmatex">\([0,+\infty[\)</span> 上取到值 <span class="arithmatex">\(2\)</span>，且在该区间严格递增。</p>
-<p><strong>Cas <span class="arithmatex">\(n\)</span> impair.</strong> Alors <span class="arithmatex">\(n-1\)</span> est pair : <span class="arithmatex">\(x^{n-1}\geqslant0\)</span>. On obtient :</p>
-<p class="zh"><strong>情形 <span class="arithmatex">\(n\)</span> 为奇数。</strong> 此时 <span class="arithmatex">\(n-1\)</span> 为偶数：<span class="arithmatex">\(x^{n-1}\geqslant0\)</span>。可得：</p>
-<ul>
-<li>sur <span class="arithmatex">\(\left]-\infty,-\frac{n}{n+1}\right]\)</span>, <span class="arithmatex">\(f_n\)</span> décroît de <span class="arithmatex">\(+\infty\)</span> à <span class="arithmatex">\(-\frac{n^n}{(n+1)^{n+1}}\)</span> ;</li>
-</ul>
-<p class="zh">在 <span class="arithmatex">\(\left]-\infty,-\frac{n}{n+1}\right]\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(+\infty\)</span> 递减到 <span class="arithmatex">\(-\frac{n^n}{(n+1)^{n+1}}\)</span>；</p>
-<ul>
-<li>sur <span class="arithmatex">\(\left[-\frac{n}{n+1},+\infty\right[\)</span>, <span class="arithmatex">\(f_n\)</span> croît de <span class="arithmatex">\(-\frac{n^n}{(n+1)^{n+1}}\)</span> à <span class="arithmatex">\(+\infty\)</span> (la dérivée s'annule en <span class="arithmatex">\(0\)</span> sans changer de signe).</li>
-</ul>
-<p class="zh">在 <span class="arithmatex">\(\left[-\frac{n}{n+1},+\infty\right[\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(-\frac{n^n}{(n+1)^{n+1}}\)</span> 递增到 <span class="arithmatex">\(+\infty\)</span>（导数在 <span class="arithmatex">\(0\)</span> 处为零但不改变符号）。</p>
-<p>Le minimum local est négatif, donc la droite d'équation <span class="arithmatex">\(y=2\)</span> coupe la courbe une fois sur chaque branche monotone.</p>
-<p class="zh">局部最小值为负数，因此直线 <span class="arithmatex">\(y=2\)</span> 与曲线在每条单调分支上各相交一次。</p>
+<p>La dérivée s'annule en <span class="arithmatex">\(x=0\)</span> et en <span class="arithmatex">\(x=-\dfrac{n}{n+1}\)</span>.</p>
+<p class="zh">导数在 <span class="arithmatex">\(x=0\)</span> 与 <span class="arithmatex">\(x=-\dfrac{n}{n+1}\)</span> 处为零。</p>
+<p>Si <span class="arithmatex">\(n\)</span> est pair, on obtient le tableau de variation suivant :</p>
+<p class="zh">若 <span class="arithmatex">\(n\)</span> 为偶数，得如下变化表：</p>
 <div class="arithmatex">\[
-\boxed{
-\begin{aligned}
-&amp;n\ \text{pair} : &amp;&amp; f_n\ \text{admet un maximum local } \frac{n^n}{(n+1)^{n+1}}\text{ et un minimum local } 0;\\
-&amp;n\ \text{impair} : &amp;&amp; f_n\ \text{admet un minimum local } -\frac{n^n}{(n+1)^{n+1}}.
-\end{aligned}}
+\begin{array}{c|ccccccc}
+x &amp; -\infty &amp; &amp; -\frac{n}{n+1} &amp; &amp; 0 &amp; &amp; +\infty\\ \hline
+f_n'(x) &amp; &amp; + &amp; 0 &amp; - &amp; 0 &amp; + &amp; \\ \hline
+f_n(x) &amp; -\infty &amp; \nearrow &amp; \frac{n^n}{(n+1)^{n+1}} &amp; \searrow &amp; 0 &amp; \nearrow &amp; +\infty
+\end{array}
+\]</div>
+<p>Si <span class="arithmatex">\(n\)</span> est impair, on obtient le tableau de variation suivant :</p>
+<p class="zh">若 <span class="arithmatex">\(n\)</span> 为奇数，得如下变化表：</p>
+<div class="arithmatex">\[
+\begin{array}{c|ccccccc}
+x &amp; -\infty &amp; &amp; -\frac{n}{n+1} &amp; &amp; 0 &amp; &amp; +\infty\\ \hline
+f_n'(x) &amp; &amp; - &amp; 0 &amp; + &amp; 0 &amp; + &amp; \\ \hline
+f_n(x) &amp; +\infty &amp; \searrow &amp; -\frac{n^n}{(n+1)^{n+1}} &amp; \nearrow &amp; 0 &amp; \nearrow &amp; +\infty
+\end{array}
 \]</div>
 </div>
-<p class="fr-exo"><strong>(b)</strong> Déterminer le nombre de solutions de <span class="arithmatex">\((E''_n)\)</span>.</p>
-<p class="zh"><strong>(b)</strong> 确定 <span class="arithmatex">\((E''_n)\)</span> 的解的个数。</p>
+</li>
+<li>
+<p class="fr-exo">Déterminer le nombre de solutions de <span class="arithmatex">\((E''_n)\)</span>.</p>
+<p class="zh">确定 <span class="arithmatex">\((E''_n)\)</span> 的解的个数。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> L'équation <span class="arithmatex">\((E''_n)\)</span> s'écrit <span class="arithmatex">\(f_n(x)=2\)</span>. D'après l'étude précédente :</p>
-<p class="zh"><strong>解答。</strong>方程 <span class="arithmatex">\((E''_n)\)</span> 即 <span class="arithmatex">\(f_n(x)=2\)</span>。由上述研究：</p>
+<p><strong>Solution.</strong> D'après les tableaux de variation :</p>
+<p class="zh"><strong>解答。</strong>由变化表：</p>
 <ul>
-<li>si <span class="arithmatex">\(n\)</span> est pair, <span class="arithmatex">\(f_n\)</span> ne dépasse pas son maximum local <span class="arithmatex">\(&lt;2\)</span> sur <span class="arithmatex">\(\mathbb{R}_-^*\)</span> et croît strictement de <span class="arithmatex">\(0\)</span> à <span class="arithmatex">\(+\infty\)</span> sur <span class="arithmatex">\([0,+\infty[\)</span> : il y a exactement une solution, positive ;</li>
+<li>si <span class="arithmatex">\(n\)</span> est pair, le maximum sur <span class="arithmatex">\(]-\infty,0]\)</span> vaut <span class="arithmatex">\(\dfrac{n^n}{(n+1)^{n+1}}&lt;2\)</span>. Donc <span class="arithmatex">\(f_n(x)=2\)</span> n'a pas de solution négative. Sur <span class="arithmatex">\([0,+\infty[\)</span>, <span class="arithmatex">\(f_n\)</span> est strictement croissante de <span class="arithmatex">\(0\)</span> à <span class="arithmatex">\(+\infty\)</span>, donc l'équation <span class="arithmatex">\(f_n(x)=2\)</span> admet une unique solution positive.</li>
 </ul>
-<p class="zh">若 <span class="arithmatex">\(n\)</span> 为偶数，<span class="arithmatex">\(f_n\)</span> 在 <span class="arithmatex">\(\mathbb{R}_-^*\)</span> 上不超过其局部最大值 <span class="arithmatex">\(&lt;2\)</span>，而在 <span class="arithmatex">\([0,+\infty[\)</span> 上从 <span class="arithmatex">\(0\)</span> 严格递增到 <span class="arithmatex">\(+\infty\)</span>：恰有一个解，且为正数；</p>
+<p class="zh">若 <span class="arithmatex">\(n\)</span> 为偶数，在 <span class="arithmatex">\(]-\infty,0]\)</span> 上的最大值为 <span class="arithmatex">\(\dfrac{n^n}{(n+1)^{n+1}}&lt;2\)</span>。因此 <span class="arithmatex">\(f_n(x)=2\)</span> 没有负解。在 <span class="arithmatex">\([0,+\infty[\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(0\)</span> 严格递增到 <span class="arithmatex">\(+\infty\)</span>，故方程 <span class="arithmatex">\(f_n(x)=2\)</span> 有唯一正解。</p>
 <ul>
-<li>si <span class="arithmatex">\(n\)</span> est impair, <span class="arithmatex">\(f_n\)</span> décroît de <span class="arithmatex">\(+\infty\)</span> à un minimum négatif puis croît jusqu'à <span class="arithmatex">\(+\infty\)</span> : il y a exactement deux solutions, l'une négative et l'autre positive.</li>
+<li>si <span class="arithmatex">\(n\)</span> est impair, <span class="arithmatex">\(f_n\)</span> est strictement décroissante de <span class="arithmatex">\(+\infty\)</span> à une valeur négative sur <span class="arithmatex">\(]-\infty,-\frac{n}{n+1}]\)</span>, donc l'équation <span class="arithmatex">\(f_n(x)=2\)</span> admet une unique solution négative. Sur <span class="arithmatex">\([0,+\infty[\)</span>, <span class="arithmatex">\(f_n\)</span> est strictement croissante de <span class="arithmatex">\(0\)</span> à <span class="arithmatex">\(+\infty\)</span>, donc l'équation admet une unique solution positive.</li>
 </ul>
-<p class="zh">若 <span class="arithmatex">\(n\)</span> 为奇数，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(+\infty\)</span> 递减到负的最小值，再递增到 <span class="arithmatex">\(+\infty\)</span>：恰有两个解，一负一正。</p>
+<p class="zh">若 <span class="arithmatex">\(n\)</span> 为奇数，<span class="arithmatex">\(f_n\)</span> 在 <span class="arithmatex">\(]-\infty,-\frac{n}{n+1}]\)</span> 上从 <span class="arithmatex">\(+\infty\)</span> 严格递减到负值，故方程 <span class="arithmatex">\(f_n(x)=2\)</span> 有唯一负解。在 <span class="arithmatex">\([0,+\infty[\)</span> 上，<span class="arithmatex">\(f_n\)</span> 从 <span class="arithmatex">\(0\)</span> 严格递增到 <span class="arithmatex">\(+\infty\)</span>，故方程有唯一正解。</p>
 <div class="arithmatex">\[
 \boxed{
-\#(E''_n)=
-\begin{cases}
-1 &amp; \text{si } n \text{ est pair},\\[2pt]
-2 &amp; \text{si } n \text{ est impair}.
-\end{cases}}
+  \begin{cases}
+  n\ \text{pair} : &amp; (E''_n)\ \text{a une seule solution réelle};\\
+  n\ \text{impair} : &amp; (E''_n)\ \text{a deux solutions réelles}.
+  \end{cases}}
 \]</div>
 </div>
+</li>
+</ol>
 </li>
 <li>
 <p class="fr-exo">Dans le cas <span class="arithmatex">\(n=3\)</span>, on note <span class="arithmatex">\(\alpha\)</span> la solution négative de <span class="arithmatex">\((E''_3)\)</span>. Déterminer les solutions de <span class="arithmatex">\((E'_3)\)</span> puis celles de <span class="arithmatex">\((E_3)\)</span> en exprimant leurs coefficients à l'aide de <span class="arithmatex">\(\alpha\)</span>.</p>
 <p class="zh">当 <span class="arithmatex">\(n=3\)</span> 时，记 <span class="arithmatex">\(\alpha\)</span> 为 <span class="arithmatex">\((E''_3)\)</span> 的负解。求 <span class="arithmatex">\((E'_3)\)</span> 的解，再求 <span class="arithmatex">\((E_3)\)</span> 的解，并用 <span class="arithmatex">\(\alpha\)</span> 表示其系数。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Pour <span class="arithmatex">\(n=3\)</span>, l'équation <span class="arithmatex">\((E''_3)\)</span> s'écrit <span class="arithmatex">\(x^4+x^3=2\)</span>, c'est-à-dire <span class="arithmatex">\(x^4+x^3-2=0\)</span>. On factorise :</p>
-<p class="zh"><strong>解答。</strong>当 <span class="arithmatex">\(n=3\)</span> 时，<span class="arithmatex">\((E''_3)\)</span> 为 <span class="arithmatex">\(x^4+x^3=2\)</span>，即 <span class="arithmatex">\(x^4+x^3-2=0\)</span>。因式分解：</p>
+<p><strong>Solution.</strong> Pour <span class="arithmatex">\(n=3\)</span>, l'équation <span class="arithmatex">\((E''_3)\)</span> est</p>
+<p class="zh"><strong>解答。</strong>当 <span class="arithmatex">\(n=3\)</span> 时，方程 <span class="arithmatex">\((E''_3)\)</span> 为</p>
 <div class="arithmatex">\[
-x^4+x^3-2=(x-1)(x^3+2x^2+2x+2).
+x^4+x^3=2.
 \]</div>
-<p>Le facteur cubique est strictement croissant (sa dérivée <span class="arithmatex">\(3x^2+4x+2\)</span> a pour discriminant <span class="arithmatex">\(-8&lt;0\)</span>) et change de signe entre <span class="arithmatex">\(-2\)</span> et <span class="arithmatex">\(-\frac34\)</span> ; il admet donc une unique racine réelle, qui est <span class="arithmatex">\(\alpha\in\left]-2,-\frac34\right[\)</span>. Ainsi</p>
-<p class="zh">三次因子严格递增（其导数 <span class="arithmatex">\(3x^2+4x+2\)</span> 的判别式为 <span class="arithmatex">\(-8&lt;0\)</span>），且在 <span class="arithmatex">\(-2\)</span> 与 <span class="arithmatex">\(-\frac34\)</span> 之间变号，故有唯一实根 <span class="arithmatex">\(\alpha\in\left]-2,-\frac34\right[\)</span>。因此</p>
+<p>La solution positive est <span class="arithmatex">\(1\)</span>, et la solution négative est notée <span class="arithmatex">\(\alpha\)</span>. Donc</p>
+<p class="zh">正解为 <span class="arithmatex">\(1\)</span>，负解记为 <span class="arithmatex">\(\alpha\)</span>。因此</p>
 <div class="arithmatex">\[
-\boxed{(E''_3)\ \text{a pour solutions}\ x=1\ \text{et}\ x=\alpha.}
+\alpha^4+\alpha^3=2,\qquad \alpha&lt;-1.
 \]</div>
-<p>Les solutions <span class="arithmatex">\(Y\in\mathcal{S}'_3\)</span> sont les matrices diagonales <span class="arithmatex">\(\operatorname{Diag}(a,d)\)</span> avec <span class="arithmatex">\(a\in\{1,\alpha\}\)</span> et <span class="arithmatex">\(d\in\{0,-1\}\)</span> :</p>
-<p class="zh"><span class="arithmatex">\(\mathcal{S}'_3\)</span> 中的解为对角矩阵 <span class="arithmatex">\(\operatorname{Diag}(a,d)\)</span>，其中 <span class="arithmatex">\(a\in\{1,\alpha\}\)</span>、<span class="arithmatex">\(d\in\{0,-1\}\)</span>：</p>
+<p>D'après les questions précédentes, <span class="arithmatex">\(Y\in\mathcal{S}'_3\)</span> est diagonale :</p>
+<p class="zh">由前几问，<span class="arithmatex">\(Y\in\mathcal{S}'_3\)</span> 为对角矩阵：</p>
+<div class="arithmatex">\[
+Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix},
+\]</div>
+<p>avec</p>
+<p class="zh">其中</p>
+<div class="arithmatex">\[
+a\in\{1,\alpha\},\qquad d\in\{0,-1\}.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\mathcal{S}'_3=
 \left\{
-\operatorname{Diag}(1,0),\
-\operatorname{Diag}(1,-1),\
-\operatorname{Diag}(\alpha,0),\
-\operatorname{Diag}(\alpha,-1)
+\begin{pmatrix}1&amp;0\\0&amp;0\end{pmatrix},
+\begin{pmatrix}1&amp;0\\0&amp;-1\end{pmatrix},
+\begin{pmatrix}\alpha&amp;0\\0&amp;0\end{pmatrix},
+\begin{pmatrix}\alpha&amp;0\\0&amp;-1\end{pmatrix}
 \right\}.}
 \]</div>
-<p>Pour <span class="arithmatex">\(Y=\operatorname{Diag}(a,d)\)</span>, la question 2(c) donne <span class="arithmatex">\(X=PYP^{-1}=\frac12PYP\)</span>, et</p>
-<p class="zh">对 <span class="arithmatex">\(Y=\operatorname{Diag}(a,d)\)</span>，由第 2(c) 问，<span class="arithmatex">\(X=PYP^{-1}=\frac12PYP\)</span>，且</p>
+<p>Les solutions de <span class="arithmatex">\((E_3)\)</span> sont <span class="arithmatex">\(X=PYP^{-1}\)</span>, avec <span class="arithmatex">\(P^{-1}=\frac12P\)</span>. Pour</p>
+<p class="zh"><span class="arithmatex">\((E_3)\)</span> 的解为 <span class="arithmatex">\(X=PYP^{-1}\)</span>，其中 <span class="arithmatex">\(P^{-1}=\frac12P\)</span>。对</p>
 <div class="arithmatex">\[
-PYP=
-\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix}
-\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}
-=
-\begin{pmatrix}a+d&amp;a-d\\a-d&amp;a+d\end{pmatrix},
+Y=\begin{pmatrix}a&amp;0\\0&amp;d\end{pmatrix},
 \]</div>
-<p>d'où</p>
-<p class="zh">故</p>
+<p>on obtient</p>
+<p class="zh">得到</p>
 <div class="arithmatex">\[
-X=\frac12
-\begin{pmatrix}
-a+d &amp; a-d\\
-a-d &amp; a+d
-\end{pmatrix}.
+X=\frac12\begin{pmatrix}a+d&amp;a-d\\a-d&amp;a+d\end{pmatrix}.
 \]</div>
-<p>En remplaçant <span class="arithmatex">\((a,d)\)</span> par les quatre couples possibles, on obtient les solutions de <span class="arithmatex">\((E_3)\)</span> :</p>
-<p class="zh">将四组 <span class="arithmatex">\((a,d)\)</span> 代入，即得 <span class="arithmatex">\((E_3)\)</span> 的解：</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{
-\begin{aligned}
-X&amp;=\frac12\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}
-\quad\text{ou}\quad
-X=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix},\\
-X&amp;=\frac{\alpha}{2}\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}
-\quad\text{ou}\quad
-X=\frac12\begin{pmatrix}\alpha-1&amp;\alpha+1\\ \alpha+1&amp;\alpha-1\end{pmatrix}.
-\end{aligned}}
+\boxed{\mathcal{S}_3=
+\left\{
+\frac12\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix},
+\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix},
+\frac{\alpha}{2}\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix},
+\frac12\begin{pmatrix}\alpha-1&amp;\alpha+1\\ \alpha+1&amp;\alpha-1\end{pmatrix}
+\right\}.}
 \]</div>
-<p>On vérifie que chacune de ces quatre matrices satisfait bien <span class="arithmatex">\(X^4+X^3=U\)</span>.</p>
-<p class="zh">可验证这四个矩阵都满足 <span class="arithmatex">\(X^4+X^3=U\)</span>。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrices triangulaires supérieures　上三角矩阵</p>
+<p class="exo-type">Matrices triangulaires supérieures　上三角矩阵</p>
 
 <p class="fr-exo">On considère la matrice <span class="arithmatex">\(U=\begin{pmatrix}1&amp;u_1&amp;u_2\\0&amp;1&amp;u_3\\0&amp;0&amp;1\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>.</p>
 <p class="zh">考虑矩阵 <span class="arithmatex">\(U=\begin{pmatrix}1&amp;u_1&amp;u_2\\0&amp;1&amp;u_3\\0&amp;0&amp;1\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>。</p>
 <p class="fr-exo">Calculer l'inverse de <span class="arithmatex">\(U\)</span> sachant qu'il est du type <span class="arithmatex">\(U'=\begin{pmatrix}1&amp;u'_1&amp;u'_2\\0&amp;1&amp;u'_3\\0&amp;0&amp;1\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>.</p>
 <p class="zh">已知 <span class="arithmatex">\(U\)</span> 的逆形如 <span class="arithmatex">\(U'=\begin{pmatrix}1&amp;u'_1&amp;u'_2\\0&amp;1&amp;u'_3\\0&amp;0&amp;1\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>，求 <span class="arithmatex">\(U^{-1}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On impose <span class="arithmatex">\(UU'=I_3\)</span>. En développant le produit,</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(UU'=I_3\)</span>。展开乘积，</p>
+<p><strong>Solution.</strong> On cherche <span class="arithmatex">\(U'\)</span> de la forme</p>
+<p class="zh"><strong>解答。</strong>寻求形如</p>
 <div class="arithmatex">\[
-UU'=
-\begin{pmatrix}1&amp;u_1&amp;u_2\\0&amp;1&amp;u_3\\0&amp;0&amp;1\end{pmatrix}
-\begin{pmatrix}1&amp;u'_1&amp;u'_2\\0&amp;1&amp;u'_3\\0&amp;0&amp;1\end{pmatrix}
-=
-\begin{pmatrix}
-1 &amp; u_1+u'_1 &amp; u_2+u_1u'_3+u'_2\\
-0 &amp; 1 &amp; u_3+u'_3\\
-0 &amp; 0 &amp; 1
-\end{pmatrix}.
+U'=\begin{pmatrix}1&amp;u'_1&amp;u'_2\\0&amp;1&amp;u'_3\\0&amp;0&amp;1\end{pmatrix}
 \]</div>
-<p>En identifiant à <span class="arithmatex">\(I_3\)</span>,</p>
-<p class="zh">与 <span class="arithmatex">\(I_3\)</span> 比较，</p>
+<p>telle que <span class="arithmatex">\(UU'=I_3\)</span>. En effectuant le produit, on obtient</p>
+<p class="zh">的 <span class="arithmatex">\(U'\)</span>，使 <span class="arithmatex">\(UU'=I_3\)</span>。作乘积得</p>
 <div class="arithmatex">\[
-u_1+u'_1=0,\qquad u_3+u'_3=0,\qquad u_2+u_1u'_3+u'_2=0.
+\begin{cases}
+u'_1+u_1=0,\\
+u'_2+u_1u'_3+u_2=0,\\
+u'_3+u_3=0.
+\end{cases}
 \]</div>
-<p>D'où <span class="arithmatex">\(u'_1=-u_1\)</span>, <span class="arithmatex">\(u'_3=-u_3\)</span> et <span class="arithmatex">\(u'_2=-u_2+u_1u_3\)</span>. On vérifie alors que <span class="arithmatex">\(U'U=I_3\)</span> avec ces valeurs ; par conséquent</p>
-<p class="zh">故 <span class="arithmatex">\(u'_1=-u_1\)</span>、<span class="arithmatex">\(u'_3=-u_3\)</span>、<span class="arithmatex">\(u'_2=-u_2+u_1u_3\)</span>。用这些值可验证 <span class="arithmatex">\(U'U=I_3\)</span>；因此</p>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+u'_1=-u_1,\qquad u'_3=-u_3,\qquad u'_2=u_1u_3-u_2.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
 \boxed{U^{-1}=
 \begin{pmatrix}
-1 &amp; -u_1 &amp; u_1u_3-u_2\\
-0 &amp; 1 &amp; -u_3\\
-0 &amp; 0 &amp; 1
+1&amp;-u_1&amp;u_1u_3-u_2\\
+0&amp;1&amp;-u_3\\
+0&amp;0&amp;1
 \end{pmatrix}.}
 \]</div>
-<p>On peut aussi écrire <span class="arithmatex">\(U=I_3+N\)</span> avec <span class="arithmatex">\(N=\begin{pmatrix}0&amp;u_1&amp;u_2\\0&amp;0&amp;u_3\\0&amp;0&amp;0\end{pmatrix}\)</span> nilpotente d'indice au plus <span class="arithmatex">\(3\)</span> : <span class="arithmatex">\(U^{-1}=I_3-N+N^2\)</span>.</p>
-<p class="zh">也可写成 <span class="arithmatex">\(U=I_3+N\)</span>，其中 <span class="arithmatex">\(N=\begin{pmatrix}0&amp;u_1&amp;u_2\\0&amp;0&amp;u_3\\0&amp;0&amp;0\end{pmatrix}\)</span> 是幂零指数至多为 <span class="arithmatex">\(3\)</span> 的矩阵，从而 <span class="arithmatex">\(U^{-1}=I_3-N+N^2\)</span>。</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>重点词汇</span></p>
@@ -7342,7 +7386,7 @@ u_1+u'_1=0,\qquad u_3+u'_3=0,\qquad u_2+u_1u'_3+u'_2=0.
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充习题</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
-<p class="exo-type">suites et matrices　数列与矩阵</p>
+<p class="exo-type">Suites et matrices　数列与矩阵</p>
 
 <p class="fr-exo">Soient <span class="arithmatex">\(\mu\geqslant0\)</span>, et <span class="arithmatex">\((a_n),(b_n),(c_n)\)</span> trois suites définies par <span class="arithmatex">\((a_0,b_0,c_0)\in\mathbb{R}^3\)</span> et <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span></p>
 <p class="zh">设 <span class="arithmatex">\(\mu\geqslant0\)</span>，三个数列 <span class="arithmatex">\((a_n),(b_n),(c_n)\)</span> 由 <span class="arithmatex">\((a_0,b_0,c_0)\in\mathbb{R}^3\)</span> 及 <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span> 定义：</p>
@@ -7358,18 +7402,8 @@ c_{n+1}=\frac{a_n+b_n+\mu c_n}{\mu+2}.
 <p class="fr-exo">Déterminer la matrice <span class="arithmatex">\(M\in\mathcal{M}_3(\mathbb{R})\)</span> telle que <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span>, <span class="arithmatex">\(X_{n+1}=MX_n\)</span>.</p>
 <p class="zh">求矩阵 <span class="arithmatex">\(M\in\mathcal{M}_3(\mathbb{R})\)</span>，使 <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span>，<span class="arithmatex">\(X_{n+1}=MX_n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Par identification des coefficients des trois formules,</p>
-<p class="zh"><strong>解答。</strong>比较三个公式的系数，</p>
-<div class="arithmatex">\[
-X_{n+1}=
-\frac{1}{\mu+2}
-\begin{pmatrix}
-\mu&amp;1&amp;1\\
-1&amp;\mu&amp;1\\
-1&amp;1&amp;\mu
-\end{pmatrix}
-X_n.
-\]</div>
+<p><strong>Solution.</strong> On lit directement</p>
+<p class="zh"><strong>解答。</strong>直接读出</p>
 <div class="arithmatex">\[
 \boxed{M=\frac{1}{\mu+2}
 \begin{pmatrix}
@@ -7384,15 +7418,15 @@ X_n.
 <p class="fr-exo">Montrer que <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span>, <span class="arithmatex">\(X_n=M^nX_0\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(\forall n\in\mathbb{N}\)</span>，<span class="arithmatex">\(X_n=M^nX_0\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On procède par récurrence sur <span class="arithmatex">\(n\)</span>. Pour <span class="arithmatex">\(n=0\)</span>, <span class="arithmatex">\(X_0=M^0X_0\)</span>. Si <span class="arithmatex">\(X_n=M^nX_0\)</span>, alors</p>
-<p class="zh"><strong>解答。</strong>对 <span class="arithmatex">\(n\)</span> 归纳。<span class="arithmatex">\(n=0\)</span> 时 <span class="arithmatex">\(X_0=M^0X_0\)</span>。若 <span class="arithmatex">\(X_n=M^nX_0\)</span>，则</p>
+<p><strong>Solution.</strong> On a <span class="arithmatex">\(X_1=MX_0\)</span>. Si <span class="arithmatex">\(X_n=M^nX_0\)</span>, alors</p>
+<p class="zh"><strong>解答。</strong><span class="arithmatex">\(X_1=MX_0\)</span>。若 <span class="arithmatex">\(X_n=M^nX_0\)</span>，则</p>
 <div class="arithmatex">\[
 X_{n+1}=MX_n=MM^nX_0=M^{n+1}X_0.
 \]</div>
-<p>D'où, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>, <span class="arithmatex">\(X_n=M^nX_0\)</span>.</p>
-<p class="zh">故对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，<span class="arithmatex">\(X_n=M^nX_0\)</span>。</p>
+<p>Par récurrence, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
+<p class="zh">由递推，对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{\forall n\in\mathbb{N},\quad X_n=M^nX_0.}
+\boxed{X_n=M^nX_0.}
 \]</div>
 </div>
 </li>
@@ -7400,32 +7434,33 @@ X_{n+1}=MX_n=MM^nX_0=M^{n+1}X_0.
 <p class="fr-exo">Calculer <span class="arithmatex">\(M^n\)</span> en fonction de <span class="arithmatex">\(n\in\mathbb{N}\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(M^n\)</span>（用 <span class="arithmatex">\(n\in\mathbb{N}\)</span> 表示）。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Posons <span class="arithmatex">\(J=\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}\)</span>. Alors <span class="arithmatex">\(J^2=3J\)</span> et</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(J=\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}\)</span>，则 <span class="arithmatex">\(J^2=3J\)</span>，且</p>
+<p><strong>Solution.</strong> Posons</p>
+<p class="zh"><strong>解答。</strong>令</p>
 <div class="arithmatex">\[
-M=\frac{1}{\mu+2}\bigl((\mu-1)I_3+J\bigr).
+J=\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}.
 \]</div>
-<p>Comme <span class="arithmatex">\(I_3\)</span> et <span class="arithmatex">\(J\)</span> commutent, la formule du binôme de Newton donne</p>
-<p class="zh">由于 <span class="arithmatex">\(I_3\)</span> 与 <span class="arithmatex">\(J\)</span> 可交换，由牛顿二项式公式</p>
+<p>Alors</p>
+<p class="zh">则</p>
 <div class="arithmatex">\[
-M^n=\frac{1}{(\mu+2)^n}\sum_{k=0}^{n}\binom{n}{k}(\mu-1)^{n-k}J^k.
+M=\alpha I_3+\beta J,\qquad
+\alpha=\frac{\mu-1}{\mu+2},\qquad \beta=\frac{1}{\mu+2}.
 \]</div>
-<p>Or <span class="arithmatex">\(J^0=I_3\)</span> et, pour <span class="arithmatex">\(k\geqslant1\)</span>, <span class="arithmatex">\(J^k=3^{k-1}J\)</span>. Donc</p>
-<p class="zh">而 <span class="arithmatex">\(J^0=I_3\)</span>，且对 <span class="arithmatex">\(k\geqslant1\)</span> 有 <span class="arithmatex">\(J^k=3^{k-1}J\)</span>。故</p>
+<p>On a <span class="arithmatex">\(J^2=3J\)</span>, donc pour <span class="arithmatex">\(p\geqslant1\)</span>, <span class="arithmatex">\(J^p=3^{p-1}J\)</span>. Comme <span class="arithmatex">\(I_3\)</span> et <span class="arithmatex">\(J\)</span> commutent,</p>
+<p class="zh">有 <span class="arithmatex">\(J^2=3J\)</span>，故对 <span class="arithmatex">\(p\geqslant1\)</span>，<span class="arithmatex">\(J^p=3^{p-1}J\)</span>。由于 <span class="arithmatex">\(I_3\)</span> 与 <span class="arithmatex">\(J\)</span> 可交换，</p>
 <div class="arithmatex">\[
-M^n=\frac{1}{(\mu+2)^n}\left((\mu-1)^nI_3
-+\frac{1}{3}\left((\mu+2)^n-(\mu-1)^n\right)J\right).
+M^n=\alpha^nI_3+\beta\left(\sum_{k=1}^{n}\binom{n}{k}\alpha^{n-k}(3\beta)^{k-1}\right)J.
 \]</div>
-<p>En posant <span class="arithmatex">\(r=\dfrac{\mu-1}{\mu+2}\)</span>,</p>
-<p class="zh">令 <span class="arithmatex">\(r=\dfrac{\mu-1}{\mu+2}\)</span>，则</p>
+<p>Or <span class="arithmatex">\(\alpha+3\beta=1\)</span>, donc</p>
+<p class="zh">而 <span class="arithmatex">\(\alpha+3\beta=1\)</span>，故</p>
 <div class="arithmatex">\[
-\boxed{M^n=r^nI_3+\frac{1-r^n}{3}J
-=
-\begin{pmatrix}
-\dfrac{1+2r^n}{3} &amp; \dfrac{1-r^n}{3} &amp; \dfrac{1-r^n}{3}\\[8pt]
-\dfrac{1-r^n}{3} &amp; \dfrac{1+2r^n}{3} &amp; \dfrac{1-r^n}{3}\\[8pt]
-\dfrac{1-r^n}{3} &amp; \dfrac{1-r^n}{3} &amp; \dfrac{1+2r^n}{3}
-\end{pmatrix}.}
+M^n=\alpha^nI_3+\frac{1-\alpha^n}{3}J.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{M^n=\left(\frac{\mu-1}{\mu+2}\right)^n I_3
++\frac{1-\left(\frac{\mu-1}{\mu+2}\right)^n}{3}
+\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}.}
 \]</div>
 </div>
 </li>
@@ -7433,22 +7468,28 @@ M^n=\frac{1}{(\mu+2)^n}\left((\mu-1)^nI_3
 <p class="fr-exo">Calculer <span class="arithmatex">\(a_n\)</span> en fonction de <span class="arithmatex">\(n\in\mathbb{N}\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(a_n\)</span>（用 <span class="arithmatex">\(n\in\mathbb{N}\)</span> 表示）。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> La première ligne de <span class="arithmatex">\(X_n=M^nX_0\)</span> donne</p>
-<p class="zh"><strong>解答。</strong>由 <span class="arithmatex">\(X_n=M^nX_0\)</span> 的第一行，</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(X_n=M^nX_0\)</span>, la première composante vaut</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(X_n=M^nX_0\)</span>，第一个分量等于</p>
 <div class="arithmatex">\[
-a_n=\frac{1+2r^n}{3}a_0+\frac{1-r^n}{3}b_0+\frac{1-r^n}{3}c_0.
+a_n=\left(\alpha^n+\frac{1-\alpha^n}{3}\right)a_0
++\frac{1-\alpha^n}{3}b_0+\frac{1-\alpha^n}{3}c_0,
 \]</div>
-<p>En regroupant,</p>
-<p class="zh">合并同类项，</p>
+<p>avec</p>
+<p class="zh">其中</p>
 <div class="arithmatex">\[
-a_n=\frac{a_0+b_0+c_0+r^n(2a_0-b_0-c_0)}{3}.
+\alpha=\frac{\mu-1}{\mu+2}.
 \]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{a_n=\frac{a_0+b_0+c_0}{3}+r^n\,\frac{2a_0-b_0-c_0}{3},
-\qquad r=\frac{\mu-1}{\mu+2}.}
+\boxed{a_n=\frac{1+2\alpha^n}{3}a_0+\frac{1-\alpha^n}{3}(b_0+c_0),
+\qquad \alpha=\frac{\mu-1}{\mu+2}.}
 \]</div>
-<p>Vérification : pour <span class="arithmatex">\(n=0\)</span>, on retrouve bien <span class="arithmatex">\(a_0\)</span>.</p>
-<p class="zh">验证：当 <span class="arithmatex">\(n=0\)</span> 时确实回到 <span class="arithmatex">\(a_0\)</span>。</p>
+<p>On peut aussi écrire</p>
+<p class="zh">也可写成</p>
+<div class="arithmatex">\[
+\boxed{a_n=\frac{a_0+b_0+c_0+\alpha^n(2a_0-b_0-c_0)}{3}.}
+\]</div>
 </div>
 </li>
 </ol>

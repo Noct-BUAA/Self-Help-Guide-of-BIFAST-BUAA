@@ -6887,7 +6887,7 @@
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">预备习题</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
-<p class="exo-type">produits de matrices rectangulaires　矩形矩阵的乘积</p>
+<p class="exo-type">Produits de matrices rectangulaires　矩形矩阵的乘积</p>
 
 <p class="fr-exo">On considère les matrices</p>
 <p class="zh">考虑下列矩阵：</p>
@@ -6900,36 +6900,25 @@ D=\begin{pmatrix}4&amp;2\end{pmatrix}.
 <p class="fr-exo">Faire une liste de tous les produits deux à deux possibles de ces matrices, puis les calculer.</p>
 <p class="zh">列出这些矩阵两两之间所有可能的乘积，然后逐一计算。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Notons les formats : <span class="arithmatex">\(A\)</span> est de taille <span class="arithmatex">\(2\times2\)</span>, <span class="arithmatex">\(B\)</span> de taille <span class="arithmatex">\(3\times1\)</span>, <span class="arithmatex">\(C\)</span> de taille <span class="arithmatex">\(2\times3\)</span> et <span class="arithmatex">\(D\)</span> de taille <span class="arithmatex">\(1\times2\)</span>. Un produit <span class="arithmatex">\(XY\)</span> n'est défini que si le nombre de colonnes de <span class="arithmatex">\(X\)</span> est égal au nombre de lignes de <span class="arithmatex">\(Y\)</span>.</p>
-<p class="zh"><strong>解答。</strong>记各矩阵的尺寸：<span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(2\times2\)</span>，<span class="arithmatex">\(B\)</span> 为 <span class="arithmatex">\(3\times1\)</span>，<span class="arithmatex">\(C\)</span> 为 <span class="arithmatex">\(2\times3\)</span>，<span class="arithmatex">\(D\)</span> 为 <span class="arithmatex">\(1\times2\)</span>。乘积 <span class="arithmatex">\(XY\)</span> 有定义，当且仅当 <span class="arithmatex">\(X\)</span> 的列数等于 <span class="arithmatex">\(Y\)</span> 的行数。</p>
-<p>En examinant les seize produits ordonnés possibles, seuls six sont définis : <span class="arithmatex">\(AA\)</span>, <span class="arithmatex">\(AC\)</span>, <span class="arithmatex">\(BD\)</span>, <span class="arithmatex">\(CB\)</span>, <span class="arithmatex">\(DA\)</span> et <span class="arithmatex">\(DC\)</span>. Les dix autres — <span class="arithmatex">\(AB\)</span>, <span class="arithmatex">\(AD\)</span>, <span class="arithmatex">\(BA\)</span>, <span class="arithmatex">\(BB\)</span>, <span class="arithmatex">\(BC\)</span>, <span class="arithmatex">\(CA\)</span>, <span class="arithmatex">\(C{}C\)</span>, <span class="arithmatex">\(CD\)</span>, <span class="arithmatex">\(DB\)</span>, <span class="arithmatex">\(DD\)</span> — ne sont pas définis.</p>
-<p class="zh">考察十六个有序乘积，只有六个有定义：<span class="arithmatex">\(AA\)</span>、<span class="arithmatex">\(AC\)</span>、<span class="arithmatex">\(BD\)</span>、<span class="arithmatex">\(CB\)</span>、<span class="arithmatex">\(DA\)</span>、<span class="arithmatex">\(DC\)</span>。其余十个——<span class="arithmatex">\(AB\)</span>、<span class="arithmatex">\(AD\)</span>、<span class="arithmatex">\(BA\)</span>、<span class="arithmatex">\(BB\)</span>、<span class="arithmatex">\(BC\)</span>、<span class="arithmatex">\(CA\)</span>、<span class="arithmatex">\(C{}C\)</span>、<span class="arithmatex">\(CD\)</span>、<span class="arithmatex">\(DB\)</span>、<span class="arithmatex">\(DD\)</span>——均无定义。</p>
-<p>Calculons par exemple <span class="arithmatex">\(AC\)</span> : le coefficient d'indice <span class="arithmatex">\((i,j)\)</span> s'obtient en multipliant la <span class="arithmatex">\(i\)</span>-ème ligne de <span class="arithmatex">\(A\)</span> par la <span class="arithmatex">\(j\)</span>-ème colonne de <span class="arithmatex">\(C\)</span>.</p>
-<p class="zh">例如计算 <span class="arithmatex">\(AC\)</span>：第 <span class="arithmatex">\((i,j)\)</span> 个系数等于 <span class="arithmatex">\(A\)</span> 的第 <span class="arithmatex">\(i\)</span> 行与 <span class="arithmatex">\(C\)</span> 的第 <span class="arithmatex">\(j\)</span> 列之积。</p>
+<p><strong>Solution.</strong> Les produits possibles sont ceux pour lesquels le nombre de colonnes de la première matrice est égal au nombre de lignes de la seconde. On remarque que</p>
+<p class="zh"><strong>解答。</strong>乘积有定义，当且仅当第一个矩阵的列数等于第二个矩阵的行数。注意</p>
 <div class="arithmatex">\[
-AC=\begin{pmatrix}
-(-1)\cdot0+1\cdot1 &amp; (-1)\cdot2+1\cdot(-2) &amp; (-1)\cdot(-1)+1\cdot3\\
-1\cdot0+(-1)\cdot1 &amp; 1\cdot2+(-1)\cdot(-2) &amp; 1\cdot(-1)+(-1)\cdot3
-\end{pmatrix}
-=\begin{pmatrix}1&amp;-4&amp;4\\-1&amp;4&amp;-4\end{pmatrix}.
+A\in\mathcal{M}_{2,2}(\mathbb{R}),\qquad
+B\in\mathcal{M}_{3,1}(\mathbb{R}),\qquad
+C\in\mathcal{M}_{2,3}(\mathbb{R}),\qquad
+D\in\mathcal{M}_{1,2}(\mathbb{R}).
 \]</div>
-<p>Les cinq autres produits valent :</p>
-<p class="zh">其余五个乘积为：</p>
+<p>On obtient donc les six produits suivants :</p>
+<p class="zh">因此得到以下六个乘积：</p>
 <div class="arithmatex">\[
-AA=\begin{pmatrix}2&amp;-2\\-2&amp;2\end{pmatrix},\qquad
-BD=\begin{pmatrix}4&amp;2\\8&amp;4\\12&amp;6\end{pmatrix},\qquad
-CB=\begin{pmatrix}1\\6\end{pmatrix},
+A^2,\qquad AC,\qquad BD,\qquad CB,\qquad DA,\qquad DC.
 \]</div>
-<div class="arithmatex">\[
-DA=\begin{pmatrix}-2&amp;2\end{pmatrix},\qquad
-DC=\begin{pmatrix}2&amp;4&amp;2\end{pmatrix}.
-\]</div>
-<p>D'où la liste complète des produits définis :</p>
-<p class="zh">因此所有有定义的乘积为：</p>
+<p>On calcule :</p>
+<p class="zh">计算得：</p>
 <div class="arithmatex">\[
 \boxed{
 \begin{gathered}
-AA=\begin{pmatrix}2&amp;-2\\-2&amp;2\end{pmatrix},\quad
+A^2=\begin{pmatrix}2&amp;-2\\-2&amp;2\end{pmatrix},\quad
 AC=\begin{pmatrix}1&amp;-4&amp;4\\-1&amp;4&amp;-4\end{pmatrix},\quad
 BD=\begin{pmatrix}4&amp;2\\8&amp;4\\12&amp;6\end{pmatrix},\\[4pt]
 CB=\begin{pmatrix}1\\6\end{pmatrix},\quad
@@ -6937,11 +6926,11 @@ DA=\begin{pmatrix}-2&amp;2\end{pmatrix},\quad
 DC=\begin{pmatrix}2&amp;4&amp;2\end{pmatrix}.
 \end{gathered}}
 \]</div>
-<p>On remarque que <span class="arithmatex">\(AA=2A\)</span>, relation qui sera utilisée à l'exercice 3. Notons aussi que l'ordre des facteurs importe : <span class="arithmatex">\(AD\)</span> n'est pas défini, alors que <span class="arithmatex">\(DA\)</span> l'est.</p>
-<p class="zh">注意 <span class="arithmatex">\(AA=2A\)</span>，这一关系将在练习 3 中使用。还要注意因子的顺序很重要：<span class="arithmatex">\(AD\)</span> 无定义，而 <span class="arithmatex">\(DA\)</span> 有定义。</p>
+<p>Les autres produits ne sont pas définis pour des raisons de dimensions.</p>
+<p class="zh">其余乘积因维数不相容而无定义。</p>
 </div>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
-<p class="exo-type">transposée de matrice　矩阵的转置</p>
+<p class="exo-type">Transposée de matrice　矩阵的转置</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(A\in\mathcal{M}_{m,n}(\mathbb{R})\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(A\in\mathcal{M}_{m,n}(\mathbb{R})\)</span>。</p>
@@ -6950,24 +6939,36 @@ DC=\begin{pmatrix}2&amp;4&amp;2\end{pmatrix}.
 <p class="fr-exo">Dans le cas <span class="arithmatex">\(m=1\)</span>, calculer le réel <span class="arithmatex">\(AA^T\)</span> en fonction des coefficients de <span class="arithmatex">\(A=(a_{1,j})\)</span>.</p>
 <p class="zh">当 <span class="arithmatex">\(m=1\)</span> 时，用 <span class="arithmatex">\(A=(a_{1,j})\)</span> 的系数表示并计算实数 <span class="arithmatex">\(AA^T\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Pour <span class="arithmatex">\(m=1\)</span>, la matrice <span class="arithmatex">\(A\)</span> est une matrice ligne <span class="arithmatex">\(A=(a_{1,1}\ \cdots\ a_{1,n})\)</span>. Sa transposée est la matrice colonne des <span class="arithmatex">\(a_{1,j}\)</span>, donc <span class="arithmatex">\(AA^T\)</span> est la matrice <span class="arithmatex">\(1\times1\)</span></p>
-<p class="zh"><strong>解答。</strong>当 <span class="arithmatex">\(m=1\)</span> 时，<span class="arithmatex">\(A\)</span> 是行矩阵 <span class="arithmatex">\(A=(a_{1,1}\ \cdots\ a_{1,n})\)</span>。其转置为各 <span class="arithmatex">\(a_{1,j}\)</span> 组成的列矩阵，因此 <span class="arithmatex">\(AA^T\)</span> 是 <span class="arithmatex">\(1\times1\)</span> 矩阵</p>
+<p><strong>Solution.</strong> Si <span class="arithmatex">\(m=1\)</span>, alors <span class="arithmatex">\(A=(a_{1,1}\ \cdots\ a_{1,n})\)</span> et <span class="arithmatex">\(A^T\)</span> est le vecteur colonne des <span class="arithmatex">\(a_{1,i}\)</span>. Donc</p>
+<p class="zh"><strong>解答。</strong>若 <span class="arithmatex">\(m=1\)</span>，则 <span class="arithmatex">\(A=(a_{1,1}\ \cdots\ a_{1,n})\)</span>，而 <span class="arithmatex">\(A^T\)</span> 是由各 <span class="arithmatex">\(a_{1,i}\)</span> 组成的列向量。因此</p>
 <div class="arithmatex">\[
-\boxed{AA^T=\sum_{j=1}^{n}a_{1,j}^{2}}.
+\boxed{AA^T=\sum_{k=1}^{n}a_{1,k}^{2}}.
 \]</div>
+<p>En particulier, <span class="arithmatex">\(AA^T\geqslant0\)</span>, avec égalité si et seulement si tous les <span class="arithmatex">\(a_{1,j}\)</span> sont nuls.</p>
+<p class="zh">特别地，<span class="arithmatex">\(AA^T\geqslant0\)</span>，且等号成立当且仅当所有 <span class="arithmatex">\(a_{1,j}\)</span> 为零。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo">Dans le cas général, démontrer que <span class="arithmatex">\(AA^T=0\implies A=0\)</span>.</p>
 <p class="zh">在一般情形下，证明 <span class="arithmatex">\(AA^T=0\implies A=0\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Le coefficient diagonal d'indice <span class="arithmatex">\((i,i)\)</span> de <span class="arithmatex">\(AA^T\)</span> est le produit de la <span class="arithmatex">\(i\)</span>-ème ligne de <span class="arithmatex">\(A\)</span> par la <span class="arithmatex">\(i\)</span>-ème colonne de <span class="arithmatex">\(A^T\)</span>, c'est-à-dire par la <span class="arithmatex">\(i\)</span>-ème ligne de <span class="arithmatex">\(A\)</span> :</p>
-<p class="zh"><strong>解答。</strong><span class="arithmatex">\(AA^T\)</span> 的第 <span class="arithmatex">\((i,i)\)</span> 个对角系数等于 <span class="arithmatex">\(A\)</span> 的第 <span class="arithmatex">\(i\)</span> 行与 <span class="arithmatex">\(A^T\)</span> 的第 <span class="arithmatex">\(i\)</span> 列（即 <span class="arithmatex">\(A\)</span> 的第 <span class="arithmatex">\(i\)</span> 行）之积：</p>
+<p><strong>Solution.</strong> Notons <span class="arithmatex">\(A=(a_{i,j})\)</span>. Alors <span class="arithmatex">\(A^T=(a_{j,i})\)</span> et la matrice <span class="arithmatex">\(AA^T\)</span> a pour coefficients</p>
+<p class="zh"><strong>解答。</strong>记 <span class="arithmatex">\(A=(a_{i,j})\)</span>。则 <span class="arithmatex">\(A^T=(a_{j,i})\)</span>，且矩阵 <span class="arithmatex">\(AA^T\)</span> 的系数为</p>
 <div class="arithmatex">\[
-(AA^T)_{i,i}=\sum_{j=1}^{n}a_{i,j}^{2}.
+(AA^T)_{i,j}=\sum_{k=1}^{n}a_{i,k}a_{j,k}.
 \]</div>
-<p>Si <span class="arithmatex">\(AA^T=0\)</span>, alors tous ces coefficients sont nuls. Une somme de carrés de réels est nulle si et seulement si chaque terme est nul, donc <span class="arithmatex">\(a_{i,j}=0\)</span> pour tous <span class="arithmatex">\(i,j\)</span>, c'est-à-dire <span class="arithmatex">\(A=0\)</span>.</p>
-<p class="zh">若 <span class="arithmatex">\(AA^T=0\)</span>，则所有这些系数为零。实数平方和为零当且仅当每一项为零，故对一切 <span class="arithmatex">\(i,j\)</span> 有 <span class="arithmatex">\(a_{i,j}=0\)</span>，即 <span class="arithmatex">\(A=0\)</span>。</p>
+<p>En particulier, sur la diagonale,</p>
+<p class="zh">特别地，在对角线上，</p>
+<div class="arithmatex">\[
+(AA^T)_{i,i}=\sum_{k=1}^{n}a_{i,k}^{2}.
+\]</div>
+<p>Si <span class="arithmatex">\(AA^T=0\)</span>, alors tous ces coefficients diagonaux sont nuls. Pour chaque <span class="arithmatex">\(i\)</span>, on a donc</p>
+<p class="zh">若 <span class="arithmatex">\(AA^T=0\)</span>，则所有这些对角系数为零。于是对每个 <span class="arithmatex">\(i\)</span>，有</p>
+<div class="arithmatex">\[
+\sum_{j=1}^{n}a_{i,j}^{2}=0.
+\]</div>
+<p>Comme les <span class="arithmatex">\(a_{i,j}\)</span> sont réels, chacun est nul. Ainsi <span class="arithmatex">\(A=0\)</span>.</p>
+<p class="zh">由于 <span class="arithmatex">\(a_{i,j}\)</span> 为实数，每一项都为零。故 <span class="arithmatex">\(A=0\)</span>。</p>
 <div class="arithmatex">\[
 \boxed{AA^T=0\implies A=0}.
 \]</div>
@@ -6977,33 +6978,34 @@ DC=\begin{pmatrix}2&amp;4&amp;2\end{pmatrix}.
 <p class="fr-exo">Cette implication est-elle encore vraie si <span class="arithmatex">\(A\in\mathcal{M}_{m,n}(\mathbb{C})\)</span> ?</p>
 <p class="zh">若 <span class="arithmatex">\(A\in\mathcal{M}_{m,n}(\mathbb{C})\)</span>，该蕴含关系是否仍然成立？</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Sur <span class="arithmatex">\(\mathbb{C}\)</span>, l'implication est fausse : le contre-exemple suivant le prouve.</p>
-<p class="zh"><strong>解答。</strong>在 <span class="arithmatex">\(\mathbb{C}\)</span> 上该蕴含关系不成立：下面的反例即可说明。</p>
+<p><strong>Solution.</strong> Non. Sur <span class="arithmatex">\(\mathbb{C}\)</span>, la transposée n'est pas la transposée conjuguée. Par exemple, pour</p>
+<p class="zh"><strong>解答。</strong>不成立。在 <span class="arithmatex">\(\mathbb{C}\)</span> 上，转置并非共轭转置。例如取</p>
 <div class="arithmatex">\[
 A=\begin{pmatrix}1&amp;i\end{pmatrix}\in\mathcal{M}_{1,2}(\mathbb{C}),
-\qquad
-AA^T=1\cdot1+i\cdot i=1+i^{2}=0,
-\qquad
-A\neq0.
 \]</div>
+<p>on a</p>
+<p class="zh">有</p>
+<div class="arithmatex">\[
+AA^T=(1\quad i)\begin{pmatrix}1\\ i\end{pmatrix}=1+i^{2}=0,
+\]</div>
+<p>alors que <span class="arithmatex">\(A\neq0\)</span>.</p>
+<p class="zh">而 <span class="arithmatex">\(A\neq0\)</span>。</p>
 <div class="arithmatex">\[
 \boxed{\text{Non : }A=\begin{pmatrix}1&amp;i\end{pmatrix}\text{ est un contre-exemple.}}
 \]</div>
-<p>La démonstration de la question 2 utilise en effet la positivité des carrés, qui n'a pas de sens pour les nombres complexes. Avec la transposée conjuguée <span class="arithmatex">\(\overline{A}^{T}\)</span>, l'implication redevient vraie.</p>
-<p class="zh">第 2 问的证明确实用到了平方的非负性，而这对复数没有意义。若改用共轭转置 <span class="arithmatex">\(\overline{A}^{T}\)</span>，该蕴含关系重新成立。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo">Soit <span class="arithmatex">\(B\in\mathcal{M}_{p,m}(\mathbb{R})\)</span>. Montrer que <span class="arithmatex">\(BAA^T=0\implies BA=0\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(B\in\mathcal{M}_{p,m}(\mathbb{R})\)</span>。证明 <span class="arithmatex">\(BAA^T=0\implies BA=0\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Supposons <span class="arithmatex">\(BAA^T=0\)</span>. En multipliant à droite par <span class="arithmatex">\(B^T\)</span>, il vient</p>
-<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(BAA^T=0\)</span>。右乘 <span class="arithmatex">\(B^T\)</span>，得</p>
+<p><strong>Solution.</strong> Supposons <span class="arithmatex">\(BAA^T=0\)</span>. Posons <span class="arithmatex">\(X=BA\)</span>. Alors</p>
+<p class="zh"><strong>解答。</strong>设 <span class="arithmatex">\(BAA^T=0\)</span>。令 <span class="arithmatex">\(X=BA\)</span>。则</p>
 <div class="arithmatex">\[
-0=BAA^TB^T=(BA)(BA)^T.
+XX^T=(BA)(BA)^T=BAA^TB^T=0.
 \]</div>
-<p>La matrice <span class="arithmatex">\(BA\)</span> appartient à <span class="arithmatex">\(\mathcal{M}_{p,n}(\mathbb{R})\)</span> ; d'après la question 2 appliquée à <span class="arithmatex">\(BA\)</span>, on obtient <span class="arithmatex">\(BA=0\)</span>.</p>
-<p class="zh">矩阵 <span class="arithmatex">\(BA\)</span> 属于 <span class="arithmatex">\(\mathcal{M}_{p,n}(\mathbb{R})\)</span>；对 <span class="arithmatex">\(BA\)</span> 应用第 2 问，得到 <span class="arithmatex">\(BA=0\)</span>。</p>
+<p>La matrice <span class="arithmatex">\(X=BA\)</span> est réelle, donc d'après la question 2, <span class="arithmatex">\(XX^T=0\)</span> entraîne <span class="arithmatex">\(X=0\)</span>. Ainsi <span class="arithmatex">\(BA=0\)</span>.</p>
+<p class="zh">矩阵 <span class="arithmatex">\(X=BA\)</span> 为实矩阵，故由第 2 问，<span class="arithmatex">\(XX^T=0\)</span> 推出 <span class="arithmatex">\(X=0\)</span>。因此 <span class="arithmatex">\(BA=0\)</span>。</p>
 <div class="arithmatex">\[
 \boxed{BAA^T=0\implies BA=0}.
 \]</div>
@@ -7013,13 +7015,13 @@ A\neq0.
 <p class="fr-exo">Soient <span class="arithmatex">\(B,C\in\mathcal{M}_{p,m}(\mathbb{R})\)</span>. Montrer que <span class="arithmatex">\(BAA^T=CAA^T\implies BA=CA\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(B,C\in\mathcal{M}_{p,m}(\mathbb{R})\)</span>。证明 <span class="arithmatex">\(BAA^T=CAA^T\implies BA=CA\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Si <span class="arithmatex">\(BAA^T=CAA^T\)</span>, alors en soustrayant :</p>
-<p class="zh"><strong>解答。</strong>若 <span class="arithmatex">\(BAA^T=CAA^T\)</span>，相减得：</p>
+<p><strong>Solution.</strong> Si <span class="arithmatex">\(BAA^T=CAA^T\)</span>, alors</p>
+<p class="zh"><strong>解答。</strong>若 <span class="arithmatex">\(BAA^T=CAA^T\)</span>，则</p>
 <div class="arithmatex">\[
 (B-C)AA^T=0.
 \]</div>
-<p>La question 4, appliquée à <span class="arithmatex">\(B-C\in\mathcal{M}_{p,m}(\mathbb{R})\)</span>, donne <span class="arithmatex">\((B-C)A=0\)</span>, c'est-à-dire <span class="arithmatex">\(BA=CA\)</span>.</p>
-<p class="zh">对 <span class="arithmatex">\(B-C\in\mathcal{M}_{p,m}(\mathbb{R})\)</span> 应用第 4 问，得 <span class="arithmatex">\((B-C)A=0\)</span>，即 <span class="arithmatex">\(BA=CA\)</span>。</p>
+<p>En appliquant la question précédente à la matrice <span class="arithmatex">\(B-C\)</span>, on obtient <span class="arithmatex">\((B-C)A=0\)</span>, c'est-à-dire <span class="arithmatex">\(BA=CA\)</span>.</p>
+<p class="zh">对矩阵 <span class="arithmatex">\(B-C\)</span> 应用上一问，得 <span class="arithmatex">\((B-C)A=0\)</span>，即 <span class="arithmatex">\(BA=CA\)</span>。</p>
 <div class="arithmatex">\[
 \boxed{BAA^T=CAA^T\implies BA=CA}.
 \]</div>
@@ -7027,94 +7029,116 @@ A\neq0.
 </li>
 </ol>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
-<p class="exo-type">puissances de matrices　矩阵的幂</p>
+<p class="exo-type">Puissances de matrices　矩阵的幂</p>
 
 <p class="fr-exo">Calculer <span class="arithmatex">\(A^n\)</span> pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span> dans chacun des cas suivants :</p>
 <p class="zh">对下列每种情形，计算 <span class="arithmatex">\(A^n\)</span>（<span class="arithmatex">\(n\in\mathbb{N}\)</span>）：</p>
 <ol>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}\)</span></p>
-<p class="zh"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On calcule</p>
-<p class="zh"><strong>解答。</strong>计算</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
 A^2=\begin{pmatrix}1&amp;-1\\-1&amp;1\end{pmatrix}^{2}
 =\begin{pmatrix}2&amp;-2\\-2&amp;2\end{pmatrix}=2A.
 \]</div>
-<p>On en déduit par récurrence que, pour tout <span class="arithmatex">\(n\geqslant1\)</span>,</p>
-<p class="zh">由此用递推证明：对一切 <span class="arithmatex">\(n\geqslant1\)</span>，</p>
+<p>Par récurrence, pour tout <span class="arithmatex">\(n\geqslant1\)</span>,</p>
+<p class="zh">由递推，对一切 <span class="arithmatex">\(n\geqslant1\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{A^n=2^{\,n-1}A=
-\begin{pmatrix}2^{\,n-1}&amp;-2^{\,n-1}\\-2^{\,n-1}&amp;2^{\,n-1}\end{pmatrix}}.
+A^n=2^{n-1}A.
 \]</div>
-<p>En effet, si <span class="arithmatex">\(A^k=2^{k-1}A\)</span>, alors <span class="arithmatex">\(A^{k+1}=2^{k-1}A^2=2^{k}A\)</span>. Pour <span class="arithmatex">\(n=0\)</span>, on a <span class="arithmatex">\(A^0=I_2\)</span>.</p>
-<p class="zh">事实上，若 <span class="arithmatex">\(A^k=2^{k-1}A\)</span>，则 <span class="arithmatex">\(A^{k+1}=2^{k-1}A^2=2^{k}A\)</span>。当 <span class="arithmatex">\(n=0\)</span> 时，<span class="arithmatex">\(A^0=I_2\)</span>。</p>
+<p>En convenant que <span class="arithmatex">\(A^0=I_2\)</span>, on peut écrire</p>
+<p class="zh">约定 <span class="arithmatex">\(A^0=I_2\)</span>，则可写成</p>
+<div class="arithmatex">\[
+\boxed{A^0=I_2,\qquad A^n=2^{n-1}A\quad(n\geqslant1).}
+\]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(A=\begin{pmatrix}a&amp;b\\0&amp;a\end{pmatrix}\)</span> où <span class="arithmatex">\(a,b\in\mathbb{R}\)</span></p>
-<p class="zh"><span class="arithmatex">\(A=\begin{pmatrix}a&amp;b\\0&amp;a\end{pmatrix}\)</span>，其中 <span class="arithmatex">\(a,b\in\mathbb{R}\)</span>。</p>
+<p class="zh">其中 <span class="arithmatex">\(a,b\in\mathbb{R}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On écrit <span class="arithmatex">\(A=aI_2+bN\)</span> avec <span class="arithmatex">\(N=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}\)</span>. Comme <span class="arithmatex">\(N^2=0\)</span>, la formule du binôme de Newton donne, pour <span class="arithmatex">\(n\geqslant1\)</span>,</p>
-<p class="zh"><strong>解答。</strong>写成 <span class="arithmatex">\(A=aI_2+bN\)</span>，其中 <span class="arithmatex">\(N=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix}\)</span>。由于 <span class="arithmatex">\(N^2=0\)</span>，由牛顿二项式公式，对 <span class="arithmatex">\(n\geqslant1\)</span> 有</p>
+<p><strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解答。</strong>写成</p>
 <div class="arithmatex">\[
-A^n=a^nI_2+na^{n-1}b\,N
-=\boxed{\begin{pmatrix}a^n&amp;na^{n-1}b\\0&amp;a^n\end{pmatrix}}.
+A=aI_2+bN,\qquad N=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix},
 \]</div>
-<p>Les matrices <span class="arithmatex">\(I_2\)</span> et <span class="arithmatex">\(N\)</span> commutent, ce qui justifie la formule du binôme ; les termes en <span class="arithmatex">\(N^k\)</span>, <span class="arithmatex">\(k\geqslant2\)</span>, sont nuls. Pour <span class="arithmatex">\(n=0\)</span>, on a <span class="arithmatex">\(A^0=I_2\)</span>.</p>
-<p class="zh"><span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，故二项式公式适用；<span class="arithmatex">\(N^k\)</span>（<span class="arithmatex">\(k\geqslant2\)</span>）的各项为零。当 <span class="arithmatex">\(n=0\)</span> 时，<span class="arithmatex">\(A^0=I_2\)</span>。</p>
+<p>avec <span class="arithmatex">\(N^2=0\)</span>. Comme <span class="arithmatex">\(I_2\)</span> et <span class="arithmatex">\(N\)</span> commutent, la formule du binôme donne, pour <span class="arithmatex">\(n\geqslant1\)</span>,</p>
+<p class="zh">其中 <span class="arithmatex">\(N^2=0\)</span>。由于 <span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，二项式公式给出，对 <span class="arithmatex">\(n\geqslant1\)</span>，</p>
+<div class="arithmatex">\[
+A^n=a^nI_2+na^{n-1}b\,N.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{A^n=\begin{pmatrix}a^n&amp;na^{n-1}b\\0&amp;a^n\end{pmatrix}\quad(n\geqslant1),
+\qquad A^0=I_2.}
+\]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;1\\0&amp;2\end{pmatrix}\)</span></p>
-<p class="zh"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;1\\0&amp;2\end{pmatrix}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On pose <span class="arithmatex">\(N=A-I_2=\begin{pmatrix}0&amp;1\\0&amp;1\end{pmatrix}\)</span>. On vérifie que <span class="arithmatex">\(N^2=N\)</span> (matrice idempotente). Comme <span class="arithmatex">\(I_2\)</span> et <span class="arithmatex">\(N\)</span> commutent,</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(N=A-I_2=\begin{pmatrix}0&amp;1\\0&amp;1\end{pmatrix}\)</span>。可验证 <span class="arithmatex">\(N^2=N\)</span>（幂等矩阵）。由于 <span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，</p>
+<p><strong>Solution.</strong> On décompose <span class="arithmatex">\(A=I_2+U\)</span> où <span class="arithmatex">\(U=\begin{pmatrix}0&amp;1\\0&amp;1\end{pmatrix}\)</span>.</p>
+<p class="zh"><strong>解答。</strong>分解 <span class="arithmatex">\(A=I_2+U\)</span>，其中 <span class="arithmatex">\(U=\begin{pmatrix}0&amp;1\\0&amp;1\end{pmatrix}\)</span>。</p>
+<p>On a <span class="arithmatex">\(U^2=U\)</span> et donc <span class="arithmatex">\(\forall k\geqslant1\)</span>, <span class="arithmatex">\(U^k=U\)</span>. D'où</p>
+<p class="zh">有 <span class="arithmatex">\(U^2=U\)</span>，故 <span class="arithmatex">\(\forall k\geqslant1\)</span>，<span class="arithmatex">\(U^k=U\)</span>。因此</p>
 <div class="arithmatex">\[
-A^n=(I_2+N)^n=I_2+\Bigl(\sum_{k=1}^{n}\binom{n}{k}\Bigr)N=I_2+(2^n-1)N,
+A^n=\sum_{k=0}^{n}\binom{n}{k}U^k
+=I_2+\left(\sum_{k=1}^{n}\binom{n}{k}\right)U
+=I_2+(2^n-1)U.
 \]</div>
-<p>car <span class="arithmatex">\(\displaystyle\sum_{k=0}^{n}\binom{n}{k}=2^n\)</span>. Ainsi, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
-<p class="zh">因为 <span class="arithmatex">\(\displaystyle\sum_{k=0}^{n}\binom{n}{k}=2^n\)</span>。于是对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{A^n=\begin{pmatrix}1&amp;2^n-1\\0&amp;2^n\end{pmatrix}}.
+\boxed{A^n=\begin{pmatrix}1&amp;2^n-1\\0&amp;2^n\end{pmatrix}\quad(n\geqslant0).}
 \]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;2\\2&amp;1\end{pmatrix}\)</span></p>
-<p class="zh"><span class="arithmatex">\(A=\begin{pmatrix}1&amp;2\\2&amp;1\end{pmatrix}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On écrit <span class="arithmatex">\(A=I_2+2K\)</span> avec <span class="arithmatex">\(K=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\)</span>, et <span class="arithmatex">\(K^2=I_2\)</span>. La formule du binôme, licite car <span class="arithmatex">\(I_2\)</span> et <span class="arithmatex">\(K\)</span> commutent, donne</p>
-<p class="zh"><strong>解答。</strong>写成 <span class="arithmatex">\(A=I_2+2K\)</span>，其中 <span class="arithmatex">\(K=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}\)</span>，且 <span class="arithmatex">\(K^2=I_2\)</span>。由于 <span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(K\)</span> 可交换，二项式公式给出</p>
+<p><strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解答。</strong>写成</p>
 <div class="arithmatex">\[
-A^n=\sum_{k=0}^{n}\binom{n}{k}2^kK^k
-=\Bigl(\sum_{k\ \text{pair}}\binom{n}{k}2^k\Bigr)I_2
-+\Bigl(\sum_{k\ \text{impair}}\binom{n}{k}2^k\Bigr)K.
+A=\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}+\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}.
 \]</div>
-<p>Or, par la formule du binôme appliquée à <span class="arithmatex">\((1+2)^n\)</span> et <span class="arithmatex">\((1-2)^n\)</span>,</p>
-<p class="zh">而对 <span class="arithmatex">\((1+2)^n\)</span> 与 <span class="arithmatex">\((1-2)^n\)</span> 应用二项式公式，</p>
+<p>On pose</p>
+<p class="zh">令</p>
 <div class="arithmatex">\[
-\sum_{k\ \text{pair}}\binom{n}{k}2^k=\frac{3^n+(-1)^n}{2},
-\qquad
-\sum_{k\ \text{impair}}\binom{n}{k}2^k=\frac{3^n-(-1)^n}{2}.
+U=\begin{pmatrix}1&amp;1\\1&amp;1\end{pmatrix}
+\qquad\text{et}\qquad
+V=\begin{pmatrix}0&amp;1\\1&amp;0\end{pmatrix}.
 \]</div>
-<p>D'où, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
-<p class="zh">因此对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>，</p>
+<p>Alors</p>
+<p class="zh">则</p>
+<div class="arithmatex">\[
+UV=VU=U.
+\]</div>
+<p>Et pour <span class="arithmatex">\(p\geqslant1\)</span>, on montre par récurrence <span class="arithmatex">\(U^p=2^{p-1}U\)</span>. Donc</p>
+<p class="zh">且对 <span class="arithmatex">\(p\geqslant1\)</span>，可归纳证明 <span class="arithmatex">\(U^p=2^{p-1}U\)</span>。因此</p>
+<div class="arithmatex">\[
+\begin{aligned}
+A^n&amp;=\sum_{p=0}^{n}\binom{n}{p}U^pV^{n-p}\\
+&amp;=\sum_{p=1}^{n}\binom{n}{p}2^{p-1}U+V^n\\
+&amp;=\left(\frac12\sum_{p=0}^{n}\binom{n}{p}2^p-\frac12\right)U+V^n\\
+&amp;=\frac12\left(3^n-1\right)U+V^n.
+\end{aligned}
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
 \boxed{A^n=\frac12\begin{pmatrix}
 3^n+(-1)^n&amp;3^n-(-1)^n\\[2pt]
 3^n-(-1)^n&amp;3^n+(-1)^n
-\end{pmatrix}}.
+\end{pmatrix}\qquad(n\geqslant0).}
 \]</div>
-<p>Vérification pour <span class="arithmatex">\(n=1\)</span> : on retrouve bien <span class="arithmatex">\(\frac12\begin{pmatrix}2&amp;4\\4&amp;2\end{pmatrix}=\begin{pmatrix}1&amp;2\\2&amp;1\end{pmatrix}\)</span>.</p>
-<p class="zh">验证 <span class="arithmatex">\(n=1\)</span>：确实得到 <span class="arithmatex">\(\frac12\begin{pmatrix}2&amp;4\\4&amp;2\end{pmatrix}=\begin{pmatrix}1&amp;2\\2&amp;1\end{pmatrix}\)</span>。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
-<p class="exo-type">à l'aide de polynômes　借助多项式</p>
+<p class="exo-type">À l'aide de polynômes　借助多项式</p>
 
 <p class="fr-exo">On considère la matrice <span class="arithmatex">\(A=\begin{pmatrix}7&amp;5\\-6&amp;-4\end{pmatrix}\)</span>.</p>
 <p class="zh">考虑矩阵 <span class="arithmatex">\(A=\begin{pmatrix}7&amp;5\\-6&amp;-4\end{pmatrix}\)</span>。</p>
@@ -7123,20 +7147,24 @@ A^n=\sum_{k=0}^{n}\binom{n}{k}2^kK^k
 <p class="fr-exo">Calculer <span class="arithmatex">\(A^2-3A+2I_2\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(A^2-3A+2I_2\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On calcule</p>
-<p class="zh"><strong>解答。</strong>计算</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-A^2=\begin{pmatrix}7&amp;5\\-6&amp;-4\end{pmatrix}^{2}
-=\begin{pmatrix}19&amp;15\\-18&amp;-14\end{pmatrix},
+A^2=\begin{pmatrix}19&amp;15\\-18&amp;-14\end{pmatrix}.
 \]</div>
-<p>puis</p>
-<p class="zh">于是</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 A^2-3A+2I_2
 =\begin{pmatrix}19&amp;15\\-18&amp;-14\end{pmatrix}
--3\begin{pmatrix}7&amp;5\\-6&amp;-4\end{pmatrix}
-+2\begin{pmatrix}1&amp;0\\0&amp;1\end{pmatrix}
-=\boxed{\begin{pmatrix}0&amp;0\\0&amp;0\end{pmatrix}}.
+-\begin{pmatrix}21&amp;15\\-18&amp;-12\end{pmatrix}
++\begin{pmatrix}2&amp;0\\0&amp;2\end{pmatrix}
+=\begin{pmatrix}0&amp;0\\0&amp;0\end{pmatrix}.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{A^2-3A+2I_2=0.}
 \]</div>
 </div>
 </li>
@@ -7144,18 +7172,30 @@ A^2-3A+2I_2
 <p class="fr-exo">Soit <span class="arithmatex">\(n\geqslant2\)</span>. Déterminer le reste de la division euclidienne de <span class="arithmatex">\(X^n\)</span> par <span class="arithmatex">\(X^2-3X+2\)</span>. (On pourra chercher les réels <span class="arithmatex">\(a,b\)</span> tels que <span class="arithmatex">\(\exists Q\in\mathbb{R}[X],\ X^n=(X^2-3X+2)Q+aX+b\)</span>.)</p>
 <p class="zh">设 <span class="arithmatex">\(n\geqslant2\)</span>。求 <span class="arithmatex">\(X^n\)</span> 除以 <span class="arithmatex">\(X^2-3X+2\)</span> 的欧几里得除法的余式。（可以寻找实数 <span class="arithmatex">\(a,b\)</span>，使得 <span class="arithmatex">\(\exists Q\in\mathbb{R}[X]\)</span>，<span class="arithmatex">\(X^n=(X^2-3X+2)Q+aX+b\)</span>。）</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(X^2-3X+2=(X-1)(X-2)\)</span>, le reste <span class="arithmatex">\(R=aX+b\)</span> (de degré <span class="arithmatex">\(&lt;2\)</span>) vérifie, en évaluant l'identité <span class="arithmatex">\(X^n=(X^2-3X+2)Q+aX+b\)</span> en <span class="arithmatex">\(X=1\)</span> et en <span class="arithmatex">\(X=2\)</span> :</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(X^2-3X+2=(X-1)(X-2)\)</span>，余式 <span class="arithmatex">\(R=aX+b\)</span>（次数 <span class="arithmatex">\(&lt;2\)</span>）满足：在恒等式 <span class="arithmatex">\(X^n=(X^2-3X+2)Q+aX+b\)</span> 中取 <span class="arithmatex">\(X=1\)</span> 与 <span class="arithmatex">\(X=2\)</span>，得</p>
+<p><strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解答。</strong>写成</p>
 <div class="arithmatex">\[
-\begin{cases}
-a+b=1,\\
-2a+b=2^n.
-\end{cases}
+X^n=(X^2-3X+2)Q(X)+aX+b.
 \]</div>
-<p>On en déduit <span class="arithmatex">\(a=2^n-1\)</span> et <span class="arithmatex">\(b=1-a=2-2^n\)</span>, donc</p>
-<p class="zh">由此 <span class="arithmatex">\(a=2^n-1\)</span>，<span class="arithmatex">\(b=1-a=2-2^n\)</span>，故</p>
+<p>Or</p>
+<p class="zh">而</p>
 <div class="arithmatex">\[
-\boxed{R=(2^n-1)X+(2-2^n)}.
+X^2-3X+2=(X-1)(X-2).
+\]</div>
+<p>En évaluant en <span class="arithmatex">\(1\)</span> et en <span class="arithmatex">\(2\)</span>, on obtient</p>
+<p class="zh">在 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(2\)</span> 处求值，得</p>
+<div class="arithmatex">\[
+1=a+b,\qquad 2^n=2a+b.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+a=2^n-1,\qquad b=1-a=2-2^n.
+\]</div>
+<p>Le reste cherché est donc</p>
+<p class="zh">所求余式因此为</p>
+<div class="arithmatex">\[
+\boxed{R_n(X)=(2^n-1)X+2-2^n.}
 \]</div>
 </div>
 </li>
@@ -7163,27 +7203,29 @@ a+b=1,\\
 <p class="fr-exo">En déduire <span class="arithmatex">\(A^n\)</span>.</p>
 <p class="zh">由此推出 <span class="arithmatex">\(A^n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> D'après la question 1, le polynôme <span class="arithmatex">\(X^2-3X+2\)</span> est annulateur de <span class="arithmatex">\(A\)</span> : <span class="arithmatex">\(A^2-3A+2I_2=0\)</span>. En substituant <span class="arithmatex">\(A\)</span> à <span class="arithmatex">\(X\)</span> dans l'identité de division, le terme <span class="arithmatex">\((A^2-3A+2I_2)Q(A)\)</span> est nul, donc</p>
-<p class="zh"><strong>解答。</strong>由第 1 问，多项式 <span class="arithmatex">\(X^2-3X+2\)</span> 是 <span class="arithmatex">\(A\)</span> 的零化多项式：<span class="arithmatex">\(A^2-3A+2I_2=0\)</span>。把除法恒等式中的 <span class="arithmatex">\(X\)</span> 换成 <span class="arithmatex">\(A\)</span>，项 <span class="arithmatex">\((A^2-3A+2I_2)Q(A)\)</span> 为零，因此</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(A^2-3A+2I_2=0\)</span>, on a, pour tout <span class="arithmatex">\(n\geqslant2\)</span>,</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(A^2-3A+2I_2=0\)</span>，对一切 <span class="arithmatex">\(n\geqslant2\)</span>，有</p>
 <div class="arithmatex">\[
-A^n=aA+bI_2=(2^n-1)A+(2-2^n)I_2.
+A^n=(2^n-1)A+(2-2^n)I_2.
 \]</div>
-<p>C'est-à-dire, pour tout <span class="arithmatex">\(n\geqslant2\)</span> (et en fait pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>),</p>
-<p class="zh">即对一切 <span class="arithmatex">\(n\geqslant2\)</span>（事实上对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span>），</p>
+<p>La formule reste d'ailleurs valable pour <span class="arithmatex">\(n=0\)</span> et <span class="arithmatex">\(n=1\)</span>. Donc</p>
+<p class="zh">该公式其实对 <span class="arithmatex">\(n=0\)</span> 与 <span class="arithmatex">\(n=1\)</span> 仍成立。因此</p>
 <div class="arithmatex">\[
-\boxed{A^n=
-\begin{pmatrix}
-6\cdot2^n-5 &amp; 5\cdot2^n-5\\[2pt]
--6\cdot2^n+6 &amp; -5\cdot2^n+6
-\end{pmatrix}}.
+\boxed{A^n=(2^n-1)A+(2-2^n)I_2}
 \]</div>
-<p>Vérification pour <span class="arithmatex">\(n=2\)</span> : <span class="arithmatex">\(\begin{pmatrix}24-5&amp;20-5\\-24+6&amp;-20+6\end{pmatrix}=\begin{pmatrix}19&amp;15\\-18&amp;-14\end{pmatrix}=A^2\)</span>.</p>
-<p class="zh">验证 <span class="arithmatex">\(n=2\)</span>：<span class="arithmatex">\(\begin{pmatrix}24-5&amp;20-5\\-24+6&amp;-20+6\end{pmatrix}=\begin{pmatrix}19&amp;15\\-18&amp;-14\end{pmatrix}=A^2\)</span>。</p>
+<p>ou encore, explicitement,</p>
+<p class="zh">或显式地，</p>
+<div class="arithmatex">\[
+\boxed{A^n=\begin{pmatrix}
+6\cdot2^n-5&amp;5(2^n-1)\\
+-6(2^n-1)&amp;6-5\cdot2^n
+\end{pmatrix}\qquad(n\geqslant0).}
+\]</div>
 </div>
 </li>
 </ol>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrice circulante　循环矩阵</p>
+<p class="exo-type">Matrice circulante　循环矩阵</p>
 
 <p class="fr-exo">On note</p>
 <p class="zh">记</p>
@@ -7195,109 +7237,97 @@ J=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;1\\1&amp;0&amp;0\end{pmatrix}.
 <p class="fr-exo">Calculer <span class="arithmatex">\(J^2\)</span> et <span class="arithmatex">\(J^3\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(J^2\)</span> 与 <span class="arithmatex">\(J^3\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Un calcul direct donne</p>
-<p class="zh"><strong>解答。</strong>直接计算得</p>
+<p><strong>Solution.</strong> On calcule</p>
+<p class="zh"><strong>解答。</strong>计算得</p>
+<div class="arithmatex">\[
+J^2=\begin{pmatrix}0&amp;0&amp;1\\1&amp;0&amp;0\\0&amp;1&amp;0\end{pmatrix},
+\]</div>
+<p>puis</p>
+<p class="zh">再算</p>
+<div class="arithmatex">\[
+J^3=\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\\0&amp;0&amp;1\end{pmatrix}=I_3.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
 \boxed{J^2=\begin{pmatrix}0&amp;0&amp;1\\1&amp;0&amp;0\\0&amp;1&amp;0\end{pmatrix},
-\qquad
-J^3=J\cdot J^2=\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;0\\0&amp;0&amp;1\end{pmatrix}=I_3.}
+\qquad J^3=I_3.}
 \]</div>
-<p>On a donc <span class="arithmatex">\(J^3=I_3\)</span>, d'où <span class="arithmatex">\(J^4=J\)</span>, <span class="arithmatex">\(J^5=J^2\)</span>, etc. : les puissances de <span class="arithmatex">\(J\)</span> sont périodiques de période <span class="arithmatex">\(3\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(J^3=I_3\)</span>，从而 <span class="arithmatex">\(J^4=J\)</span>、<span class="arithmatex">\(J^5=J^2\)</span> 等：<span class="arithmatex">\(J\)</span> 的幂以 <span class="arithmatex">\(3\)</span> 为周期。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo">Soient <span class="arithmatex">\(A=J+J^2\)</span> et <span class="arithmatex">\(n\in\mathbb{N}\)</span>. Calculer <span class="arithmatex">\(A^n\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(A=J+J^2\)</span>，<span class="arithmatex">\(n\in\mathbb{N}\)</span>。计算 <span class="arithmatex">\(A^n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(J\)</span> et <span class="arithmatex">\(J^2\)</span> commutent,</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(J\)</span> 与 <span class="arithmatex">\(J^2\)</span> 可交换，</p>
+<p><strong>Solution.</strong> Comme <span class="arithmatex">\(J^3=I_3\)</span>, on fait la division euclidienne de <span class="arithmatex">\((X+X^2)^n\)</span> par <span class="arithmatex">\(X^3-1\)</span>. Il existe <span class="arithmatex">\(Q\in\mathbb{R}[X]\)</span> et <span class="arithmatex">\(a,b,c\)</span> réels tels que</p>
+<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(J^3=I_3\)</span>，将 <span class="arithmatex">\((X+X^2)^n\)</span> 除以 <span class="arithmatex">\(X^3-1\)</span> 作欧几里得除法。存在 <span class="arithmatex">\(Q\in\mathbb{R}[X]\)</span> 及实数 <span class="arithmatex">\(a,b,c\)</span>，使</p>
 <div class="arithmatex">\[
-A^2=(J+J^2)^2=J^2+2J^3+J^4=J^2+2I_3+J=A+2I_3.
+(X+X^2)^n=(X^3-1)Q+aX^2+bX+c.
 \]</div>
-<p>Ainsi <span class="arithmatex">\(A^2-A-2I_3=0\)</span> : le polynôme <span class="arithmatex">\(X^2-X-2=(X-2)(X+1)\)</span> est annulateur de <span class="arithmatex">\(A\)</span>. Le reste de la division euclidienne de <span class="arithmatex">\(X^n\)</span> par <span class="arithmatex">\(X^2-X-2\)</span> s'écrit <span class="arithmatex">\(aX+b\)</span>, avec</p>
-<p class="zh">于是 <span class="arithmatex">\(A^2-A-2I_3=0\)</span>：多项式 <span class="arithmatex">\(X^2-X-2=(X-2)(X+1)\)</span> 是 <span class="arithmatex">\(A\)</span> 的零化多项式。<span class="arithmatex">\(X^n\)</span> 除以 <span class="arithmatex">\(X^2-X-2\)</span> 的余式记为 <span class="arithmatex">\(aX+b\)</span>，其中</p>
+<p>En <span class="arithmatex">\(1\)</span> on a <span class="arithmatex">\(2^n=a+b+c\)</span>.</p>
+<p class="zh">在 <span class="arithmatex">\(X=1\)</span> 处，<span class="arithmatex">\(2^n=a+b+c\)</span>。</p>
+<p>En <span class="arithmatex">\(j=e^{2i\pi/3}\)</span>, comme <span class="arithmatex">\(1+j+j^2=0\)</span>, on a <span class="arithmatex">\((-1)^n=aj^2+bj+c\)</span>.</p>
+<p class="zh">在 <span class="arithmatex">\(j=e^{2i\pi/3}\)</span> 处，由于 <span class="arithmatex">\(1+j+j^2=0\)</span>，有 <span class="arithmatex">\((-1)^n=aj^2+bj+c\)</span>。</p>
+<p>En <span class="arithmatex">\(j^2\)</span>, comme <span class="arithmatex">\(j^4=j\)</span>, on a <span class="arithmatex">\((-1)^n=aj+bj^2+c\)</span>.</p>
+<p class="zh">在 <span class="arithmatex">\(j^2\)</span> 处，由于 <span class="arithmatex">\(j^4=j\)</span>，有 <span class="arithmatex">\((-1)^n=aj+bj^2+c\)</span>。</p>
+<p>On trouve donc <span class="arithmatex">\((j^2-j)a+(j-j^2)b=0\)</span> et donc <span class="arithmatex">\(a=b\)</span>. Reste</p>
+<p class="zh">由此 <span class="arithmatex">\((j^2-j)a+(j-j^2)b=0\)</span>，故 <span class="arithmatex">\(a=b\)</span>。剩下</p>
 <div class="arithmatex">\[
 \begin{cases}
-a+b=(-1)^n &amp;(\text{évaluation en }X=-1),\\
-2a+b=2^n &amp;(\text{évaluation en }X=2),
+2a+c=2^n\\
+-a+c=(-1)^n
 \end{cases}
 \]</div>
-<p>d'où</p>
-<p class="zh">由此</p>
+<p>On trouve alors <span class="arithmatex">\(a=b=\frac13\left(2^n-(-1)^n\right)\)</span> et <span class="arithmatex">\(c=\frac13\left(2^n+2(-1)^n\right)\)</span>.</p>
+<p class="zh">解得 <span class="arithmatex">\(a=b=\frac13\left(2^n-(-1)^n\right)\)</span>，<span class="arithmatex">\(c=\frac13\left(2^n+2(-1)^n\right)\)</span>。</p>
+<p>D'où</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-a=\frac{2^n-(-1)^n}{3},\qquad b=\frac{2^n+2(-1)^n}{3}.
+A^n=\frac13\left(\left(2^n+2(-1)^n\right)I_3+\left(2^n-(-1)^n\right)A\right)
 \]</div>
-<p>En substituant <span class="arithmatex">\(A\)</span>, on obtient, pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span>,</p>
-<p class="zh">代入 <span class="arithmatex">\(A\)</span>，对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span> 得</p>
+<p>ou encore,</p>
+<p class="zh">或写成</p>
 <div class="arithmatex">\[
-\boxed{A^n=\frac13\Bigl[\bigl(2^n-(-1)^n\bigr)A+\bigl(2^n+2(-1)^n\bigr)I_3\Bigr]},
+\boxed{A^n=(-1)^nI_3+\frac{2^n-(-1)^n}{3}
+\begin{pmatrix}1&amp;1&amp;1\\1&amp;1&amp;1\\1&amp;1&amp;1\end{pmatrix}\qquad(n\geqslant0).}
 \]</div>
-<p>soit, sous forme explicite,</p>
-<p class="zh">即显式地，</p>
-<div class="arithmatex">\[
-\boxed{A^n=\frac13\begin{pmatrix}
-2^n+2(-1)^n &amp; 2^n-(-1)^n &amp; 2^n-(-1)^n\\
-2^n-(-1)^n &amp; 2^n+2(-1)^n &amp; 2^n-(-1)^n\\
-2^n-(-1)^n &amp; 2^n-(-1)^n &amp; 2^n+2(-1)^n
-\end{pmatrix}}.
-\]</div>
-<p>Vérification pour <span class="arithmatex">\(n=2\)</span> : <span class="arithmatex">\(A^2=A+2I_3=\begin{pmatrix}2&amp;1&amp;1\\1&amp;2&amp;1\\1&amp;1&amp;2\end{pmatrix}\)</span>, et la formule donne bien des coefficients diagonaux <span class="arithmatex">\(\frac{4+2}{3}=2\)</span> et hors diagonale <span class="arithmatex">\(\frac{4-1}{3}=1\)</span>.</p>
-<p class="zh">验证 <span class="arithmatex">\(n=2\)</span>：<span class="arithmatex">\(A^2=A+2I_3=\begin{pmatrix}2&amp;1&amp;1\\1&amp;2&amp;1\\1&amp;1&amp;2\end{pmatrix}\)</span>，而公式确实给出对角系数 <span class="arithmatex">\(\frac{4+2}{3}=2\)</span>、非对角系数 <span class="arithmatex">\(\frac{4-1}{3}=1\)</span>。</p>
 </div>
 </li>
 </ol>
 <h3 id="exercice-6-6">Exercice 6 <span class="heading-zh">练习 6</span><a class="headerlink" href="#exercice-6-6" title="Permanent link">&para;</a></h3>
-<p class="exo-type">commutativité　交换性</p>
+<p class="exo-type">Commutativité　交换性</p>
 
 <p class="fr-exo">Déterminer l'ensemble des matrices <span class="arithmatex">\(B\in\mathcal{M}_2(\mathbb{R})\)</span> qui commutent avec <span class="arithmatex">\(A=\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\)</span>.</p>
 <p class="zh">求所有与 <span class="arithmatex">\(A=\begin{pmatrix}1&amp;2\\3&amp;4\end{pmatrix}\)</span> 可交换的矩阵 <span class="arithmatex">\(B\in\mathcal{M}_2(\mathbb{R})\)</span> 的集合。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Écrivons <span class="arithmatex">\(B=\begin{pmatrix}x&amp;y\\z&amp;t\end{pmatrix}\)</span> et calculons les deux produits :</p>
-<p class="zh"><strong>解答。</strong>记 <span class="arithmatex">\(B=\begin{pmatrix}x&amp;y\\z&amp;t\end{pmatrix}\)</span>，计算两个乘积：</p>
+<p><strong>Solution.</strong> Soit</p>
+<p class="zh"><strong>解答。</strong>设</p>
 <div class="arithmatex">\[
-AB=\begin{pmatrix}x+2z&amp;y+2t\\3x+4z&amp;3y+4t\end{pmatrix},
-\qquad
-BA=\begin{pmatrix}x+3y&amp;2x+4y\\z+3t&amp;2z+4t\end{pmatrix}.
+B=\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}.
 \]</div>
-<p>L'égalité <span class="arithmatex">\(AB=BA\)</span> équivaut au système</p>
-<p class="zh">等式 <span class="arithmatex">\(AB=BA\)</span> 等价于方程组</p>
+<p>La condition <span class="arithmatex">\(AB=BA\)</span> donne</p>
+<p class="zh">条件 <span class="arithmatex">\(AB=BA\)</span> 给出</p>
 <div class="arithmatex">\[
-\begin{cases}
-x+2z=x+3y,\\
-y+2t=2x+4y,\\
-3x+4z=z+3t,\\
-3y+4t=2z+4t,
-\end{cases}
-\qquad\text{c'est-à-dire}\qquad
-\begin{cases}
-2z=3y,\\
-2t=2x+3y,\\
-3x+3z=3t,\\
-3y=2z.
-\end{cases}
+\begin{pmatrix}a+2c&amp;b+2d\\3a+4c&amp;3b+4d\end{pmatrix}
+=
+\begin{pmatrix}a+3b&amp;2a+4b\\c+3d&amp;2c+4d\end{pmatrix}.
 \]</div>
-<p>La première et la dernière équation sont identiques. La troisième donne <span class="arithmatex">\(t=x+z\)</span> ; en reportant dans la deuxième, on obtient <span class="arithmatex">\(2x+2z=2x+3y\)</span>, soit <span class="arithmatex">\(2z=3y\)</span>, qui est la première équation. Le système se réduit donc à</p>
-<p class="zh">第一式与最后一式相同。第三式给出 <span class="arithmatex">\(t=x+z\)</span>；代入第二式得 <span class="arithmatex">\(2x+2z=2x+3y\)</span>，即 <span class="arithmatex">\(2z=3y\)</span>，正是第一式。方程组因此化为</p>
+<p>On en déduit</p>
+<p class="zh">由此得</p>
 <div class="arithmatex">\[
-z=\frac32\,y,\qquad t=x+\frac32\,y,\qquad (x,y)\in\mathbb{R}^2.
+2c=3b,\qquad d=a+\frac32 b.
 \]</div>
-<p>Les matrices cherchées sont donc</p>
-<p class="zh">所求矩阵因此为</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{
-B=\begin{pmatrix}x&amp;y\\[2pt]\frac32\,y&amp;x+\frac32\,y\end{pmatrix},\qquad (x,y)\in\mathbb{R}^2
-}
+\boxed{B=\begin{pmatrix}a&amp;b\\[2pt]\frac32 b&amp;a+\frac32 b\end{pmatrix},
+\qquad a,b\in\mathbb{R}.}
 \]</div>
-<p>ou, de façon équivalente,</p>
-<p class="zh">等价地，</p>
+<p>On peut aussi écrire cet ensemble sous la forme</p>
+<p class="zh">也可将该集合写成</p>
 <div class="arithmatex">\[
-\boxed{B=\alpha I_2+\beta A,\qquad (\alpha,\beta)\in\mathbb{R}^2}
+\boxed{\{B=\alpha I_2+\beta A\mid \alpha,\beta\in\mathbb{R}\}.}
 \]</div>
-<p>avec <span class="arithmatex">\(\alpha=x-\frac y2\)</span> et <span class="arithmatex">\(\beta=\frac y2\)</span>. L'ensemble des matrices qui commutent avec <span class="arithmatex">\(A\)</span> est donc le plan vectoriel <span class="arithmatex">\(\mathrm{Vect}(I_2,A)\)</span>, formé des polynômes de degré <span class="arithmatex">\(\leqslant1\)</span> en <span class="arithmatex">\(A\)</span>.</p>
-<p class="zh">其中 <span class="arithmatex">\(\alpha=x-\frac y2\)</span>，<span class="arithmatex">\(\beta=\frac y2\)</span>。因此与 <span class="arithmatex">\(A\)</span> 可交换的矩阵集合是向量平面 <span class="arithmatex">\(\mathrm{Vect}(I_2,A)\)</span>，由 <span class="arithmatex">\(A\)</span> 的次数 <span class="arithmatex">\(\leqslant1\)</span> 的多项式组成。</p>
-<p>Réciproquement, toute matrice de cette forme commute avec <span class="arithmatex">\(A\)</span>, puisque <span class="arithmatex">\(I_2\)</span> et <span class="arithmatex">\(A\)</span> commutent avec <span class="arithmatex">\(A\)</span>.</p>
-<p class="zh">反之，这种形式的矩阵都与 <span class="arithmatex">\(A\)</span> 可交换，因为 <span class="arithmatex">\(I_2\)</span> 与 <span class="arithmatex">\(A\)</span> 都与 <span class="arithmatex">\(A\)</span> 可交换。</p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>重点词汇</span></p>
@@ -7313,22 +7343,19 @@ B=\begin{pmatrix}x&amp;y\\[2pt]\frac32\,y&amp;x+\frac32\,y\end{pmatrix},\qquad (
 <li><strong>contre-exemple</strong>：反例</li>
 <li><strong>somme de carrés</strong>：平方和</li>
 <li><strong>puissance <span class="arithmatex">\(n\)</span>-ième</strong>：<span class="arithmatex">\(n\)</span> 次幂</li>
-<li><strong>matrice idempotente</strong>：幂等矩阵</li>
 <li><strong>formule du binôme de Newton</strong>：牛顿二项式公式</li>
 <li><strong>polynôme annulateur</strong>：零化多项式</li>
 <li><strong>division euclidienne</strong>：欧几里得除法</li>
 <li><strong>reste</strong>：余式</li>
 <li><strong>matrice circulante</strong>：循环矩阵</li>
 <li><strong>commuter avec <span class="arithmatex">\(A\)</span></strong>：与 <span class="arithmatex">\(A\)</span> 可交换</li>
-<li><strong>l'ensemble des matrices qui commutent avec <span class="arithmatex">\(A\)</span></strong>：与 <span class="arithmatex">\(A\)</span> 可交换的矩阵集合（中心化子）</li>
 <li><strong>en déduire</strong>：由此推出</li>
 <li><strong>vérifier</strong>：验证</li>
-<li><strong>pour tout <span class="arithmatex">\(n\in\mathbb{N}\)</span></strong>：对一切 <span class="arithmatex">\(n\in\mathbb{N}\)</span></li>
 </ul>
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充习题</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-7-7">Exercice 7 <span class="heading-zh">练习 7</span><a class="headerlink" href="#exercice-7-7" title="Permanent link">&para;</a></h3>
-<p class="exo-type">ensemble commutatif　交换矩阵族</p>
+<p class="exo-type">Ensemble commutatif　交换矩阵族</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\(E\)</span> l'ensemble des matrices de la forme</p>
 <p class="zh">设 <span class="arithmatex">\(E\)</span> 为下列形式的矩阵的集合：</p>
@@ -7344,49 +7371,39 @@ a&amp;b&amp;c\\
 <p class="fr-exo">Montrer que <span class="arithmatex">\(\forall A,B\in E,\ AB=BA\)</span>.</p>
 <p class="zh">证明 <span class="arithmatex">\(\forall A,B\in E,\ AB=BA\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> L'idée est d'écrire toute matrice de <span class="arithmatex">\(E\)</span> comme un polynôme en une même matrice <span class="arithmatex">\(M\)</span>. Posons</p>
-<p class="zh"><strong>解答。</strong>思路是把 <span class="arithmatex">\(E\)</span> 中每个矩阵都写成同一个矩阵 <span class="arithmatex">\(M\)</span> 的多项式。令</p>
+<p><strong>Solution.</strong> Posons</p>
+<p class="zh"><strong>解答。</strong>令</p>
 <div class="arithmatex">\[
-M=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;1\\3&amp;-3&amp;0\end{pmatrix}.
+N=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;1\\3&amp;-3&amp;0\end{pmatrix}.
 \]</div>
-<p>Un calcul direct donne</p>
-<p class="zh">直接计算得</p>
+<p>Alors</p>
+<p class="zh">则</p>
 <div class="arithmatex">\[
-M^2=\begin{pmatrix}0&amp;0&amp;1\\3&amp;-3&amp;0\\0&amp;3&amp;-3\end{pmatrix}.
+N^2=\begin{pmatrix}0&amp;0&amp;1\\3&amp;-3&amp;0\\0&amp;3&amp;-3\end{pmatrix}.
 \]</div>
-<p>On vérifie alors que</p>
-<p class="zh">于是可验证</p>
+<p>On vérifie que toute matrice <span class="arithmatex">\(A\in E\)</span> s'écrit</p>
+<p class="zh">可验证 <span class="arithmatex">\(E\)</span> 中每个矩阵 <span class="arithmatex">\(A\)</span> 都写成</p>
 <div class="arithmatex">\[
-aI_3+bM+cM^2
-=\begin{pmatrix}
-a&amp;b&amp;c\\
-3c&amp;a-3c&amp;b\\
-3b&amp;3c-3b&amp;a-3c
-\end{pmatrix}.
+A=aI_3+bN+cN^2.
 \]</div>
-<p>Ainsi <span class="arithmatex">\(E=\{aI_3+bM+cM^2\mid a,b,c\in\mathbb{R}\}\)</span> : tout élément de <span class="arithmatex">\(E\)</span> est un polynôme en <span class="arithmatex">\(M\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(E=\{aI_3+bM+cM^2\mid a,b,c\in\mathbb{R}\}\)</span>：<span class="arithmatex">\(E\)</span> 的每个元素都是 <span class="arithmatex">\(M\)</span> 的多项式。</p>
-<p>Soient <span class="arithmatex">\(A=aI_3+bM+cM^2\)</span> et <span class="arithmatex">\(B=a'I_3+b'M+c'M^2\)</span> deux éléments de <span class="arithmatex">\(E\)</span>. En développant le produit, chaque terme est un coefficient réel fois une puissance de <span class="arithmatex">\(M\)</span> :</p>
-<p class="zh">设 <span class="arithmatex">\(A=aI_3+bM+cM^2\)</span> 与 <span class="arithmatex">\(B=a'I_3+b'M+c'M^2\)</span> 为 <span class="arithmatex">\(E\)</span> 中两个元素。展开乘积，每一项都是实数系数乘以 <span class="arithmatex">\(M\)</span> 的某个幂：</p>
+<p>Ainsi, <span class="arithmatex">\(E\)</span> est l'ensemble des polynômes en <span class="arithmatex">\(N\)</span> de degré au plus <span class="arithmatex">\(2\)</span> :</p>
+<p class="zh">因此 <span class="arithmatex">\(E\)</span> 是 <span class="arithmatex">\(N\)</span> 的次数至多 <span class="arithmatex">\(2\)</span> 的多项式集合：</p>
 <div class="arithmatex">\[
-AB=\sum_{i,j\in\{0,1,2\}}c_i\,c'_j\,M^{i+j},
-\qquad\text{avec } c_0=a,\ c_1=b,\ c_2=c.
+E=\mathbb{R}[N]=\{P(N)\mid P\in\mathbb{R}[X],\ \deg P\leqslant2\}.
 \]</div>
-<p>Or <span class="arithmatex">\(M^iM^j=M^{i+j}=M^jM^i\)</span> pour tous <span class="arithmatex">\(i,j\)</span> : toutes ces puissances commutent. L'expression ci-dessus est donc symétrique en <span class="arithmatex">\((A,B)\)</span>, et</p>
-<p class="zh">而 <span class="arithmatex">\(M^iM^j=M^{i+j}=M^jM^i\)</span> 对一切 <span class="arithmatex">\(i,j\)</span> 成立：这些幂两两可交换。上式因此关于 <span class="arithmatex">\((A,B)\)</span> 对称，故</p>
+<p>Soient <span class="arithmatex">\(A=P(N)\)</span> et <span class="arithmatex">\(B=Q(N)\)</span> deux matrices de <span class="arithmatex">\(E\)</span>. Alors</p>
+<p class="zh">设 <span class="arithmatex">\(A=P(N)\)</span> 与 <span class="arithmatex">\(B=Q(N)\)</span> 为 <span class="arithmatex">\(E\)</span> 中两个矩阵。则</p>
 <div class="arithmatex">\[
-\boxed{\forall A,B\in E,\qquad AB=BA}.
+AB=P(N)Q(N)=Q(N)P(N)=BA.
 \]</div>
-<p>Plus précisément, <span class="arithmatex">\(M^3=M\cdot M^2\)</span> vaut</p>
-<p class="zh">更具体地，<span class="arithmatex">\(M^3=M\cdot M^2\)</span> 等于</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-M^3=3I_3-3M,
+\boxed{\forall A,B\in E,\qquad AB=BA.}
 \]</div>
-<p>donc <span class="arithmatex">\(E\)</span> est stable par produit : c'est la sous-algèbre commutative des polynômes en <span class="arithmatex">\(M\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(E\)</span> 对乘法封闭：它是 <span class="arithmatex">\(M\)</span> 的多项式构成的交换子代数。</p>
 </div>
 <h3 id="exercice-8-8">Exercice 8 <span class="heading-zh">练习 8</span><a class="headerlink" href="#exercice-8-8" title="Permanent link">&para;</a></h3>
-<p class="exo-type">matrice nilpotente　幂零矩阵</p>
+<p class="exo-type">Matrice nilpotente　幂零矩阵</p>
 
 <ol>
 <li>
@@ -7403,66 +7420,59 @@ M=\begin{pmatrix}
 <p class="fr-exo">Montrer que <span class="arithmatex">\(M\)</span> est nilpotente, c'est-à-dire que <span class="arithmatex">\(M^n=0_n\)</span>. (On pourra calculer <span class="arithmatex">\(M^pe_i\)</span> pour <span class="arithmatex">\(e_i\)</span> le vecteur colonne ayant un 1 à la <span class="arithmatex">\(i\)</span>-ème ligne et des zéros ailleurs, pour <span class="arithmatex">\(1\leqslant i\leqslant n\)</span> et <span class="arithmatex">\(1\leqslant p\leqslant n\)</span>.)</p>
 <p class="zh">证明 <span class="arithmatex">\(M\)</span> 是幂零的，即 <span class="arithmatex">\(M^n=0_n\)</span>。（可以计算 <span class="arithmatex">\(M^pe_i\)</span>，其中 <span class="arithmatex">\(e_i\)</span> 是第 <span class="arithmatex">\(i\)</span> 行为 1、其余为零的列向量，<span class="arithmatex">\(1\leqslant i\leqslant n\)</span>，<span class="arithmatex">\(1\leqslant p\leqslant n\)</span>。）</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Notons <span class="arithmatex">\((e_1,\dots,e_n)\)</span> la base canonique de <span class="arithmatex">\(\mathbb{R}^n\)</span>. La <span class="arithmatex">\(i\)</span>-ème colonne de <span class="arithmatex">\(M\)</span> est <span class="arithmatex">\(Me_i\)</span> ; comme <span class="arithmatex">\(M\)</span> est strictement triangulaire supérieure, ses coefficients sous la diagonale sont nuls, et</p>
-<p class="zh"><strong>解答。</strong>记 <span class="arithmatex">\((e_1,\dots,e_n)\)</span> 为 <span class="arithmatex">\(\mathbb{R}^n\)</span> 的标准基。<span class="arithmatex">\(M\)</span> 的第 <span class="arithmatex">\(i\)</span> 列是 <span class="arithmatex">\(Me_i\)</span>；由于 <span class="arithmatex">\(M\)</span> 为严格上三角矩阵，对角线以下的系数为零，因此</p>
+<p><strong>Solution.</strong> Pour <span class="arithmatex">\(1\leqslant i\leqslant n\)</span>, la colonne <span class="arithmatex">\(i\)</span> de <span class="arithmatex">\(M\)</span> ne contient que des coefficients nuls à partir de la ligne <span class="arithmatex">\(i\)</span> : en effet, <span class="arithmatex">\(M\)</span> est strictement triangulaire supérieure. Ainsi,</p>
+<p class="zh"><strong>解答。</strong>对 <span class="arithmatex">\(1\leqslant i\leqslant n\)</span>，<span class="arithmatex">\(M\)</span> 的第 <span class="arithmatex">\(i\)</span> 列从第 <span class="arithmatex">\(i\)</span> 行起全为零：事实上 <span class="arithmatex">\(M\)</span> 是严格上三角矩阵。因此</p>
 <div class="arithmatex">\[
-Me_i=\sum_{k=1}^{i-1}m_{k,i}\,e_k\in\mathrm{Vect}(e_1,\dots,e_{i-1}),
+Me_i\in\operatorname{Vect}(e_1,\dots,e_{i-1}),
 \]</div>
-<p>avec la convention <span class="arithmatex">\(\mathrm{Vect}(\varnothing)=\{0\}\)</span>.</p>
-<p class="zh">其中约定 <span class="arithmatex">\(\mathrm{Vect}(\varnothing)=\{0\}\)</span>。</p>
-<p>Montrons par récurrence sur <span class="arithmatex">\(p\geqslant0\)</span> que</p>
-<p class="zh">对 <span class="arithmatex">\(p\geqslant0\)</span> 用递推证明</p>
+<p>avec <span class="arithmatex">\(Me_1=0\)</span>. Plus généralement, pour tout <span class="arithmatex">\(p\geqslant1\)</span>,</p>
+<p class="zh">且 <span class="arithmatex">\(Me_1=0\)</span>。更一般地，对一切 <span class="arithmatex">\(p\geqslant1\)</span>，</p>
 <div class="arithmatex">\[
-M^pe_i\in\mathrm{Vect}(e_1,\dots,e_{i-p}),
+M^pe_i\in\operatorname{Vect}(e_1,\dots,e_{i-p})
 \]</div>
-<p>où l'on convient que <span class="arithmatex">\(\mathrm{Vect}(e_1,\dots,e_j)=\{0\}\)</span> si <span class="arithmatex">\(j\leqslant0\)</span>. Pour <span class="arithmatex">\(p=0\)</span>, <span class="arithmatex">\(M^0e_i=e_i\)</span>. Si la propriété vaut au rang <span class="arithmatex">\(p\)</span>, écrivons <span class="arithmatex">\(M^pe_i=\sum_{k\leqslant i-p}\lambda_k e_k\)</span> ; alors</p>
-<p class="zh">其中约定当 <span class="arithmatex">\(j\leqslant0\)</span> 时 <span class="arithmatex">\(\mathrm{Vect}(e_1,\dots,e_j)=\{0\}\)</span>。当 <span class="arithmatex">\(p=0\)</span> 时，<span class="arithmatex">\(M^0e_i=e_i\)</span>。若性质在第 <span class="arithmatex">\(p\)</span> 步成立，记 <span class="arithmatex">\(M^pe_i=\sum_{k\leqslant i-p}\lambda_k e_k\)</span>；则</p>
+<p>si <span class="arithmatex">\(i&gt;p\)</span>, et</p>
+<p class="zh">若 <span class="arithmatex">\(i&gt;p\)</span>；且</p>
 <div class="arithmatex">\[
-M^{p+1}e_i=\sum_{k\leqslant i-p}\lambda_k\,Me_k
-\in\mathrm{Vect}(e_1,\dots,e_{i-p-1}),
+M^pe_i=0
 \]</div>
-<p>car <span class="arithmatex">\(Me_k\in\mathrm{Vect}(e_1,\dots,e_{k-1})\)</span>. La propriété est donc vraie au rang <span class="arithmatex">\(p+1\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(Me_k\in\mathrm{Vect}(e_1,\dots,e_{k-1})\)</span>。故性质在第 <span class="arithmatex">\(p+1\)</span> 步也成立。</p>
-<p>Pour <span class="arithmatex">\(p=n\geqslant i\)</span>, on obtient <span class="arithmatex">\(M^ne_i=0\)</span>. Comme les <span class="arithmatex">\(e_i\)</span> forment une base, la matrice nulle est caractérisée par son action sur la base :</p>
-<p class="zh">当 <span class="arithmatex">\(p=n\geqslant i\)</span> 时得到 <span class="arithmatex">\(M^ne_i=0\)</span>。由于 <span class="arithmatex">\(e_i\)</span> 构成一组基，零矩阵由其在基上的作用唯一确定：</p>
+<p>si <span class="arithmatex">\(p\geqslant i\)</span>. En particulier, pour <span class="arithmatex">\(p=n\)</span>, on a <span class="arithmatex">\(M^ne_i=0\)</span> pour tout <span class="arithmatex">\(i=1,\dots,n\)</span>. Les vecteurs <span class="arithmatex">\(e_1,\dots,e_n\)</span> formant une base, on en déduit</p>
+<p class="zh">若 <span class="arithmatex">\(p\geqslant i\)</span>。特别地，取 <span class="arithmatex">\(p=n\)</span>，对一切 <span class="arithmatex">\(i=1,\dots,n\)</span> 有 <span class="arithmatex">\(M^ne_i=0\)</span>。由于 <span class="arithmatex">\(e_1,\dots,e_n\)</span> 构成一组基，推出</p>
 <div class="arithmatex">\[
-\boxed{M^n=0_n}.
+\boxed{M^n=0_n.}
 \]</div>
-<p>Plus précisément, <span class="arithmatex">\(M^p=0\)</span> dès que <span class="arithmatex">\(p\geqslant n\)</span> : <span class="arithmatex">\(M\)</span> est nilpotente d'indice au plus <span class="arithmatex">\(n\)</span>.</p>
-<p class="zh">更精确地说，只要 <span class="arithmatex">\(p\geqslant n\)</span> 就有 <span class="arithmatex">\(M^p=0\)</span>：<span class="arithmatex">\(M\)</span> 是幂零矩阵，幂零指数不超过 <span class="arithmatex">\(n\)</span>。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo">Soit <span class="arithmatex">\(M=\begin{pmatrix}3&amp;1&amp;0\\0&amp;3&amp;2\\0&amp;0&amp;3\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>. Pour tout entier <span class="arithmatex">\(p\geqslant1\)</span>, calculer <span class="arithmatex">\(M^p\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(M=\begin{pmatrix}3&amp;1&amp;0\\0&amp;3&amp;2\\0&amp;0&amp;3\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\)</span>。对一切整数 <span class="arithmatex">\(p\geqslant1\)</span>，计算 <span class="arithmatex">\(M^p\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On décompose <span class="arithmatex">\(M=3I_3+N\)</span> avec</p>
-<p class="zh"><strong>解答。</strong>分解 <span class="arithmatex">\(M=3I_3+N\)</span>，其中</p>
+<p><strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解答。</strong>写成</p>
 <div class="arithmatex">\[
-N=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;2\\0&amp;0&amp;0\end{pmatrix},
-\qquad
-N^2=\begin{pmatrix}0&amp;0&amp;2\\0&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix},
-\qquad
-N^3=0.
+M=3I_3+N,\qquad N=\begin{pmatrix}0&amp;1&amp;0\\0&amp;0&amp;2\\0&amp;0&amp;0\end{pmatrix}.
 \]</div>
-<p>Comme <span class="arithmatex">\(3I_3\)</span> et <span class="arithmatex">\(N\)</span> commutent, la formule du binôme donne, pour tout <span class="arithmatex">\(p\geqslant1\)</span>,</p>
-<p class="zh">由于 <span class="arithmatex">\(3I_3\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，由二项式公式，对一切 <span class="arithmatex">\(p\geqslant1\)</span> 有</p>
+<p>On a</p>
+<p class="zh">有</p>
 <div class="arithmatex">\[
-M^p=\sum_{k=0}^{p}\binom pk 3^{p-k}N^k
-=3^pI_3+p\,3^{p-1}N+\binom p2 3^{p-2}N^2,
+N^2=\begin{pmatrix}0&amp;0&amp;2\\0&amp;0&amp;0\\0&amp;0&amp;0\end{pmatrix},\qquad N^3=0.
 \]</div>
-<p>les termes <span class="arithmatex">\(k\geqslant3\)</span> étant nuls. En explicitant :</p>
-<p class="zh">其中 <span class="arithmatex">\(k\geqslant3\)</span> 的项为零。显式写出：</p>
+<p>Comme <span class="arithmatex">\(I_3\)</span> et <span class="arithmatex">\(N\)</span> commutent, la formule du binôme donne, pour <span class="arithmatex">\(p\geqslant1\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(I_3\)</span> 与 <span class="arithmatex">\(N\)</span> 可交换，二项式公式给出，对 <span class="arithmatex">\(p\geqslant1\)</span>，</p>
+<div class="arithmatex">\[
+M^p=(3I_3+N)^p=3^pI_3+p3^{p-1}N+\binom{p}{2}3^{p-2}N^2.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{M^p=
 \begin{pmatrix}
-3^p &amp; p\,3^{p-1} &amp; p(p-1)\,3^{p-2}\\[2pt]
-0 &amp; 3^p &amp; 2p\,3^{p-1}\\[2pt]
-0 &amp; 0 &amp; 3^p
-\end{pmatrix}}.
+3^p&amp;p3^{p-1}&amp;p(p-1)3^{p-2}\\
+0&amp;3^p&amp;2p3^{p-1}\\
+0&amp;0&amp;3^p
+\end{pmatrix}\qquad(p\geqslant1),}
 \]</div>
-<p>car <span class="arithmatex">\(2\binom p2=p(p-1)\)</span>. Vérification pour <span class="arithmatex">\(p=2\)</span> : on retrouve bien <span class="arithmatex">\(M^2=\begin{pmatrix}9&amp;6&amp;2\\0&amp;9&amp;12\\0&amp;0&amp;9\end{pmatrix}\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(2\binom p2=p(p-1)\)</span>。验证 <span class="arithmatex">\(p=2\)</span>：确实得到 <span class="arithmatex">\(M^2=\begin{pmatrix}9&amp;6&amp;2\\0&amp;9&amp;12\\0&amp;0&amp;9\end{pmatrix}\)</span>。</p>
+<p>avec la convention que le coefficient en haut à droite vaut <span class="arithmatex">\(0\)</span> pour <span class="arithmatex">\(p=1\)</span>.</p>
+<p class="zh">其中约定右上角系数在 <span class="arithmatex">\(p=1\)</span> 时为 <span class="arithmatex">\(0\)</span>。</p>
 </div>
 </li>
 </ol>
@@ -7471,14 +7481,13 @@ M^p=\sum_{k=0}^{p}\binom pk 3^{p-k}N^k
 <ul>
 <li><strong>sous-algèbre commutative</strong>：交换子代数</li>
 <li><strong>stable par produit</strong>：对乘法封闭</li>
-<li><strong>polynôme en <span class="arithmatex">\(M\)</span></strong>：<span class="arithmatex">\(M\)</span> 的多项式</li>
+<li><strong>polynôme en <span class="arithmatex">\(N\)</span></strong>：<span class="arithmatex">\(N\)</span> 的多项式</li>
 <li><strong>matrice triangulaire supérieure stricte</strong>：严格上三角矩阵</li>
 <li><strong>vecteur colonne</strong>：列向量</li>
 <li><strong>base canonique</strong>：标准基</li>
 <li><strong>sous-espace vectoriel engendré</strong>：生成的（子）空间</li>
 <li><strong>combinaison linéaire</strong>：线性组合</li>
 <li><strong>récurrence</strong>：递推</li>
-<li><strong>initialisation / hérédité</strong>：初始步骤 / 递推步骤</li>
 <li><strong>indice de nilpotence</strong>：幂零指数</li>
 <li><strong>c'est-à-dire</strong>：即</li>
 <li><strong>on vérifie que</strong>：可以验证</li>

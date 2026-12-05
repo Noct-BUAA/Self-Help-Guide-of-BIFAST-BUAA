@@ -6865,35 +6865,32 @@
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">预备习题</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
-<p class="exo-type">fractions rationnelles　有理分式</p>
+<p class="exo-type">Fractions rationnelles　有理分式</p>
 
 <p class="fr-exo">Décomposer les fractions rationnelles suivantes en éléments simples sur <span class="arithmatex">\(\mathbb{R}\)</span>.</p>
-<p class="zh">将下列有理分式在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分解为<strong>部分分式</strong>（éléments simples）。</p>
+<p class="zh">将下列有理分式在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分解为部分分式。</p>
 <ol>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{1}{x^3-x}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise le dénominateur :</p>
-<p class="zh"><strong>解答。</strong>对分母作因式分解：</p>
+<p><strong>Solution.</strong> On factorise</p>
+<p class="zh"><strong>解答。</strong>因式分解：</p>
 <div class="arithmatex">\[
 x^3-x=x(x-1)(x+1).
 \]</div>
-<p>Les trois pôles <span class="arithmatex">\(0\)</span>, <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-1\)</span> sont simples. On cherche donc</p>
-<p class="zh">三个极点 <span class="arithmatex">\(0\)</span>、<span class="arithmatex">\(1\)</span>、<span class="arithmatex">\(-1\)</span> 都是单极点。因此设</p>
+<p>On cherche</p>
+<p class="zh">设</p>
 <div class="arithmatex">\[
-\frac{1}{x^3-x}=\frac{a}{x}+\frac{b}{x-1}+\frac{c}{x+1}.
+\frac{1}{x(x-1)(x+1)}=\frac{A}{x}+\frac{B}{x-1}+\frac{C}{x+1}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x\)</span> puis en faisant <span class="arithmatex">\(x=0\)</span>, on obtient</p>
-<p class="zh">两边乘以 <span class="arithmatex">\(x\)</span> 再令 <span class="arithmatex">\(x=0\)</span>，得到</p>
+<p>En évaluant aux pôles (un pôle est une racine du dénominateur),</p>
+<p class="zh">在极点处求值（极点即分母的根）：</p>
 <div class="arithmatex">\[
-a=\frac{1}{(0-1)(0+1)}=-1.
+A=\frac{1}{(0-1)(0+1)}=-1,\qquad
+B=\frac{1}{1(1+1)}=\frac12,\qquad
+C=\frac{1}{(-1)(-2)}=\frac12.
 \]</div>
-<p>De même, en multipliant par <span class="arithmatex">\(x-1\)</span> puis <span class="arithmatex">\(x=1\)</span>, et par <span class="arithmatex">\(x+1\)</span> puis <span class="arithmatex">\(x=-1\)</span> :</p>
-<p class="zh">同样，乘以 <span class="arithmatex">\(x-1\)</span> 后令 <span class="arithmatex">\(x=1\)</span>，乘以 <span class="arithmatex">\(x+1\)</span> 后令 <span class="arithmatex">\(x=-1\)</span>：</p>
-<div class="arithmatex">\[
-b=\frac{1}{1\cdot(1+1)}=\frac12,\qquad c=\frac{1}{(-1)(-1-1)}=\frac12.
-\]</div>
-<p>D'où</p>
+<p>Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\frac{1}{x^3-x}=-\frac{1}{x}+\frac{1}{2(x-1)}+\frac{1}{2(x+1)}}.
@@ -6903,21 +6900,21 @@ b=\frac{1}{1\cdot(1+1)}=\frac12,\qquad c=\frac{1}{(-1)(-1-1)}=\frac12.
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{x^3}{(x-1)(x-2)(x-3)}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Le numérateur et le dénominateur ont même degré ; on commence par la division euclidienne :</p>
-<p class="zh"><strong>解答。</strong>分子与分母次数相同；先作欧几里得除法：</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
 \frac{x^3}{(x-1)(x-2)(x-3)}
-=1+\frac{6x^2-11x+6}{(x-1)(x-2)(x-3)}.
+=1+\frac{A}{x-1}+\frac{B}{x-2}+\frac{C}{x-3}.
 \]</div>
-<p>Les pôles <span class="arithmatex">\(1\)</span>, <span class="arithmatex">\(2\)</span>, <span class="arithmatex">\(3\)</span> sont simples. En multipliant par <span class="arithmatex">\(x-1\)</span>, <span class="arithmatex">\(x-2\)</span>, <span class="arithmatex">\(x-3\)</span> et en évaluant :</p>
-<p class="zh">极点 <span class="arithmatex">\(1\)</span>、<span class="arithmatex">\(2\)</span>、<span class="arithmatex">\(3\)</span> 为单极点。分别乘以 <span class="arithmatex">\(x-1\)</span>、<span class="arithmatex">\(x-2\)</span>、<span class="arithmatex">\(x-3\)</span> 后求值：</p>
+<p>Aux pôles,</p>
+<p class="zh">在极点处，</p>
 <div class="arithmatex">\[
-a=\frac{6-11+6}{(1-2)(1-3)}=\frac12,\quad
-b=\frac{24-22+6}{(2-1)(2-3)}=-8,\quad
-c=\frac{54-33+6}{(3-1)(3-2)}=\frac{27}{2}.
+A=\frac{1}{(-1)(-2)}=\frac12,\qquad
+B=\frac{8}{(1)(-1)}=-8,\qquad
+C=\frac{27}{(2)(1)}=\frac{27}{2}.
 \]</div>
-<p>D'où</p>
-<p class="zh">因此</p>
+<p>Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
 \boxed{\frac{x^3}{(x-1)(x-2)(x-3)}
 =1+\frac{1}{2(x-1)}-\frac{8}{x-2}+\frac{27}{2(x-3)}}.
@@ -6927,14 +6924,14 @@ c=\frac{54-33+6}{(3-1)(3-2)}=\frac{27}{2}.
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{x^3+1}{(x-1)^3}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On pose <span class="arithmatex">\(u=x-1\)</span>, c'est-à-dire <span class="arithmatex">\(x=u+1\)</span> :</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(u=x-1\)</span>，即 <span class="arithmatex">\(x=u+1\)</span>：</p>
+<p><strong>Solution.</strong> On pose <span class="arithmatex">\(t=x-1\)</span>, donc <span class="arithmatex">\(x=t+1\)</span>. Alors</p>
+<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(t=x-1\)</span>，即 <span class="arithmatex">\(x=t+1\)</span>。则</p>
 <div class="arithmatex">\[
-\frac{x^3+1}{(x-1)^3}=\frac{(u+1)^3+1}{u^3}
-=\frac{u^3+3u^2+3u+2}{u^3}
-=1+\frac{3}{u}+\frac{3}{u^2}+\frac{2}{u^3}.
+\frac{x^3+1}{(x-1)^3}=\frac{(t+1)^3+1}{t^3}
+=\frac{t^3+3t^2+3t+2}{t^3}
+=1+\frac{3}{t}+\frac{3}{t^2}+\frac{2}{t^3}.
 \]</div>
-<p>D'où, en revenant à <span class="arithmatex">\(x\)</span> :</p>
+<p>Donc, en revenant à <span class="arithmatex">\(x\)</span> :</p>
 <p class="zh">因此，回到 <span class="arithmatex">\(x\)</span>：</p>
 <div class="arithmatex">\[
 \boxed{\frac{x^3+1}{(x-1)^3}=1+\frac{3}{x-1}+\frac{3}{(x-1)^2}+\frac{2}{(x-1)^3}}.
@@ -6944,28 +6941,25 @@ c=\frac{54-33+6}{(3-1)(3-2)}=\frac{27}{2}.
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{x}{x^4-1}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise sur <span class="arithmatex">\(\mathbb{R}\)</span> :</p>
-<p class="zh"><strong>解答。</strong>在 <span class="arithmatex">\(\mathbb{R}\)</span> 上因式分解：</p>
+<p><strong>Solution.</strong> On factorise</p>
+<p class="zh"><strong>解答。</strong>因式分解：</p>
 <div class="arithmatex">\[
 x^4-1=(x-1)(x+1)(x^2+1).
 \]</div>
-<p>On cherche</p>
-<p class="zh">设</p>
+<p>On cherche des réels <span class="arithmatex">\(A,B,C,D\)</span> tels que pour tout <span class="arithmatex">\(x\neq\pm1\)</span>,</p>
+<p class="zh">求实数 <span class="arithmatex">\(A,B,C,D\)</span>，使对一切 <span class="arithmatex">\(x\neq\pm1\)</span> 有</p>
 <div class="arithmatex">\[
-\frac{x}{x^4-1}=\frac{a}{x-1}+\frac{b}{x+1}+\frac{cx+d}{x^2+1}.
+F:x\mapsto\frac{x}{x^4-1}=\frac{A}{x-1}+\frac{B}{x+1}+\frac{Cx+D}{x^2+1}.
 \]</div>
-<p>En multipliant par les dénominateurs,</p>
-<p class="zh">两边乘以各分母，</p>
+<p>Par la symétrie <span class="arithmatex">\(F(-x)=-F(x)\)</span> et l'unicité de la décomposition en éléments simples, on obtient <span class="arithmatex">\(A=B\)</span> et <span class="arithmatex">\(D=0\)</span>.</p>
+<p class="zh">由对称性 <span class="arithmatex">\(F(-x)=-F(x)\)</span> 及部分分式分解的唯一性，得 <span class="arithmatex">\(A=B\)</span> 且 <span class="arithmatex">\(D=0\)</span>。</p>
+<p>Au pôle réel <span class="arithmatex">\(1\)</span>,</p>
+<p class="zh">在实极点 <span class="arithmatex">\(1\)</span> 处，</p>
 <div class="arithmatex">\[
-x=a(x+1)(x^2+1)+b(x-1)(x^2+1)+(cx+d)(x^2-1).
+A=\frac{1}{(1+1)(1^2+1)}=\frac14.
 \]</div>
-<p>En prenant successivement <span class="arithmatex">\(x=1\)</span>, <span class="arithmatex">\(x=-1\)</span>, <span class="arithmatex">\(x=0\)</span> puis <span class="arithmatex">\(x=2\)</span>, on obtient</p>
-<p class="zh">依次取 <span class="arithmatex">\(x=1\)</span>、<span class="arithmatex">\(x=-1\)</span>、<span class="arithmatex">\(x=0\)</span> 与 <span class="arithmatex">\(x=2\)</span>，得到</p>
-<div class="arithmatex">\[
-a=\frac14,\qquad b=\frac14,\qquad d=0,\qquad c=-\frac12.
-\]</div>
-<p>D'où</p>
-<p class="zh">因此</p>
+<p>Enfin, en faisant tendre <span class="arithmatex">\(x\)</span> vers <span class="arithmatex">\(+\infty\)</span>, on obtient <span class="arithmatex">\(A+B+C=0\)</span>, d'où <span class="arithmatex">\(C=-\frac12\)</span>. Ainsi,</p>
+<p class="zh">最后，令 <span class="arithmatex">\(x\to+\infty\)</span>，得 <span class="arithmatex">\(A+B+C=0\)</span>，故 <span class="arithmatex">\(C=-\frac12\)</span>。因此</p>
 <div class="arithmatex">\[
 \boxed{\frac{x}{x^4-1}=\frac{1}{4(x-1)}+\frac{1}{4(x+1)}-\frac{x}{2(x^2+1)}}.
 \]</div>
@@ -6974,23 +6968,13 @@ a=\frac14,\qquad b=\frac14,\qquad d=0,\qquad c=-\frac12.
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{x^3}{(x^2+x+1)^2}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Le dénominateur est un carré ; on cherche</p>
-<p class="zh"><strong>解答。</strong>分母是一个平方；设</p>
+<p><strong>Solution.</strong> On fait la division euclidienne de <span class="arithmatex">\(x^3\)</span> par les puissances croissantes de <span class="arithmatex">\((x^2+x+1)\)</span>, alors</p>
+<p class="zh"><strong>解答。</strong>将 <span class="arithmatex">\(x^3\)</span> 按 <span class="arithmatex">\((x^2+x+1)\)</span> 的升幂作欧几里得除法，得</p>
 <div class="arithmatex">\[
-\frac{x^3}{(x^2+x+1)^2}=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{(x^2+x+1)^2}.
+x^3=(x^2+x+1)(x-1)+1.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\((x^2+x+1)^2\)</span>,</p>
-<p class="zh">乘以 <span class="arithmatex">\((x^2+x+1)^2\)</span>，</p>
-<div class="arithmatex">\[
-x^3=(ax+b)(x^2+x+1)+cx+d.
-\]</div>
-<p>Par identification,</p>
-<p class="zh">比较系数，</p>
-<div class="arithmatex">\[
-a=1,\qquad a+b=0,\qquad a+b+c=0,\qquad b+d=0,
-\]</div>
-<p>d'où <span class="arithmatex">\(a=1\)</span>, <span class="arithmatex">\(b=-1\)</span>, <span class="arithmatex">\(c=0\)</span>, <span class="arithmatex">\(d=1\)</span>, et finalement</p>
-<p class="zh">由此 <span class="arithmatex">\(a=1\)</span>、<span class="arithmatex">\(b=-1\)</span>、<span class="arithmatex">\(c=0\)</span>、<span class="arithmatex">\(d=1\)</span>，最终</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\frac{x^3}{(x^2+x+1)^2}=\frac{x-1}{x^2+x+1}+\frac{1}{(x^2+x+1)^2}}.
 \]</div>
@@ -6998,63 +6982,58 @@ a=1,\qquad a+b=0,\qquad a+b+c=0,\qquad b+d=0,
 </li>
 </ol>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
-<p class="exo-type">somme à décomposer　待分解的求和</p>
+<p class="exo-type">Somme à décomposer　待分解的求和</p>
 
 <ol>
 <li>
 <p class="fr-exo">Décomposer la fraction rationnelle <span class="arithmatex">\(x\mapsto F(x)=\dfrac{1}{x(x+1)(x+2)}\)</span> sur <span class="arithmatex">\(\mathbb{R}\)</span>.</p>
 <p class="zh">将有理分式 <span class="arithmatex">\(x\mapsto F(x)=\dfrac{1}{x(x+1)(x+2)}\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分解为部分分式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Le dénominateur est déjà factorisé en facteurs simples :</p>
-<p class="zh"><strong>解答。</strong>分母已分解为单因式：</p>
+<p><strong>Solution.</strong> On cherche</p>
+<p class="zh"><strong>解答。</strong>设</p>
 <div class="arithmatex">\[
-\frac{1}{x(x+1)(x+2)}=\frac{a}{x}+\frac{b}{x+1}+\frac{c}{x+2},
+\frac{1}{x(x+1)(x+2)}=\frac{A}{x}+\frac{B}{x+1}+\frac{C}{x+2}.
 \]</div>
-<p>avec</p>
-<p class="zh">其中</p>
+<p>Aux pôles,</p>
+<p class="zh">在极点处，</p>
 <div class="arithmatex">\[
-a=\frac{1}{(0+1)(0+2)}=\frac12,\quad
-b=\frac{1}{(-1)(-1+2)}=-1,\quad
-c=\frac{1}{(-2)(-2+1)}=\frac12.
+A=\frac{1}{(0+1)(0+2)}=\frac12,\qquad
+B=\frac{1}{(-1)(1)}=-1,\qquad
+C=\frac{1}{(-2)(-1)}=\frac12.
 \]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{F(x)=\frac{1}{2x}-\frac{1}{x+1}+\frac{1}{2(x+2)}}.
 \]</div>
 </div>
 </li>
 <li>
-<p class="fr-exo">Soit <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>. Simplifier l'expression
-    <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\)</span>.</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>. Simplifier l'expression <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>。化简表达式 <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En sommant l'identité précédente pour <span class="arithmatex">\(k=1,\dots,n\)</span> :</p>
-<p class="zh"><strong>解答。</strong>对 <span class="arithmatex">\(k=1,\dots,n\)</span> 求和：</p>
+<p><strong>Solution.</strong> D'après la question précédente,</p>
+<p class="zh"><strong>解答。</strong>由上一问，</p>
 <div class="arithmatex">\[
-S_n=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=1}^{n}\frac{1}{k+1}
-+\frac12\sum_{k=1}^{n}\frac{1}{k+2}.
+\frac{1}{k(k+1)(k+2)}=\frac{1}{2k}-\frac{1}{k+1}+\frac{1}{2(k+2)}.
 \]</div>
-<p>Or</p>
-<p class="zh">而</p>
+<p>Alors, pour <span class="arithmatex">\(n\geqslant2\)</span>, en sommant pour <span class="arithmatex">\(k=1,\dots,n\)</span>,</p>
+<p class="zh">于是，对 <span class="arithmatex">\(n\geqslant2\)</span>，将 <span class="arithmatex">\(k=1,\dots,n\)</span> 求和：</p>
 <div class="arithmatex">\[
-\frac{1}{k(k+1)(k+2)}
-=\frac12\left[\left(\frac1k-\frac1{k+1}\right)
--\left(\frac1{k+1}-\frac1{k+2}\right)\right].
+\begin{aligned}
+S_n&amp;=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=1}^{n}\frac{1}{k+1}
++\frac12\sum_{k=1}^{n}\frac{1}{k+2}\\
+&amp;=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=2}^{n+1}\frac1k
++\frac12\sum_{k=3}^{n+2}\frac1k\\
+&amp;=\frac12+\frac14-\frac12-\frac{1}{n+1}
++\frac12\left(\frac{1}{n+1}+\frac{1}{n+2}\right)\\
+&amp;=\frac14-\frac{1}{2(n+1)(n+2)}.
+\end{aligned}
 \]</div>
-<p>Les deux sommes se télescopent :</p>
-<p class="zh">两个求和分别裂项：</p>
-<div class="arithmatex">\[
-\sum_{k=1}^{n}\left(\frac1k-\frac1{k+1}\right)=1-\frac{1}{n+1},
-\qquad
-\sum_{k=1}^{n}\left(\frac1{k+1}-\frac1{k+2}\right)=\frac12-\frac{1}{n+2}.
-\]</div>
-<p>D'où</p>
+<p>Ainsi,</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-S_n=\frac12\left(1-\frac{1}{n+1}-\frac12+\frac{1}{n+2}\right)
-=\frac14-\frac{1}{2(n+1)(n+2)}.
-\]</div>
-<div class="arithmatex">\[
-\boxed{S_n=\frac14-\frac{1}{2(n+1)(n+2)}=\frac{n(n+3)}{4(n+1)(n+2)}}.
+\boxed{S_n=\frac14-\frac{1}{2(n+1)(n+2)}}.
 \]</div>
 </div>
 </li>
@@ -7062,8 +7041,13 @@ S_n=\frac12\left(1-\frac{1}{n+1}-\frac12+\frac{1}{n+2}\right)
 <p class="fr-exo">En déduire <span class="arithmatex">\(\displaystyle\lim_{n\to+\infty}S_n\)</span>.</p>
 <p class="zh">由此推出 <span class="arithmatex">\(\displaystyle\lim_{n\to+\infty}S_n\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(\dfrac{n(n+3)}{4(n+1)(n+2)}\sim\dfrac{n^2}{4n^2}=\dfrac14\)</span> :</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(\dfrac{n(n+3)}{4(n+1)(n+2)}\sim\dfrac{n^2}{4n^2}=\dfrac14\)</span>：</p>
+<p><strong>Solution.</strong> Comme</p>
+<p class="zh"><strong>解答。</strong>由于</p>
+<div class="arithmatex">\[
+\frac{1}{2(n+1)(n+2)}\longrightarrow 0,
+\]</div>
+<p>on obtient</p>
+<p class="zh">得到</p>
 <div class="arithmatex">\[
 \boxed{\lim_{n\to+\infty}S_n=\frac14.}
 \]</div>
@@ -7071,67 +7055,86 @@ S_n=\frac12\left(1-\frac{1}{n+1}-\frac12+\frac{1}{n+2}\right)
 </li>
 </ol>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
-<p class="exo-type">somme télescopique　裂项求和</p>
+<p class="exo-type">Somme télescopique　裂项求和</p>
 
 <ol>
 <li>
 <p class="fr-exo">Décomposer la fraction rationnelle <span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^2+x-1}{x^4+x^2+1}\)</span> sur <span class="arithmatex">\(\mathbb{R}\)</span>.</p>
 <p class="zh">将有理分式 <span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^2+x-1}{x^4+x^2+1}\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分解为部分分式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise :</p>
+<p><strong>Solution.</strong> On factorise</p>
 <p class="zh"><strong>解答。</strong>因式分解：</p>
 <div class="arithmatex">\[
-x^4+x^2+1=(x^2+1)^2-x^2=(x^2+x+1)(x^2-x+1).
+x^4+x^2+1=(x^2+1)^2-x^2=(x^2-x+1)(x^2+x+1).
 \]</div>
-<p>Les deux facteurs quadratiques sont irréductibles sur <span class="arithmatex">\(\mathbb{R}\)</span>. On cherche</p>
-<p class="zh">两个二次因式在 <span class="arithmatex">\(\mathbb{R}\)</span> 上不可约。设</p>
+<p>On cherche</p>
+<p class="zh">设</p>
 <div class="arithmatex">\[
-\frac{x^2+x-1}{x^4+x^2+1}=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{x^2-x+1}.
+F(x)=\frac{Ax+B}{x^2-x+1}+\frac{Cx+D}{x^2+x+1}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x^4+x^2+1\)</span>,</p>
-<p class="zh">乘以 <span class="arithmatex">\(x^4+x^2+1\)</span>，</p>
+<p>En faisant <span class="arithmatex">\(x\to+\infty\)</span>, on obtient <span class="arithmatex">\(A+C=0\)</span>. En faisant <span class="arithmatex">\(x=0\)</span>, on obtient <span class="arithmatex">\(B+D=-1\)</span>. Enfin, en <span class="arithmatex">\(x=i\)</span>, on obtient</p>
+<p class="zh">令 <span class="arithmatex">\(x\to+\infty\)</span> 得 <span class="arithmatex">\(A+C=0\)</span>；令 <span class="arithmatex">\(x=0\)</span> 得 <span class="arithmatex">\(B+D=-1\)</span>；最后令 <span class="arithmatex">\(x=i\)</span>，得</p>
 <div class="arithmatex">\[
-x^2+x-1=(ax+b)(x^2-x+1)+(cx+d)(x^2+x+1).
+i-2=\frac{Ai+B}{-i}+\frac{Ci+D}{i}.
 \]</div>
-<p>L'identification donne</p>
-<p class="zh">比较系数得</p>
+<p>D'où <span class="arithmatex">\(B-D+i(A-C)=1+2i\)</span> et les deux équations <span class="arithmatex">\(B-D=1\)</span> et <span class="arithmatex">\(A-C=2\)</span>. On résout et on trouve</p>
+<p class="zh">由此 <span class="arithmatex">\(B-D+i(A-C)=1+2i\)</span>，即 <span class="arithmatex">\(B-D=1\)</span> 与 <span class="arithmatex">\(A-C=2\)</span>。解之得</p>
 <div class="arithmatex">\[
-a+c=0,\quad -a+b+c+d=1,\quad a-b+c+d=1,\quad b+d=-1,
+A=1,\qquad B=0,\qquad C=-1,\qquad D=-1.
 \]</div>
-<p>d'où <span class="arithmatex">\(a=-1\)</span>, <span class="arithmatex">\(b=-1\)</span>, <span class="arithmatex">\(c=1\)</span>, <span class="arithmatex">\(d=0\)</span>, c'est-à-dire</p>
-<p class="zh">由此 <span class="arithmatex">\(a=-1\)</span>、<span class="arithmatex">\(b=-1\)</span>、<span class="arithmatex">\(c=1\)</span>、<span class="arithmatex">\(d=0\)</span>，即</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{F(x)=\frac{x}{x^2-x+1}-\frac{x+1}{x^2+x+1}}.
 \]</div>
 </div>
 </li>
 <li>
-<p class="fr-exo">Soit <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>. On pose <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)</span>.
-    Calculer <span class="arithmatex">\(S_n\)</span> en fonction de <span class="arithmatex">\(n\)</span> puis trouver sa limite en <span class="arithmatex">\(n\to+\infty\)</span>.</p>
-<p class="zh">设 <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>。令 <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)</span>。
-计算 <span class="arithmatex">\(S_n\)</span>（用 <span class="arithmatex">\(n\)</span> 表示），再求其在 <span class="arithmatex">\(n\to+\infty\)</span> 时的极限。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>. On pose <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)</span>. Calculer <span class="arithmatex">\(S_n\)</span> en fonction de <span class="arithmatex">\(n\)</span> puis trouver sa limite en <span class="arithmatex">\(n\to+\infty\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span>。令 <span class="arithmatex">\(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)</span>。 计算 <span class="arithmatex">\(S_n\)</span>（用 <span class="arithmatex">\(n\)</span> 表示），再求其在 <span class="arithmatex">\(n\to+\infty\)</span> 时的极限。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Posons <span class="arithmatex">\(g(x)=\dfrac{x}{x^2-x+1}\)</span>. Comme</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(g(x)=\dfrac{x}{x^2-x+1}\)</span>。由于</p>
+<p><strong>Solution.</strong> On remarque que pour <span class="arithmatex">\(k\in\mathbb{N}\)</span>,</p>
+<p class="zh"><strong>解答。</strong>注意对 <span class="arithmatex">\(k\in\mathbb{N}\)</span>，</p>
 <div class="arithmatex">\[
-(k+1)^2-(k+1)+1=k^2+k+1,
+(k+1)^2-(k+1)+1=k^2+k+1.
+\]</div>
+<p>Ainsi,</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+F(k)=\frac{k}{k^2-k+1}-\frac{k+1}{(k+1)^2-(k+1)+1}.
+\]</div>
+<p>En posant</p>
+<p class="zh">令</p>
+<div class="arithmatex">\[
+g:k\mapsto\frac{k}{k^2-k+1},
 \]</div>
 <p>on a</p>
 <p class="zh">有</p>
 <div class="arithmatex">\[
-F(k)=\frac{k}{k^2-k+1}-\frac{k+1}{k^2+k+1}=g(k)-g(k+1).
+F(k)=g(k)-g(k+1).
 \]</div>
 <p>La somme est donc télescopique :</p>
 <p class="zh">该和因此可裂项相消：</p>
 <div class="arithmatex">\[
-S_n=\sum_{k=1}^{n}\bigl(g(k)-g(k+1)\bigr)=g(1)-g(n+1)
-=1-\frac{n+1}{n^2+n+1}.
+S_n=\sum_{k=1}^{n}\bigl(g(k)-g(k+1)\bigr)=g(1)-g(n+1).
 \]</div>
+<p>Or <span class="arithmatex">\(g(1)=1\)</span> et</p>
+<p class="zh">而 <span class="arithmatex">\(g(1)=1\)</span>，且</p>
 <div class="arithmatex">\[
-\boxed{S_n=\frac{n^2}{n^2+n+1}}.
+g(n+1)=\frac{n+1}{(n+1)^2-(n+1)+1}=\frac{n+1}{n^2+n+1}.
 \]</div>
-<p>Finalement</p>
-<p class="zh">最终</p>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{S_n=1-\frac{n+1}{n^2+n+1}}.
+\]</div>
+<p>Enfin, quand <span class="arithmatex">\(n\to+\infty\)</span>,</p>
+<p class="zh">最后，当 <span class="arithmatex">\(n\to+\infty\)</span> 时，</p>
+<div class="arithmatex">\[
+\frac{n+1}{n^2+n+1}\longrightarrow 0,
+\]</div>
+<p>donc</p>
+<p class="zh">故</p>
 <div class="arithmatex">\[
 \boxed{\lim_{n\to+\infty}S_n=1.}
 \]</div>
@@ -7139,71 +7142,75 @@ S_n=\sum_{k=1}^{n}\bigl(g(k)-g(k+1)\bigr)=g(1)-g(n+1)
 </li>
 </ol>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
-<p class="exo-type">primitives　原函数</p>
+<p class="exo-type">Primitives　原函数</p>
 
-<p class="fr-exo">Pour chacune des fonctions suivantes, calculer une primitive sur un des intervalles de
-l'ensemble de définition.</p>
-<p class="zh">对下列每个函数，在其定义域的某个区间上计算一个<strong>原函数</strong>（primitive）。</p>
+<p class="fr-exo">Pour chacune des fonctions suivantes, calculer une primitive sur un des intervalles de l'ensemble de définition.</p>
+<p class="zh">对下列每个函数，在其定义域的某个区间上计算一个原函数。</p>
 <ol>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{1}{x^2(x^2+1)}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On décompose :</p>
-<p class="zh"><strong>解答。</strong>作分解：</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-\frac{1}{x^2(x^2+1)}=\frac{1}{x^2}-\frac{1}{x^2+1},
+\frac{1}{x^2(x^2+1)}=\frac{1}{x^2}-\frac{1}{x^2+1}.
 \]</div>
-<p>car <span class="arithmatex">\(\dfrac{1}{x^2}-\dfrac{1}{x^2+1}=\dfrac{(x^2+1)-x^2}{x^2(x^2+1)}\)</span>. On en déduit</p>
-<p class="zh">因为 <span class="arithmatex">\(\dfrac{1}{x^2}-\dfrac{1}{x^2+1}=\dfrac{(x^2+1)-x^2}{x^2(x^2+1)}\)</span>。由此</p>
+<p>Donc une primitive sur un intervalle ne contenant pas <span class="arithmatex">\(0\)</span> est</p>
+<p class="zh">因此，在不含 <span class="arithmatex">\(0\)</span> 的区间上的一个原函数为</p>
 <div class="arithmatex">\[
-\boxed{\int\frac{dx}{x^2(x^2+1)}=-\frac1x-\arctan x+C.}
+\boxed{F(x)=-\frac1x-\arctan x.}
 \]</div>
-<p>Cette primitive est valable sur <span class="arithmatex">\(]-\infty,0[\)</span> ou sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
-<p class="zh">该原函数在 <span class="arithmatex">\(]-\infty,0[\)</span> 或 <span class="arithmatex">\(]0,+\infty[\)</span> 上成立。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{x^2}{x^3-1}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(x^3-1=(x-1)(x^2+x+1)\)</span>, on décompose :</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(x^3-1=(x-1)(x^2+x+1)\)</span>，作分解：</p>
+<p><strong>Solution.</strong> On remarque que</p>
+<p class="zh"><strong>解答。</strong>注意</p>
 <div class="arithmatex">\[
-\frac{x^2}{x^3-1}=\frac13\left(\frac{1}{x-1}+\frac{2x+1}{x^2+x+1}\right).
+\frac{x^2}{x^3-1}=\frac13\cdot\frac{3x^2}{x^3-1}.
 \]</div>
-<p>En effet, <span class="arithmatex">\(\dfrac{1}{x-1}+\dfrac{2x+1}{x^2+x+1}
-=\dfrac{x^2+x+1+(2x+1)(x-1)}{x^3-1}
-=\dfrac{3x^2}{x^3-1}\)</span>. La seconde fraction est de la forme <span class="arithmatex">\(\dfrac{u'}{u}\)</span>, d'où</p>
-<p class="zh">事实上，<span class="arithmatex">\(\dfrac{1}{x-1}+\dfrac{2x+1}{x^2+x+1}
-=\dfrac{x^2+x+1+(2x+1)(x-1)}{x^3-1}
-=\dfrac{3x^2}{x^3-1}\)</span>。第二个分式形如 <span class="arithmatex">\(\dfrac{u'}{u}\)</span>，故</p>
+<p>Donc une primitive sur un intervalle ne contenant pas <span class="arithmatex">\(1\)</span> est</p>
+<p class="zh">因此，在不含 <span class="arithmatex">\(1\)</span> 的区间上的一个原函数为</p>
 <div class="arithmatex">\[
-\boxed{\int\frac{x^2\,dx}{x^3-1}
-=\frac13\ln|x-1|+\frac13\ln(x^2+x+1)+C
-=\frac13\ln|x^3-1|+C.}
+\boxed{F(x)=\frac13\ln|x^3-1|.}
 \]</div>
-<p>Cette primitive est valable sur <span class="arithmatex">\(]-\infty,1[\)</span> ou sur <span class="arithmatex">\(]1,+\infty[\)</span>.</p>
-<p class="zh">该原函数在 <span class="arithmatex">\(]-\infty,1[\)</span> 或 <span class="arithmatex">\(]1,+\infty[\)</span> 上成立。</p>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto \dfrac{1}{x^4-x^2-2}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise en posant <span class="arithmatex">\(t=x^2\)</span> : <span class="arithmatex">\(t^2-t-2=(t-2)(t+1)\)</span>, donc</p>
-<p class="zh"><strong>解答。</strong>令 <span class="arithmatex">\(t=x^2\)</span> 作因式分解：<span class="arithmatex">\(t^2-t-2=(t-2)(t+1)\)</span>，因此</p>
+<p><strong>Solution.</strong> On factorise</p>
+<p class="zh"><strong>解答。</strong>因式分解：</p>
 <div class="arithmatex">\[
-\frac{1}{x^4-x^2-2}=\frac{1}{(x^2-2)(x^2+1)}
-=\frac13\left(\frac{1}{x^2-2}-\frac{1}{x^2+1}\right).
+x^4-x^2-2=(x^2-2)(x^2+1).
 \]</div>
-<p>Avec <span class="arithmatex">\(\displaystyle\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C\)</span>
-pour <span class="arithmatex">\(a=\sqrt2\)</span> :</p>
-<p class="zh">利用 <span class="arithmatex">\(a=\sqrt2\)</span> 时的 <span class="arithmatex">\(\displaystyle\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C\)</span>：</p>
+<p>On décompose</p>
+<p class="zh">分解：</p>
 <div class="arithmatex">\[
-\boxed{\int\frac{dx}{x^4-x^2-2}
-=\frac{1}{6\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|
--\frac13\arctan x+C,}
+\frac{1}{(x^2-2)(x^2+1)}=\frac13\left(\frac{1}{x^2-2}-\frac{1}{x^2+1}\right),
 \]</div>
-<p>sur chacun des intervalles <span class="arithmatex">\(]-\infty,-\sqrt2[\)</span>, <span class="arithmatex">\(]-\sqrt2,\sqrt2[\)</span>, <span class="arithmatex">\(]\sqrt2,+\infty[\)</span>.</p>
-<p class="zh">分别在区间 <span class="arithmatex">\(]-\infty,-\sqrt2[\)</span>、<span class="arithmatex">\(]-\sqrt2,\sqrt2[\)</span>、<span class="arithmatex">\(]\sqrt2,+\infty[\)</span> 上成立。</p>
+<p>et</p>
+<p class="zh">且</p>
+<div class="arithmatex">\[
+\frac{1}{x^2-2}=\frac{1}{(x-\sqrt2)(x+\sqrt2)}
+=\frac{1/(2\sqrt2)}{x-\sqrt2}-\frac{1/(2\sqrt2)}{x+\sqrt2}.
+\]</div>
+<p>Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\int\frac{dx}{x^2-2}=\frac{1}{2\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|.
+\]</div>
+<p>De plus</p>
+<p class="zh">又</p>
+<div class="arithmatex">\[
+\int\frac{dx}{x^2+1}=\arctan x.
+\]</div>
+<p>Donc une primitive sur un intervalle ne contenant pas <span class="arithmatex">\(\pm\sqrt2\)</span> est</p>
+<p class="zh">因此，在不含 <span class="arithmatex">\(\pm\sqrt2\)</span> 的区间上的一个原函数为</p>
+<div class="arithmatex">\[
+\boxed{F(x)=\frac{1}{6\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|-\frac13\arctan x.}
+\]</div>
 </div>
 </li>
 </ol>
@@ -7225,44 +7232,41 @@ pour <span class="arithmatex">\(a=\sqrt2\)</span> :</p>
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充习题</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
-<p class="exo-type">dérivée de polynôme　多项式的导数</p>
+<p class="exo-type">Dérivée de polynôme　多项式的导数</p>
 
-<p class="fr-exo">Soit <span class="arithmatex">\(P\)</span> un polynôme de <span class="arithmatex">\(\mathbb{R}[X]\)</span>, de degré <span class="arithmatex">\(n\geqslant1\)</span>, possédant <span class="arithmatex">\(n\)</span> racines
-réelles distinctes et non nulles <span class="arithmatex">\((x_k)_{1\leqslant k\leqslant n}\)</span>.</p>
-<p class="zh">设 <span class="arithmatex">\(P\)</span> 是 <span class="arithmatex">\(\mathbb{R}[X]\)</span> 中的多项式，次数 <span class="arithmatex">\(n\geqslant1\)</span>，具有 <span class="arithmatex">\(n\)</span> 个互异且非零的实根
-<span class="arithmatex">\((x_k)_{1\leqslant k\leqslant n}\)</span>。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(P\)</span> un polynôme de <span class="arithmatex">\(\mathbb{R}[X]\)</span>, de degré <span class="arithmatex">\(n\geqslant1\)</span>, possédant <span class="arithmatex">\(n\)</span> racines réelles distinctes et non nulles <span class="arithmatex">\((x_k)_{1\leqslant k\leqslant n}\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(P\)</span> 是 <span class="arithmatex">\(\mathbb{R}[X]\)</span> 中的多项式，次数 <span class="arithmatex">\(n\geqslant1\)</span>，具有 <span class="arithmatex">\(n\)</span> 个互异且非零的实根 <span class="arithmatex">\((x_k)_{1\leqslant k\leqslant n}\)</span>。</p>
 <ol>
 <li>
 <p class="fr-exo">Décomposer en éléments simples la fraction rationnelle <span class="arithmatex">\(x\mapsto\dfrac{1}{xP(x)}\)</span>.</p>
 <p class="zh">将有理分式 <span class="arithmatex">\(x\mapsto\dfrac{1}{xP(x)}\)</span> 分解为部分分式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Comme <span class="arithmatex">\(P\)</span> est de degré <span class="arithmatex">\(n\)</span> et possède <span class="arithmatex">\(n\)</span> racines distinctes, il est
-scindé à racines simples :</p>
-<p class="zh"><strong>解答。</strong>由于 <span class="arithmatex">\(P\)</span> 是 <span class="arithmatex">\(n\)</span> 次且恰有 <span class="arithmatex">\(n\)</span> 个互异根，它在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分裂且根都是单根：</p>
+<p><strong>Solution.</strong> Le polynôme <span class="arithmatex">\(P\)</span> est de degré <span class="arithmatex">\(n\)</span>, donc il existe <span class="arithmatex">\(\lambda\neq0\)</span> tel que</p>
+<p class="zh"><strong>解答。</strong><span class="arithmatex">\(P\)</span> 是 <span class="arithmatex">\(n\)</span> 次多项式，故存在 <span class="arithmatex">\(\lambda\neq0\)</span> 使</p>
 <div class="arithmatex">\[
-P(x)=a\prod_{k=1}^{n}(x-x_k),\qquad a\in\mathbb{R}^{*}.
+P=\lambda\prod_{k=1}^{n}(X-x_k).
 \]</div>
-<p>Comme les <span class="arithmatex">\(x_k\)</span> sont non nuls, <span class="arithmatex">\(0\)</span> n'est pas racine de <span class="arithmatex">\(P\)</span> : les pôles de
-<span class="arithmatex">\(\dfrac{1}{xP(x)}\)</span> sont <span class="arithmatex">\(0,x_1,\dots,x_n\)</span>, tous simples. On cherche</p>
-<p class="zh">由于 <span class="arithmatex">\(x_k\)</span> 均非零，<span class="arithmatex">\(0\)</span> 不是 <span class="arithmatex">\(P\)</span> 的根：<span class="arithmatex">\(\dfrac{1}{xP(x)}\)</span> 的极点为 <span class="arithmatex">\(0,x_1,\dots,x_n\)</span>，且全为单极点。设</p>
+<p>Les pôles sont <span class="arithmatex">\(0\)</span> et les <span class="arithmatex">\(x_k\)</span>, tous simples. On écrit</p>
+<p class="zh">极点为 <span class="arithmatex">\(0\)</span> 与各 <span class="arithmatex">\(x_k\)</span>，全为单极点。设</p>
 <div class="arithmatex">\[
-\frac{1}{xP(x)}=\frac{A}{x}+\sum_{k=1}^{n}\frac{A_k}{x-x_k}.
+\frac{1}{xP(x)}=\frac{1}{\lambda x\prod_{k=1}^{n}(x-x_k)}
+=\frac{A_0}{x}+\sum_{k=1}^{n}\frac{A_k}{x-x_k}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x\)</span> et en faisant <span class="arithmatex">\(x=0\)</span> :</p>
-<p class="zh">乘以 <span class="arithmatex">\(x\)</span> 并令 <span class="arithmatex">\(x=0\)</span>：</p>
+<p>Au pôle <span class="arithmatex">\(0\)</span>,</p>
+<p class="zh">在极点 <span class="arithmatex">\(0\)</span> 处，</p>
 <div class="arithmatex">\[
-A=\frac{1}{P(0)}.
+A_0=\frac{1}{P(0)}.
 \]</div>
-<p>Pour <span class="arithmatex">\(k\in\{1,\dots,n\}\)</span>, en multipliant par <span class="arithmatex">\(x-x_k\)</span> et en faisant <span class="arithmatex">\(x=x_k\)</span> :</p>
-<p class="zh">对 <span class="arithmatex">\(k\in\{1,\dots,n\}\)</span>，乘以 <span class="arithmatex">\(x-x_k\)</span> 并令 <span class="arithmatex">\(x=x_k\)</span>：</p>
+<p>Au pôle <span class="arithmatex">\(x_k\)</span>,</p>
+<p class="zh">在极点 <span class="arithmatex">\(x_k\)</span> 处，</p>
 <div class="arithmatex">\[
-A_k=\frac{1}{x_k}\cdot\frac{1}{P'(x_k)}=\frac{1}{x_kP'(x_k)}.
+A_k=\frac{1}{\lambda x_k\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)}.
 \]</div>
-<p>Ainsi</p>
-<p class="zh">于是</p>
+<p>Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\frac{1}{xP(x)}=\frac{1}{P(0)}\cdot\frac1x
-+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{1}{x-x_k}}.
++\sum_{k=1}^{n}\frac{1}{\lambda x_k\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)}\cdot\frac{1}{x-x_k}}.
 \]</div>
 </div>
 </li>
@@ -7270,20 +7274,28 @@ A_k=\frac{1}{x_k}\cdot\frac{1}{P'(x_k)}=\frac{1}{x_kP'(x_k)}.
 <p class="fr-exo">En déduire la somme <span class="arithmatex">\(\displaystyle\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\)</span>.</p>
 <p class="zh">由此推出和式 <span class="arithmatex">\(\displaystyle\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> En multipliant l'identité précédente par <span class="arithmatex">\(x\)</span> :</p>
-<p class="zh"><strong>解答。</strong>将上式乘以 <span class="arithmatex">\(x\)</span>：</p>
+<p><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解答。</strong>有</p>
 <div class="arithmatex">\[
-\frac{1}{P(x)}=\frac{1}{P(0)}
-+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{x}{x-x_k}.
+P'(X)=\lambda\sum_{k=1}^{n}\prod_{j=1,\,j\neq k}^{n}(X-x_j)
 \]</div>
-<p>Comme <span class="arithmatex">\(\deg P\geqslant1\)</span>, on a <span class="arithmatex">\(\dfrac{1}{P(x)}\to0\)</span> quand <span class="arithmatex">\(x\to+\infty\)</span>, et
-<span class="arithmatex">\(\dfrac{x}{x-x_k}\to1\)</span>. En passant à la limite :</p>
-<p class="zh">由于 <span class="arithmatex">\(\deg P\geqslant1\)</span>，当 <span class="arithmatex">\(x\to+\infty\)</span> 时 <span class="arithmatex">\(\dfrac{1}{P(x)}\to0\)</span>，且
-<span class="arithmatex">\(\dfrac{x}{x-x_k}\to1\)</span>。取极限得：</p>
+<p>donc pour <span class="arithmatex">\(1\leqslant k\leqslant n\)</span>,</p>
+<p class="zh">故对 <span class="arithmatex">\(1\leqslant k\leqslant n\)</span>，</p>
 <div class="arithmatex">\[
-0=\frac{1}{P(0)}+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)},
+P'(x_k)=\lambda\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)
 \]</div>
-<p>d'où</p>
+<p>et on a</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\frac{1}{xP(x)}=\frac{1}{P(0)}\cdot\frac1x
++\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{1}{x-x_k}.
+\]</div>
+<p>En multipliant la décomposition par <span class="arithmatex">\(x\)</span> et en faisant tendre <span class="arithmatex">\(x\)</span> vers <span class="arithmatex">\(+\infty\)</span>, on obtient</p>
+<p class="zh">将分解式乘以 <span class="arithmatex">\(x\)</span> 并令 <span class="arithmatex">\(x\to+\infty\)</span>，得</p>
+<div class="arithmatex">\[
+0=\frac{1}{P(0)}+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}.
+\]</div>
+<p>Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}=-\frac{1}{P(0)}}.
@@ -7292,38 +7304,32 @@ A_k=\frac{1}{x_k}\cdot\frac{1}{P'(x_k)}=\frac{1}{x_kP'(x_k)}.
 </li>
 </ol>
 <h3 id="exercice-6-6">Exercice 6 <span class="heading-zh">练习 6</span><a class="headerlink" href="#exercice-6-6" title="Permanent link">&para;</a></h3>
-<p class="exo-type">pôle simple　单极点</p>
+<p class="exo-type">Pôle simple　单极点</p>
 
 <ol>
 <li>
-<p class="fr-exo">Soit <span class="arithmatex">\(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)</span> une fraction rationnelle avec <span class="arithmatex">\(N\)</span> et <span class="arithmatex">\(D\)</span> deux
-    polynômes de <span class="arithmatex">\(\mathbb{C}[X]\)</span> sans racine commune. Soit <span class="arithmatex">\(\alpha\)</span> une racine simple de <span class="arithmatex">\(D\)</span>.</p>
-<p class="zh">设有理分式 <span class="arithmatex">\(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)</span>，其中 <span class="arithmatex">\(N\)</span> 与 <span class="arithmatex">\(D\)</span> 是 <span class="arithmatex">\(\mathbb{C}[X]\)</span> 中
-无公根的两个多项式。设 <span class="arithmatex">\(\alpha\)</span> 是 <span class="arithmatex">\(D\)</span> 的单根。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)</span> une fraction rationnelle avec <span class="arithmatex">\(N\)</span> et <span class="arithmatex">\(D\)</span> deux polynômes de <span class="arithmatex">\(\mathbb{C}[X]\)</span> sans racine commune. Soit <span class="arithmatex">\(\alpha\)</span> une racine simple de <span class="arithmatex">\(D\)</span>.</p>
+<p class="zh">设有理分式 <span class="arithmatex">\(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)</span>，其中 <span class="arithmatex">\(N\)</span> 与 <span class="arithmatex">\(D\)</span> 是 <span class="arithmatex">\(\mathbb{C}[X]\)</span> 中无公根的两个多项式。设 <span class="arithmatex">\(\alpha\)</span> 是 <span class="arithmatex">\(D\)</span> 的单根。</p>
 <ol>
 <li>
-<p class="fr-exo">On pose <span class="arithmatex">\(D=(X-\alpha)D_1\)</span> avec <span class="arithmatex">\(D_1\in\mathbb{C}[X]\)</span>. Calculer le coefficient
-    <span class="arithmatex">\(a_\alpha\in\mathbb{C}\)</span> de l'élément simple <span class="arithmatex">\(x\mapsto\dfrac{1}{x-\alpha}\)</span> dans la
-    décomposition de <span class="arithmatex">\(x\mapsto F(x)\)</span> en éléments simples.</p>
-<p class="zh">令 <span class="arithmatex">\(D=(X-\alpha)D_1\)</span>，其中 <span class="arithmatex">\(D_1\in\mathbb{C}[X]\)</span>。计算 <span class="arithmatex">\(x\mapsto F(x)\)</span> 的部分分式
-分解中，分式 <span class="arithmatex">\(x\mapsto\dfrac{1}{x-\alpha}\)</span> 的系数 <span class="arithmatex">\(a_\alpha\in\mathbb{C}\)</span>。</p>
+<p class="fr-exo">On pose <span class="arithmatex">\(D=(X-\alpha)D_1\)</span> avec <span class="arithmatex">\(D_1\in\mathbb{C}[X]\)</span>. Calculer le coefficient <span class="arithmatex">\(a_\alpha\in\mathbb{C}\)</span> de l'élément simple <span class="arithmatex">\(x\mapsto\dfrac{1}{x-\alpha}\)</span> dans la décomposition de <span class="arithmatex">\(x\mapsto F(x)\)</span> en éléments simples.</p>
+<p class="zh">令 <span class="arithmatex">\(D=(X-\alpha)D_1\)</span>，其中 <span class="arithmatex">\(D_1\in\mathbb{C}[X]\)</span>。计算 <span class="arithmatex">\(x\mapsto F(x)\)</span> 的部分分式分解中，分式 <span class="arithmatex">\(x\mapsto\dfrac{1}{x-\alpha}\)</span> 的系数 <span class="arithmatex">\(a_\alpha\in\mathbb{C}\)</span>。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Notons <span class="arithmatex">\(G\)</span> la fraction rationnelle formée des autres éléments simples :
-elle n'a pas de pôle en <span class="arithmatex">\(\alpha\)</span>, donc <span class="arithmatex">\(G\)</span> est définie en <span class="arithmatex">\(\alpha\)</span>. En multipliant par
-<span class="arithmatex">\(x-\alpha\)</span> :</p>
-<p class="zh"><strong>解答。</strong>记 <span class="arithmatex">\(G\)</span> 为其余部分分式之和：它在 <span class="arithmatex">\(\alpha\)</span> 处没有极点，故在 <span class="arithmatex">\(\alpha\)</span> 处有定义。
-乘以 <span class="arithmatex">\(x-\alpha\)</span>：</p>
+<p><strong>Solution.</strong> Au voisinage de <span class="arithmatex">\(\alpha\)</span>,</p>
+<p class="zh"><strong>解答。</strong>在 <span class="arithmatex">\(\alpha\)</span> 附近，</p>
 <div class="arithmatex">\[
-(x-\alpha)F(x)=a_\alpha+(x-\alpha)G(x).
+F(x)=\frac{a_\alpha}{x-\alpha}+R(x)
 \]</div>
-<p>Pour <span class="arithmatex">\(x\ne\alpha\)</span>,</p>
-<p class="zh">对 <span class="arithmatex">\(x\ne\alpha\)</span>，</p>
+<p>avec <span class="arithmatex">\(R\)</span> une fraction rationnelle dont <span class="arithmatex">\(\alpha\)</span> n'est pas un pôle.</p>
+<p class="zh">其中 <span class="arithmatex">\(R\)</span> 是以 <span class="arithmatex">\(\alpha\)</span> 为非极点的有理分式。</p>
+<p>En multipliant par <span class="arithmatex">\(x-\alpha\)</span> on obtient</p>
+<p class="zh">两边乘以 <span class="arithmatex">\(x-\alpha\)</span>，得</p>
 <div class="arithmatex">\[
-(x-\alpha)F(x)=\frac{N(x)}{D_1(x)},
+a_\alpha+(x-\alpha)R(x)=(x-\alpha)F(x)
+=\frac{(x-\alpha)N(x)}{(x-\alpha)D_1(x)}=\frac{N(x)}{D_1(x)}.
 \]</div>
-<p>et le membre de droite est continu en <span class="arithmatex">\(\alpha\)</span>, car <span class="arithmatex">\(D_1(\alpha)\ne0\)</span>. En faisant
-<span class="arithmatex">\(x\to\alpha\)</span> :</p>
-<p class="zh">右端在 <span class="arithmatex">\(\alpha\)</span> 处连续，因为 <span class="arithmatex">\(D_1(\alpha)\ne0\)</span>。令 <span class="arithmatex">\(x\to\alpha\)</span>：</p>
+<p>D'où, en évaluant en <span class="arithmatex">\(\alpha\)</span>,</p>
+<p class="zh">在 <span class="arithmatex">\(\alpha\)</span> 处求值，得</p>
 <div class="arithmatex">\[
 \boxed{a_\alpha=\frac{N(\alpha)}{D_1(\alpha)}}.
 \]</div>
@@ -7359,33 +7365,31 @@ D'=D_1+(X-\alpha)D_1',
 </ol>
 </li>
 <li>
-<p class="fr-exo">Décomposer en éléments simples sur <span class="arithmatex">\(\mathbb{C}\)</span> la fraction rationnelle
-    <span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\)</span>.</p>
+<p class="fr-exo">Décomposer en éléments simples sur <span class="arithmatex">\(\mathbb{C}\)</span> la fraction rationnelle <span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\)</span>.</p>
 <p class="zh">将有理分式 <span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\)</span> 在 <span class="arithmatex">\(\mathbb{C}\)</span> 上分解为部分分式。</p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Les pôles de <span class="arithmatex">\(F\)</span> sont les racines cinquièmes de <span class="arithmatex">\(-1\)</span> :</p>
-<p class="zh"><strong>解答。</strong><span class="arithmatex">\(F\)</span> 的极点是 <span class="arithmatex">\(-1\)</span> 的五次方根：</p>
+<p><strong>Solution.</strong> Les pôles sont les racines cinquièmes de <span class="arithmatex">\(-1\)</span> :</p>
+<p class="zh"><strong>解答。</strong>极点为 <span class="arithmatex">\(-1\)</span> 的五次方根：</p>
 <div class="arithmatex">\[
-\alpha_k=e^{\,i(2k+1)\pi/5},\qquad k=0,1,2,3,4.
+\alpha_k=e^{i(\pi+2k\pi)/5},\qquad\text{où } k=0,1,2,3,4.
 \]</div>
-<p>Elles sont simples, car <span class="arithmatex">\((X^5+1)'=5X^4\)</span> ne s'annule pas en <span class="arithmatex">\(\alpha_k\)</span>. D'après la
-question 1.&copy;, le coefficient de <span class="arithmatex">\(\dfrac{1}{x-\alpha_k}\)</span> vaut</p>
-<p class="zh">它们都是单极点，因为 <span class="arithmatex">\((X^5+1)'=5X^4\)</span> 在 <span class="arithmatex">\(\alpha_k\)</span> 处不为零。由第 1.&copy; 问，
-<span class="arithmatex">\(\dfrac{1}{x-\alpha_k}\)</span> 的系数为</p>
+<p>Elles sont toutes simples. Pour chaque <span class="arithmatex">\(k\)</span>,</p>
+<p class="zh">它们都是单极点。对每个 <span class="arithmatex">\(k\)</span>，</p>
 <div class="arithmatex">\[
-a_k=\frac{\alpha_k^4}{5\alpha_k^4}=\frac15.
+a_{\alpha_k}=\frac{N(\alpha_k)}{D'(\alpha_k)}
+=\frac{\alpha_k^4}{5\alpha_k^4}=\frac15.
 \]</div>
-<p>D'où</p>
+<p>Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
 \boxed{\frac{x^4}{x^5+1}=\frac15\sum_{k=0}^{4}\frac{1}{x-\alpha_k},
-\qquad \alpha_k=e^{\,i(2k+1)\pi/5}}.
+\qquad \alpha_k=e^{i(\pi+2k\pi)/5}}.
 \]</div>
 </div>
 </li>
 </ol>
 <h3 id="exercice-7-7">Exercice 7 <span class="heading-zh">练习 7</span><a class="headerlink" href="#exercice-7-7" title="Permanent link">&para;</a></h3>
-<p class="exo-type">fractions rationnelles　有理分式</p>
+<p class="exo-type">Fractions rationnelles　有理分式</p>
 
 <p class="fr-exo">Décomposer en éléments simples sur <span class="arithmatex">\(\mathbb{R}\)</span> les fractions rationnelles suivantes :</p>
 <p class="zh">将下列有理分式在 <span class="arithmatex">\(\mathbb{R}\)</span> 上分解为部分分式：</p>
@@ -7393,94 +7397,83 @@ a_k=\frac{\alpha_k^4}{5\alpha_k^4}=\frac15.
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto F(x)=\dfrac{x+1}{x^3+2x^2}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On écrit <span class="arithmatex">\(\dfrac{x+1}{x^3+2x^2}=\dfrac{x+1}{x^2(x+2)}\)</span> : le pôle <span class="arithmatex">\(0\)</span>
-est double, le pôle <span class="arithmatex">\(-2\)</span> est simple. On cherche</p>
-<p class="zh"><strong>解答。</strong>写成 <span class="arithmatex">\(\dfrac{x+1}{x^3+2x^2}=\dfrac{x+1}{x^2(x+2)}\)</span>：极点 <span class="arithmatex">\(0\)</span> 为二重极点，
-<span class="arithmatex">\(-2\)</span> 为单极点。设</p>
+<p><strong>Solution.</strong> On factorise</p>
+<p class="zh"><strong>解答。</strong>因式分解：</p>
 <div class="arithmatex">\[
-\frac{x+1}{x^2(x+2)}=\frac{a}{x}+\frac{b}{x^2}+\frac{c}{x+2}.
+x^3+2x^2=x^2(x+2).
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x^2\)</span> puis en faisant <span class="arithmatex">\(x=0\)</span> :</p>
-<p class="zh">乘以 <span class="arithmatex">\(x^2\)</span> 后令 <span class="arithmatex">\(x=0\)</span>：</p>
+<p>On cherche</p>
+<p class="zh">设</p>
 <div class="arithmatex">\[
-b=\left.\frac{x+1}{x+2}\right|_{x=0}=\frac12.
+\frac{x+1}{x^2(x+2)}=\frac{A}{x}+\frac{B}{x^2}+\frac{C}{x+2}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x+2\)</span> puis en faisant <span class="arithmatex">\(x=-2\)</span> :</p>
-<p class="zh">乘以 <span class="arithmatex">\(x+2\)</span> 后令 <span class="arithmatex">\(x=-2\)</span>：</p>
+<p>Aux pôles, <span class="arithmatex">\(B=\frac12\)</span> et <span class="arithmatex">\(C=-\frac14\)</span>.</p>
+<p class="zh">在极点处，<span class="arithmatex">\(B=\frac12\)</span>，<span class="arithmatex">\(C=-\frac14\)</span>。</p>
+<p>En faisant <span class="arithmatex">\(x\to+\infty\)</span>, on obtient <span class="arithmatex">\(A+C=0\)</span> donc <span class="arithmatex">\(A=\frac14\)</span>.</p>
+<p class="zh">令 <span class="arithmatex">\(x\to+\infty\)</span> 得 <span class="arithmatex">\(A+C=0\)</span>，故 <span class="arithmatex">\(A=\frac14\)</span>。</p>
+<p>Finalement</p>
+<p class="zh">最终</p>
 <div class="arithmatex">\[
-c=\left.\frac{x+1}{x^2}\right|_{x=-2}=-\frac14.
-\]</div>
-<p>Enfin, <span class="arithmatex">\(a\)</span> est la dérivée de <span class="arithmatex">\(\dfrac{x+1}{x+2}\)</span> en <span class="arithmatex">\(0\)</span> :</p>
-<p class="zh">最后，<span class="arithmatex">\(a\)</span> 是 <span class="arithmatex">\(\dfrac{x+1}{x+2}\)</span> 在 <span class="arithmatex">\(0\)</span> 处的导数：</p>
-<div class="arithmatex">\[
-a=\left.\frac{d}{dx}\left(\frac{x+1}{x+2}\right)\right|_{x=0}
-=\left.\frac{1}{(x+2)^2}\right|_{x=0}=\frac14.
-\]</div>
-<p>D'où</p>
-<p class="zh">因此</p>
-<div class="arithmatex">\[
-\boxed{F(x)=\frac{1}{4x}+\frac{1}{2x^2}-\frac{1}{4(x+2)}}.
+\boxed{\frac{x+1}{x^3+2x^2}=\frac{1}{4x}+\frac{1}{2x^2}-\frac{1}{4(x+2)}}.
 \]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto F(x)=\dfrac{x-1}{x^3(x+1)}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> Le pôle <span class="arithmatex">\(0\)</span> est triple, le pôle <span class="arithmatex">\(-1\)</span> est simple. On cherche</p>
-<p class="zh"><strong>解答。</strong>极点 <span class="arithmatex">\(0\)</span> 为三重极点，<span class="arithmatex">\(-1\)</span> 为单极点。设</p>
+<p><strong>Solution.</strong> On cherche</p>
+<p class="zh"><strong>解答。</strong>设</p>
 <div class="arithmatex">\[
-\frac{x-1}{x^3(x+1)}=\frac{a}{x}+\frac{b}{x^2}+\frac{c}{x^3}+\frac{d}{x+1}.
+\frac{x-1}{x^3(x+1)}=\frac{A}{x}+\frac{B}{x^2}+\frac{C}{x^3}+\frac{D}{x+1}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x^3\)</span> puis en faisant <span class="arithmatex">\(x=0\)</span>, et par <span class="arithmatex">\(x+1\)</span> puis en faisant <span class="arithmatex">\(x=-1\)</span> :</p>
-<p class="zh">乘以 <span class="arithmatex">\(x^3\)</span> 后令 <span class="arithmatex">\(x=0\)</span>，乘以 <span class="arithmatex">\(x+1\)</span> 后令 <span class="arithmatex">\(x=-1\)</span>：</p>
+<p>Aux pôles <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(-1\)</span> puis en faisant <span class="arithmatex">\(x\to+\infty\)</span>, on obtient</p>
+<p class="zh">在极点 <span class="arithmatex">\(0\)</span> 与 <span class="arithmatex">\(-1\)</span> 处，再令 <span class="arithmatex">\(x\to+\infty\)</span>，得</p>
 <div class="arithmatex">\[
-c=\left.\frac{x-1}{x+1}\right|_{x=0}=-1,\qquad
-d=\left.\frac{x-1}{x^3}\right|_{x=-1}=2.
+C=-1,\qquad D=2,\qquad A=-2.
 \]</div>
-<p>Pour <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span>, on développe au voisinage de <span class="arithmatex">\(0\)</span> :</p>
-<p class="zh">求 <span class="arithmatex">\(a\)</span>、<span class="arithmatex">\(b\)</span> 时在 <span class="arithmatex">\(0\)</span> 附近展开：</p>
+<p>En prenant <span class="arithmatex">\(x=1\)</span>, on obtient <span class="arithmatex">\(A+B+C+\frac{D}{2}=0\)</span> et donc <span class="arithmatex">\(B=2\)</span>.</p>
+<p class="zh">取 <span class="arithmatex">\(x=1\)</span>，得 <span class="arithmatex">\(A+B+C+\frac{D}{2}=0\)</span>，故 <span class="arithmatex">\(B=2\)</span>。</p>
+<p>Finalement</p>
+<p class="zh">最终</p>
 <div class="arithmatex">\[
-\frac{x-1}{x+1}=(x-1)(1-x+x^2+\cdots)=-1+2x-2x^2+\cdots
-\]</div>
-<p>donc, en divisant par <span class="arithmatex">\(x^3\)</span>,</p>
-<p class="zh">因此除以 <span class="arithmatex">\(x^3\)</span>，</p>
-<div class="arithmatex">\[
-\frac{x-1}{x^3(x+1)}=-\frac{1}{x^3}+\frac{2}{x^2}-\frac{2}{x}+\cdots,
-\]</div>
-<p>c'est-à-dire <span class="arithmatex">\(b=2\)</span> et <span class="arithmatex">\(a=-2\)</span>. Finalement</p>
-<p class="zh">即 <span class="arithmatex">\(b=2\)</span>、<span class="arithmatex">\(a=-2\)</span>。最终</p>
-<div class="arithmatex">\[
-\boxed{F(x)=-\frac{2}{x}+\frac{2}{x^2}-\frac{1}{x^3}+\frac{2}{x+1}}.
+\boxed{\frac{x-1}{x^3(x+1)}=-\frac{2}{x}+\frac{2}{x^2}-\frac{1}{x^3}+\frac{2}{x+1}}.
 \]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto F(x)=\dfrac{x^2}{(x^4+x^2+1)^2}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise</p>
-<p class="zh"><strong>解答。</strong>因式分解</p>
+<p><strong>Solution.</strong> On a la factorisation</p>
+<p class="zh"><strong>解答。</strong>有因式分解</p>
 <div class="arithmatex">\[
-x^4+x^2+1=(x^2+x+1)(x^2-x+1).
+x^4+x^2+1=(x^2+1)^2-x^2=(x^2+x+1)(x^2-x+1).
 \]</div>
-<p>La fraction est paire et l'échange <span class="arithmatex">\(x\mapsto-x\)</span> échange les deux facteurs quadratiques.
-En regroupant les termes symétriques, on cherche</p>
-<p class="zh">该分式为偶函数，而变换 <span class="arithmatex">\(x\mapsto-x\)</span> 交换两个二次因式。按对称方式设</p>
+<p>On écrit, en utilisant la parité de <span class="arithmatex">\(F\)</span>, et par unicité de la décomposition en éléments simples,</p>
+<p class="zh">利用 <span class="arithmatex">\(F\)</span> 的偶性及部分分式分解的唯一性，设</p>
 <div class="arithmatex">\[
-F(x)=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{(x^2+x+1)^2}
-+\frac{-ax+b}{x^2-x+1}+\frac{-cx+d}{(x^2-x+1)^2}.
+\frac{x^2}{(x^2+x+1)^2(x^2-x+1)^2}
+=\frac{Ax+B}{x^2-x+1}+\frac{Cx+D}{(x^2-x+1)^2}
++\frac{-Ax+B}{x^2+x+1}+\frac{-Cx+D}{(x^2+x+1)^2}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\((x^4+x^2+1)^2\)</span> et en identifiant les coefficients, on obtient</p>
-<p class="zh">乘以 <span class="arithmatex">\((x^4+x^2+1)^2\)</span> 并比较系数，得到</p>
+<p>En multipliant par <span class="arithmatex">\((x^2+x+1)^2\)</span>, en évaluant au pôle <span class="arithmatex">\(j=e^{2i\pi/3}\)</span> où <span class="arithmatex">\(j^2+j+1=0\)</span>, on a</p>
+<p class="zh">乘以 <span class="arithmatex">\((x^2+x+1)^2\)</span>，在极点 <span class="arithmatex">\(j=e^{2i\pi/3}\)</span>（满足 <span class="arithmatex">\(j^2+j+1=0\)</span>）处求值，得</p>
 <div class="arithmatex">\[
-a=b=-\frac14,\qquad c=0,\qquad d=\frac14.
+-Cj+D=\frac14,\qquad\text{donc } C=0 \text{ et } D=\frac14.
 \]</div>
-<p>D'où</p>
-<p class="zh">因此</p>
+<p>En <span class="arithmatex">\(x=0\)</span>, on obtient <span class="arithmatex">\(B=-\frac14\)</span>.</p>
+<p class="zh">令 <span class="arithmatex">\(x=0\)</span>，得 <span class="arithmatex">\(B=-\frac14\)</span>。</p>
+<p>Par ailleurs quand on fait <span class="arithmatex">\(x\to+\infty\)</span> le terme dominant est</p>
+<p class="zh">此外，当 <span class="arithmatex">\(x\to+\infty\)</span> 时主项为</p>
+<div class="arithmatex">\[
+(Ax+B)(x^2+x+1)+(-Ax+B)(x^2-x+1)=(A+B+A+B)x^2+o(x^2)
+\]</div>
+<p>on obtient donc <span class="arithmatex">\(A+B=0\)</span> et donc <span class="arithmatex">\(A=\frac14\)</span>. Finalement</p>
+<p class="zh">故 <span class="arithmatex">\(A+B=0\)</span>，从而 <span class="arithmatex">\(A=\frac14\)</span>。最终</p>
 <div class="arithmatex">\[
 \boxed{
 \begin{aligned}
-F(x)&amp;=-\frac{x+1}{4(x^2+x+1)}+\frac{1}{4(x^2+x+1)^2}\\[2pt]
-&amp;\qquad+\frac{x-1}{4(x^2-x+1)}+\frac{1}{4(x^2-x+1)^2}.
+F(x)&amp;=\frac{x-1}{4(x^2-x+1)}+\frac{1}{4(x^2-x+1)^2}\\[2pt]
+&amp;\qquad-\frac{x+1}{4(x^2+x+1)}+\frac{1}{4(x^2+x+1)^2}.
 \end{aligned}}
 \]</div>
 </div>
@@ -7488,71 +7481,63 @@ F(x)&amp;=-\frac{x+1}{4(x^2+x+1)}+\frac{1}{4(x^2+x+1)^2}\\[2pt]
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto F(x)=\dfrac{1}{x(x^2+1)^2}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On cherche</p>
-<p class="zh"><strong>解答。</strong>设</p>
+<p><strong>Solution.</strong> En tenant compte de l'imparité de <span class="arithmatex">\(F\)</span>, et par unicité de la décomposition en éléments simples, on cherche</p>
+<p class="zh"><strong>解答。</strong>利用 <span class="arithmatex">\(F\)</span> 的奇性及部分分式分解的唯一性，设</p>
 <div class="arithmatex">\[
-\frac{1}{x(x^2+1)^2}=\frac{a}{x}+\frac{bx+c}{x^2+1}+\frac{dx+e}{(x^2+1)^2}.
+\frac{1}{x(x^2+1)^2}=\frac{A}{x}+\frac{Bx}{x^2+1}+\frac{Cx}{(x^2+1)^2}.
 \]</div>
-<p>En multipliant par <span class="arithmatex">\(x(x^2+1)^2\)</span>,</p>
-<p class="zh">乘以 <span class="arithmatex">\(x(x^2+1)^2\)</span>，</p>
+<p>Aux pôles <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(i\)</span> puis en faisant <span class="arithmatex">\(x\to+\infty\)</span> on obtient</p>
+<p class="zh">在极点 <span class="arithmatex">\(0\)</span> 与 <span class="arithmatex">\(i\)</span> 处，再令 <span class="arithmatex">\(x\to+\infty\)</span>，得</p>
 <div class="arithmatex">\[
-1=a(x^2+1)^2+(bx+c)x(x^2+1)+(dx+e)x.
+A=1,\qquad B=-1,\qquad C=-1.
 \]</div>
-<p>Par identification,</p>
-<p class="zh">比较系数，</p>
-<div class="arithmatex">\[
-a=1,\qquad b=-1,\qquad c=0,\qquad d=-1,\qquad e=0.
-\]</div>
-<p>D'où</p>
+<p>Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{F(x)=\frac{1}{x}-\frac{x}{x^2+1}-\frac{x}{(x^2+1)^2}}.
+\boxed{\frac{1}{x(x^2+1)^2}=\frac{1}{x}-\frac{x}{x^2+1}-\frac{x}{(x^2+1)^2}}.
 \]</div>
 </div>
 </li>
 <li>
 <p class="fr-exo"><span class="arithmatex">\(x\mapsto F(x)=\dfrac{1}{x^{2n}-1}\)</span>, <span class="arithmatex">\(n\in\mathbb{N}^{*}\)</span></p>
 <div class="admonition sol">
-<p><strong>Solution.</strong> On factorise sur <span class="arithmatex">\(\mathbb{R}\)</span> : les racines de <span class="arithmatex">\(X^{2n}-1\)</span> sont les
-<span class="arithmatex">\(e^{ij\pi/n}\)</span>, <span class="arithmatex">\(0\leqslant j\leqslant2n-1\)</span>. Les racines réelles sont <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(-1\)</span>, les
-autres vont par paires conjuguées, d'où</p>
-<p class="zh"><strong>解答。</strong>在 <span class="arithmatex">\(\mathbb{R}\)</span> 上因式分解：<span class="arithmatex">\(X^{2n}-1\)</span> 的根为 <span class="arithmatex">\(e^{ij\pi/n}\)</span>，
-<span class="arithmatex">\(0\leqslant j\leqslant2n-1\)</span>。实根是 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(-1\)</span>，其余成共轭对出现，因此</p>
+<p><strong>Solution.</strong> Les pôles sont les racines <span class="arithmatex">\(2n\)</span>-ièmes de l'unité :</p>
+<p class="zh"><strong>解答。</strong>极点为 <span class="arithmatex">\(2n\)</span> 次单位根：</p>
 <div class="arithmatex">\[
-x^{2n}-1=(x-1)(x+1)\prod_{j=1}^{n-1}
-\left(x^2-2x\cos\frac{j\pi}{n}+1\right).
+\alpha_k=e^{ik\pi/n},\qquad k=0,1,\dots,2n-1.
 \]</div>
-<p>Tous les pôles sont simples. Pour <span class="arithmatex">\(x=1\)</span> et <span class="arithmatex">\(x=-1\)</span>, avec
-<span class="arithmatex">\((X^{2n}-1)'=2nX^{2n-1}\)</span> :</p>
-<p class="zh">所有极点都是单极点。对 <span class="arithmatex">\(x=1\)</span> 与 <span class="arithmatex">\(x=-1\)</span>，利用 <span class="arithmatex">\((X^{2n}-1)'=2nX^{2n-1}\)</span>：</p>
+<p>Elles sont simples, donc sur <span class="arithmatex">\(\mathbb{C}\)</span>,</p>
+<p class="zh">它们都是单极点，故在 <span class="arithmatex">\(\mathbb{C}\)</span> 上</p>
 <div class="arithmatex">\[
-\frac{1}{2n(\pm1)^{2n-1}}=\pm\frac{1}{2n}.
+\frac{1}{x^{2n}-1}=\sum_{k=0}^{2n-1}\frac{a_k}{x-\alpha_k}.
 \]</div>
-<p>Pour le pôle complexe <span class="arithmatex">\(\alpha=e^{ij\pi/n}\)</span> (<span class="arithmatex">\(1\leqslant j\leqslant n-1\)</span>), de module
-<span class="arithmatex">\(1\)</span>, la question 6.&copy; donne le coefficient</p>
-<p class="zh">对复极点 <span class="arithmatex">\(\alpha=e^{ij\pi/n}\)</span>（<span class="arithmatex">\(1\leqslant j\leqslant n-1\)</span>，模为 <span class="arithmatex">\(1\)</span>），由第 6.&copy; 问，系数为</p>
+<p>Pour chaque <span class="arithmatex">\(k\)</span>, si <span class="arithmatex">\(F(x)=\dfrac{N(x)}{D(x)}\)</span>,</p>
+<p class="zh">对每个 <span class="arithmatex">\(k\)</span>，若 <span class="arithmatex">\(F(x)=\dfrac{N(x)}{D(x)}\)</span>，则</p>
 <div class="arithmatex">\[
-a_j=\frac{1}{2n\,\alpha^{2n-1}}=\frac{\alpha}{2n}
-\qquad\text{car }\alpha^{2n}=1.
+a_k=\frac{N(\alpha_k)}{D'(\alpha_k)}
+=\frac{1}{2n\alpha_k^{2n-1}}=\frac{\alpha_k}{2n}.
 \]</div>
-<p>Les deux pôles conjugués <span class="arithmatex">\(\alpha\)</span> et <span class="arithmatex">\(\bar\alpha\)</span> donnent donc le terme réel</p>
-<p class="zh">共轭极点 <span class="arithmatex">\(\alpha\)</span> 与 <span class="arithmatex">\(\bar\alpha\)</span> 因此给出实项</p>
+<p>Donc, sur <span class="arithmatex">\(\mathbb{C}\)</span>,</p>
+<p class="zh">因此在 <span class="arithmatex">\(\mathbb{C}\)</span> 上</p>
 <div class="arithmatex">\[
-\frac{1}{2n}\left(\frac{\alpha}{x-\alpha}+\frac{\bar\alpha}{x-\bar\alpha}\right)
-=\frac{1}{n}\cdot\frac{x\cos\frac{j\pi}{n}-1}
-{x^2-2x\cos\frac{j\pi}{n}+1}.
+\frac{1}{x^{2n}-1}=\frac{1}{2n}\sum_{k=0}^{2n-1}\frac{\alpha_k}{x-\alpha_k}.
 \]</div>
-<p>En sommant,</p>
-<p class="zh">求和得</p>
+<p>En regroupant les racines conjuguées <span class="arithmatex">\(\alpha\)</span> et <span class="arithmatex">\(\bar\alpha\)</span>,</p>
+<p class="zh">合并共轭根 <span class="arithmatex">\(\alpha\)</span> 与 <span class="arithmatex">\(\bar\alpha\)</span>：</p>
+<div class="arithmatex">\[
+\frac{\alpha}{x-\alpha}+\frac{\bar\alpha}{x-\bar\alpha}
+=\frac{(\alpha+\bar\alpha)x-2}{x^2-(\alpha+\bar\alpha)x+1}
+=2\,\frac{\operatorname{Re}(\alpha)x-1}{x^2-2\operatorname{Re}(\alpha)x+1}.
+\]</div>
+<p>on obtient sur <span class="arithmatex">\(\mathbb{R}\)</span></p>
+<p class="zh">得到 <span class="arithmatex">\(\mathbb{R}\)</span> 上的分解</p>
 <div class="arithmatex">\[
 \boxed{
-\begin{aligned}
 \frac{1}{x^{2n}-1}
-&amp;=\frac{1}{2n}\left(\frac{1}{x-1}-\frac{1}{x+1}\right)\\[2pt]
-&amp;\qquad+\frac{1}{n}\sum_{j=1}^{n-1}
-\frac{x\cos\frac{j\pi}{n}-1}
-{x^2-2x\cos\frac{j\pi}{n}+1}
-\end{aligned}}
+=\frac{1}{2n(x-1)}-\frac{1}{2n(x+1)}
++\frac{1}{n}\sum_{k=1}^{n-1}
+\frac{\cos\!\left(\frac{k\pi}{n}\right)x-1}
+{x^2-2\cos\!\left(\frac{k\pi}{n}\right)x+1}}.
 \]</div>
 </div>
 </li>
