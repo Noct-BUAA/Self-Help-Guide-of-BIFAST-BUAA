@@ -15,6 +15,7 @@ title: 公告归档
 
 ## 2026 年 12 月 5 日
 
+- **更新** · [实分析 TD5–TD9 习题课解答](../courses/year2/semester1/实分析/习题课/td5-equivalents-suites.md) — 依据教师新版官方 CORRIGÉ 重做五份双语习题课：TD5 数列等价、TD6 级数引论、TD7 级数收敛、TD8 级数判别法、TD9 函数的极限；解法与最终答案全面替换，保留中法对照、变化表与各节重点词汇
 - **更新** · [工程数学 TD5–TD9 习题课解答](../courses/year2/semester1/工程数学/习题课/td5-racines-polynomes.md) — 依据教师新版官方 CORRIGÉ 逐题核对五份习题课：TD5 多项式的根、TD6 部分分式分解、TD7 矩阵初步、TD8 特殊矩阵、TD9 矩阵问题；TD6–TD9 的解法与最终答案按新版解答重写，保留中法对照格式与各节重点词汇
 - **新讲义** · [电路基础 动电学 TD3 电路的结构与分析解答](../courses/year2/semester1/电路基础/习题课/td-electrocinetique-3-structure-analyse-circuits.md) — TD 课程思考题的七问辨析、等效电阻的节点归并、最少元件分压器设计、T 形与 Π 形电路中「串联电阻/并联电阻不影响力」的证明，以及惠斯通电桥的平衡条件、灵敏度优化、PT100 测温与戴维南等效内阻对测量的影响，五道练习全解，附六幅电路图与五节重点词汇
 

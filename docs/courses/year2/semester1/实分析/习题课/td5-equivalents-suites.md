@@ -22,29 +22,33 @@ comments: true
 <p class="exo-type">suites équivalentes　等价数列</p>
 
 Trouver une suite simple équivalente à chacune des suites suivantes :
+{: .fr-exo }
 
 求下列各数列的一个简单的等价数列：
 {: .zh }
 
 1. \(\displaystyle x_n=\sqrt{n+1}-\sqrt{n-1}\)
+
 2. \(\displaystyle x_n=\frac{1}{n-1}-\frac{1}{n+1}\)
+
 3. \(\displaystyle x_n=n\sin\frac{1}{n^2}\)
+
 4. \(\displaystyle x_n=n^{1/n}-1\)
+
 5. \(\displaystyle x_n=\arctan(n+1)-\arctan n\)
-6. \(\displaystyle x_n=\tan\left(\frac{\pi}{4}+\frac{1}{n}\right)-1\)　(Si \(\theta\in\left]-\frac{\pi}{2},\frac{\pi}{2}\right[\), \(\tan(\theta+x)=\tan\theta+(\tan'\theta)\,x+o(x)\))
+
+6. \(\displaystyle x_n=\tan\left(\frac{\pi}{4}+\frac{1}{n}\right)-1\) (Si \(\theta\in\left]-\frac{\pi}{2},\frac{\pi}{2}\right[\), \(\tan(\theta+x)=\tan\theta+(\tan'\theta)\,x+o(x)\))
+
 7. \(\displaystyle x_n=\left(\tan\left(\frac{\pi}{3}+\frac{1}{n}\right)\right)^{n}\)
+
 8. \(\displaystyle x_n=\left(\tan\left(\frac{\pi}{4}+\frac{1}{n}\right)\right)^{\pi}-1\)
 
 !!! sol ""
 
-    <strong>Solution.</strong> Nous cherchons un équivalent simple de chaque suite.
+    <strong>1.</strong> <strong>Solution.</strong> Soit \(n\geqslant1\),
+    {: .fr-exo }
 
-    <strong>解.</strong> 我们逐个求各数列的简单等价量。
-    {: .zh }
-
-    <strong>1.</strong> En multipliant par la <strong>quantité conjuguée</strong>,
-
-    <strong>1.</strong> 乘以<strong>共轭量</strong>（quantité conjuguée）作有理化，
+    <strong>解.</strong> 设 \(n\geqslant1\)，
     {: .zh }
 
     \[
@@ -52,139 +56,287 @@ Trouver une suite simple équivalente à chacune des suites suivantes :
     =\frac{2}{\sqrt{n+1}+\sqrt{n-1}}.
     \]
 
-    Or \(\sqrt{n+1}+\sqrt{n-1}=\sqrt{n}\left(\sqrt{1+\frac1n}+\sqrt{1-\frac1n}\right)\sim2\sqrt{n}\), donc, par <strong>quotient d'équivalents</strong>,
+    Or
+    {: .fr-exo }
 
-    而 \(\sqrt{n+1}+\sqrt{n-1}=\sqrt{n}\left(\sqrt{1+\frac1n}+\sqrt{1-\frac1n}\right)\sim2\sqrt{n}\)， 故由<strong>等价量的商</strong>（quotient d'équivalents）得
+    而
     {: .zh }
 
     \[
-    \boxed{x_n\sim\frac{2}{2\sqrt{n}}=\frac{1}{\sqrt{n}}}.
+    \sqrt{n+1}+\sqrt{n-1}\sim2\sqrt{n}.
     \]
 
-    <strong>2.</strong> En réduisant au même dénominateur,
+    Donc
+    {: .fr-exo }
 
-    <strong>2.</strong> 通分得
+    因此
     {: .zh }
 
     \[
-    x_n=\frac{(n+1)-(n-1)}{(n-1)(n+1)}=\frac{2}{n^2-1}\sim\frac{2}{n^2}.
+    \boxed{x_n\sim\frac{1}{\sqrt{n}}}.
     \]
 
-    <strong>3.</strong> Comme \(\frac{1}{n^2}\to0\) et \(\sin u\sim u\) au voisinage de \(0\), on a \(\sin\frac{1}{n^2}\sim\frac{1}{n^2}\); par produit d'équivalents,
+!!! sol ""
 
-    <strong>3.</strong> 由于 \(\frac{1}{n^2}\to0\) 且当 \(u\to0\) 时 \(\sin u\sim u\)，有 \(\sin\frac{1}{n^2}\sim\frac{1}{n^2}\)；由等价量的乘积法则，
+    <strong>2.</strong> <strong>Solution.</strong> Soit \(n\geqslant2\),
+    {: .fr-exo }
+
+    <strong>解.</strong> 设 \(n\geqslant2\)，
     {: .zh }
 
     \[
-    x_n=n\sin\frac{1}{n^2}\sim n\cdot\frac{1}{n^2}=\frac{1}{n}.
+    x_n=\frac{(n+1)-(n-1)}{(n-1)(n+1)}=\frac{2}{n^2-1}.
     \]
 
-    <strong>4.</strong> On écrit \(n^{1/n}=e^{(\ln n)/n}\). Comme \(\frac{\ln n}{n}\to0\) et \(e^u-1\sim u\) quand \(u\to0\),
+    Comme \(n^2-1\sim n^2\),
+    {: .fr-exo }
 
-    <strong>4.</strong> 将 \(n^{1/n}\) 写成 \(e^{(\ln n)/n}\)。由于 \(\frac{\ln n}{n}\to0\)，且当 \(u\to0\) 时 \(e^u-1\sim u\)，
+    由于 \(n^2-1\sim n^2\)，
     {: .zh }
 
     \[
-    x_n=e^{(\ln n)/n}-1\sim\frac{\ln n}{n}.
+    \boxed{x_n\sim\frac{2}{n^2}}.
     \]
 
-    <strong>5.</strong> La fonction \(\arctan\) est dérivable sur \(\mathbb{R}\) et \(\arctan't=\frac{1}{1+t^2}\). Par le <strong>théorème des accroissements finis</strong> appliqué à \(\arctan\) sur le segment \([n,n+1]\), il existe \(c_n\in\,]n,n+1[\) tel que
+!!! sol ""
 
-    <strong>5.</strong> 函数 \(\arctan\) 在 \(\mathbb{R}\) 上可导，且 \(\arctan't=\frac{1}{1+t^2}\)。对 \(\arctan\) 在区间 \([n,n+1]\) 上应用<strong>有限增量定理</strong> （théorème des accroissements finis），存在 \(c_n\in\,]n,n+1[\) 使
+    <strong>3.</strong> <strong>Solution.</strong> On utilise \(\sin u\sim u\) lorsque \(u\to0\). Ici \(u=\frac{1}{n^2}\to0\), donc
+    {: .fr-exo }
+
+    <strong>解.</strong> 当 \(u\to0\) 时利用 \(\sin u\sim u\)。此处 \(u=\frac{1}{n^2}\to0\)，故
     {: .zh }
 
     \[
-    x_n=\arctan(n+1)-\arctan n=\arctan'(c_n)=\frac{1}{1+c_n^2}.
+    \sin\frac{1}{n^2}\sim\frac{1}{n^2}.
     \]
 
-    Comme \(n<c_n<n+1\), on a \(\frac{n^2}{1+(n+1)^2}\leqslant n^2x_n=\frac{n^2}{1+c_n^2}\leqslant\frac{n^2}{1+n^2}\), et les deux membres tendent vers \(1\); donc \(n^2x_n\to1\), c'est-à-dire
+    Ainsi,
+    {: .fr-exo }
 
-    由于 \(n<c_n<n+1\)，有 \(\frac{n^2}{1+(n+1)^2}\leqslant n^2x_n=\frac{n^2}{1+c_n^2}\leqslant\frac{n^2}{1+n^2}\)， 两端均趋于 \(1\)；因此 \(n^2x_n\to1\)，即
+    于是
+    {: .zh }
+
+    \[
+    \boxed{x_n\sim\frac{1}{n}}.
+    \]
+
+!!! sol ""
+
+    <strong>4.</strong> <strong>Solution.</strong> On écrit pour \(n\in\mathbb{N}^*\)
+    {: .fr-exo }
+
+    <strong>解.</strong> 对 \(n\in\mathbb{N}^*\)，写成
+    {: .zh }
+
+    \[
+    x_n=e^{\frac{\ln n}{n}}-1.
+    \]
+
+    Comme d'après le théorème des croissances comparées \(\frac{\ln n}{n}\to0\), et que pour \(x\to0\),
+    {: .fr-exo }
+
+    由增长比较定理 \(\frac{\ln n}{n}\to0\)，且当 \(x\to0\) 时
+    {: .zh }
+
+    \[
+    e^x=1+x+o(x),
+    \]
+
+    on a
+    {: .fr-exo }
+
+    有
+    {: .zh }
+
+    \[
+    \boxed{x_n\sim\frac{\ln n}{n}}.
+    \]
+
+!!! sol ""
+
+    <strong>5.</strong> <strong>Solution.</strong> On a pour \(n\in\mathbb{N}\),
+    {: .fr-exo }
+
+    <strong>解.</strong> 对 \(n\in\mathbb{N}\)，有
+    {: .zh }
+
+    \[
+    x_n=\arctan(n+1)-\arctan n=\int_n^{n+1}\frac{1}{x^2+1}\,dx
+    \]
+
+    Or \(\forall x\in[n,n+1]\)
+    {: .fr-exo }
+
+    而 \(\forall x\in[n,n+1]\)
+    {: .zh }
+
+    \[
+    \frac{1}{(n+1)^2+1}\leqslant\frac{1}{x^2+1}\leqslant\frac{1}{n^2+1}
+    \]
+
+    Donc \(\forall n\in\mathbb{N}\)
+    {: .fr-exo }
+
+    因此 \(\forall n\in\mathbb{N}\)
+    {: .zh }
+
+    \[
+    \frac{1}{(n+1)^2+1}\leqslant x_n\leqslant\frac{1}{n^2+1}.
+    \]
+
+    Comme \(\frac{1}{(n+1)^2+1}\sim\frac{1}{n^2+1}\sim\frac{1}{n^2}\), on a d'après le théorème de limite par encadrement
+    {: .fr-exo }
+
+    由于 \(\frac{1}{(n+1)^2+1}\sim\frac{1}{n^2+1}\sim\frac{1}{n^2}\)， 由夹逼定理得
     {: .zh }
 
     \[
     \boxed{x_n\sim\frac{1}{n^2}}.
     \]
 
-    <strong>6.</strong> Posons \(h=\frac1n\); alors \(h\to0\). La formule de l'énoncé, avec \(\theta=\frac\pi4\), \(\tan\frac\pi4=1\) et \(\tan'\frac\pi4=1+\tan^2\frac\pi4=2\), donne
+!!! sol ""
 
-    <strong>6.</strong> 令 \(h=\frac1n\)，则 \(h\to0\)。题设公式取 \(\theta=\frac\pi4\)，并注意 \(\tan\frac\pi4=1\)、\(\tan'\frac\pi4=1+\tan^2\frac\pi4=2\)，得
+    <strong>6.</strong> <strong>Solution.</strong> Pour \(\theta=\frac{\pi}{4}\), on a
+    {: .fr-exo }
+
+    <strong>解.</strong> 取 \(\theta=\frac{\pi}{4}\)，有
     {: .zh }
 
     \[
-    \tan\left(\frac\pi4+h\right)=1+2h+o(h),
+    \tan\theta=1
+    \qquad\text{et}\qquad
+    \tan'\theta=1+\tan^2\theta=1+1=2.
     \]
 
-    donc
+    Donc pour \(n\geqslant2\),
+    {: .fr-exo }
+
+    因此当 \(n\geqslant2\) 时，
+    {: .zh }
+
+    \[
+    \tan\left(\frac{\pi}{4}+\frac{1}{n}\right)
+    =1+\frac{2}{n}+o\left(\frac{1}{n}\right).
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    于是
+    {: .zh }
+
+    \[
+    \boxed{x_n\sim\frac{2}{n}}.
+    \]
+
+!!! sol ""
+
+    <strong>7.</strong> <strong>Solution.</strong> On a \(\tan\frac{\pi}{3}=\sqrt3\) et
+    {: .fr-exo }
+
+    <strong>解.</strong> 有 \(\tan\frac{\pi}{3}=\sqrt3\)，且
+    {: .zh }
+
+    \[
+    \tan'\frac{\pi}{3}=1+\tan^2\frac{\pi}{3}=1+3=4.
+    \]
+
+    Donc pour \(n\geqslant2\)
+    {: .fr-exo }
+
+    因此当 \(n\geqslant2\) 时
+    {: .zh }
+
+    \[
+    \tan\left(\frac{\pi}{3}+\frac{1}{n}\right)
+    =\sqrt3+\frac{4}{n}+o\left(\frac{1}{n}\right)
+    =\sqrt3\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac{1}{n}\right)\right).
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    于是
+    {: .zh }
+
+    \[
+    x_n=(\sqrt3)^n\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac{1}{n}\right)\right)^n
+    =(\sqrt3)^n\exp\left(n\ln\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac{1}{n}\right)\right)\right).
+    \]
+
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    n\ln\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac{1}{n}\right)\right)
+    =\frac{4}{\sqrt3}+o(1).
+    \]
+
+    Par conséquent,
+    {: .fr-exo }
 
     因此
     {: .zh }
 
     \[
-    x_n=\tan\left(\frac\pi4+\frac1n\right)-1=\frac{2}{n}+o\left(\frac1n\right)\sim\frac{2}{n}.
+    x_n=(\sqrt3)^n e^{4/\sqrt3}e^{o(1)}
     \]
 
-    <strong>7.</strong> Posons \(h=\frac1n\). On a \(\tan\frac\pi3=\sqrt3\) et \(\tan'\frac\pi3=1+\tan^2\frac\pi3=4\), donc
+    et finalement
+    {: .fr-exo }
 
-    <strong>7.</strong> 令 \(h=\frac1n\)。有 \(\tan\frac\pi3=\sqrt3\) 且 \(\tan'\frac\pi3=1+\tan^2\frac\pi3=4\)，因此
+    最终
     {: .zh }
 
     \[
-    \tan\left(\frac\pi3+h\right)=\sqrt3+4h+o(h)
-    =\sqrt3\left(1+\frac{4}{\sqrt3}h+o(h)\right).
+    \boxed{x_n\sim(\sqrt3)^n e^{4/\sqrt3}}.
     \]
 
-    Par suite, en utilisant \(\ln(1+u)\sim u\) quand \(u\to0\),
+!!! sol ""
 
-    从而，利用当 \(u\to0\) 时 \(\ln(1+u)\sim u\)，
+    <strong>8.</strong> <strong>Solution.</strong> Pour \(n\geqslant2\)
+    {: .fr-exo }
+
+    <strong>解.</strong> 当 \(n\geqslant2\) 时
     {: .zh }
 
     \[
-    \begin{aligned}
-    x_n&=\left(\sqrt3\right)^{n}\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac1n\right)\right)^{n}\\
-    &=(\sqrt3)^{n}\exp\left(n\ln\left(1+\frac{4}{\sqrt3\,n}+o\left(\frac1n\right)\right)\right)
-    =(\sqrt3)^{n}\,e^{\frac{4}{\sqrt3}+o(1)}.
-    \end{aligned}
+    \tan\left(\frac{\pi}{4}+\frac{1}{n}\right)
+    =1+\frac{2}{n}+o\left(\frac{1}{n}\right).
+    \]
+
+    On utilise alors, pour \(u\to0\)
+    {: .fr-exo }
+
+    再利用当 \(u\to0\) 时的展开
+    {: .zh }
+
+    \[
+    (1+u)^\pi=1+\pi u+o(u).
+    \]
+
+    Avec \(u=\frac{2}{n}+o\left(\frac{1}{n}\right)\), on obtient
+    {: .fr-exo }
+
+    取 \(u=\frac{2}{n}+o\left(\frac{1}{n}\right)\)，得
+    {: .zh }
+
+    \[
+    \left(\tan\left(\frac{\pi}{4}+\frac{1}{n}\right)\right)^\pi
+    =1+\frac{2\pi}{n}+o\left(\frac{1}{n}\right).
     \]
 
     Donc
+    {: .fr-exo }
 
     因此
     {: .zh }
 
     \[
-    \boxed{x_n\sim(\sqrt3)^{n}\,e^{4/\sqrt3}=3^{n/2}\,e^{4\sqrt3/3}}.
-    \]
-
-    <strong>8.</strong> Posons \(h=\frac1n\). D'après la question 6, \(\tan\left(\frac\pi4+h\right)=1+2h+o(h)\), donc
-
-    <strong>8.</strong> 令 \(h=\frac1n\)。由第 6 小题， \(\tan\left(\frac\pi4+h\right)=1+2h+o(h)\)，故
-    {: .zh }
-
-    \[
-    \tan\left(\frac\pi4+\frac1n\right)=1+u_n
-    \quad\text{avec}\quad
-    u_n=\frac{2}{n}+o\left(\frac1n\right)\longrightarrow0.
-    \]
-
-    Comme \((1+u)^\pi=1+\pi u+o(u)\) au voisinage de \(0\),
-
-    由于在 \(0\) 附近 \((1+u)^\pi=1+\pi u+o(u)\)，
-    {: .zh }
-
-    \[
-    x_n=(1+u_n)^\pi-1=\pi u_n+o(u_n)=\frac{2\pi}{n}+o\left(\frac1n\right)\sim\frac{2\pi}{n}.
-    \]
-
-    En résumé, les équivalents obtenus sont respectivement
-
-    综上，所得等价量依次为
-    {: .zh }
-
-    \[
-    \boxed{\frac{1}{\sqrt{n}},\quad \frac{2}{n^2},\quad \frac{1}{n},\quad
-    \frac{\ln n}{n},\quad \frac{1}{n^2},\quad \frac{2}{n},\quad
-    (\sqrt3)^{n}e^{4/\sqrt3},\quad \frac{2\pi}{n}}.
+    \boxed{x_n\sim\frac{2\pi}{n}}.
     \]
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
@@ -192,6 +344,7 @@ Trouver une suite simple équivalente à chacune des suites suivantes :
 <p class="exo-type">développement limité de logarithme　对数的渐近展开</p>
 
 Trouver
+{: .fr-exo }
 
 求
 {: .zh }
@@ -200,511 +353,718 @@ Trouver
 \lim_{n\to+\infty}\left(1+\frac{1}{n}\right)^{n^2}e^{-n}.
 \]
 
-(On rappelle : \(\ln(1+x)=x-\frac{x^2}{2}+o(x^2)\).)
+(On rappelle : \(\ln(1+x)=x-\frac{x^2}{2}+o\left(x^2\right)\))
+{: .fr-exo }
 
-（回忆：\(\ln(1+x)=x-\frac{x^2}{2}+o(x^2)\)。）
+（回忆：\(\ln(1+x)=x-\frac{x^2}{2}+o\left(x^2\right)\)。）
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> Posons \(v_n=\left(1+\frac1n\right)^{n^2}e^{-n}>0\). Comme \(v_n=\exp(\ln v_n)\) et que l'exponentielle est continue, il suffit de déterminer la limite de \(\ln v_n\). Or
+    <strong>Solution.</strong> Soit pour \(n\in\mathbb{N}^*\)
+    {: .fr-exo }
 
-    <strong>解.</strong> 令 \(v_n=\left(1+\frac1n\right)^{n^2}e^{-n}>0\)。由于 \(v_n=\exp(\ln v_n)\) 且指数函数连续，只需确定 \(\ln v_n\) 的极限。而
+    <strong>解.</strong> 对 \(n\in\mathbb{N}^*\)，令
     {: .zh }
 
     \[
-    \ln v_n=n^2\ln\left(1+\frac{1}{n}\right)-n.
+    u_n=\left(1+\frac{1}{n}\right)^{n^2}e^{-n}.
     \]
 
-    Le développement limité \(\ln(1+x)=x-\frac{x^2}{2}+o(x^2)\) en \(0\), appliqué à \(x=\frac1n\), donne
+    Alors
+    {: .fr-exo }
 
-    在 \(0\) 处的渐近展开（développement limité）\(\ln(1+x)=x-\frac{x^2}{2}+o(x^2)\) 取 \(x=\frac1n\)，得
+    则
     {: .zh }
 
     \[
-    n^2\ln\left(1+\frac1n\right)
-    =n^2\left(\frac1n-\frac{1}{2n^2}+o\left(\frac{1}{n^2}\right)\right)
-    =n-\frac12+o(1).
+    \ln u_n=n^2\ln\left(1+\frac{1}{n}\right)-n.
     \]
 
-    Donc \(\ln v_n=-\frac12+o(1)\to-\frac12\), et, par continuité de l'exponentielle,
+    Or
+    {: .fr-exo }
 
-    因此 \(\ln v_n=-\frac12+o(1)\to-\frac12\)，由指数函数的连续性，
+    而
     {: .zh }
 
     \[
-    \boxed{\lim_{n\to+\infty}\left(1+\frac1n\right)^{n^2}e^{-n}
-    =e^{-1/2}=\frac{1}{\sqrt{e}}}.
+    \ln\left(1+\frac{1}{n}\right)=\frac{1}{n}-\frac{1}{2n^2}+o\left(\frac{1}{n^2}\right).
     \]
 
-    <p class="cqfd">∎</p>
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    \ln u_n=n-\frac{1}{2}-n+o(1)=-\frac{1}{2}+o(1).
+    \]
+
+    Ainsi, par continuité de l'exponentielle,
+    {: .fr-exo }
+
+    于是由指数函数的连续性，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{n\to+\infty}u_n=e^{-1/2}}.
+    \]
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
-<p class="exo-type">Moyenne de Césaro　切萨罗平均</p>
+<p class="exo-type">Moyenne de Cesàro　切萨罗平均</p>
 
 Soit \((a_n)_{n\geqslant1}\) une suite complexe convergente de limite \(\ell\). Montrer que la suite \((b_n)_{n\geqslant1}\) définie par
+{: .fr-exo }
 
 设 \((a_n)_{n\geqslant1}\) 为收敛于 \(\ell\) 的复数列。证明由下式定义的数列 \((b_n)_{n\geqslant1}\)
 {: .zh }
 
 \[
-\forall n\geqslant1,\qquad b_n=\frac1n\sum_{k=1}^{n}a_k
+\forall n\geqslant1,\qquad b_n=\frac{1}{n}\sum_{k=1}^{n}a_k
 \]
 
 converge vers \(\ell\).
+{: .fr-exo }
 
 收敛于 \(\ell\)。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> Soit \(\varepsilon>0\). Comme \((a_n)\) converge vers \(\ell\), il existe \(N_1\in\mathbb{N}^*\) tel que
+    <strong>Solution.</strong> Soit \(\varepsilon>0\). Comme la suite \((a_n)\) a pour limite \(\ell\), il existe \(N\in\mathbb{N}^*\) tel que, pour tout \(k\geqslant N\),
+    {: .fr-exo }
 
-    <strong>解.</strong> 设 \(\varepsilon>0\)。由于 \((a_n)\) 收敛于 \(\ell\)，存在 \(N_1\in\mathbb{N}^*\) 使
+    <strong>解.</strong> 设 \(\varepsilon>0\)。由于数列 \((a_n)\) 的极限为 \(\ell\)，存在 \(N\in\mathbb{N}^*\)，使得对任意 \(k\geqslant N\) 有
     {: .zh }
 
     \[
-    \forall k\geqslant N_1,\qquad |a_k-\ell|\leqslant\frac{\varepsilon}{2}.
+    |a_k-\ell|<\frac{\varepsilon}{2}.
     \]
 
-    Posons \(M=\sum_{k=1}^{N_1-1}|a_k-\ell|\in\mathbb{R}_+\) (somme finie, éventuellement vide). Pour tout \(n\geqslant N_1\), en écrivant \(\ell=\frac1n\sum_{k=1}^{n}\ell\), on a
+    Pour \(n\geqslant N\), on écrit
+    {: .fr-exo }
 
-    令 \(M=\sum_{k=1}^{N_1-1}|a_k-\ell|\in\mathbb{R}_+\)（有限和，可能为空）。对任意 \(n\geqslant N_1\)，将 \(\ell\) 写成 \(\ell=\frac1n\sum_{k=1}^{n}\ell\)，有
+    当 \(n\geqslant N\) 时，写成
     {: .zh }
 
     \[
-    b_n-\ell=\frac1n\sum_{k=1}^{n}(a_k-\ell),
+    b_n-\ell=\frac{1}{n}\sum_{k=1}^{n}(a_k-\ell)
+    =\frac{1}{n}\sum_{k=1}^{N-1}(a_k-\ell)+\frac{1}{n}\sum_{k=N}^{n}(a_k-\ell).
     \]
 
-    donc
+    On passe à la valeur absolue, alors d'après l'inégalité triangulaire
+    {: .fr-exo }
 
-    因此
+    取绝对值，由三角不等式得
     {: .zh }
 
     \[
-    |b_n-\ell|\leqslant\frac1n\sum_{k=1}^{n}|a_k-\ell|
-    =\frac1n\sum_{k=1}^{N_1-1}|a_k-\ell|+\frac1n\sum_{k=N_1}^{n}|a_k-\ell|
-    \leqslant\frac{M}{n}+\frac{n-N_1+1}{n}\cdot\frac{\varepsilon}{2}
-    \leqslant\frac{M}{n}+\frac{\varepsilon}{2}.
+    |b_n-\ell|\leqslant\frac{1}{n}\sum_{k=1}^{N-1}|a_k-\ell|
+    +\frac{1}{n}\sum_{k=N}^{n}|a_k-\ell|.
     \]
 
-    Comme \(\frac{M}{n}\to0\), il existe \(N_2\geqslant N_1\) tel que \(\frac{M}{n}\leqslant\frac{\varepsilon}{2}\) pour tout \(n\geqslant N_2\). Alors, pour tout \(n\geqslant N_2\),
+    Le premier terme tend vers \(0\) quand \(n\to+\infty\) car \(N\) est fixé. Donc il existe \(N'\geqslant N\) tel que pour tout \(n\geqslant N'\),
+    {: .fr-exo }
 
-    由于 \(\frac{M}{n}\to0\)，存在 \(N_2\geqslant N_1\)，使得对任意 \(n\geqslant N_2\) 有 \(\frac{M}{n}\leqslant\frac{\varepsilon}{2}\)。于是对任意 \(n\geqslant N_2\)，
+    由于 \(N\) 固定，第一项当 \(n\to+\infty\) 时趋于 \(0\)。因此存在 \(N'\geqslant N\)，使得对任意 \(n\geqslant N'\) 有
     {: .zh }
 
     \[
-    |b_n-\ell|\leqslant\varepsilon.
+    \frac{1}{n}\sum_{k=1}^{N-1}|a_k-\ell|<\frac{\varepsilon}{2}.
     \]
 
-    On a montré : pour tout \(\varepsilon>0\), il existe \(N_2\in\mathbb{N}\) tel que, pour tout \(n\geqslant N_2\), \(|b_n-\ell|\leqslant\varepsilon\). Autrement dit, \((b_n)\) converge vers \(\ell\).
+    Ainsi, pour \(n\geqslant N'\),
+    {: .fr-exo }
 
-    我们证明了：对任意 \(\varepsilon>0\)，存在 \(N_2\in\mathbb{N}\)，使得对任意 \(n\geqslant N_2\) 有 \(|b_n-\ell|\leqslant\varepsilon\)。也就是说，\((b_n)\) 收敛于 \(\ell\)。
+    于是当 \(n\geqslant N'\) 时，
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    |b_n-\ell|<\frac{\varepsilon}{2}+\frac{n-N+1}{n}\cdot\frac{\varepsilon}{2}\leqslant\varepsilon
+    \]
+
+    Comme \(\varepsilon>0\) est arbitraire,
+    {: .fr-exo }
+
+    由于 \(\varepsilon>0\) 任意，
+    {: .zh }
+
+    \[
+    \boxed{b_n\xrightarrow[n\to\infty]{}\ell}.
+    \]
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
-<p class="exo-type">Constante d'Euler \(\gamma\)　欧拉常数</p>
+<p class="exo-type">Constante d'Euler γ　欧拉常数 Constante d'Euler \(\gamma\)</p>
 
 <strong>1.</strong> Soient les suites
+{: .fr-exo }
 
-<strong>1.</strong> 设数列
+设数列
 {: .zh }
 
 \[
 \begin{cases}
-a_n=\sum\limits_{k=1}^{n-1}\dfrac1k-\ln n\\[10pt]
-b_n=\sum\limits_{k=1}^{n}\dfrac1k-\ln n
+a_n=\sum\limits_{k=1}^{n-1}\dfrac{1}{k}-\ln n\\[10pt]
+b_n=\sum\limits_{k=1}^{n}\dfrac{1}{k}-\ln n
 \end{cases}
 \]
 
 Montrer que \((a_n)\) et \((b_n)\) convergent et qu'elles tendent vers la même limite. (C'est la <strong>constante d'Euler</strong> \(\gamma\).)
+{: .fr-exo }
 
 证明 \((a_n)\) 与 \((b_n)\) 收敛，且趋于同一极限。（这就是<strong>欧拉常数</strong> （constante d'Euler）\(\gamma\)。）
 {: .zh }
 
 !!! sol ""
 
-    <strong>1.</strong> Pour tout \(n\geqslant1\), on a \(b_n-a_n=\frac1n\), donc \(b_n-a_n\to0\). D'autre part, pour \(x\geqslant0\),
+    <strong>Solution.</strong> On a pour tout \(n\in\mathbb{N}^*\),
+    {: .fr-exo }
 
-    <strong>1.</strong> 对任意 \(n\geqslant1\)，有 \(b_n-a_n=\frac1n\)，故 \(b_n-a_n\to0\)。 另一方面，对 \(x\geqslant0\)，
+    <strong>解.</strong> 对任意 \(n\in\mathbb{N}^*\)，有
     {: .zh }
 
     \[
-    \ln(1+x)=\int_0^x\frac{dt}{1+t},
-    \qquad\text{d'où}\qquad
-    \frac{x}{1+x}\leqslant\ln(1+x)\leqslant x.
+    b_n-a_n=\frac{1}{n}\xrightarrow[n\to\infty]{}0.
     \]
 
-    En appliquant ces inégalités à \(x=\frac1n\), il vient
+    D'une part,
+    {: .fr-exo }
 
-    将这些不等式用于 \(x=\frac1n\)，得
+    一方面，
     {: .zh }
 
     \[
-    a_{n+1}-a_n=\frac1n-\ln\left(1+\frac1n\right)\geqslant0,
-    \qquad
-    b_{n+1}-b_n=\frac{1}{n+1}-\ln\left(1+\frac1n\right)\leqslant0.
+    a_{n+1}-a_n=\frac{1}{n}-\ln\left(1+\frac{1}{n}\right).
     \]
 
-    Ainsi \((a_n)\) est croissante et \((b_n)\) est décroissante. Comme \(a_n\leqslant b_n\) pour tout \(n\), la suite \((a_n)\) est croissante majorée par \(b_1=1\) et la suite \((b_n)\) est décroissante minorée par \(a_1=0\) : elles convergent toutes les deux. Enfin, \(b_n-a_n=\frac1n\to0\), donc elles ont la même limite \(\gamma\in[0,1]\), appelée <strong>constante d'Euler</strong>. (On dit que \((a_n)\) et \((b_n)\) sont des <strong>suites adjacentes</strong>.)
+    Or, pour tout \(x\in\,]-1,+\infty[\),
+    {: .fr-exo }
 
-    于是 \((a_n)\) 递增，\((b_n)\) 递减。由于对任意 \(n\) 有 \(a_n\leqslant b_n\)， 数列 \((a_n)\) 递增且以 \(b_1=1\) 为上界，\((b_n)\) 递减且以 \(a_1=0\) 为下界： 两者都收敛。最后，\(b_n-a_n=\frac1n\to0\)，因此它们有相同的极限 \(\gamma\in[0,1]\)，称为<strong>欧拉常数</strong>（constante d'Euler）。（此时称 \((a_n)\) 与 \((b_n)\) 为<strong>相邻数列</strong>（suites adjacentes）。）
+    而对任意 \(x\in\,]-1,+\infty[\)，
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    \ln(1+x)\leqslant x.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    a_{n+1}-a_n\geqslant0.
+    \]
+
+    Donc \((a_n)\) est croissante.
+    {: .fr-exo }
+
+    故 \((a_n)\) 递增。
+    {: .zh }
+
+    D'autre part,
+    {: .fr-exo }
+
+    另一方面，
+    {: .zh }
+
+    \[
+    b_{n+1}-b_n=\frac{1}{n+1}+\ln\left(\frac{n}{1+n}\right)
+    =\frac{1}{n+1}+\ln\left(1-\frac{1}{1+n}\right)\leqslant0.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    b_{n+1}\leqslant b_n.
+    \]
+
+    Ainsi \((b_n)\) est décroissante.
+    {: .fr-exo }
+
+    于是 \((b_n)\) 递减。
+    {: .zh }
+
+    Les deux suites \((a_n)\) et \((b_n)\) sont donc adjacentes. Elles convergent et ont la même limite :
+    {: .fr-exo }
+
+    因此数列 \((a_n)\) 与 \((b_n)\) 为相邻数列（suites adjacentes）。它们收敛且具有相同的极限：
+    {: .zh }
+
+    \[
+    \boxed{\gamma=\lim_{n\to+\infty}a_n=\lim_{n\to+\infty}b_n}.
+    \]
 
 <strong>2.</strong> En déduire
+{: .fr-exo }
 
-<strong>2.</strong> 由此推出
+由此推出
 {: .zh }
 
 \[
 \lim_{n\to+\infty}\left(\sin\frac{\pi}{n+1}+\sin\frac{\pi}{n+2}
-+\cdots+\sin\frac{\pi}{2n}\right).
++\cdots+\sin\frac{\pi}{2n}\right)
 \]
 
 !!! sol ""
 
-    <strong>2.</strong> Posons \(S_n=\sum_{k=n+1}^{2n}\sin\frac{\pi}{k}\). Pour tout \(u\geqslant0\), l'inégalité de Taylor-Lagrange appliquée à \(\sin\) donne \(|\sin u-u|\leqslant\frac{u^3}{6}\); donc
+    <strong>Solution.</strong> Pour tout \(n\in\mathbb{N}^*\), soit
+    {: .fr-exo }
 
-    <strong>2.</strong> 令 \(S_n=\sum_{k=n+1}^{2n}\sin\frac{\pi}{k}\)。对任意 \(u\geqslant0\)， 对 \(\sin\) 应用泰勒–拉格朗日不等式得 \(|\sin u-u|\leqslant\frac{u^3}{6}\)；因此
+    <strong>解.</strong> 对任意 \(n\in\mathbb{N}^*\)，令
     {: .zh }
 
     \[
-    \left|S_n-\pi\sum_{k=n+1}^{2n}\frac1k\right|
-    \leqslant\sum_{k=n+1}^{2n}\frac16\left(\frac{\pi}{k}\right)^3
-    \leqslant n\cdot\frac{\pi^3}{6n^3}=\frac{\pi^3}{6n^2}\longrightarrow0.
+    S_n=\sum_{k=1}^{n}\sin\frac{\pi}{n+k}.
     \]
 
-    Or, en notant \(H_n=\sum_{k=1}^{n}\frac1k\),
+    Comme d'après le TD précédent (voir correction ex 1.4) \(\forall x\geqslant0, x-\frac{x^3}{6}\leqslant\sin x\leqslant x\), on a pour \(1\leqslant k\leqslant n\),
+    {: .fr-exo }
 
-    而记 \(H_n=\sum_{k=1}^{n}\frac1k\)，有
+    由上节习题课（见习题 1.4 的解答）\(\forall x\geqslant0, x-\frac{x^3}{6}\leqslant\sin x\leqslant x\)，故对 \(1\leqslant k\leqslant n\) 有
     {: .zh }
 
     \[
-    \sum_{k=n+1}^{2n}\frac1k=H_{2n}-H_n
-    =(H_{2n}-\ln(2n))-(H_n-\ln n)+\ln2
-    =b_{2n}-b_n+\ln2.
+    \left|\sin\frac{\pi}{n+k}-\frac{\pi}{n+k}\right|
+    \leqslant\frac{\pi^3}{6(n+k)^3}\leqslant\frac{\pi^3}{6n^3}.
     \]
 
-    D'après la question 1, \(b_{2n}\to\gamma\) et \(b_n\to\gamma\), donc \(H_{2n}-H_n\to\ln2\). Par suite,
+    Donc d'après l'inégalité triangulaire
+    {: .fr-exo }
 
-    由第 1 问，\(b_{2n}\to\gamma\) 且 \(b_n\to\gamma\)，故 \(H_{2n}-H_n\to\ln2\)。 从而
+    因此由三角不等式
     {: .zh }
 
     \[
-    \boxed{\lim_{n\to+\infty}S_n=\pi\ln2}.
+    \left|S_n-\pi\sum_{k=1}^{n}\frac{1}{n+k}\right|
+    \leqslant\sum_{k=1}^{n}\left|\sin\frac{\pi}{n+k}-\frac{\pi}{n+k}\right|
+    \leqslant\frac{\pi^3}{6n^2}.
     \]
 
-    <p class="cqfd">∎</p>
+    Or d'après la question précédente,
+    {: .fr-exo }
 
-!!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span>"
+    而由前一问，
+    {: .zh }
 
-    - <strong>suite équivalente</strong>：等价数列
-    - <strong>équivalent à</strong>：与……等价（记作 \(\sim\)）
-    - <strong>quantité conjuguée</strong>：共轭量（有理化用）
-    - <strong>quotient d'équivalents</strong>：等价量的商
-    - <strong>produit d'équivalents</strong>：等价量的积
-    - <strong>développement limité (DL)</strong>：渐近展开（泰勒展开）
-    - <strong>au voisinage de \(0\)</strong>：在 \(0\) 的邻域内
-    - <strong>\(o(x^n)\)</strong>：\(x^n\) 的高阶无穷小
-    - <strong>théorème des accroissements finis</strong>：有限增量定理（拉格朗日中值定理）
-    - <strong>moyenne de Césaro</strong>：切萨罗平均
-    - <strong>théorème de la limite par encadrement</strong>：夹逼定理
-    - <strong>théorème de la limite monotone</strong>：单调极限定理
-    - <strong>suite croissante / décroissante</strong>：递增 / 递减数列
+    \[
+    \sum_{k=1}^{n}\frac{1}{k}=\ln n+\gamma+o(1).
+    \]
 
-    - <strong>suite majorée / minorée</strong>：有上界 / 有下界的数列
-    - <strong>suite adjacente</strong>：相邻数列
-    - <strong>suite complexe</strong>：复数列
-    - <strong>constante d'Euler \(\gamma\)</strong>：欧拉常数 \(\gamma\)
-    - <strong>série harmonique</strong>：调和级数
-    - <strong>on pose</strong>：令
-    - <strong>il existe</strong>：存在
-    - <strong>pour tout</strong>：对任意
-    - <strong>en déduire</strong>：由此推出
-    - <strong>passer à la limite</strong>：取极限
-    - <strong>par continuité de</strong>：由……的连续性
-    - <strong>par suite</strong>：从而
+    Donc
+    {: .fr-exo }
 
-## Exercices supplémentaires <span class="heading-zh">补充练习</span>
+    因此
+    {: .zh }
+
+    \[
+    \sum_{k=1}^{n}\frac{1}{n+k}=\sum_{k=n+1}^{2n}\frac{1}{k}
+    =\sum_{k=1}^{2n}\frac{1}{k}-\sum_{k=1}^{n}\frac{1}{k}
+    =\ln(2n)+\gamma+o(1)-(\ln n+\gamma+o(1))
+    =\ln2+o(1).
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    于是
+    {: .zh }
+
+    \[
+    S_n\xrightarrow[n\to\infty]{}\pi\ln2.
+    \]
+
+    Finalement,
+    {: .fr-exo }
+
+    最终
+    {: .zh }
+
+    \[
+    \boxed{\lim_{n\to+\infty}\left(\sin\frac{\pi}{n+1}+\sin\frac{\pi}{n+2}
+    +\cdots+\sin\frac{\pi}{2n}\right)=\pi\ln2}.
+    \]
 
 ### Exercice 5 <span class="heading-zh">练习 5</span>
 
 <p class="exo-type">vitesse de convergence　收敛速度</p>
 
-Soit \((u_n)\) la suite telle que \(u_0>0\) et, pour tout \(n\in\mathbb{N}\), \(u_{n+1}=\arctan u_n\).
+Soit \((u_n)\) la suite telle que \(u_0>0\) et pour tout \(n\in\mathbb{N}\), \(u_{n+1}=\arctan u_n\).
+{: .fr-exo }
 
 设 \((u_n)\) 是由 \(u_0>0\) 以及 \(\forall n\in\mathbb{N}\)、 \(u_{n+1}=\arctan u_n\) 确定的数列。
 {: .zh }
 
-<strong>1.</strong> Trouver la limite de cette suite. (On rappelle : \(\arctan x=x-\frac{x^3}{3}+o(x^3)\).)
+<strong>1.</strong> Trouver la limite de cette suite.
+{: .fr-exo }
 
-<strong>1.</strong> 求该数列的极限。（回忆：\(\arctan x=x-\frac{x^3}{3}+o(x^3)\)。）
+求该数列的极限。
 {: .zh }
 
 !!! sol ""
 
-    <strong>1.</strong> Montrons d'abord que la suite est bien définie et positive : \(u_0>0\), et si \(u_n>0\), alors \(u_{n+1}=\arctan u_n>0\). Par récurrence, \(\forall n\in\mathbb{N}\), \(u_n>0\).
+    <strong>Solution.</strong> Comme \(u_0>0\) et que \(\arctan x>0\) pour \(x>0\), on montre par récurrence sur \(n\in\mathbb{N}\) que \(u_n>0\) pour tout \(n\in\mathbb{N}\).
+    {: .fr-exo }
 
-    <strong>1.</strong> 先证明数列有良好定义且各项为正：\(u_0>0\)，且若 \(u_n>0\)，则 \(u_{n+1}=\arctan u_n>0\)。由归纳法，\(\forall n\in\mathbb{N}\)，\(u_n>0\)。
+    <strong>解.</strong> 由于 \(u_0>0\)，且当 \(x>0\) 时 \(\arctan x>0\)，由对 \(n\in\mathbb{N}\) 的归纳法可得：对任意 \(n\in\mathbb{N}\)，\(u_n>0\)。
     {: .zh }
 
-    Ensuite, pour tout \(x>0\), on a \(\arctan x<x\) : en effet, la fonction \(f(x)=x-\arctan x\) vérifie \(f(0)=0\) et \(f'(x)=1-\frac{1}{1+x^2}=\frac{x^2}{1+x^2}>0\) pour \(x>0\), donc \(f(x)>0\) pour \(x>0\).
+    De plus, si on pose pour tout \(x\in\mathbb{R}\), \(f(x)=\arctan x-x\), on a
+    {: .fr-exo }
 
-    其次，对任意 \(x>0\)，有 \(\arctan x<x\)：事实上，函数 \(f(x)=x-\arctan x\) 满足 \(f(0)=0\)，且当 \(x>0\) 时 \(f'(x)=1-\frac{1}{1+x^2}=\frac{x^2}{1+x^2}>0\)， 故 \(x>0\) 时 \(f(x)>0\)。
+    此外，若对任意 \(x\in\mathbb{R}\) 令 \(f(x)=\arctan x-x\)，则
     {: .zh }
 
-    Ainsi, \(\forall n\in\mathbb{N}\), \(u_{n+1}=\arctan u_n<u_n\) : la suite \((u_n)\) est décroissante. Décroissante et minorée par \(0\), elle converge; notons \(\ell\) sa limite (\(\ell\geqslant0\)). Par continuité de \(\arctan\) en \(\ell\), la relation \(u_{n+1}=\arctan u_n\) donne à la limite \(\ell=\arctan\ell\). Or la fonction \(x\mapsto x-\arctan x\) est strictement croissante sur \(\mathbb{R}_+\) et ne s'annule qu'en \(0\), donc \(\ell=0\).
+    \[
+    f'(x)=-\frac{x^2}{1+x^2}\leqslant0.
+    \]
 
-    于是 \(\forall n\in\mathbb{N}\)，\(u_{n+1}=\arctan u_n<u_n\)：数列 \((u_n)\) 递减。 递减且有下界 \(0\)，故它收敛；记其极限为 \(\ell\)（\(\ell\geqslant0\)）。由 \(\arctan\) 在 \(\ell\) 处的连续性，对关系式 \(u_{n+1}=\arctan u_n\) 取极限得 \(\ell=\arctan\ell\)。而函数 \(x\mapsto x-\arctan x\) 在 \(\mathbb{R}_+\) 上严格递增 且只在 \(0\) 处为零，故 \(\ell=0\)。
+    Donc pour tout \(x\geqslant0\), \(f(x)\leqslant0\) c'est-à-dire
+    {: .fr-exo }
+
+    因此对任意 \(x\geqslant0\)，\(f(x)\leqslant0\)，即
+    {: .zh }
+
+    \[
+    \arctan x\leqslant x.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    u_{n+1}=\arctan u_n\leqslant u_n.
+    \]
+
+    La suite \((u_n)\) est donc décroissante et minorée par \(0\). D'après le théorème de la limite monotone elle converge vers un réel \(\ell\geqslant0\). En passant à la limite dans
+    {: .fr-exo }
+
+    因此数列 \((u_n)\) 递减且以 \(0\) 为下界。由单调极限定理，它收敛于某实数 \(\ell\geqslant0\)。在等式
+    {: .zh }
+
+    \[
+    u_{n+1}=\arctan u_n,
+    \]
+
+    on obtient
+    {: .fr-exo }
+
+    中取极限，得
+    {: .zh }
+
+    \[
+    \ell=\arctan\ell.
+    \]
+
+    La seule solution réelle de cette équation est \(\ell=0\). Donc
+    {: .fr-exo }
+
+    该方程的唯一实解为 \(\ell=0\)。因此
     {: .zh }
 
     \[
     \boxed{\lim_{n\to+\infty}u_n=0}.
     \]
 
-    <p class="cqfd">∎</p>
+<strong>2.</strong> Trouver un équivalent de cette suite. (On rappelle : \(\arctan x=x-\frac{x^3}{3}+o(x^3)\).) (On pourra chercher \(\alpha\in\mathbb{R}\) tel que la suite \((u_{n+1}^{\alpha}-u_n^{\alpha})\) ait une limite finie non nulle, puis utiliser une <strong>moyenne de Cesàro</strong>.)
+{: .fr-exo }
 
-<strong>2.</strong> Trouver un équivalent de cette suite. (On pourra chercher \(\alpha\in\mathbb{R}\) tel que la suite \((u_{n+1}^{\alpha}-u_n^{\alpha})\) ait une limite finie non nulle, puis utiliser une <strong>moyenne de Césaro</strong>.)
-
-<strong>2.</strong> 求该数列的等价量。（可寻找 \(\alpha\in\mathbb{R}\)，使数列 \((u_{n+1}^{\alpha}-u_n^{\alpha})\) 有有限非零极限，然后利用<strong>切萨罗平均</strong> （moyenne de Césaro）。）
+求该数列的等价量。（回忆：\(\arctan x=x-\frac{x^3}{3}+o(x^3)\)。） （可寻找 \(\alpha\in\mathbb{R}\)，使数列 \((u_{n+1}^{\alpha}-u_n^{\alpha})\) 有有限非零极限，然后利用 <strong>切萨罗平均</strong>（moyenne de Cesàro）。）
 {: .zh }
 
 !!! sol ""
 
-    <strong>2.</strong> Cherchons \(\alpha\in\mathbb{R}\) tel que la suite \((u_{n+1}^{\alpha}-u_n^{\alpha})\) converge vers une limite finie non nulle.
+    <strong>Solution.</strong> D'après le développement limité de \(\arctan\),
+    {: .fr-exo }
 
-    <strong>2.</strong> 我们寻找 \(\alpha\in\mathbb{R}\)，使数列 \((u_{n+1}^{\alpha}-u_n^{\alpha})\) 收敛于有限的非零极限。
-    {: .zh }
-
-    Le développement limité de \(\arctan\) en \(0\) à l'ordre \(3\) s'écrit \(\arctan u=u-\frac{u^3}{3}+o(u^3)\). Comme \(u_n\to0\), il vient
-
-    \(\arctan\) 在 \(0\) 处的三阶渐近展开为 \(\arctan u=u-\frac{u^3}{3}+o(u^3)\)。由于 \(u_n\to0\)，得
+    <strong>解.</strong> 由 \(\arctan\) 的渐近展开，
     {: .zh }
 
     \[
-    u_{n+1}=u_n-\frac{u_n^3}{3}+o(u_n^3)
-    =u_n\left(1-\frac{u_n^2}{3}+o(u_n^2)\right).
+    u_{n+1}=u_n-\frac{u_n^3}{3}+o(u_n^3).
     \]
 
-    Pour \(\alpha\neq0\), le développement limité \((1+\varepsilon)^{\alpha}=1+\alpha\varepsilon+o(\varepsilon)\) en \(0\), appliqué à \(\varepsilon_n=-\frac{u_n^2}{3}+o(u_n^2)\to0\), donne
+    On cherche \(\alpha\) tel que \(u_{n+1}^{\alpha}-u_n^{\alpha}\) ait une limite finie non nulle. Pour \(\alpha\in\mathbb{R}\),
+    {: .fr-exo }
 
-    当 \(\alpha\neq0\) 时，在 \(0\) 处的展开 \((1+\varepsilon)^{\alpha}=1+\alpha\varepsilon+o(\varepsilon)\) 取 \(\varepsilon_n=-\frac{u_n^2}{3}+o(u_n^2)\to0\)，得
+    寻找 \(\alpha\)，使 \(u_{n+1}^{\alpha}-u_n^{\alpha}\) 有有限非零极限。对 \(\alpha\in\mathbb{R}\)，
     {: .zh }
 
     \[
-    u_{n+1}^{\alpha}=u_n^{\alpha}(1+\varepsilon_n)^{\alpha}
-    =u_n^{\alpha}\left(1-\frac{\alpha}{3}u_n^2+o(u_n^2)\right),
+    u_{n+1}^{\alpha}=u_n^{\alpha}\left(1-\frac{u_n^2}{3}+o(u_n^2)\right)^{\alpha}
+    =u_n^{\alpha}-\frac{\alpha}{3}u_n^{\alpha+2}+o(u_n^{\alpha+2}).
     \]
 
-    d'où
-
-    由此
-    {: .zh }
-
-    \[
-    u_{n+1}^{\alpha}-u_n^{\alpha}
-    =-\frac{\alpha}{3}u_n^{\alpha+2}+o(u_n^{\alpha+2}).
-    \]
-
-    Le cas \(\alpha=0\) donne une différence identiquement nulle, donc ne convient pas. Comme \(u_n\to0^+\) :
-
-    \(\alpha=0\) 时该差恒为零，故不合要求。由于 \(u_n\to0^+\)：
-    {: .zh }
-
-    - si \(\alpha+2>0\), alors \(u_n^{\alpha+2}\to0\) et la différence tend vers \(0\) ;
-
-        若 \(\alpha+2>0\)，则 \(u_n^{\alpha+2}\to0\)，该差趋于 \(0\)；
-        {: .zh }
-
-    - si \(\alpha+2<0\), alors \(u_n^{\alpha+2}\to+\infty\) et la différence tend vers \(+\infty\) (car \(-\frac{\alpha}{3}>0\)) ;
-
-        若 \(\alpha+2<0\)，则 \(u_n^{\alpha+2}\to+\infty\)，该差趋于 \(+\infty\) （因为 \(-\frac{\alpha}{3}>0\)）；
-        {: .zh }
-
-    - si \(\alpha=-2\), alors \(u_n^{\alpha+2}=1\) et la différence tend vers \(\frac23\).
-
-        若 \(\alpha=-2\)，则 \(u_n^{\alpha+2}=1\)，该差趋于 \(\frac23\)。
-        {: .zh }
-
-    La seule valeur convenable est donc \(\alpha=-2\), et
-
-    故唯一合适的值是 \(\alpha=-2\)，且
-    {: .zh }
-
-    \[
-    u_{n+1}^{-2}-u_n^{-2}\longrightarrow\frac23.
-    \]
-
-    Par la <strong>moyenne de Césaro</strong> (exercice 3), appliquée à \(w_k=u_{k+1}^{-2}-u_k^{-2}\),
-
-    对 \(w_k=u_{k+1}^{-2}-u_k^{-2}\) 应用<strong>切萨罗平均</strong>（exercice 3），
-    {: .zh }
-
-    \[
-    \frac1n\sum_{k=0}^{n-1}\left(u_{k+1}^{-2}-u_k^{-2}\right)
-    =\frac{u_n^{-2}-u_0^{-2}}{n}\longrightarrow\frac23.
-    \]
-
-    Comme \(\frac{u_0^{-2}}{n}\to0\), on en déduit \(\frac{u_n^{-2}}{n}\to\frac23\), c'est-à-dire \(nu_n^2\to\frac32\), puis \(u_n^2\sim\frac{3}{2n}\). Les deux membres étant positifs, on peut prendre les racines carrées :
-
-    由于 \(\frac{u_0^{-2}}{n}\to0\)，推得 \(\frac{u_n^{-2}}{n}\to\frac23\)，即 \(nu_n^2\to\frac32\)，从而 \(u_n^2\sim\frac{3}{2n}\)。两边均为正，可取平方根：
-    {: .zh }
-
-    \[
-    \boxed{u_n\sim\sqrt{\frac{3}{2n}}=\sqrt{\frac{3}{2}}\cdot\frac{1}{\sqrt{n}}}.
-    \]
-
-    <p class="cqfd">∎</p>
-
-### Exercice 6 <span class="heading-zh">练习 6</span>
-
-<p class="exo-type">inverses de binômes de Newton　牛顿二项式系数的倒数</p>
-
-Soit pour \(n\geqslant1\),
-
-设 \(n\geqslant1\)，
-{: .zh }
-
-\[
-a_n=\sum_{k=0}^{n}\binom{n}{k}^{-1}.
-\]
-
-Montrer que \(\lim\limits_{n\to+\infty}a_n=2\). (On pourra commencer par montrer que \(k\mapsto\binom{n}{k}\) est croissante pour \(k\leqslant n/2\).)
-
-证明 \(\lim\limits_{n\to+\infty}a_n=2\)。（可先证明 \(k\mapsto\binom{n}{k}\) 在 \(k\leqslant n/2\) 时递增。）
-{: .zh }
-
-!!! sol ""
-
-    <strong>Solution.</strong> Pour \(0\leqslant k<n\), on a
-
-    <strong>解.</strong> 对 \(0\leqslant k<n\)，有
-    {: .zh }
-
-    \[
-    \frac{\binom{n}{k+1}}{\binom{n}{k}}=\frac{n-k}{k+1}.
-    \]
-
-    Cette quantité est supérieure ou égale à \(1\) si et seulement si \(n-k\geqslant k+1\), c'est-à-dire \(k\leqslant\frac{n-1}{2}\). Ainsi \(k\mapsto\binom{n}{k}\) est croissante tant que \(k\leqslant\frac{n}{2}\).
-
-    该比值不小于 \(1\) 当且仅当 \(n-k\geqslant k+1\)，即 \(k\leqslant\frac{n-1}{2}\)。 因此 \(k\mapsto\binom{n}{k}\) 在 \(k\leqslant\frac{n}{2}\) 时递增。
-    {: .zh }
-
-    Par symétrie \(\binom{n}{k}=\binom{n}{n-k}\), on en déduit que, pour \(2\leqslant k\leqslant n-2\), en posant \(m=\min(k,n-k)\in\left[2,\frac{n}{2}\right]\),
-
-    由对称性 \(\binom{n}{k}=\binom{n}{n-k}\)，可知对 \(2\leqslant k\leqslant n-2\)， 令 \(m=\min(k,n-k)\in\left[2,\frac{n}{2}\right]\)，有
-    {: .zh }
-
-    \[
-    \binom{n}{k}=\binom{n}{m}\geqslant\binom{n}{2}=\frac{n(n-1)}{2},
-    \]
-
-    donc
+    Donc
+    {: .fr-exo }
 
     因此
     {: .zh }
 
     \[
-    \frac{1}{\binom{n}{k}}\leqslant\frac{2}{n(n-1)}.
+    u_{n+1}^{\alpha}-u_n^{\alpha}\sim-\frac{\alpha}{3}u_n^{\alpha+2}.
     \]
 
-    Pour \(n\geqslant3\), en isolant les termes extrêmes,
+    Pour obtenir une limite finie non nulle, il faut \(\alpha+2=0\), donc
+    {: .fr-exo }
 
-    当 \(n\geqslant3\) 时，分离出首末项，得
+    要得到有限非零极限，须 \(\alpha+2=0\)，故
     {: .zh }
 
     \[
-    a_n=1+\frac1n+\sum_{k=2}^{n-2}\frac{1}{\binom{n}{k}}+\frac1n+1.
+    \boxed{\alpha=-2}.
     \]
 
-    Tous les termes de cette somme étant positifs, \(a_n\geqslant2\). Et d'après l'inégalité ci-dessus,
+    On a alors
+    {: .fr-exo }
 
-    该和式中各项均为正，故 \(a_n\geqslant2\)。又由上述不等式，
+    此时
     {: .zh }
 
     \[
-    a_n\leqslant2+\frac2n+(n-3)\cdot\frac{2}{n(n-1)}
-    =2+\frac2n+\frac{2(n-3)}{n(n-1)}\longrightarrow2.
+    u_{n+1}^{-2}-u_n^{-2}\xrightarrow[n\to\infty]{}\frac{2}{3}.
     \]
 
-    Par le <strong>théorème de la limite par encadrement</strong>, \(a_n\to2\). (Les cas \(n=1\) et \(n=2\) se vérifient directement : \(a_1=2\) et \(a_2=\frac52\).)
+    Par le lemme de Cesàro appliqué à la suite \((u_{n+1}^{-2}-u_n^{-2})\),
+    {: .fr-exo }
 
-    由<strong>夹逼定理</strong>（théorème de la limite par encadrement），\(a_n\to2\)。 （\(n=1\) 与 \(n=2\) 的情形可直接验证：\(a_1=2\)，\(a_2=\frac52\)。）
+    对数列 \((u_{n+1}^{-2}-u_n^{-2})\) 应用切萨罗引理，
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    \frac{u_n^{-2}-u_0^{-2}}{n}\xrightarrow[n\to\infty]{}\frac{2}{3}.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    u_n^{-2}\sim\frac{2n}{3},
+    \]
+
+    et par conséquent
+    {: .fr-exo }
+
+    从而
+    {: .zh }
+
+    \[
+    \boxed{u_n\sim\sqrt{\frac{3}{2n}}}.
+    \]
+
+!!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span>"
+
+    - <strong>suite équivalente</strong>：等价数列
+    - <strong>équivalent à</strong>：与……等价（记作 \(\sim\)）
+    - <strong>quantité conjuguée</strong>：共轭量（有理化因子）
+    - <strong>quotient d'équivalents</strong>：等价量的商
+    - <strong>produit d'équivalents</strong>：等价量的积
+    - <strong>développement limité (DL)</strong>：渐近展开
+    - <strong>au voisinage de \(0\)</strong>：在 \(0\) 附近
+    - <strong>\(o(x^n)\)</strong>：\(x^n\) 的高阶无穷小
+    - <strong>théorème des croissances comparées</strong>：增长比较定理
+    - <strong>théorème de limite par encadrement</strong>：夹逼定理
+    - <strong>moyenne de Cesàro</strong>：切萨罗平均
+    - <strong>théorème de la limite monotone</strong>：单调极限定理
+    - <strong>suite adjacente</strong>：相邻数列
+    - <strong>constante d'Euler \(\gamma\)</strong>：欧拉常数 \(\gamma\)
+    - <strong>série harmonique</strong>：调和级数
+    - <strong>suite croissante / décroissante</strong>：递增 / 递减数列
+    - <strong>suite majorée / minorée</strong>：有上界 / 有下界的数列
+    - <strong>suite complexe</strong>：复数列
+    - <strong>inégalité triangulaire</strong>：三角不等式
+    - <strong>on pose</strong>：令
+    - <strong>d'une part … d'autre part</strong>：一方面……另一方面
+    - <strong>en déduire</strong>：由此推出
+    - <strong>passer à la limite</strong>：取极限
+    - <strong>par continuité de</strong>：由……的连续性
+    - <strong>par conséquent</strong>：因此
+    - <strong>finalement</strong>：最终
+
+## Exercices supplémentaires <span class="heading-zh">补充练习</span>
+
+### Exercice 6 <span class="heading-zh">练习 6</span>
+
+<p class="exo-type">inverses de binômes de Newton　牛顿二项式系数的倒数</p>
+
+Soit pour \(n\geqslant1\), \(a_n=\displaystyle\sum_{k=0}^{n}\binom{n}{k}^{-1}\). Montrer que \(\lim\limits_{n\to+\infty}a_n=2\). (On pourra commencer par montrer que \(k\mapsto\binom{n}{k}\) est croissante pour \(k\leqslant n/2\).)
+{: .fr-exo }
+
+设 \(n\geqslant1\) 时 \(\displaystyle a_n=\sum_{k=0}^{n}\binom{n}{k}^{-1}\)。 证明 \(\lim\limits_{n\to+\infty}a_n=2\)。（可先证明 \(k\mapsto\binom{n}{k}\) 在 \(k\leqslant n/2\) 时递增。）
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On isole les termes extrêmes :
+    {: .fr-exo }
+
+    <strong>解.</strong> 分离出首末两项：
+    {: .zh }
+
+    \[
+    a_n=\binom{n}{0}^{-1}+\binom{n}{n}^{-1}+\sum_{k=1}^{n-1}\binom{n}{k}^{-1}
+    =2+\sum_{k=1}^{n-1}\binom{n}{k}^{-1}.
+    \]
+
+    Donc pour \(n\geqslant4\),
+    {: .fr-exo }
+
+    因此当 \(n\geqslant4\) 时，
+    {: .zh }
+
+    \[
+    2\leqslant a_n\leqslant2+2\binom{n}{1}^{-1}+\sum_{k=2}^{n-2}\binom{n}{k}^{-1}.
+    \]
+
+    Or pour \(0\leqslant k\leqslant n\) on a
+    {: .fr-exo }
+
+    而对 \(0\leqslant k\leqslant n\)，有
+    {: .zh }
+
+    \[
+    \binom{n}{k+1}\geqslant\binom{n}{k}
+    \iff\frac{n!}{(k+1)!(n-k-1)!}\geqslant\frac{n!}{k!(n-k)!}
+    \iff n-k\geqslant k+1\iff2k\leqslant n-1
+    \]
+
+    en d'autres termes, \(k\mapsto\binom{n}{k}\) est croissante pour \(k\leqslant n/2\) et par symétrie par rapport à \(n/2\), on a, pour tout \(2\leqslant k\leqslant n-2\),
+    {: .fr-exo }
+
+    换言之，\(k\mapsto\binom{n}{k}\) 在 \(k\leqslant n/2\) 时递增；又由关于 \(n/2\) 的对称性，对任意 \(2\leqslant k\leqslant n-2\) 有
+    {: .zh }
+
+    \[
+    \binom{n}{k}\geqslant\binom{n}{2}=\frac{n(n-1)}{2}.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    0\leqslant\sum_{k=2}^{n-2}\binom{n}{k}^{-1}
+    \leqslant(n-3)\frac{2}{n(n-1)}\xrightarrow[n\to\infty]{}0.
+    \]
+
+    Par conséquent, d'après le théorème de limite par encadrement
+    {: .fr-exo }
+
+    于是由夹逼定理
+    {: .zh }
+
+    \[
+    \boxed{\lim_{n\to+\infty}a_n=2}.
+    \]
 
 ### Exercice 7 <span class="heading-zh">练习 7</span>
 
 <p class="exo-type">suite majorée　有上界的数列</p>
 
-Soit \((a_n)\) une suite majorée telle que, pour tout \(n\in\mathbb{N}^*\), \(a_{n+1}-a_n>-\frac{1}{n^2}\). Montrer que \((a_n)\) converge. (On pourra utiliser le fait que la suite \(\left(\sum\limits_{k=1}^{n}\frac{1}{k^2}\right)\) est convergente.)
+Soit \((a_n)\) une suite majorée telle que pour tout \(n\in\mathbb{N}^*\), \(a_{n+1}-a_n>-\frac{1}{n^2}\). Montrer que \((a_n)\) converge. (On pourra utiliser le fait que la suite \(\left(\sum\limits_{k=1}^{n}\frac{1}{k^2}\right)\) est convergente.)
+{: .fr-exo }
 
 设 \((a_n)\) 为有上界的数列，且对任意 \(n\in\mathbb{N}^*\)， \(a_{n+1}-a_n>-\frac{1}{n^2}\)。证明 \((a_n)\) 收敛。（可利用数列 \(\left(\sum\limits_{k=1}^{n}\frac{1}{k^2}\right)\) 收敛这一事实。）
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> La suite \((a_n)\) est majorée : il existe \(M\in\mathbb{R}\) tel que, pour tout \(n\in\mathbb{N}^*\), \(a_n\leqslant M\).
+    <strong>Solution.</strong> Soit
+    {: .fr-exo }
 
-    <strong>解.</strong> 数列 \((a_n)\) 有上界：存在 \(M\in\mathbb{R}\)，使得对任意 \(n\in\mathbb{N}^*\) 有 \(a_n\leqslant M\)。
-    {: .zh }
-
-    Posons, pour \(n\geqslant1\), \(S_n=\sum\limits_{k=1}^{n}\frac{1}{k^2}\) et \(c_n=a_n+S_{n-1}\) (avec \(S_0=0\)).
-
-    对 \(n\geqslant1\)，令 \(S_n=\sum\limits_{k=1}^{n}\frac{1}{k^2}\)， \(c_n=a_n+S_{n-1}\)（约定 \(S_0=0\)）。
-    {: .zh }
-
-    D'une part,
-
-    一方面，
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    c_{n+1}-c_n=(a_{n+1}-a_n)+\frac{1}{n^2}>0,
+    S_n=\sum_{k=1}^{n}\frac{1}{k^2},\qquad S_0=0.
     \]
 
-    donc \((c_n)\) est strictement croissante.
+    La suite \((S_n)\) est croissante et convergente; on note \(S\) sa limite.
+    {: .fr-exo }
 
-    故 \((c_n)\) 严格递增。
+    数列 \((S_n)\) 递增且收敛；记其极限为 \(S\)。
     {: .zh }
 
-    D'autre part, la suite \((S_n)\) est convergente (hypothèse); comme elle est croissante (termes positifs), elle est majorée par sa limite \(S=\sum\limits_{k=1}^{+\infty}\frac{1}{k^2}\). Ainsi
+    Définissons
+    {: .fr-exo }
 
-    另一方面，数列 \((S_n)\) 收敛（题设）；又因其各项为正而递增，故以极限 \(S=\sum\limits_{k=1}^{+\infty}\frac{1}{k^2}\) 为上界。于是
+    定义
+    {: .zh }
+
+    \[
+    c_n=a_n+S_{n-1}\qquad(n\geqslant1).
+    \]
+
+    Alors
+    {: .fr-exo }
+
+    则
+    {: .zh }
+
+    \[
+    c_{n+1}-c_n=a_{n+1}-a_n+\frac{1}{n^2}>0.
+    \]
+
+    Donc \((c_n)\) est croissante.
+    {: .fr-exo }
+
+    因此 \((c_n)\) 递增。
+    {: .zh }
+
+    Comme \((a_n)\) est majorée par un réel \(M\) et que \(S_{n-1}\leqslant S\), on a pour tout \(n\in\mathbb{N}^*\)
+    {: .fr-exo }
+
+    由于 \((a_n)\) 以实数 \(M\) 为上界，且 \(S_{n-1}\leqslant S\)，故对任意 \(n\in\mathbb{N}^*\) 有
     {: .zh }
 
     \[
     c_n=a_n+S_{n-1}\leqslant M+S.
     \]
 
-    La suite \((c_n)\) est donc croissante et majorée : d'après le <strong>théorème de la limite monotone</strong>, elle converge. Notons \(L\) sa limite. Enfin, \(a_n=c_n-S_{n-1}\), et \((S_{n-1})\) converge vers \(S\); donc
+    Ainsi \((c_n)\) croissante et majorée converge d'après le théorème de limite monotone.
+    {: .fr-exo }
 
-    因此 \((c_n)\) 递增且有上界：由<strong>单调极限定理</strong>（théorème de la limite monotone），它收敛。记其极限为 \(L\)。最后，\(a_n=c_n-S_{n-1}\)，而 \((S_{n-1})\) 收敛于 \(S\)；所以
+    于是 \((c_n)\) 递增且有上界，由单调极限定理收敛。
+    {: .zh }
+
+    Or
+    {: .fr-exo }
+
+    而
     {: .zh }
 
     \[
-    a_n\longrightarrow L-S.
+    a_n=c_n-S_{n-1}.
     \]
 
-    La suite \((a_n)\) converge.
+    Comme \((c_n)\) et \((S_{n-1})\) convergent, on en déduit que \((a_n)\) converge.
+    {: .fr-exo }
 
-    数列 \((a_n)\) 收敛。
+    由于 \((c_n)\) 与 \((S_{n-1})\) 收敛，推出 \((a_n)\) 收敛。
     {: .zh }
-
-    <p class="cqfd">∎</p>
 
 ### Exercice 8 <span class="heading-zh">练习 8</span>
 
 <p class="exo-type">limites de produits　乘积的极限</p>
 
 Trouver
+{: .fr-exo }
 
 求
 {: .zh }
@@ -721,99 +1081,197 @@ Trouver
 
 !!! sol ""
 
-    <strong>1.</strong> Posons \(x_{n,k}=\frac{k^2}{cn^3}\) pour \(1\leqslant k\leqslant n\). Comme \(0<k\leqslant n\), on a \(0<x_{n,k}\leqslant\frac{1}{cn}\), donc \(x_{n,k}\to0\) uniformément en \(k\).
+    <strong>Solution.</strong> Posons pour tout \(n\in\mathbb{N}^*\)
+    {: .fr-exo }
 
-    <strong>1.</strong> 令 \(x_{n,k}=\frac{k^2}{cn^3}\)，\(1\leqslant k\leqslant n\)。 由于 \(0<k\leqslant n\)，有 \(0<x_{n,k}\leqslant\frac{1}{cn}\)，故 \(x_{n,k}\) 关于 \(k\) 一致地趋于 \(0\)。
-    {: .zh }
-
-    Posons \(P_n=\prod\limits_{k=1}^{n}(1+x_{n,k})>0\); alors
-
-    令 \(P_n=\prod\limits_{k=1}^{n}(1+x_{n,k})>0\)，则
+    <strong>解.</strong> 对任意 \(n\in\mathbb{N}^*\)，令
     {: .zh }
 
     \[
-    \ln P_n=\sum_{k=1}^{n}\ln(1+x_{n,k}).
+    u_n=\prod_{k=1}^{n}\left(1+\frac{k^2}{cn^3}\right).
     \]
 
-    Le développement limité \(\ln(1+x)=x+O(x^2)\) en \(0\) donne, pour une constante \(C>0\),
+    Alors \(u_n>0\) pour tout \(n\in\mathbb{N}^*\) et
+    {: .fr-exo }
 
-    在 \(0\) 处的渐近展开 \(\ln(1+x)=x+O(x^2)\) 给出：存在常数 \(C>0\)，使
+    则对任意 \(n\in\mathbb{N}^*\) 有 \(u_n>0\)，且
     {: .zh }
 
     \[
-    \left|\ln P_n-\sum_{k=1}^{n}x_{n,k}\right|
-    \leqslant C\sum_{k=1}^{n}x_{n,k}^2
-    \leqslant C\,n\left(\frac{1}{cn}\right)^2=\frac{C}{c^2n}\longrightarrow0.
+    \ln u_n=\sum_{k=1}^{n}\ln\left(1+\frac{k^2}{cn^3}\right).
     \]
 
-    D'autre part,
+    Comme
+    {: .fr-exo }
 
-    另一方面，
+    由于
     {: .zh }
 
     \[
-    \sum_{k=1}^{n}x_{n,k}=\frac{1}{cn^3}\sum_{k=1}^{n}k^2
-    =\frac{1}{cn^3}\cdot\frac{n(n+1)(2n+1)}{6}
-    =\frac{(n+1)(2n+1)}{6cn^2}\longrightarrow\frac{1}{3c}.
+    0\leqslant\frac{k^2}{cn^3}\leqslant\frac{1}{cn}\xrightarrow[n\to\infty]{}0,
     \]
 
-    Donc \(\ln P_n\to\frac{1}{3c}\), et par continuité de l'exponentielle,
+    d'après le théorème de limite par encadrement on peut utiliser
+    {: .fr-exo }
 
-    因此 \(\ln P_n\to\frac{1}{3c}\)，由指数函数的连续性，
+    由夹逼定理，可以使用
     {: .zh }
 
     \[
-    \boxed{\lim_{n\to+\infty}\prod_{k=1}^{n}\left(1+\frac{k^2}{cn^3}\right)
-    =e^{1/(3c)}}.
+    \ln(1+x)=x+o(x).
     \]
 
-    <strong>2.</strong> Comme \(c>1\), pour tout \(n\geqslant1\) et tout \(1\leqslant k\leqslant n\), on a \(0<x_{n,k}=\frac{k^2}{cn^3}\leqslant\frac{1}{cn}<1\) : tous les facteurs sont strictement positifs et les logarithmes sont bien définis. De plus, pour \(n\) assez grand, \(x_{n,k}\leqslant\frac12\), et le développement limité \(\ln(1-x)=-x+O(x^2)\) en \(0\) s'applique.
-
-    <strong>2.</strong> 由于 \(c>1\)，对任意 \(n\geqslant1\) 与 \(1\leqslant k\leqslant n\)， 有 \(0<x_{n,k}=\frac{k^2}{cn^3}\leqslant\frac{1}{cn}<1\)：所有因子严格为正， 对数有良好定义。此外，当 \(n\) 足够大时 \(x_{n,k}\leqslant\frac12\)， 故可应用 \(0\) 处的展开 \(\ln(1-x)=-x+O(x^2)\)。
-    {: .zh }
-
-    En reprenant le calcul de la question 1,
-
-    重复第 1 问的计算，
-    {: .zh }
-
-    \[
-    \ln P_n=-\sum_{k=1}^{n}x_{n,k}+O\left(\sum_{k=1}^{n}x_{n,k}^2\right)
-    \longrightarrow-\frac{1}{3c},
-    \]
-
-    donc
+    Donc
+    {: .fr-exo }
 
     因此
     {: .zh }
 
     \[
-    \boxed{\lim_{n\to+\infty}\prod_{k=1}^{n}\left(1-\frac{k^2}{cn^3}\right)
-    =e^{-1/(3c)}}.
+    \ln u_n=\sum_{k=1}^{n}\frac{k^2}{cn^3}
+    +o\left(\sum_{k=1}^{n}\frac{k^2}{cn^3}\right).
     \]
 
-    <p class="cqfd">∎</p>
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    \sum_{k=1}^{n}k^2=\frac{n(n+1)(2n+1)}{6}\sim\frac{n^3}{3}.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    \ln u_n=\frac{1}{3c}+o(1).
+    \]
+
+    Par continuité de l'exponentielle,
+    {: .fr-exo }
+
+    由指数函数的连续性，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{n\to+\infty}\prod_{k=1}^{n}\left(1+\frac{k^2}{cn^3}\right)
+    =e^{\frac{1}{3c}}}.
+    \]
+
+!!! sol ""
+
+    <strong>Solution.</strong> Posons pour tout \(n\in\mathbb{N}^*\)
+    {: .fr-exo }
+
+    <strong>解.</strong> 对任意 \(n\in\mathbb{N}^*\)，令
+    {: .zh }
+
+    \[
+    v_n=\prod_{k=1}^{n}\left(1-\frac{k^2}{cn^3}\right).
+    \]
+
+    Pour \(n\in\mathbb{N}^*\) comme \(k\leqslant n\) et \(c>1\), on a \(\frac{k^2}{n^3}\leqslant1\) et \(\frac{1}{c}<1\), donc
+    {: .fr-exo }
+
+    对 \(n\in\mathbb{N}^*\)，由于 \(k\leqslant n\) 且 \(c>1\)，有 \(\frac{k^2}{n^3}\leqslant1\) 且 \(\frac{1}{c}<1\)，故
+    {: .zh }
+
+    \[
+    0<\frac{k^2}{cn^3}\leqslant\frac{1}{c}<1,
+    \]
+
+    donc les logarithmes sont bien définis. On a
+    {: .fr-exo }
+
+    因此对数有良好定义。有
+    {: .zh }
+
+    \[
+    \ln v_n=\sum_{k=1}^{n}\ln\left(1-\frac{k^2}{cn^3}\right).
+    \]
+
+    Comme, de plus \(\frac{k^2}{cn^3}\leqslant\frac{1}{cn}\xrightarrow[n\to\infty]{}0\), d'après le théorème de limite par encadrement on peut utiliser
+    {: .fr-exo }
+
+    此外，由于 \(\frac{k^2}{cn^3}\leqslant\frac{1}{cn}\xrightarrow[n\to\infty]{}0\)， 由夹逼定理可以使用
+    {: .zh }
+
+    \[
+    \ln(1-x)=-x+o(x)\qquad(x\to0),
+    \]
+
+    et on obtient
+    {: .fr-exo }
+
+    于是得到
+    {: .zh }
+
+    \[
+    \ln v_n=-\sum_{k=1}^{n}\frac{k^2}{cn^3}
+    +o\left(\sum_{k=1}^{n}\frac{k^2}{cn^3}\right).
+    \]
+
+    Comme
+    {: .fr-exo }
+
+    由于
+    {: .zh }
+
+    \[
+    \sum_{k=1}^{n}k^2\sim\frac{n^3}{3}
+    \]
+
+    on a
+    {: .fr-exo }
+
+    有
+    {: .zh }
+
+    \[
+    \sum_{k=1}^{n}\frac{k^2}{cn^3}\xrightarrow[n\to\infty]{}\frac{1}{3c}.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    因此
+    {: .zh }
+
+    \[
+    \ln v_n\xrightarrow[n\to\infty]{}-\frac{1}{3c}.
+    \]
+
+    Par continuité de l'exponentielle,
+    {: .fr-exo }
+
+    由指数函数的连续性，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{n\to+\infty}\prod_{k=1}^{n}\left(1-\frac{k^2}{cn^3}\right)
+    =e^{-\frac{1}{3c}}}.
+    \]
 
 !!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第二部分（Exercices supplémentaires）核心术语</span>"
 
     - <strong>vitesse de convergence</strong>：收敛速度
     - <strong>suite définie par récurrence</strong>：递推定义的数列
-    - <strong>suite décroissante minorée</strong>：递减且有下界的数列
-    - <strong>limite finie non nulle</strong>：有限的非零极限
     - <strong>inverse</strong>：倒数
     - <strong>coefficient binomial</strong>：二项式系数
     - <strong>binôme de Newton</strong>：牛顿二项式
     - <strong>par symétrie</strong>：由对称性
-    - <strong>croissante sur \([0,n/2]\)</strong>：在 \([0,n/2]\) 上递增
+    - <strong>terme extrême</strong>：首末项
+    - <strong>on isole</strong>：分离出
     - <strong>produit</strong>：乘积
-
     - <strong>facteur</strong>：因子
     - <strong>bien défini</strong>：有良好定义的
-    - <strong>uniformément en \(k\)</strong>：关于 \(k\) 一致地
     - <strong>logarithme</strong>：对数
-    - <strong>somme partielle</strong>：部分和
-    - <strong>série convergente</strong>：收敛级数
     - <strong>suite majorée</strong>：有上界的数列
     - <strong>on minore / on majore</strong>：给出下界 / 上界
-    - <strong>en isolant les termes extrêmes</strong>：分离出首末项
     - <strong>par suite</strong>：从而
+    - <strong>en déduire</strong>：由此推出
