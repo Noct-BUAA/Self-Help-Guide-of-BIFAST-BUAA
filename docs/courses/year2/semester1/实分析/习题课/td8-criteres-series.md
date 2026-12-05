@@ -701,7 +701,7 @@ Pour \(a\in\mathbb{R}\), déterminer si les séries suivantes sont absolument co
 
 !!! sol ""
 
-    <strong>1.</strong> <strong>Solution.</strong> <strong>1.</strong> Si \(|a|<1\), alors
+    <strong>Solution.</strong> <strong>1.</strong> Si \(|a|<1\), alors
     {: .fr-exo }
 
     <strong>解.</strong> <strong>1.</strong> 若 \(|a|<1\)，则
@@ -756,7 +756,7 @@ Pour \(a\in\mathbb{R}\), déterminer si les séries suivantes sont absolument co
 
 !!! sol ""
 
-    <strong>2.</strong> <strong>Solution.</strong> <strong>2.</strong> Posons
+    <strong>Solution.</strong> <strong>2.</strong> Posons
     {: .fr-exo }
 
     <strong>解.</strong> <strong>2.</strong> 令
@@ -820,7 +820,7 @@ Pour \(a\in\mathbb{R}\), déterminer si les séries suivantes sont absolument co
 
 !!! sol ""
 
-    <strong>3.</strong> <strong>Solution.</strong> <strong>3.</strong> Posons
+    <strong>Solution.</strong> <strong>3.</strong> Posons
     {: .fr-exo }
 
     <strong>解.</strong> <strong>3.</strong> 令
