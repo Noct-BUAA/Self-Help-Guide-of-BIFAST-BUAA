@@ -19,12 +19,12 @@ comments: true
 
 ### Exercice 1 <span class="heading-zh">练习 1</span>
 
-<p class="exo-type">fractions rationnelles　有理分式</p>
+<p class="exo-type">Fractions rationnelles　有理分式</p>
 
 Décomposer les fractions rationnelles suivantes en éléments simples sur \(\mathbb{R}\).
 {: .fr-exo }
 
-将下列有理分式在 \(\mathbb{R}\) 上分解为<strong>部分分式</strong>（éléments simples）。
+将下列有理分式在 \(\mathbb{R}\) 上分解为部分分式。
 {: .zh }
 
 1. \(x\mapsto \dfrac{1}{x^3-x}\)
@@ -32,43 +32,36 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> On factorise le dénominateur :
+        <strong>Solution.</strong> On factorise
 
-        <strong>解答。</strong>对分母作因式分解：
+        <strong>解答。</strong>因式分解：
         {: .zh }
 
         \[
         x^3-x=x(x-1)(x+1).
         \]
 
-        Les trois pôles \(0\), \(1\) et \(-1\) sont simples. On cherche donc
+        On cherche
 
-        三个极点 \(0\)、\(1\)、\(-1\) 都是单极点。因此设
+        设
         {: .zh }
 
         \[
-        \frac{1}{x^3-x}=\frac{a}{x}+\frac{b}{x-1}+\frac{c}{x+1}.
+        \frac{1}{x(x-1)(x+1)}=\frac{A}{x}+\frac{B}{x-1}+\frac{C}{x+1}.
         \]
 
-        En multipliant par \(x\) puis en faisant \(x=0\), on obtient
+        En évaluant aux pôles (un pôle est une racine du dénominateur),
 
-        两边乘以 \(x\) 再令 \(x=0\)，得到
+        在极点处求值（极点即分母的根）：
         {: .zh }
 
         \[
-        a=\frac{1}{(0-1)(0+1)}=-1.
+        A=\frac{1}{(0-1)(0+1)}=-1,\qquad
+        B=\frac{1}{1(1+1)}=\frac12,\qquad
+        C=\frac{1}{(-1)(-2)}=\frac12.
         \]
 
-        De même, en multipliant par \(x-1\) puis \(x=1\), et par \(x+1\) puis \(x=-1\) :
-
-        同样，乘以 \(x-1\) 后令 \(x=1\)，乘以 \(x+1\) 后令 \(x=-1\)：
-        {: .zh }
-
-        \[
-        b=\frac{1}{1\cdot(1+1)}=\frac12,\qquad c=\frac{1}{(-1)(-1-1)}=\frac12.
-        \]
-
-        D'où
+        Donc
 
         因此
         {: .zh }
@@ -82,30 +75,30 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> Le numérateur et le dénominateur ont même degré ; on commence par la division euclidienne :
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>分子与分母次数相同；先作欧几里得除法：
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
         \frac{x^3}{(x-1)(x-2)(x-3)}
-        =1+\frac{6x^2-11x+6}{(x-1)(x-2)(x-3)}.
+        =1+\frac{A}{x-1}+\frac{B}{x-2}+\frac{C}{x-3}.
         \]
 
-        Les pôles \(1\), \(2\), \(3\) sont simples. En multipliant par \(x-1\), \(x-2\), \(x-3\) et en évaluant :
+        Aux pôles,
 
-        极点 \(1\)、\(2\)、\(3\) 为单极点。分别乘以 \(x-1\)、\(x-2\)、\(x-3\) 后求值：
+        在极点处，
         {: .zh }
 
         \[
-        a=\frac{6-11+6}{(1-2)(1-3)}=\frac12,\quad
-        b=\frac{24-22+6}{(2-1)(2-3)}=-8,\quad
-        c=\frac{54-33+6}{(3-1)(3-2)}=\frac{27}{2}.
+        A=\frac{1}{(-1)(-2)}=\frac12,\qquad
+        B=\frac{8}{(1)(-1)}=-8,\qquad
+        C=\frac{27}{(2)(1)}=\frac{27}{2}.
         \]
 
-        D'où
+        Ainsi,
 
-        因此
+        于是
         {: .zh }
 
         \[
@@ -118,18 +111,18 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> On pose \(u=x-1\), c'est-à-dire \(x=u+1\) :
+        <strong>Solution.</strong> On pose \(t=x-1\), donc \(x=t+1\). Alors
 
-        <strong>解答。</strong>令 \(u=x-1\)，即 \(x=u+1\)：
+        <strong>解答。</strong>令 \(t=x-1\)，即 \(x=t+1\)。则
         {: .zh }
 
         \[
-        \frac{x^3+1}{(x-1)^3}=\frac{(u+1)^3+1}{u^3}
-        =\frac{u^3+3u^2+3u+2}{u^3}
-        =1+\frac{3}{u}+\frac{3}{u^2}+\frac{2}{u^3}.
+        \frac{x^3+1}{(x-1)^3}=\frac{(t+1)^3+1}{t^3}
+        =\frac{t^3+3t^2+3t+2}{t^3}
+        =1+\frac{3}{t}+\frac{3}{t^2}+\frac{2}{t^3}.
         \]
 
-        D'où, en revenant à \(x\) :
+        Donc, en revenant à \(x\) :
 
         因此，回到 \(x\)：
         {: .zh }
@@ -143,45 +136,41 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> On factorise sur \(\mathbb{R}\) :
+        <strong>Solution.</strong> On factorise
 
-        <strong>解答。</strong>在 \(\mathbb{R}\) 上因式分解：
+        <strong>解答。</strong>因式分解：
         {: .zh }
 
         \[
         x^4-1=(x-1)(x+1)(x^2+1).
         \]
 
-        On cherche
+        On cherche des réels \(A,B,C,D\) tels que pour tout \(x\neq\pm1\),
 
-        设
+        求实数 \(A,B,C,D\)，使对一切 \(x\neq\pm1\) 有
         {: .zh }
 
         \[
-        \frac{x}{x^4-1}=\frac{a}{x-1}+\frac{b}{x+1}+\frac{cx+d}{x^2+1}.
+        F:x\mapsto\frac{x}{x^4-1}=\frac{A}{x-1}+\frac{B}{x+1}+\frac{Cx+D}{x^2+1}.
         \]
 
-        En multipliant par les dénominateurs,
+        Par la symétrie \(F(-x)=-F(x)\) et l'unicité de la décomposition en éléments simples, on obtient \(A=B\) et \(D=0\).
 
-        两边乘以各分母，
+        由对称性 \(F(-x)=-F(x)\) 及部分分式分解的唯一性，得 \(A=B\) 且 \(D=0\)。
+        {: .zh }
+
+        Au pôle réel \(1\),
+
+        在实极点 \(1\) 处，
         {: .zh }
 
         \[
-        x=a(x+1)(x^2+1)+b(x-1)(x^2+1)+(cx+d)(x^2-1).
+        A=\frac{1}{(1+1)(1^2+1)}=\frac14.
         \]
 
-        En prenant successivement \(x=1\), \(x=-1\), \(x=0\) puis \(x=2\), on obtient
+        Enfin, en faisant tendre \(x\) vers \(+\infty\), on obtient \(A+B+C=0\), d'où \(C=-\frac12\). Ainsi,
 
-        依次取 \(x=1\)、\(x=-1\)、\(x=0\) 与 \(x=2\)，得到
-        {: .zh }
-
-        \[
-        a=\frac14,\qquad b=\frac14,\qquad d=0,\qquad c=-\frac12.
-        \]
-
-        D'où
-
-        因此
+        最后，令 \(x\to+\infty\)，得 \(A+B+C=0\)，故 \(C=-\frac12\)。因此
         {: .zh }
 
         \[
@@ -193,36 +182,18 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> Le dénominateur est un carré ; on cherche
+        <strong>Solution.</strong> On fait la division euclidienne de \(x^3\) par les puissances croissantes de \((x^2+x+1)\), alors
 
-        <strong>解答。</strong>分母是一个平方；设
+        <strong>解答。</strong>将 \(x^3\) 按 \((x^2+x+1)\) 的升幂作欧几里得除法，得
         {: .zh }
 
         \[
-        \frac{x^3}{(x^2+x+1)^2}=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{(x^2+x+1)^2}.
+        x^3=(x^2+x+1)(x-1)+1.
         \]
 
-        En multipliant par \((x^2+x+1)^2\),
+        Donc
 
-        乘以 \((x^2+x+1)^2\)，
-        {: .zh }
-
-        \[
-        x^3=(ax+b)(x^2+x+1)+cx+d.
-        \]
-
-        Par identification,
-
-        比较系数，
-        {: .zh }
-
-        \[
-        a=1,\qquad a+b=0,\qquad a+b+c=0,\qquad b+d=0,
-        \]
-
-        d'où \(a=1\), \(b=-1\), \(c=0\), \(d=1\), et finalement
-
-        由此 \(a=1\)、\(b=-1\)、\(c=0\)、\(d=1\)，最终
+        因此
         {: .zh }
 
         \[
@@ -231,7 +202,7 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
 
-<p class="exo-type">somme à décomposer　待分解的求和</p>
+<p class="exo-type">Somme à décomposer　待分解的求和</p>
 
 1. Décomposer la fraction rationnelle \(x\mapsto F(x)=\dfrac{1}{x(x+1)(x+2)}\) sur \(\mathbb{R}\).
     {: .fr-exo }
@@ -241,32 +212,36 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> Le dénominateur est déjà factorisé en facteurs simples :
+        <strong>Solution.</strong> On cherche
 
-        <strong>解答。</strong>分母已分解为单因式：
+        <strong>解答。</strong>设
         {: .zh }
 
         \[
-        \frac{1}{x(x+1)(x+2)}=\frac{a}{x}+\frac{b}{x+1}+\frac{c}{x+2},
+        \frac{1}{x(x+1)(x+2)}=\frac{A}{x}+\frac{B}{x+1}+\frac{C}{x+2}.
         \]
 
-        avec
+        Aux pôles,
 
-        其中
+        在极点处，
         {: .zh }
 
         \[
-        a=\frac{1}{(0+1)(0+2)}=\frac12,\quad
-        b=\frac{1}{(-1)(-1+2)}=-1,\quad
-        c=\frac{1}{(-2)(-2+1)}=\frac12.
+        A=\frac{1}{(0+1)(0+2)}=\frac12,\qquad
+        B=\frac{1}{(-1)(1)}=-1,\qquad
+        C=\frac{1}{(-2)(-1)}=\frac12.
         \]
+
+        Donc
+
+        因此
+        {: .zh }
 
         \[
         \boxed{F(x)=\frac{1}{2x}-\frac{1}{x+1}+\frac{1}{2(x+2)}}.
         \]
 
-2. Soit \(n\in\mathbb{N}^{*}\). Simplifier l'expression
-    \(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\).
+2. Soit \(n\in\mathbb{N}^{*}\). Simplifier l'expression \(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\).
     {: .fr-exo }
 
     设 \(n\in\mathbb{N}^{*}\)。化简表达式 \(S_n=\displaystyle\sum_{k=1}^{n}\frac{1}{k(k+1)(k+2)}\)。
@@ -274,50 +249,39 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> En sommant l'identité précédente pour \(k=1,\dots,n\) :
+        <strong>Solution.</strong> D'après la question précédente,
 
-        <strong>解答。</strong>对 \(k=1,\dots,n\) 求和：
+        <strong>解答。</strong>由上一问，
         {: .zh }
 
         \[
-        S_n=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=1}^{n}\frac{1}{k+1}
-        +\frac12\sum_{k=1}^{n}\frac{1}{k+2}.
+        \frac{1}{k(k+1)(k+2)}=\frac{1}{2k}-\frac{1}{k+1}+\frac{1}{2(k+2)}.
         \]
 
-        Or
+        Alors, pour \(n\geqslant2\), en sommant pour \(k=1,\dots,n\),
 
-        而
+        于是，对 \(n\geqslant2\)，将 \(k=1,\dots,n\) 求和：
         {: .zh }
 
         \[
-        \frac{1}{k(k+1)(k+2)}
-        =\frac12\left[\left(\frac1k-\frac1{k+1}\right)
-        -\left(\frac1{k+1}-\frac1{k+2}\right)\right].
+        \begin{aligned}
+        S_n&=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=1}^{n}\frac{1}{k+1}
+        +\frac12\sum_{k=1}^{n}\frac{1}{k+2}\\
+        &=\frac12\sum_{k=1}^{n}\frac1k-\sum_{k=2}^{n+1}\frac1k
+        +\frac12\sum_{k=3}^{n+2}\frac1k\\
+        &=\frac12+\frac14-\frac12-\frac{1}{n+1}
+        +\frac12\left(\frac{1}{n+1}+\frac{1}{n+2}\right)\\
+        &=\frac14-\frac{1}{2(n+1)(n+2)}.
+        \end{aligned}
         \]
 
-        Les deux sommes se télescopent :
-
-        两个求和分别裂项：
-        {: .zh }
-
-        \[
-        \sum_{k=1}^{n}\left(\frac1k-\frac1{k+1}\right)=1-\frac{1}{n+1},
-        \qquad
-        \sum_{k=1}^{n}\left(\frac1{k+1}-\frac1{k+2}\right)=\frac12-\frac{1}{n+2}.
-        \]
-
-        D'où
+        Ainsi,
 
         因此
         {: .zh }
 
         \[
-        S_n=\frac12\left(1-\frac{1}{n+1}-\frac12+\frac{1}{n+2}\right)
-        =\frac14-\frac{1}{2(n+1)(n+2)}.
-        \]
-
-        \[
-        \boxed{S_n=\frac14-\frac{1}{2(n+1)(n+2)}=\frac{n(n+3)}{4(n+1)(n+2)}}.
+        \boxed{S_n=\frac14-\frac{1}{2(n+1)(n+2)}}.
         \]
 
 3. En déduire \(\displaystyle\lim_{n\to+\infty}S_n\).
@@ -328,9 +292,18 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme \(\dfrac{n(n+3)}{4(n+1)(n+2)}\sim\dfrac{n^2}{4n^2}=\dfrac14\) :
+        <strong>Solution.</strong> Comme
 
-        <strong>解答。</strong>由于 \(\dfrac{n(n+3)}{4(n+1)(n+2)}\sim\dfrac{n^2}{4n^2}=\dfrac14\)：
+        <strong>解答。</strong>由于
+        {: .zh }
+
+        \[
+        \frac{1}{2(n+1)(n+2)}\longrightarrow 0,
+        \]
+
+        on obtient
+
+        得到
         {: .zh }
 
         \[
@@ -339,7 +312,7 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
-<p class="exo-type">somme télescopique　裂项求和</p>
+<p class="exo-type">Somme télescopique　裂项求和</p>
 
 1. Décomposer la fraction rationnelle \(x\mapsto F(x)=\dfrac{x^2+x-1}{x^4+x^2+1}\) sur \(\mathbb{R}\).
     {: .fr-exo }
@@ -349,68 +322,84 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
     !!! sol ""
 
-        <strong>Solution.</strong> On factorise :
+        <strong>Solution.</strong> On factorise
 
         <strong>解答。</strong>因式分解：
         {: .zh }
 
         \[
-        x^4+x^2+1=(x^2+1)^2-x^2=(x^2+x+1)(x^2-x+1).
+        x^4+x^2+1=(x^2+1)^2-x^2=(x^2-x+1)(x^2+x+1).
         \]
 
-        Les deux facteurs quadratiques sont irréductibles sur \(\mathbb{R}\). On cherche
+        On cherche
 
-        两个二次因式在 \(\mathbb{R}\) 上不可约。设
+        设
         {: .zh }
 
         \[
-        \frac{x^2+x-1}{x^4+x^2+1}=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{x^2-x+1}.
+        F(x)=\frac{Ax+B}{x^2-x+1}+\frac{Cx+D}{x^2+x+1}.
         \]
 
-        En multipliant par \(x^4+x^2+1\),
+        En faisant \(x\to+\infty\), on obtient \(A+C=0\). En faisant \(x=0\), on obtient \(B+D=-1\). Enfin, en \(x=i\), on obtient
 
-        乘以 \(x^4+x^2+1\)，
+        令 \(x\to+\infty\) 得 \(A+C=0\)；令 \(x=0\) 得 \(B+D=-1\)；最后令 \(x=i\)，得
         {: .zh }
 
         \[
-        x^2+x-1=(ax+b)(x^2-x+1)+(cx+d)(x^2+x+1).
+        i-2=\frac{Ai+B}{-i}+\frac{Ci+D}{i}.
         \]
 
-        L'identification donne
+        D'où \(B-D+i(A-C)=1+2i\) et les deux équations \(B-D=1\) et \(A-C=2\). On résout et on trouve
 
-        比较系数得
+        由此 \(B-D+i(A-C)=1+2i\)，即 \(B-D=1\) 与 \(A-C=2\)。解之得
         {: .zh }
 
         \[
-        a+c=0,\quad -a+b+c+d=1,\quad a-b+c+d=1,\quad b+d=-1,
+        A=1,\qquad B=0,\qquad C=-1,\qquad D=-1.
         \]
 
-        d'où \(a=-1\), \(b=-1\), \(c=1\), \(d=0\), c'est-à-dire
+        Donc
 
-        由此 \(a=-1\)、\(b=-1\)、\(c=1\)、\(d=0\)，即
+        因此
         {: .zh }
 
         \[
         \boxed{F(x)=\frac{x}{x^2-x+1}-\frac{x+1}{x^2+x+1}}.
         \]
 
-2. Soit \(n\in\mathbb{N}^{*}\). On pose \(S_n=\displaystyle\sum_{k=1}^{n}F(k)\).
-    Calculer \(S_n\) en fonction de \(n\) puis trouver sa limite en \(n\to+\infty\).
+2. Soit \(n\in\mathbb{N}^{*}\). On pose \(S_n=\displaystyle\sum_{k=1}^{n}F(k)\). Calculer \(S_n\) en fonction de \(n\) puis trouver sa limite en \(n\to+\infty\).
     {: .fr-exo }
 
-    设 \(n\in\mathbb{N}^{*}\)。令 \(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)。
-    计算 \(S_n\)（用 \(n\) 表示），再求其在 \(n\to+\infty\) 时的极限。
+    设 \(n\in\mathbb{N}^{*}\)。令 \(S_n=\displaystyle\sum_{k=1}^{n}F(k)\)。 计算 \(S_n\)（用 \(n\) 表示），再求其在 \(n\to+\infty\) 时的极限。
     {: .zh }
 
     !!! sol ""
 
-        <strong>Solution.</strong> Posons \(g(x)=\dfrac{x}{x^2-x+1}\). Comme
+        <strong>Solution.</strong> On remarque que pour \(k\in\mathbb{N}\),
 
-        <strong>解答。</strong>令 \(g(x)=\dfrac{x}{x^2-x+1}\)。由于
+        <strong>解答。</strong>注意对 \(k\in\mathbb{N}\)，
         {: .zh }
 
         \[
-        (k+1)^2-(k+1)+1=k^2+k+1,
+        (k+1)^2-(k+1)+1=k^2+k+1.
+        \]
+
+        Ainsi,
+
+        因此
+        {: .zh }
+
+        \[
+        F(k)=\frac{k}{k^2-k+1}-\frac{k+1}{(k+1)^2-(k+1)+1}.
+        \]
+
+        En posant
+
+        令
+        {: .zh }
+
+        \[
+        g:k\mapsto\frac{k}{k^2-k+1},
         \]
 
         on a
@@ -419,7 +408,7 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
         {: .zh }
 
         \[
-        F(k)=\frac{k}{k^2-k+1}-\frac{k+1}{k^2+k+1}=g(k)-g(k+1).
+        F(k)=g(k)-g(k+1).
         \]
 
         La somme est donc télescopique :
@@ -428,17 +417,39 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
         {: .zh }
 
         \[
-        S_n=\sum_{k=1}^{n}\bigl(g(k)-g(k+1)\bigr)=g(1)-g(n+1)
-        =1-\frac{n+1}{n^2+n+1}.
+        S_n=\sum_{k=1}^{n}\bigl(g(k)-g(k+1)\bigr)=g(1)-g(n+1).
         \]
+
+        Or \(g(1)=1\) et
+
+        而 \(g(1)=1\)，且
+        {: .zh }
 
         \[
-        \boxed{S_n=\frac{n^2}{n^2+n+1}}.
+        g(n+1)=\frac{n+1}{(n+1)^2-(n+1)+1}=\frac{n+1}{n^2+n+1}.
         \]
 
-        Finalement
+        Donc
 
-        最终
+        因此
+        {: .zh }
+
+        \[
+        \boxed{S_n=1-\frac{n+1}{n^2+n+1}}.
+        \]
+
+        Enfin, quand \(n\to+\infty\),
+
+        最后，当 \(n\to+\infty\) 时，
+        {: .zh }
+
+        \[
+        \frac{n+1}{n^2+n+1}\longrightarrow 0,
+        \]
+
+        donc
+
+        故
         {: .zh }
 
         \[
@@ -447,13 +458,12 @@ Décomposer les fractions rationnelles suivantes en éléments simples sur \(\ma
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
-<p class="exo-type">primitives　原函数</p>
+<p class="exo-type">Primitives　原函数</p>
 
-Pour chacune des fonctions suivantes, calculer une primitive sur un des intervalles de
-l'ensemble de définition.
+Pour chacune des fonctions suivantes, calculer une primitive sur un des intervalles de l'ensemble de définition.
 {: .fr-exo }
 
-对下列每个函数，在其定义域的某个区间上计算一个<strong>原函数</strong>（primitive）。
+对下列每个函数，在其定义域的某个区间上计算一个原函数。
 {: .zh }
 
 1. \(x\mapsto \dfrac{1}{x^2(x^2+1)}\)
@@ -461,94 +471,106 @@ l'ensemble de définition.
 
     !!! sol ""
 
-        <strong>Solution.</strong> On décompose :
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>作分解：
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        \frac{1}{x^2(x^2+1)}=\frac{1}{x^2}-\frac{1}{x^2+1},
+        \frac{1}{x^2(x^2+1)}=\frac{1}{x^2}-\frac{1}{x^2+1}.
         \]
 
-        car \(\dfrac{1}{x^2}-\dfrac{1}{x^2+1}=\dfrac{(x^2+1)-x^2}{x^2(x^2+1)}\). On en déduit
+        Donc une primitive sur un intervalle ne contenant pas \(0\) est
 
-        因为 \(\dfrac{1}{x^2}-\dfrac{1}{x^2+1}=\dfrac{(x^2+1)-x^2}{x^2(x^2+1)}\)。由此
+        因此，在不含 \(0\) 的区间上的一个原函数为
         {: .zh }
 
         \[
-        \boxed{\int\frac{dx}{x^2(x^2+1)}=-\frac1x-\arctan x+C.}
+        \boxed{F(x)=-\frac1x-\arctan x.}
         \]
-
-        Cette primitive est valable sur \(]-\infty,0[\) ou sur \(]0,+\infty[\).
-
-        该原函数在 \(]-\infty,0[\) 或 \(]0,+\infty[\) 上成立。
-        {: .zh }
 
 2. \(x\mapsto \dfrac{x^2}{x^3-1}\)
     {: .fr-exo }
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme \(x^3-1=(x-1)(x^2+x+1)\), on décompose :
+        <strong>Solution.</strong> On remarque que
 
-        <strong>解答。</strong>由于 \(x^3-1=(x-1)(x^2+x+1)\)，作分解：
+        <strong>解答。</strong>注意
         {: .zh }
 
         \[
-        \frac{x^2}{x^3-1}=\frac13\left(\frac{1}{x-1}+\frac{2x+1}{x^2+x+1}\right).
+        \frac{x^2}{x^3-1}=\frac13\cdot\frac{3x^2}{x^3-1}.
         \]
 
-        En effet, \(\dfrac{1}{x-1}+\dfrac{2x+1}{x^2+x+1}
-        =\dfrac{x^2+x+1+(2x+1)(x-1)}{x^3-1}
-        =\dfrac{3x^2}{x^3-1}\). La seconde fraction est de la forme \(\dfrac{u'}{u}\), d'où
+        Donc une primitive sur un intervalle ne contenant pas \(1\) est
 
-        事实上，\(\dfrac{1}{x-1}+\dfrac{2x+1}{x^2+x+1}
-        =\dfrac{x^2+x+1+(2x+1)(x-1)}{x^3-1}
-        =\dfrac{3x^2}{x^3-1}\)。第二个分式形如 \(\dfrac{u'}{u}\)，故
+        因此，在不含 \(1\) 的区间上的一个原函数为
         {: .zh }
 
         \[
-        \boxed{\int\frac{x^2\,dx}{x^3-1}
-        =\frac13\ln|x-1|+\frac13\ln(x^2+x+1)+C
-        =\frac13\ln|x^3-1|+C.}
+        \boxed{F(x)=\frac13\ln|x^3-1|.}
         \]
-
-        Cette primitive est valable sur \(]-\infty,1[\) ou sur \(]1,+\infty[\).
-
-        该原函数在 \(]-\infty,1[\) 或 \(]1,+\infty[\) 上成立。
-        {: .zh }
 
 3. \(x\mapsto \dfrac{1}{x^4-x^2-2}\)
     {: .fr-exo }
 
     !!! sol ""
 
-        <strong>Solution.</strong> On factorise en posant \(t=x^2\) : \(t^2-t-2=(t-2)(t+1)\), donc
+        <strong>Solution.</strong> On factorise
 
-        <strong>解答。</strong>令 \(t=x^2\) 作因式分解：\(t^2-t-2=(t-2)(t+1)\)，因此
+        <strong>解答。</strong>因式分解：
         {: .zh }
 
         \[
-        \frac{1}{x^4-x^2-2}=\frac{1}{(x^2-2)(x^2+1)}
-        =\frac13\left(\frac{1}{x^2-2}-\frac{1}{x^2+1}\right).
+        x^4-x^2-2=(x^2-2)(x^2+1).
         \]
 
-        Avec \(\displaystyle\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C\)
-        pour \(a=\sqrt2\) :
+        On décompose
 
-        利用 \(a=\sqrt2\) 时的 \(\displaystyle\int\frac{dx}{x^2-a^2}=\frac{1}{2a}\ln\left|\frac{x-a}{x+a}\right|+C\)：
+        分解：
         {: .zh }
 
         \[
-        \boxed{\int\frac{dx}{x^4-x^2-2}
-        =\frac{1}{6\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|
-        -\frac13\arctan x+C,}
+        \frac{1}{(x^2-2)(x^2+1)}=\frac13\left(\frac{1}{x^2-2}-\frac{1}{x^2+1}\right),
         \]
 
-        sur chacun des intervalles \(]-\infty,-\sqrt2[\), \(]-\sqrt2,\sqrt2[\), \(]\sqrt2,+\infty[\).
+        et
 
-        分别在区间 \(]-\infty,-\sqrt2[\)、\(]-\sqrt2,\sqrt2[\)、\(]\sqrt2,+\infty[\) 上成立。
+        且
         {: .zh }
+
+        \[
+        \frac{1}{x^2-2}=\frac{1}{(x-\sqrt2)(x+\sqrt2)}
+        =\frac{1/(2\sqrt2)}{x-\sqrt2}-\frac{1/(2\sqrt2)}{x+\sqrt2}.
+        \]
+
+        Donc
+
+        因此
+        {: .zh }
+
+        \[
+        \int\frac{dx}{x^2-2}=\frac{1}{2\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|.
+        \]
+
+        De plus
+
+        又
+        {: .zh }
+
+        \[
+        \int\frac{dx}{x^2+1}=\arctan x.
+        \]
+
+        Donc une primitive sur un intervalle ne contenant pas \(\pm\sqrt2\) est
+
+        因此，在不含 \(\pm\sqrt2\) 的区间上的一个原函数为
+        {: .zh }
+
+        \[
+        \boxed{F(x)=\frac{1}{6\sqrt2}\ln\left|\frac{x-\sqrt2}{x+\sqrt2}\right|-\frac13\arctan x.}
+        \]
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"
 
@@ -568,14 +590,12 @@ l'ensemble de définition.
 
 ### Exercice 5 <span class="heading-zh">练习 5</span>
 
-<p class="exo-type">dérivée de polynôme　多项式的导数</p>
+<p class="exo-type">Dérivée de polynôme　多项式的导数</p>
 
-Soit \(P\) un polynôme de \(\mathbb{R}[X]\), de degré \(n\geqslant1\), possédant \(n\) racines
-réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
+Soit \(P\) un polynôme de \(\mathbb{R}[X]\), de degré \(n\geqslant1\), possédant \(n\) racines réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
 {: .fr-exo }
 
-设 \(P\) 是 \(\mathbb{R}[X]\) 中的多项式，次数 \(n\geqslant1\)，具有 \(n\) 个互异且非零的实根
-\((x_k)_{1\leqslant k\leqslant n}\)。
+设 \(P\) 是 \(\mathbb{R}[X]\) 中的多项式，次数 \(n\geqslant1\)，具有 \(n\) 个互异且非零的实根 \((x_k)_{1\leqslant k\leqslant n}\)。
 {: .zh }
 
 1. Décomposer en éléments simples la fraction rationnelle \(x\mapsto\dfrac{1}{xP(x)}\).
@@ -586,52 +606,51 @@ réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme \(P\) est de degré \(n\) et possède \(n\) racines distinctes, il est
-        scindé à racines simples :
+        <strong>Solution.</strong> Le polynôme \(P\) est de degré \(n\), donc il existe \(\lambda\neq0\) tel que
 
-        <strong>解答。</strong>由于 \(P\) 是 \(n\) 次且恰有 \(n\) 个互异根，它在 \(\mathbb{R}\) 上分裂且根都是单根：
+        <strong>解答。</strong>\(P\) 是 \(n\) 次多项式，故存在 \(\lambda\neq0\) 使
         {: .zh }
 
         \[
-        P(x)=a\prod_{k=1}^{n}(x-x_k),\qquad a\in\mathbb{R}^{*}.
+        P=\lambda\prod_{k=1}^{n}(X-x_k).
         \]
 
-        Comme les \(x_k\) sont non nuls, \(0\) n'est pas racine de \(P\) : les pôles de
-        \(\dfrac{1}{xP(x)}\) sont \(0,x_1,\dots,x_n\), tous simples. On cherche
+        Les pôles sont \(0\) et les \(x_k\), tous simples. On écrit
 
-        由于 \(x_k\) 均非零，\(0\) 不是 \(P\) 的根：\(\dfrac{1}{xP(x)}\) 的极点为 \(0,x_1,\dots,x_n\)，且全为单极点。设
+        极点为 \(0\) 与各 \(x_k\)，全为单极点。设
         {: .zh }
 
         \[
-        \frac{1}{xP(x)}=\frac{A}{x}+\sum_{k=1}^{n}\frac{A_k}{x-x_k}.
+        \frac{1}{xP(x)}=\frac{1}{\lambda x\prod_{k=1}^{n}(x-x_k)}
+        =\frac{A_0}{x}+\sum_{k=1}^{n}\frac{A_k}{x-x_k}.
         \]
 
-        En multipliant par \(x\) et en faisant \(x=0\) :
+        Au pôle \(0\),
 
-        乘以 \(x\) 并令 \(x=0\)：
+        在极点 \(0\) 处，
         {: .zh }
 
         \[
-        A=\frac{1}{P(0)}.
+        A_0=\frac{1}{P(0)}.
         \]
 
-        Pour \(k\in\{1,\dots,n\}\), en multipliant par \(x-x_k\) et en faisant \(x=x_k\) :
+        Au pôle \(x_k\),
 
-        对 \(k\in\{1,\dots,n\}\)，乘以 \(x-x_k\) 并令 \(x=x_k\)：
+        在极点 \(x_k\) 处，
         {: .zh }
 
         \[
-        A_k=\frac{1}{x_k}\cdot\frac{1}{P'(x_k)}=\frac{1}{x_kP'(x_k)}.
+        A_k=\frac{1}{\lambda x_k\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)}.
         \]
 
-        Ainsi
+        Donc
 
-        于是
+        因此
         {: .zh }
 
         \[
         \boxed{\frac{1}{xP(x)}=\frac{1}{P(0)}\cdot\frac1x
-        +\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{1}{x-x_k}}.
+        +\sum_{k=1}^{n}\frac{1}{\lambda x_k\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)}\cdot\frac{1}{x-x_k}}.
         \]
 
 2. En déduire la somme \(\displaystyle\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\).
@@ -642,28 +661,44 @@ réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> En multipliant l'identité précédente par \(x\) :
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>将上式乘以 \(x\)：
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        \frac{1}{P(x)}=\frac{1}{P(0)}
-        +\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{x}{x-x_k}.
+        P'(X)=\lambda\sum_{k=1}^{n}\prod_{j=1,\,j\neq k}^{n}(X-x_j)
         \]
 
-        Comme \(\deg P\geqslant1\), on a \(\dfrac{1}{P(x)}\to0\) quand \(x\to+\infty\), et
-        \(\dfrac{x}{x-x_k}\to1\). En passant à la limite :
+        donc pour \(1\leqslant k\leqslant n\),
 
-        由于 \(\deg P\geqslant1\)，当 \(x\to+\infty\) 时 \(\dfrac{1}{P(x)}\to0\)，且
-        \(\dfrac{x}{x-x_k}\to1\)。取极限得：
+        故对 \(1\leqslant k\leqslant n\)，
         {: .zh }
 
         \[
-        0=\frac{1}{P(0)}+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)},
+        P'(x_k)=\lambda\prod_{j=1,\,j\neq k}^{n}(x_k-x_j)
         \]
 
-        d'où
+        et on a
+
+        于是
+        {: .zh }
+
+        \[
+        \frac{1}{xP(x)}=\frac{1}{P(0)}\cdot\frac1x
+        +\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}\cdot\frac{1}{x-x_k}.
+        \]
+
+        En multipliant la décomposition par \(x\) et en faisant tendre \(x\) vers \(+\infty\), on obtient
+
+        将分解式乘以 \(x\) 并令 \(x\to+\infty\)，得
+        {: .zh }
+
+        \[
+        0=\frac{1}{P(0)}+\sum_{k=1}^{n}\frac{1}{x_kP'(x_k)}.
+        \]
+
+        Donc
 
         因此
         {: .zh }
@@ -674,52 +709,49 @@ réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
 
 ### Exercice 6 <span class="heading-zh">练习 6</span>
 
-<p class="exo-type">pôle simple　单极点</p>
+<p class="exo-type">Pôle simple　单极点</p>
 
-1. Soit \(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\) une fraction rationnelle avec \(N\) et \(D\) deux
-    polynômes de \(\mathbb{C}[X]\) sans racine commune. Soit \(\alpha\) une racine simple de \(D\).
+1. Soit \(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\) une fraction rationnelle avec \(N\) et \(D\) deux polynômes de \(\mathbb{C}[X]\) sans racine commune. Soit \(\alpha\) une racine simple de \(D\).
     {: .fr-exo }
 
-    设有理分式 \(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)，其中 \(N\) 与 \(D\) 是 \(\mathbb{C}[X]\) 中
-    无公根的两个多项式。设 \(\alpha\) 是 \(D\) 的单根。
+    设有理分式 \(x\mapsto F(x)=\dfrac{N(x)}{D(x)}\)，其中 \(N\) 与 \(D\) 是 \(\mathbb{C}[X]\) 中无公根的两个多项式。设 \(\alpha\) 是 \(D\) 的单根。
     {: .zh }
 
-    1. On pose \(D=(X-\alpha)D_1\) avec \(D_1\in\mathbb{C}[X]\). Calculer le coefficient
-        \(a_\alpha\in\mathbb{C}\) de l'élément simple \(x\mapsto\dfrac{1}{x-\alpha}\) dans la
-        décomposition de \(x\mapsto F(x)\) en éléments simples.
+    1. On pose \(D=(X-\alpha)D_1\) avec \(D_1\in\mathbb{C}[X]\). Calculer le coefficient \(a_\alpha\in\mathbb{C}\) de l'élément simple \(x\mapsto\dfrac{1}{x-\alpha}\) dans la décomposition de \(x\mapsto F(x)\) en éléments simples.
         {: .fr-exo }
 
-        令 \(D=(X-\alpha)D_1\)，其中 \(D_1\in\mathbb{C}[X]\)。计算 \(x\mapsto F(x)\) 的部分分式
-        分解中，分式 \(x\mapsto\dfrac{1}{x-\alpha}\) 的系数 \(a_\alpha\in\mathbb{C}\)。
+        令 \(D=(X-\alpha)D_1\)，其中 \(D_1\in\mathbb{C}[X]\)。计算 \(x\mapsto F(x)\) 的部分分式分解中，分式 \(x\mapsto\dfrac{1}{x-\alpha}\) 的系数 \(a_\alpha\in\mathbb{C}\)。
         {: .zh }
 
         !!! sol ""
 
-            <strong>Solution.</strong> Notons \(G\) la fraction rationnelle formée des autres éléments simples :
-            elle n'a pas de pôle en \(\alpha\), donc \(G\) est définie en \(\alpha\). En multipliant par
-            \(x-\alpha\) :
+            <strong>Solution.</strong> Au voisinage de \(\alpha\),
 
-            <strong>解答。</strong>记 \(G\) 为其余部分分式之和：它在 \(\alpha\) 处没有极点，故在 \(\alpha\) 处有定义。
-            乘以 \(x-\alpha\)：
+            <strong>解答。</strong>在 \(\alpha\) 附近，
             {: .zh }
 
             \[
-            (x-\alpha)F(x)=a_\alpha+(x-\alpha)G(x).
+            F(x)=\frac{a_\alpha}{x-\alpha}+R(x)
             \]
 
-            Pour \(x\ne\alpha\),
+            avec \(R\) une fraction rationnelle dont \(\alpha\) n'est pas un pôle.
 
-            对 \(x\ne\alpha\)，
+            其中 \(R\) 是以 \(\alpha\) 为非极点的有理分式。
+            {: .zh }
+
+            En multipliant par \(x-\alpha\) on obtient
+
+            两边乘以 \(x-\alpha\)，得
             {: .zh }
 
             \[
-            (x-\alpha)F(x)=\frac{N(x)}{D_1(x)},
+            a_\alpha+(x-\alpha)R(x)=(x-\alpha)F(x)
+            =\frac{(x-\alpha)N(x)}{(x-\alpha)D_1(x)}=\frac{N(x)}{D_1(x)}.
             \]
 
-            et le membre de droite est continu en \(\alpha\), car \(D_1(\alpha)\ne0\). En faisant
-            \(x\to\alpha\) :
+            D'où, en évaluant en \(\alpha\),
 
-            右端在 \(\alpha\) 处连续，因为 \(D_1(\alpha)\ne0\)。令 \(x\to\alpha\)：
+            在 \(\alpha\) 处求值，得
             {: .zh }
 
             \[
@@ -769,8 +801,7 @@ réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
             \boxed{a_\alpha=\frac{N(\alpha)}{D'(\alpha)}}.
             \]
 
-2. Décomposer en éléments simples sur \(\mathbb{C}\) la fraction rationnelle
-    \(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\).
+2. Décomposer en éléments simples sur \(\mathbb{C}\) la fraction rationnelle \(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\).
     {: .fr-exo }
 
     将有理分式 \(x\mapsto F(x)=\dfrac{x^4}{x^5+1}\) 在 \(\mathbb{C}\) 上分解为部分分式。
@@ -778,39 +809,38 @@ réelles distinctes et non nulles \((x_k)_{1\leqslant k\leqslant n}\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> Les pôles de \(F\) sont les racines cinquièmes de \(-1\) :
+        <strong>Solution.</strong> Les pôles sont les racines cinquièmes de \(-1\) :
 
-        <strong>解答。</strong>\(F\) 的极点是 \(-1\) 的五次方根：
+        <strong>解答。</strong>极点为 \(-1\) 的五次方根：
         {: .zh }
 
         \[
-        \alpha_k=e^{\,i(2k+1)\pi/5},\qquad k=0,1,2,3,4.
+        \alpha_k=e^{i(\pi+2k\pi)/5},\qquad\text{où } k=0,1,2,3,4.
         \]
 
-        Elles sont simples, car \((X^5+1)'=5X^4\) ne s'annule pas en \(\alpha_k\). D'après la
-        question 1.(c), le coefficient de \(\dfrac{1}{x-\alpha_k}\) vaut
+        Elles sont toutes simples. Pour chaque \(k\),
 
-        它们都是单极点，因为 \((X^5+1)'=5X^4\) 在 \(\alpha_k\) 处不为零。由第 1.(c) 问，
-        \(\dfrac{1}{x-\alpha_k}\) 的系数为
+        它们都是单极点。对每个 \(k\)，
         {: .zh }
 
         \[
-        a_k=\frac{\alpha_k^4}{5\alpha_k^4}=\frac15.
+        a_{\alpha_k}=\frac{N(\alpha_k)}{D'(\alpha_k)}
+        =\frac{\alpha_k^4}{5\alpha_k^4}=\frac15.
         \]
 
-        D'où
+        Donc
 
         因此
         {: .zh }
 
         \[
         \boxed{\frac{x^4}{x^5+1}=\frac15\sum_{k=0}^{4}\frac{1}{x-\alpha_k},
-        \qquad \alpha_k=e^{\,i(2k+1)\pi/5}}.
+        \qquad \alpha_k=e^{i(\pi+2k\pi)/5}}.
         \]
 
 ### Exercice 7 <span class="heading-zh">练习 7</span>
 
-<p class="exo-type">fractions rationnelles　有理分式</p>
+<p class="exo-type">Fractions rationnelles　有理分式</p>
 
 Décomposer en éléments simples sur \(\mathbb{R}\) les fractions rationnelles suivantes :
 {: .fr-exo }
@@ -823,153 +853,44 @@ Décomposer en éléments simples sur \(\mathbb{R}\) les fractions rationnelles 
 
     !!! sol ""
 
-        <strong>Solution.</strong> On écrit \(\dfrac{x+1}{x^3+2x^2}=\dfrac{x+1}{x^2(x+2)}\) : le pôle \(0\)
-        est double, le pôle \(-2\) est simple. On cherche
+        <strong>Solution.</strong> On factorise
 
-        <strong>解答。</strong>写成 \(\dfrac{x+1}{x^3+2x^2}=\dfrac{x+1}{x^2(x+2)}\)：极点 \(0\) 为二重极点，
-        \(-2\) 为单极点。设
+        <strong>解答。</strong>因式分解：
         {: .zh }
 
         \[
-        \frac{x+1}{x^2(x+2)}=\frac{a}{x}+\frac{b}{x^2}+\frac{c}{x+2}.
+        x^3+2x^2=x^2(x+2).
         \]
 
-        En multipliant par \(x^2\) puis en faisant \(x=0\) :
+        On cherche
 
-        乘以 \(x^2\) 后令 \(x=0\)：
+        设
         {: .zh }
 
         \[
-        b=\left.\frac{x+1}{x+2}\right|_{x=0}=\frac12.
+        \frac{x+1}{x^2(x+2)}=\frac{A}{x}+\frac{B}{x^2}+\frac{C}{x+2}.
         \]
 
-        En multipliant par \(x+2\) puis en faisant \(x=-2\) :
+        Aux pôles, \(B=\frac12\) et \(C=-\frac14\).
 
-        乘以 \(x+2\) 后令 \(x=-2\)：
+        在极点处，\(B=\frac12\)，\(C=-\frac14\)。
+        {: .zh }
+
+        En faisant \(x\to+\infty\), on obtient \(A+C=0\) donc \(A=\frac14\).
+
+        令 \(x\to+\infty\) 得 \(A+C=0\)，故 \(A=\frac14\)。
+        {: .zh }
+
+        Finalement
+
+        最终
         {: .zh }
 
         \[
-        c=\left.\frac{x+1}{x^2}\right|_{x=-2}=-\frac14.
-        \]
-
-        Enfin, \(a\) est la dérivée de \(\dfrac{x+1}{x+2}\) en \(0\) :
-
-        最后，\(a\) 是 \(\dfrac{x+1}{x+2}\) 在 \(0\) 处的导数：
-        {: .zh }
-
-        \[
-        a=\left.\frac{d}{dx}\left(\frac{x+1}{x+2}\right)\right|_{x=0}
-        =\left.\frac{1}{(x+2)^2}\right|_{x=0}=\frac14.
-        \]
-
-        D'où
-
-        因此
-        {: .zh }
-
-        \[
-        \boxed{F(x)=\frac{1}{4x}+\frac{1}{2x^2}-\frac{1}{4(x+2)}}.
+        \boxed{\frac{x+1}{x^3+2x^2}=\frac{1}{4x}+\frac{1}{2x^2}-\frac{1}{4(x+2)}}.
         \]
 
 2. \(x\mapsto F(x)=\dfrac{x-1}{x^3(x+1)}\)
-    {: .fr-exo }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> Le pôle \(0\) est triple, le pôle \(-1\) est simple. On cherche
-
-        <strong>解答。</strong>极点 \(0\) 为三重极点，\(-1\) 为单极点。设
-        {: .zh }
-
-        \[
-        \frac{x-1}{x^3(x+1)}=\frac{a}{x}+\frac{b}{x^2}+\frac{c}{x^3}+\frac{d}{x+1}.
-        \]
-
-        En multipliant par \(x^3\) puis en faisant \(x=0\), et par \(x+1\) puis en faisant \(x=-1\) :
-
-        乘以 \(x^3\) 后令 \(x=0\)，乘以 \(x+1\) 后令 \(x=-1\)：
-        {: .zh }
-
-        \[
-        c=\left.\frac{x-1}{x+1}\right|_{x=0}=-1,\qquad
-        d=\left.\frac{x-1}{x^3}\right|_{x=-1}=2.
-        \]
-
-        Pour \(a\) et \(b\), on développe au voisinage de \(0\) :
-
-        求 \(a\)、\(b\) 时在 \(0\) 附近展开：
-        {: .zh }
-
-        \[
-        \frac{x-1}{x+1}=(x-1)(1-x+x^2+\cdots)=-1+2x-2x^2+\cdots
-        \]
-
-        donc, en divisant par \(x^3\),
-
-        因此除以 \(x^3\)，
-        {: .zh }
-
-        \[
-        \frac{x-1}{x^3(x+1)}=-\frac{1}{x^3}+\frac{2}{x^2}-\frac{2}{x}+\cdots,
-        \]
-
-        c'est-à-dire \(b=2\) et \(a=-2\). Finalement
-
-        即 \(b=2\)、\(a=-2\)。最终
-        {: .zh }
-
-        \[
-        \boxed{F(x)=-\frac{2}{x}+\frac{2}{x^2}-\frac{1}{x^3}+\frac{2}{x+1}}.
-        \]
-
-3. \(x\mapsto F(x)=\dfrac{x^2}{(x^4+x^2+1)^2}\)
-    {: .fr-exo }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> On factorise
-
-        <strong>解答。</strong>因式分解
-        {: .zh }
-
-        \[
-        x^4+x^2+1=(x^2+x+1)(x^2-x+1).
-        \]
-
-        La fraction est paire et l'échange \(x\mapsto-x\) échange les deux facteurs quadratiques.
-        En regroupant les termes symétriques, on cherche
-
-        该分式为偶函数，而变换 \(x\mapsto-x\) 交换两个二次因式。按对称方式设
-        {: .zh }
-
-        \[
-        F(x)=\frac{ax+b}{x^2+x+1}+\frac{cx+d}{(x^2+x+1)^2}
-        +\frac{-ax+b}{x^2-x+1}+\frac{-cx+d}{(x^2-x+1)^2}.
-        \]
-
-        En multipliant par \((x^4+x^2+1)^2\) et en identifiant les coefficients, on obtient
-
-        乘以 \((x^4+x^2+1)^2\) 并比较系数，得到
-        {: .zh }
-
-        \[
-        a=b=-\frac14,\qquad c=0,\qquad d=\frac14.
-        \]
-
-        D'où
-
-        因此
-        {: .zh }
-
-        \[
-        \boxed{
-        \begin{aligned}
-        F(x)&=-\frac{x+1}{4(x^2+x+1)}+\frac{1}{4(x^2+x+1)^2}\\[2pt]
-        &\qquad+\frac{x-1}{4(x^2-x+1)}+\frac{1}{4(x^2-x+1)^2}.
-        \end{aligned}}
-        \]
-
-4. \(x\mapsto F(x)=\dfrac{1}{x(x^2+1)^2}\)
     {: .fr-exo }
 
     !!! sol ""
@@ -980,34 +901,123 @@ Décomposer en éléments simples sur \(\mathbb{R}\) les fractions rationnelles 
         {: .zh }
 
         \[
-        \frac{1}{x(x^2+1)^2}=\frac{a}{x}+\frac{bx+c}{x^2+1}+\frac{dx+e}{(x^2+1)^2}.
+        \frac{x-1}{x^3(x+1)}=\frac{A}{x}+\frac{B}{x^2}+\frac{C}{x^3}+\frac{D}{x+1}.
         \]
 
-        En multipliant par \(x(x^2+1)^2\),
+        Aux pôles \(0\) et \(-1\) puis en faisant \(x\to+\infty\), on obtient
 
-        乘以 \(x(x^2+1)^2\)，
+        在极点 \(0\) 与 \(-1\) 处，再令 \(x\to+\infty\)，得
         {: .zh }
 
         \[
-        1=a(x^2+1)^2+(bx+c)x(x^2+1)+(dx+e)x.
+        C=-1,\qquad D=2,\qquad A=-2.
         \]
 
-        Par identification,
+        En prenant \(x=1\), on obtient \(A+B+C+\frac{D}{2}=0\) et donc \(B=2\).
 
-        比较系数，
+        取 \(x=1\)，得 \(A+B+C+\frac{D}{2}=0\)，故 \(B=2\)。
+        {: .zh }
+
+        Finalement
+
+        最终
         {: .zh }
 
         \[
-        a=1,\qquad b=-1,\qquad c=0,\qquad d=-1,\qquad e=0.
+        \boxed{\frac{x-1}{x^3(x+1)}=-\frac{2}{x}+\frac{2}{x^2}-\frac{1}{x^3}+\frac{2}{x+1}}.
         \]
 
-        D'où
+3. \(x\mapsto F(x)=\dfrac{x^2}{(x^4+x^2+1)^2}\)
+    {: .fr-exo }
+
+    !!! sol ""
+
+        <strong>Solution.</strong> On a la factorisation
+
+        <strong>解答。</strong>有因式分解
+        {: .zh }
+
+        \[
+        x^4+x^2+1=(x^2+1)^2-x^2=(x^2+x+1)(x^2-x+1).
+        \]
+
+        On écrit, en utilisant la parité de \(F\), et par unicité de la décomposition en éléments simples,
+
+        利用 \(F\) 的偶性及部分分式分解的唯一性，设
+        {: .zh }
+
+        \[
+        \frac{x^2}{(x^2+x+1)^2(x^2-x+1)^2}
+        =\frac{Ax+B}{x^2-x+1}+\frac{Cx+D}{(x^2-x+1)^2}
+        +\frac{-Ax+B}{x^2+x+1}+\frac{-Cx+D}{(x^2+x+1)^2}.
+        \]
+
+        En multipliant par \((x^2+x+1)^2\), en évaluant au pôle \(j=e^{2i\pi/3}\) où \(j^2+j+1=0\), on a
+
+        乘以 \((x^2+x+1)^2\)，在极点 \(j=e^{2i\pi/3}\)（满足 \(j^2+j+1=0\)）处求值，得
+        {: .zh }
+
+        \[
+        -Cj+D=\frac14,\qquad\text{donc } C=0 \text{ et } D=\frac14.
+        \]
+
+        En \(x=0\), on obtient \(B=-\frac14\).
+
+        令 \(x=0\)，得 \(B=-\frac14\)。
+        {: .zh }
+
+        Par ailleurs quand on fait \(x\to+\infty\) le terme dominant est
+
+        此外，当 \(x\to+\infty\) 时主项为
+        {: .zh }
+
+        \[
+        (Ax+B)(x^2+x+1)+(-Ax+B)(x^2-x+1)=(A+B+A+B)x^2+o(x^2)
+        \]
+
+        on obtient donc \(A+B=0\) et donc \(A=\frac14\). Finalement
+
+        故 \(A+B=0\)，从而 \(A=\frac14\)。最终
+        {: .zh }
+
+        \[
+        \boxed{
+        \begin{aligned}
+        F(x)&=\frac{x-1}{4(x^2-x+1)}+\frac{1}{4(x^2-x+1)^2}\\[2pt]
+        &\qquad-\frac{x+1}{4(x^2+x+1)}+\frac{1}{4(x^2+x+1)^2}.
+        \end{aligned}}
+        \]
+
+4. \(x\mapsto F(x)=\dfrac{1}{x(x^2+1)^2}\)
+    {: .fr-exo }
+
+    !!! sol ""
+
+        <strong>Solution.</strong> En tenant compte de l'imparité de \(F\), et par unicité de la décomposition en éléments simples, on cherche
+
+        <strong>解答。</strong>利用 \(F\) 的奇性及部分分式分解的唯一性，设
+        {: .zh }
+
+        \[
+        \frac{1}{x(x^2+1)^2}=\frac{A}{x}+\frac{Bx}{x^2+1}+\frac{Cx}{(x^2+1)^2}.
+        \]
+
+        Aux pôles \(0\) et \(i\) puis en faisant \(x\to+\infty\) on obtient
+
+        在极点 \(0\) 与 \(i\) 处，再令 \(x\to+\infty\)，得
+        {: .zh }
+
+        \[
+        A=1,\qquad B=-1,\qquad C=-1.
+        \]
+
+        Donc
 
         因此
         {: .zh }
 
         \[
-        \boxed{F(x)=\frac{1}{x}-\frac{x}{x^2+1}-\frac{x}{(x^2+1)^2}}.
+        \boxed{\frac{1}{x(x^2+1)^2}=\frac{1}{x}-\frac{x}{x^2+1}-\frac{x}{(x^2+1)^2}}.
         \]
 
 5. \(x\mapsto F(x)=\dfrac{1}{x^{2n}-1}\), \(n\in\mathbb{N}^{*}\)
@@ -1015,65 +1025,66 @@ Décomposer en éléments simples sur \(\mathbb{R}\) les fractions rationnelles 
 
     !!! sol ""
 
-        <strong>Solution.</strong> On factorise sur \(\mathbb{R}\) : les racines de \(X^{2n}-1\) sont les
-        \(e^{ij\pi/n}\), \(0\leqslant j\leqslant2n-1\). Les racines réelles sont \(1\) et \(-1\), les
-        autres vont par paires conjuguées, d'où
+        <strong>Solution.</strong> Les pôles sont les racines \(2n\)-ièmes de l'unité :
 
-        <strong>解答。</strong>在 \(\mathbb{R}\) 上因式分解：\(X^{2n}-1\) 的根为 \(e^{ij\pi/n}\)，
-        \(0\leqslant j\leqslant2n-1\)。实根是 \(1\) 与 \(-1\)，其余成共轭对出现，因此
+        <strong>解答。</strong>极点为 \(2n\) 次单位根：
         {: .zh }
 
         \[
-        x^{2n}-1=(x-1)(x+1)\prod_{j=1}^{n-1}
-        \left(x^2-2x\cos\frac{j\pi}{n}+1\right).
+        \alpha_k=e^{ik\pi/n},\qquad k=0,1,\dots,2n-1.
         \]
 
-        Tous les pôles sont simples. Pour \(x=1\) et \(x=-1\), avec
-        \((X^{2n}-1)'=2nX^{2n-1}\) :
+        Elles sont simples, donc sur \(\mathbb{C}\),
 
-        所有极点都是单极点。对 \(x=1\) 与 \(x=-1\)，利用 \((X^{2n}-1)'=2nX^{2n-1}\)：
+        它们都是单极点，故在 \(\mathbb{C}\) 上
         {: .zh }
 
         \[
-        \frac{1}{2n(\pm1)^{2n-1}}=\pm\frac{1}{2n}.
+        \frac{1}{x^{2n}-1}=\sum_{k=0}^{2n-1}\frac{a_k}{x-\alpha_k}.
         \]
 
-        Pour le pôle complexe \(\alpha=e^{ij\pi/n}\) (\(1\leqslant j\leqslant n-1\)), de module
-        \(1\), la question 6.(c) donne le coefficient
+        Pour chaque \(k\), si \(F(x)=\dfrac{N(x)}{D(x)}\),
 
-        对复极点 \(\alpha=e^{ij\pi/n}\)（\(1\leqslant j\leqslant n-1\)，模为 \(1\)），由第 6.(c) 问，系数为
+        对每个 \(k\)，若 \(F(x)=\dfrac{N(x)}{D(x)}\)，则
         {: .zh }
 
         \[
-        a_j=\frac{1}{2n\,\alpha^{2n-1}}=\frac{\alpha}{2n}
-        \qquad\text{car }\alpha^{2n}=1.
+        a_k=\frac{N(\alpha_k)}{D'(\alpha_k)}
+        =\frac{1}{2n\alpha_k^{2n-1}}=\frac{\alpha_k}{2n}.
         \]
 
-        Les deux pôles conjugués \(\alpha\) et \(\bar\alpha\) donnent donc le terme réel
+        Donc, sur \(\mathbb{C}\),
 
-        共轭极点 \(\alpha\) 与 \(\bar\alpha\) 因此给出实项
+        因此在 \(\mathbb{C}\) 上
         {: .zh }
 
         \[
-        \frac{1}{2n}\left(\frac{\alpha}{x-\alpha}+\frac{\bar\alpha}{x-\bar\alpha}\right)
-        =\frac{1}{n}\cdot\frac{x\cos\frac{j\pi}{n}-1}
-        {x^2-2x\cos\frac{j\pi}{n}+1}.
+        \frac{1}{x^{2n}-1}=\frac{1}{2n}\sum_{k=0}^{2n-1}\frac{\alpha_k}{x-\alpha_k}.
         \]
 
-        En sommant,
+        En regroupant les racines conjuguées \(\alpha\) et \(\bar\alpha\),
 
-        求和得
+        合并共轭根 \(\alpha\) 与 \(\bar\alpha\)：
+        {: .zh }
+
+        \[
+        \frac{\alpha}{x-\alpha}+\frac{\bar\alpha}{x-\bar\alpha}
+        =\frac{(\alpha+\bar\alpha)x-2}{x^2-(\alpha+\bar\alpha)x+1}
+        =2\,\frac{\operatorname{Re}(\alpha)x-1}{x^2-2\operatorname{Re}(\alpha)x+1}.
+        \]
+
+        on obtient sur \(\mathbb{R}\)
+
+        得到 \(\mathbb{R}\) 上的分解
         {: .zh }
 
         \[
         \boxed{
-        \begin{aligned}
         \frac{1}{x^{2n}-1}
-        &=\frac{1}{2n}\left(\frac{1}{x-1}-\frac{1}{x+1}\right)\\[2pt]
-        &\qquad+\frac{1}{n}\sum_{j=1}^{n-1}
-        \frac{x\cos\frac{j\pi}{n}-1}
-        {x^2-2x\cos\frac{j\pi}{n}+1}
-        \end{aligned}}
+        =\frac{1}{2n(x-1)}-\frac{1}{2n(x+1)}
+        +\frac{1}{n}\sum_{k=1}^{n-1}
+        \frac{\cos\!\left(\frac{k\pi}{n}\right)x-1}
+        {x^2-2\cos\!\left(\frac{k\pi}{n}\right)x+1}}.
         \]
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"

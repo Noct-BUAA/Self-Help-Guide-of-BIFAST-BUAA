@@ -19,7 +19,7 @@ comments: true
 
 ### Exercice 1 <span class="heading-zh">练习 1</span>
 
-<p class="exo-type">produit de matrices symétriques　对称矩阵的乘积</p>
+<p class="exo-type">Produit de matrices symétriques　对称矩阵的乘积</p>
 
 Trouver une condition nécessaire et suffisante pour que le produit de deux matrices symétriques soit symétrique.
 {: .fr-exo }
@@ -29,32 +29,41 @@ Trouver une condition nécessaire et suffisante pour que le produit de deux matr
 
 !!! sol ""
 
-    <strong>Solution.</strong> Soient \(A,B\in\mathcal{M}_n(\mathbb{R})\) deux matrices symétriques, c'est-à-dire \(A^T=A\) et \(B^T=B\). Le produit \(AB\) est symétrique si et seulement si \((AB)^T=AB\). Or la transposée d'un produit renverse l'ordre des facteurs :
+    <strong>Solution.</strong> Soient \(A,B\in\mathcal{M}_n(\mathbb{R})\) deux matrices symétriques. Alors
 
-    <strong>解答。</strong>设 \(A,B\in\mathcal{M}_n(\mathbb{R})\) 为两个对称矩阵，即 \(A^T=A\)、\(B^T=B\)。乘积 \(AB\) 为对称矩阵，当且仅当 \((AB)^T=AB\)。而乘积的转置会颠倒因子的顺序：
+    <strong>解答。</strong>设 \(A,B\in\mathcal{M}_n(\mathbb{R})\) 为两个对称矩阵。则
     {: .zh }
 
     \[
-    (AB)^T=B^T A^T=BA.
+    (AB)^T=B^TA^T=BA.
     \]
 
-    Ainsi \((AB)^T=AB\) équivaut à \(BA=AB\) : le produit est symétrique si et seulement si les deux matrices commutent.
+    Ainsi,
 
-    因此 \((AB)^T=AB\) 等价于 \(BA=AB\)：乘积为对称矩阵，当且仅当两个矩阵可交换。
+    因此
     {: .zh }
 
     \[
-    \boxed{AB\ \text{est symétrique}\iff AB=BA.}
+    AB\ \text{est symétrique}\iff (AB)^T=AB\iff BA=AB.
     \]
 
-    La condition cherchée est donc que \(A\) et \(B\) commutent. Elle est évidemment satisfaite lorsque \(B\) est un polynôme en \(A\) (par exemple \(B=A^2\), ou \(B=A^{-1}\) si \(A\) est inversible).
+    La condition nécessaire et suffisante est donc
 
-    所求条件即为 \(A\) 与 \(B\) 可交换。当 \(B\) 是 \(A\) 的多项式时（例如 \(B=A^2\)，或当 \(A\) 可逆时 \(B=A^{-1}\)），该条件显然满足。
+    充分必要条件因此为
+    {: .zh }
+
+    \[
+    \boxed{AB=BA.}
+    \]
+
+    Autrement dit, le produit de deux matrices symétriques est symétrique si et seulement si elles commutent.
+
+    换言之，两个对称矩阵之积为对称矩阵，当且仅当它们可交换。
     {: .zh }
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
 
-<p class="exo-type">puissances négatives　负幂</p>
+<p class="exo-type">Puissances négatives　负幂</p>
 
 Soit
 {: .fr-exo }
@@ -74,36 +83,35 @@ M=\begin{pmatrix}2&-2&1\\2&-3&2\\-1&2&0\end{pmatrix}.
 
     !!! sol ""
 
-        <strong>Solution.</strong> On calcule d'abord \(M^2\) :
+        <strong>Solution.</strong> On calcule
 
-        <strong>解答。</strong>先计算 \(M^2\)：
+        <strong>解答。</strong>计算得
         {: .zh }
 
         \[
-        M^2=\begin{pmatrix}2&-2&1\\2&-3&2\\-1&2&0\end{pmatrix}^{2}
-        =\begin{pmatrix}-1&4&-2\\-4&9&-4\\2&-4&3\end{pmatrix}.
+        M^2=\begin{pmatrix}-1&4&-2\\-4&9&-4\\2&-4&3\end{pmatrix}.
         \]
 
-        puis
+        Donc
 
-        于是
+        因此
         {: .zh }
 
         \[
         M^2+2M-3I_3
         =\begin{pmatrix}-1&4&-2\\-4&9&-4\\2&-4&3\end{pmatrix}
-        +2\begin{pmatrix}2&-2&1\\2&-3&2\\-1&2&0\end{pmatrix}
-        -3\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}
+        +\begin{pmatrix}4&-4&2\\4&-6&4\\-2&4&0\end{pmatrix}
+        -\begin{pmatrix}3&0&0\\0&3&0\\0&0&3\end{pmatrix}
         =\begin{pmatrix}0&0&0\\0&0&0\\0&0&0\end{pmatrix}.
         \]
 
-        On obtient donc la relation fondamentale
+        Ainsi,
 
-        因此得到基本关系式
+        于是
         {: .zh }
 
         \[
-        \boxed{M^2+2M-3I_3=0_3,\qquad\text{c'est-à-dire}\qquad M^2=3I_3-2M.}
+        \boxed{M^2+2M-3I_3=0.}
         \]
 
 2. En déduire pour tout \(n\in\mathbb{N}\), \(M^n\) en fonction de \(M\) et de \(I_3\).
@@ -114,68 +122,36 @@ M=\begin{pmatrix}2&-2&1\\2&-3&2\\-1&2&0\end{pmatrix}.
 
     !!! sol ""
 
-        <strong>Solution.</strong> L'identité précédente s'écrit \(M^2=3I_3-2M\). Cherchons \(M^n\) sous la forme \(M^n=a_nM+b_nI_3\), avec \(a_n,b_n\in\mathbb{R}\).
+        <strong>Solution.</strong> Le polynôme \(X^2+2X-3=(X-1)(X+3)\) a pour racines \(1\) et \(-3\). En réduisant \(X^n\) modulo \((X-1)(X+3)\), on obtient
 
-        <strong>解答。</strong>上式可写为 \(M^2=3I_3-2M\)。我们寻求形如 \(M^n=a_nM+b_nI_3\) 的表达式，其中 \(a_n,b_n\in\mathbb{R}\)。
-        {: .zh }
-
-        En multipliant par \(M\) et en remplaçant \(M^2\) par \(3I_3-2M\),
-
-        两边乘以 \(M\) 并把 \(M^2\) 换成 \(3I_3-2M\)，
+        <strong>解答。</strong>多项式 \(X^2+2X-3=(X-1)(X+3)\) 的根为 \(1\) 与 \(-3\)。将 \(X^n\) 对 \((X-1)(X+3)\) 取模（即作欧几里得除法），得
         {: .zh }
 
         \[
-        M^{n+1}=a_nM^2+b_nM=a_n(3I_3-2M)+b_nM=(b_n-2a_n)M+3a_nI_3.
+        X^n=a_nX+b_n,
         \]
 
-        Par identification,
+        avec
 
-        比较系数得
+        其中
         {: .zh }
 
         \[
-        a_{n+1}=b_n-2a_n,\qquad b_{n+1}=3a_n.
+        a_n=\frac{1-(-3)^n}{4},\qquad b_n=\frac{3+(-3)^n}{4}.
         \]
 
-        En reportant \(b_n=3a_{n-1}\) dans la première relation, la suite \((a_n)\) vérifie
+        Donc, pour tout \(n\in\mathbb{N}\),
 
-        将 \(b_n=3a_{n-1}\) 代入第一式，数列 \((a_n)\) 满足
-        {: .zh }
-
-        \[
-        a_{n+2}+2a_{n+1}-3a_n=0.
-        \]
-
-        L'équation caractéristique \(r^2+2r-3=0\) a pour racines \(1\) et \(-3\), donc \(a_n=\lambda+\mu(-3)^n\). Les conditions initiales \(a_0=0\) (car \(M^0=I_3\)) et \(a_1=1\) donnent \(\lambda+\mu=0\) et \(\lambda-3\mu=1\), d'où \(\lambda=\frac14\) et \(\mu=-\frac14\).
-
-        特征方程 \(r^2+2r-3=0\) 的根为 \(1\) 与 \(-3\)，故 \(a_n=\lambda+\mu(-3)^n\)。由初始条件 \(a_0=0\)（因为 \(M^0=I_3\)）与 \(a_1=1\) 得 \(\lambda+\mu=0\)、\(\lambda-3\mu=1\)，从而 \(\lambda=\frac14\)、\(\mu=-\frac14\)。
-        {: .zh }
-
-        Ainsi \(a_n=\dfrac{1-(-3)^n}{4}\), puis \(b_n=a_{n+1}+2a_n=\dfrac{3+(-3)^n}{4}\). Pour tout \(n\in\mathbb{N}\),
-
-        于是 \(a_n=\dfrac{1-(-3)^n}{4}\)，进而 \(b_n=a_{n+1}+2a_n=\dfrac{3+(-3)^n}{4}\)。对一切 \(n\in\mathbb{N}\)，
+        因此对一切 \(n\in\mathbb{N}\)，
         {: .zh }
 
         \[
         \boxed{M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3.}
         \]
 
-        Sous forme explicite, en notant \(t=(-3)^n\),
+        En particulier, la formule donne bien \(M^0=I_3\) et \(M^1=M\).
 
-        记 \(t=(-3)^n\)，显式地，
-        {: .zh }
-
-        \[
-        M^n=\frac14\begin{pmatrix}
-        5-t & 2t-2 & 1-t\\
-        2-2t & 4t & 2-2t\\
-        t-1 & 2-2t & 3+t
-        \end{pmatrix}.
-        \]
-
-        Vérification : pour \(n=0\), on trouve \(M^0=I_3\) ; pour \(n=1\), \(M^1=M\) ; pour \(n=2\), \(M^2=3I_3-2M\), ce qui est bien l'identité de la question 1.
-
-        验证：当 \(n=0\) 时得 \(M^0=I_3\)；当 \(n=1\) 时得 \(M^1=M\)；当 \(n=2\) 时得 \(M^2=3I_3-2M\)，正是第 1 问的恒等式。
+        特别地，该公式确实给出 \(M^0=I_3\) 与 \(M^1=M\)。
         {: .zh }
 
 3. Cette formule peut-elle être étendue à \(n\in\mathbb{Z}\) ?
@@ -186,34 +162,51 @@ M=\begin{pmatrix}2&-2&1\\2&-3&2\\-1&2&0\end{pmatrix}.
 
     !!! sol ""
 
-        <strong>Solution.</strong> Oui. L'identité \(M^2+2M-3I_3=0\) s'écrit \(M(M+2I_3)=3I_3\), donc \(M\) est inversible et
+        <strong>Solution.</strong> Oui. La matrice \(M\) est inversible, car \(M(M+2I_3)=3I_3\). La formule
 
-        <strong>解答。</strong>可以。恒等式 \(M^2+2M-3I_3=0\) 可写为 \(M(M+2I_3)=3I_3\)，故 \(M\) 可逆，且
+        <strong>解答。</strong>可以。矩阵 \(M\) 可逆，因为 \(M(M+2I_3)=3I_3\)。公式
         {: .zh }
 
         \[
-        \boxed{M^{-1}=\frac{M+2I_3}{3}
-        =\frac13\begin{pmatrix}4&-2&1\\2&-1&2\\-1&2&2\end{pmatrix}.}
+        M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3
         \]
 
-        Pour \(n\in\mathbb{Z}\), la quantité \((-3)^n\) est bien définie (pour \(n=-k\), on a \((-3)^{-k}=1/(-3)^k\)). La relation de récurrence \(M^{n+1}=M\,M^n\) et l'initialisation \(M^0=I_3\) restent valables pour tout \(n\in\mathbb{Z}\), donc la même formule donne \(M^n\) pour tout entier relatif :
+        garde un sens pour tout \(n\in\mathbb{Z}\), avec \((-3)^n\) défini pour \(n\) négatif.
 
-        对 \(n\in\mathbb{Z}\)，\((-3)^n\) 有定义（当 \(n=-k\) 时，\((-3)^{-k}=1/(-3)^k\)）。递推关系 \(M^{n+1}=M\,M^n\) 与初始条件 \(M^0=I_3\) 对一切 \(n\in\mathbb{Z}\) 仍成立，因此同一公式给出任意整数 \(n\) 的 \(M^n\)：
+        对一切 \(n\in\mathbb{Z}\) 仍有意义，其中 \((-3)^n\) 对负整数 \(n\) 有定义。
+        {: .zh }
+
+        De plus on vérifie que pour \(n\in\mathbb{N}\), comme \(M^2+2M-3I_3=0\),
+
+        此外可验证：对 \(n\in\mathbb{N}\)，由于 \(M^2+2M-3I_3=0\)，
         {: .zh }
 
         \[
-        \boxed{M^n=\frac{1-(-3)^n}{4}\,M+\frac{3+(-3)^n}{4}\,I_3
-        \quad\text{pour tout }n\in\mathbb{Z}.}
+        \begin{aligned}
+        M^{-n}M^n&=\left(\frac{1-(-3)^{-n}}{4}M+\frac{3+(-3)^{-n}}{4}I_3\right)
+        \left(\frac{1-(-3)^{n}}{4}M+\frac{3+(-3)^{n}}{4}I_3\right)\\
+        &=\frac{1}{16}\Big[\big(1-(-3)^{-n}-(-3)^n+1\big)M^2\\
+        &\qquad+\big(3+(-3)^{-n}-3(-3)^n-1+3+(-3)^n-3(-3)^{-n}-1\big)M\\
+        &\qquad+(9+3(-3)^n+3(-3)^{-n}+1)I_3\Big]\\
+        &=\frac{1}{16}\Big[\big(2-(-3)^{-n}-(-3)^n\big)M^2
+        +2\big(2-(-3)^{-n}-(-3)^n\big)M\\
+        &\qquad-3\big(2-(-3)^n-(-3)^{-n}\big)I_3\Big]+I_3\\
+        &=I_3.
+        \end{aligned}
         \]
 
-        En particulier, pour \(n=-1\), on retrouve bien \(M^{-1}\) : \(\frac{1-(-1/3)}{4}=\frac13\) et \(\frac{3-1/3}{4}=\frac23\), d'où \(M^{-1}=\frac13M+\frac23I_3=\frac{M+2I_3}{3}\).
+        Donc
 
-        特别地，当 \(n=-1\) 时确实得到 \(M^{-1}\)：\(\frac{1-(-1/3)}{4}=\frac13\)、\(\frac{3-1/3}{4}=\frac23\)，故 \(M^{-1}=\frac13M+\frac23I_3=\frac{M+2I_3}{3}\)。
+        因此
         {: .zh }
+
+        \[
+        \boxed{\text{la formule s'étend à tout }n\in\mathbb{Z}.}
+        \]
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
-<p class="exo-type">matrice nilpotente　幂零矩阵</p>
+<p class="exo-type">Matrice nilpotente　幂零矩阵</p>
 
 Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire telle que \(N^n=0_n\).
 {: .fr-exo }
@@ -229,9 +222,9 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
 
     !!! sol ""
 
-        <strong>Solution.</strong> En développant et en regroupant les termes,
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>展开并合并同类项，
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
@@ -240,9 +233,9 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
         =1-X^n.
         \]
 
-        Les termes intermédiaires se télescopent (se compensent deux à deux). Donc
+        Donc
 
-        中间各项两两相消（télescopage）。因此
+        因此
         {: .zh }
 
         \[
@@ -257,22 +250,31 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
 
     !!! sol ""
 
-        <strong>Solution.</strong> En substituant \(X=N\) dans l'identité précédente,
+        <strong>Solution.</strong> En évaluant l'identité précédente en \(X=N\), on obtient
 
-        <strong>解答。</strong>在上式中令 \(X=N\)，
+        <strong>解答。</strong>在上式中令 \(X=N\)，得
         {: .zh }
 
         \[
-        (I_n-N)\left(I_n+N+\cdots+N^{n-1}\right)=I_n-N^n=I_n,
+        (I_n-N)\sum_{k=0}^{n-1}N^k=I_n-N^n=I_n,
         \]
 
-        car \(N^n=0_n\). Les deux facteurs sont des polynômes en \(N\), donc ils commutent ; le produit dans l'autre ordre vaut également \(I_n\). Ainsi \(I_n-N\) est inversible et
+        car \(N^n=0_n\). Comme \(I_n\) et \(N\) commutent, on a aussi
 
-        因为 \(N^n=0_n\)。两个因子都是 \(N\) 的多项式，故可交换；反序乘积也等于 \(I_n\)。因此 \(I_n-N\) 可逆，且
+        因为 \(N^n=0_n\)。由于 \(I_n\) 与 \(N\) 可交换，还有
         {: .zh }
 
         \[
-        \boxed{(I_n-N)^{-1}=I_n+N+N^2+\cdots+N^{n-1}=\sum_{k=0}^{n-1}N^k.}
+        \left(\sum_{k=0}^{n-1}N^k\right)(I_n-N)=I_n.
+        \]
+
+        Ainsi \(I_n-N\) est inversible et
+
+        因此 \(I_n-N\) 可逆，且
+        {: .zh }
+
+        \[
+        \boxed{(I_n-N)^{-1}=\sum_{k=0}^{n-1}N^k.}
         \]
 
 3. Soit \(M\) la matrice suivante :
@@ -293,18 +295,18 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
 
     !!! sol ""
 
-        <strong>Solution.</strong> Écrivons \(M=I_4+N\) avec
+        <strong>Solution.</strong> On écrit \(M=I_4-(-N)\), avec
 
-        <strong>解答。</strong>将 \(M\) 写成 \(M=I_4+N\)，其中
+        <strong>解答。</strong>写成 \(M=I_4-(-N)\)，其中
         {: .zh }
 
         \[
         N=\begin{pmatrix}0&1&1&1\\0&0&1&1\\0&0&0&1\\0&0&0&0\end{pmatrix}.
         \]
 
-        La matrice \(N\) est strictement triangulaire supérieure, donc nilpotente ; un calcul direct donne
+        La matrice \(N\) est strictement triangulaire supérieure, donc nilpotente. On calcule
 
-        \(N\) 为严格上三角矩阵，故幂零；直接计算得
+        \(N\) 是严格上三角矩阵，故幂零。计算得
         {: .zh }
 
         \[
@@ -312,23 +314,22 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
         \qquad
         N^3=\begin{pmatrix}0&0&0&1\\0&0&0&0\\0&0&0&0\\0&0&0&0\end{pmatrix},
         \qquad
-        N^4=0_4.
+        N^4=0_n.
         \]
 
-        Comme \(M=I_4-(-N)\), la question 2 appliquée à \(-N\) donne
+        D'après la question précédente,
 
-        由于 \(M=I_4-(-N)\)，对 \(-N\) 应用第 2 问得
+        由上一问，
         {: .zh }
 
         \[
-        M^{-1}=I_4-N+N^2-N^3
-        =\begin{pmatrix}
-        1&-1&0&0\\
-        0&1&-1&0\\
-        0&0&1&-1\\
-        0&0&0&1
-        \end{pmatrix}.
+        M^{-1}=I_4-N+N^2-N^3.
         \]
+
+        Donc
+
+        因此
+        {: .zh }
 
         \[
         \boxed{M^{-1}=
@@ -337,17 +338,12 @@ Soit \(N\in\mathcal{M}_n(\mathbb{R})\) une matrice nilpotente, c'est-à-dire tel
         0&1&-1&0\\
         0&0&1&-1\\
         0&0&0&1
-        \end{pmatrix}}
+        \end{pmatrix}.}
         \]
-
-        On vérifie directement que \(MM^{-1}=I_4\).
-
-        可直接验证 \(MM^{-1}=I_4\)。
-        {: .zh }
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
-<p class="exo-type">matrice diagonale　对角矩阵</p>
+<p class="exo-type">Matrice diagonale　对角矩阵</p>
 
 Soient
 {: .fr-exo }
@@ -383,10 +379,14 @@ Q=\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}.
         =\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}=I_3.
         \]
 
-        Comme \(P\) et \(Q\) sont des matrices carrées de même taille et que \(PQ=I_3\), \(P\) est inversible et \(P^{-1}=Q\) (on a de même \(QP=I_3\)).
+        Donc
 
-        由于 \(P\)、\(Q\) 为同阶方阵且 \(PQ=I_3\)，故 \(P\) 可逆，且 \(P^{-1}=Q\)（同样有 \(QP=I_3\)）。
+        因此
         {: .zh }
+
+        \[
+        \boxed{PQ=I_3,\qquad P^{-1}=Q.}
+        \]
 
 2. Calculer \(P^{-1}AP\) et vérifier que c'est une matrice diagonale.
     {: .fr-exo }
@@ -396,27 +396,16 @@ Q=\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}.
 
     !!! sol ""
 
-        <strong>Solution.</strong> Calculons d'abord \(AP\) :
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>先计算 \(AP\)：
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        AP=
+        P^{-1}AP=
+        \begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}
         \begin{pmatrix}5&-2&4\\2&0&2\\-2&1&-1\end{pmatrix}
         \begin{pmatrix}-1&2&-3\\0&1&-2\\1&-1&2\end{pmatrix}
-        =\begin{pmatrix}-1&4&-3\\0&2&-2\\1&-2&2\end{pmatrix}.
-        \]
-
-        puis
-
-        再算
-        {: .zh }
-
-        \[
-        P^{-1}AP=QAP
-        =\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}
-        \begin{pmatrix}-1&4&-3\\0&2&-2\\1&-2&2\end{pmatrix}
         =\begin{pmatrix}1&0&0\\0&2&0\\0&0&1\end{pmatrix}.
         \]
 
@@ -426,7 +415,7 @@ Q=\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}.
         {: .zh }
 
         \[
-        \boxed{P^{-1}AP=D=\operatorname{diag}(1,2,1).}
+        \boxed{D=\begin{pmatrix}1&0&0\\0&2&0\\0&0&1\end{pmatrix}.}
         \]
 
 3. En déduire \(A^n\) en fonction de \(n\in\mathbb{Z}\).
@@ -437,28 +426,18 @@ Q=\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}.
 
     !!! sol ""
 
-        <strong>Solution.</strong> De \(P^{-1}AP=D\) on déduit \(A=PDP^{-1}=PDQ\). Donc, pour tout \(n\in\mathbb{Z}\),
+        <strong>Solution.</strong> Comme \(P^{-1}AP=D\), on a
 
-        <strong>解答。</strong>由 \(P^{-1}AP=D\) 得 \(A=PDP^{-1}=PDQ\)。因此对一切 \(n\in\mathbb{Z}\)，
+        <strong>解答。</strong>由于 \(P^{-1}AP=D\)，有
         {: .zh }
 
         \[
-        A^n=PD^nQ=P\begin{pmatrix}1&0&0\\0&2^n&0\\0&0&1\end{pmatrix}Q.
+        A^n=PD^nP^{-1}=P\begin{pmatrix}1&0&0\\0&2^n&0\\0&0&1\end{pmatrix}P^{-1}.
         \]
 
-        Cette expression a un sens pour \(n\in\mathbb{Z}\) car \(D\) est inversible (ses coefficients diagonaux \(1,2,1\) sont non nuls). Ainsi
+        Un calcul donne, pour tout \(n\in\mathbb{Z}\),
 
-        由于 \(D\) 可逆（其对角系数 \(1,2,1\) 均非零），该表达式对 \(n\in\mathbb{Z}\) 有意义。因此
-        {: .zh }
-
-        \[
-        \boxed{A^n=P\begin{pmatrix}1&0&0\\0&2^n&0\\0&0&1\end{pmatrix}Q
-        \qquad(n\in\mathbb{Z}).}
-        \]
-
-        Sous forme explicite,
-
-        显式地，
+        计算得，对一切 \(n\in\mathbb{Z}\)，
         {: .zh }
 
         \[
@@ -467,17 +446,17 @@ Q=\begin{pmatrix}0&1&1\\2&-1&2\\1&-1&1\end{pmatrix}.
         2^{n+2}-3 & 2-2^{n+1} & 2^{n+2}-4\\[2pt]
         2^{n+1}-2 & 2-2^n & 2^{n+1}-2\\[2pt]
         2-2^{n+1} & 2^n-1 & 3-2^{n+1}
-        \end{pmatrix}\qquad(n\in\mathbb{Z}).}
+        \end{pmatrix}.}
         \]
 
-        Vérification : pour \(n=0\) on retrouve \(I_3\) ; pour \(n=1\) on retrouve \(A\).
+        En particulier, pour \(n=0\), on retrouve bien \(I_3\).
 
-        验证：当 \(n=0\) 时得 \(I_3\)；当 \(n=1\) 时得 \(A\)。
+        特别地，当 \(n=0\) 时确实得到 \(I_3\)。
         {: .zh }
 
 ### Exercice 5 <span class="heading-zh">练习 5</span>
 
-<p class="exo-type">matrice à paramètres　含参数的矩阵</p>
+<p class="exo-type">Matrice à paramètres　含参数的矩阵</p>
 
 Soit \(U\) la matrice suivante :
 {: .fr-exo }
@@ -503,10 +482,14 @@ On considère \(A=aI_3+bU\) avec \((a,b)\in\mathbb{R}^2\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme toutes les colonnes de \(U\) sont égales à \((1,1,1)^T\), chaque coefficient de \(U^2\) vaut \(1\cdot1+1\cdot1+1\cdot1=3\), donc \(U^2=3U\).
+        <strong>Solution.</strong> On remarque que
 
-        <strong>解答。</strong>由于 \(U\) 的各列都等于 \((1,1,1)^T\)，\(U^2\) 的每个系数都等于 \(1\cdot1+1\cdot1+1\cdot1=3\)，故 \(U^2=3U\)。
+        <strong>解答。</strong>注意
         {: .zh }
+
+        \[
+        U^2=3U.
+        \]
 
         Par récurrence, pour tout \(p\geqslant1\),
 
@@ -517,6 +500,15 @@ On considère \(A=aI_3+bU\) avec \((a,b)\in\mathbb{R}^2\).
         \boxed{U^p=3^{p-1}U.}
         \]
 
+        En effet, si \(U^p=3^{p-1}U\), alors
+
+        事实上，若 \(U^p=3^{p-1}U\)，则
+        {: .zh }
+
+        \[
+        U^{p+1}=U^pU=3^{p-1}U^2=3^{p-1}\cdot3U=3^pU.
+        \]
+
 2. Trouver \((\alpha,\beta)\in\mathbb{R}^2\) tel que \(A^2=\alpha A+\beta I_3\).
     {: .fr-exo }
 
@@ -525,28 +517,45 @@ On considère \(A=aI_3+bU\) avec \((a,b)\in\mathbb{R}^2\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme \(I_3\) et \(U\) commutent,
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>由于 \(I_3\) 与 \(U\) 可交换，
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        A^2=(aI_3+bU)^2=a^2I_3+2abU+b^2U^2
-        =a^2I_3+(2ab+3b^2)U.
+        A^2=(aI_3+bU)^2=a^2I_3+2abU+b^2U^2=a^2I_3+(2ab+3b^2)U.
         \]
 
-        On cherche \((\alpha,\beta)\) tel que \(A^2=\alpha A+\beta I_3\), c'est-à-dire
+        On cherche \(\alpha,\beta\) tels que
 
-        寻求 \((\alpha,\beta)\) 使 \(A^2=\alpha A+\beta I_3\)，即
+        寻求 \(\alpha,\beta\) 使
         {: .zh }
 
         \[
-        a^2I_3+(2ab+3b^2)U=(\alpha a+\beta)I_3+\alpha bU.
+        A^2=\alpha A+\beta I_3=\alpha(aI_3+bU)+\beta I_3=(\alpha a+\beta)I_3+\alpha bU.
         \]
 
-        Par identification, \(\alpha=2a+3b\) et \(\beta=a^2-\alpha a=-a(a+3b)\). On a donc, pour tout \((a,b)\in\mathbb{R}^2\),
+        Par identification,
 
-        比较系数得 \(\alpha=2a+3b\)，\(\beta=a^2-\alpha a=-a(a+3b)\)。因此对一切 \((a,b)\in\mathbb{R}^2\)，
+        比较系数得
+        {: .zh }
+
+        \[
+        \alpha b=2ab+3b^2,\qquad \alpha a+\beta=a^2.
+        \]
+
+        On peut prendre
+
+        可取
+        {: .zh }
+
+        \[
+        \boxed{\alpha=2a+3b,\qquad \beta=-a(a+3b).}
+        \]
+
+        Ainsi,
+
+        因此
         {: .zh }
 
         \[
@@ -561,43 +570,47 @@ On considère \(A=aI_3+bU\) avec \((a,b)\in\mathbb{R}^2\).
 
     !!! sol ""
 
-        <strong>Solution.</strong> L'identité précédente s'écrit
+        <strong>Solution.</strong> Si \(a(a+3b)\neq0\) alors \(A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3\) indique que \(A\) est inversible.
 
-        <strong>解答。</strong>上式可写为
+        <strong>解答。</strong>若 \(a(a+3b)\neq0\)，则 \(A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3\) 表明 \(A\) 可逆。
+        {: .zh }
+
+        Si \(a(a+3b)=0\) alors \(A\bigl(A-(2a+3b)I_3\bigr)=0_3\).
+
+        若 \(a(a+3b)=0\)，则 \(A\bigl(A-(2a+3b)I_3\bigr)=0_3\)。
+        {: .zh }
+
+        Si par l'absurde on suppose que \(A\) est inversible alors \(A=(2a+3b)I_3\) avec \(2a+3b\neq0\). Or cela implique \(b=0\) d'où \(a^2=0\), ce qui contredit \(2a+3b\neq0\).
+
+        反设 \(A\) 可逆，则 \(A=(2a+3b)I_3\) 且 \(2a+3b\neq0\)。但这推出 \(b=0\)，进而 \(a^2=0\)，与 \(2a+3b\neq0\) 矛盾。
+        {: .zh }
+
+        Ainsi \(A\) est inversible si et seulement si
+
+        因此 \(A\) 可逆当且仅当
         {: .zh }
 
         \[
-        A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3.
+        \boxed{a\neq0\quad\text{et}\quad a+3b\neq0.}
         \]
 
-        Si \(a(a+3b)\neq0\), la matrice \(A\) est inversible et
+        Sous cette condition, la relation
 
-        若 \(a(a+3b)\neq0\)，则 \(A\) 可逆，且
+        在此条件下，关系式
         {: .zh }
 
         \[
-        A^{-1}=-\frac{A-(2a+3b)I_3}{a(a+3b)}
-        =\frac{(a+3b)I_3-bU}{a(a+3b)}.
+        A\bigl(A-(2a+3b)I_3\bigr)=-a(a+3b)I_3
         \]
 
-        Réciproquement, si \(a(a+3b)=0\), montrons que \(A\) n'est pas inversible. Si \(a=0\), alors \(A=bU\) et \(U\) n'est pas inversible (par exemple \(U(1,-1,0)^T=0\)), donc \(A\) ne l'est pas non plus. Si \(a=-3b\) avec \(a\neq0\), alors \(A=b(U-3I_3)\) et \((U-3I_3)(1,1,1)^T=0\), donc \(A\) n'est pas inversible.
+        donne
 
-        反之，若 \(a(a+3b)=0\)，证明 \(A\) 不可逆。若 \(a=0\)，则 \(A=bU\)，而 \(U\) 不可逆（例如 \(U(1,-1,0)^T=0\)），故 \(A\) 也不可逆。若 \(a=-3b\) 且 \(a\neq0\)，则 \(A=b(U-3I_3)\)，且 \((U-3I_3)(1,1,1)^T=0\)，故 \(A\) 不可逆。
-        {: .zh }
-
-        Ainsi \(A\) est inversible si et seulement si \(a\neq0\) et \(a+3b\neq0\). Sous cette condition,
-
-        因此 \(A\) 可逆当且仅当 \(a\neq0\) 且 \(a+3b\neq0\)。在此条件下，
+        给出
         {: .zh }
 
         \[
-        \boxed{A^{-1}=\frac{(a+3b)I_3-bU}{a(a+3b)}
-        =\frac{1}{a(a+3b)}
-        \begin{pmatrix}
-        a+2b&-b&-b\\
-        -b&a+2b&-b\\
-        -b&-b&a+2b
-        \end{pmatrix}.}
+        \boxed{A^{-1}=\frac{(2a+3b)I_3-A}{a(a+3b)}
+        =\frac{(a+3b)I_3-bU}{a(a+3b)}.}
         \]
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"
@@ -623,7 +636,7 @@ On considère \(A=aI_3+bU\) avec \((a,b)\in\mathbb{R}^2\).
 
 ### Exercice 6 <span class="heading-zh">练习 6</span>
 
-<p class="exo-type">inverses　逆矩阵</p>
+<p class="exo-type">Inverses　逆矩阵</p>
 
 Soit \(A\in\mathcal{M}_n(\mathbb{R})\) tel que \(I_n+A\) soit inversible. On considère \(B=(I_n-A)(I_n+A)^{-1}\).
 {: .fr-exo }
@@ -639,18 +652,36 @@ Soit \(A\in\mathcal{M}_n(\mathbb{R})\) tel que \(I_n+A\) soit inversible. On con
 
     !!! sol ""
 
-        <strong>Solution.</strong> Posons \(C=I_n+A\), qui est inversible. Alors \(I_n-A=2I_n-C\), donc
+        <strong>Solution.</strong> Les matrices \(I_n-A\) et \(I_n+A\) commutent. Donc
 
-        <strong>解答。</strong>令 \(C=I_n+A\)，它可逆。则 \(I_n-A=2I_n-C\)，故
+        <strong>解答。</strong>矩阵 \(I_n-A\) 与 \(I_n+A\) 可交换。因此
         {: .zh }
 
         \[
-        (I_n-A)C^{-1}=(2I_n-C)C^{-1}=2C^{-1}-I_n=C^{-1}(2I_n-C)=C^{-1}(I_n-A).
+        (I_n-A)(I_n+A)=(I_n+A)(I_n-A).
         \]
 
-        C'est-à-dire
+        En multipliant à droite par \((I_n+A)^{-1}\), on obtient
 
-        即
+        右乘 \((I_n+A)^{-1}\)，得
+        {: .zh }
+
+        \[
+        (I_n-A)=(I_n+A)(I_n-A)(I_n+A)^{-1}.
+        \]
+
+        En multipliant à gauche par \((I_n+A)^{-1}\),
+
+        左乘 \((I_n+A)^{-1}\)，得
+        {: .zh }
+
+        \[
+        (I_n+A)^{-1}(I_n-A)=(I_n-A)(I_n+A)^{-1}.
+        \]
+
+        Donc
+
+        因此
         {: .zh }
 
         \[
@@ -665,22 +696,22 @@ Soit \(A\in\mathcal{M}_n(\mathbb{R})\) tel que \(I_n+A\) soit inversible. On con
 
     !!! sol ""
 
-        <strong>Solution.</strong> En utilisant l'expression symétrique de \(B\),
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>利用 \(B\) 的对称表达式，
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
         \begin{aligned}
         I_n+B&=I_n+(I_n-A)(I_n+A)^{-1}\\
-        &=\bigl[(I_n+A)+(I_n-A)\bigr](I_n+A)^{-1}
+        &=\bigl((I_n+A)+(I_n-A)\bigr)(I_n+A)^{-1}
         =2I_n(I_n+A)^{-1}=2(I_n+A)^{-1}.
         \end{aligned}
         \]
 
-        Comme \(I_n+A\) est inversible, \(2(I_n+A)^{-1}\) l'est aussi ; donc \(I_n+B\) est inversible et
+        Donc \(I_n+B\) est inversible et
 
-        由于 \(I_n+A\) 可逆，\(2(I_n+A)^{-1}\) 也可逆；故 \(I_n+B\) 可逆，且
+        因此 \(I_n+B\) 可逆，且
         {: .zh }
 
         \[
@@ -696,23 +727,18 @@ Soit \(A\in\mathcal{M}_n(\mathbb{R})\) tel que \(I_n+A\) soit inversible. On con
         \boxed{A=2(I_n+B)^{-1}-I_n.}
         \]
 
-        De façon équivalente, en utilisant \(I_n-B=2A(I_n+A)^{-1}\) et \(I_n+B=2(I_n+A)^{-1}\),
+        On peut aussi écrire
 
-        等价地，利用 \(I_n-B=2A(I_n+A)^{-1}\) 与 \(I_n+B=2(I_n+A)^{-1}\)，
+        也可写成
         {: .zh }
 
         \[
         \boxed{A=(I_n-B)(I_n+B)^{-1}.}
         \]
 
-        La transformation \(A\mapsto B\) est appelée transformation de Cayley.
-
-        变换 \(A\mapsto B\) 称为 Cayley 变换（transformation de Cayley）。
-        {: .zh }
-
 ### Exercice 7 <span class="heading-zh">练习 7</span>
 
-<p class="exo-type">série de matrices　矩阵级数</p>
+<p class="exo-type">Série de matrices　矩阵级数</p>
 
 Soit \(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\) telle que
 {: .fr-exo }
@@ -732,43 +758,42 @@ Soit \(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\) telle que
 
     !!! sol ""
 
-        <strong>Solution.</strong> Notons \(A^p=(a_{ij}^{(p)})\). Pour \(p=1\), on a \(a_{ij}^{(1)}=a_{ij}\), donc
+        <strong>Solution.</strong> Pour \(p=1\), on a
 
-        <strong>解答。</strong>记 \(A^p=(a_{ij}^{(p)})\)。当 \(p=1\) 时，\(a_{ij}^{(1)}=a_{ij}\)，故
+        <strong>解答。</strong>当 \(p=1\) 时，有
         {: .zh }
 
         \[
-        \max_{1\leqslant i,j\leqslant n}|a_{ij}^{(1)}|=\alpha\leqslant n\alpha=(n\alpha)^1.
+        \max_{i,j}|a_{ij}^{(1)}|=\max_{i,j}|a_{ij}|=\alpha\leqslant n\alpha=(n\alpha)^1.
         \]
 
-        Supposons la propriété vraie au rang \(p\geqslant1\). Pour tout \((i,j)\), la formule du produit matriciel donne
+        Supposons le résultat vrai au rang \(p\). Alors
 
-        设性质在第 \(p\geqslant1\) 步成立。对任意 \((i,j)\)，矩阵乘积公式给出
+        设结果在第 \(p\) 步成立。则
         {: .zh }
 
         \[
         a_{ij}^{(p+1)}=\sum_{k=1}^{n}a_{ik}^{(p)}a_{kj}.
         \]
 
-        En majorant chaque terme par \((n\alpha)^p\cdot\alpha\) et en sommant sur les \(n\) indices \(k\),
+        Donc
 
-        将每一项放大为 \((n\alpha)^p\cdot\alpha\)，再对 \(n\) 个指标 \(k\) 求和，
+        因此
         {: .zh }
 
         \[
-        |a_{ij}^{(p+1)}|
-        \leqslant\sum_{k=1}^{n}|a_{ik}^{(p)}|\,|a_{kj}|
-        \leqslant n\,(n\alpha)^p\,\alpha=(n\alpha)^{p+1}.
+        |a_{ij}^{(p+1)}|\leqslant\sum_{k=1}^{n}|a_{ik}^{(p)}|\,|a_{kj}|
+        \leqslant n(n\alpha)^p\alpha=(n\alpha)^{p+1}.
         \]
 
-        La propriété est donc vraie au rang \(p+1\). Par récurrence,
+        Ainsi,
 
-        故性质在第 \(p+1\) 步也成立。由递推，
+        于是
         {: .zh }
 
         \[
-        \boxed{\max_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p,
-        \qquad p\in\mathbb{N}^*.}
+        \boxed{\max_{1\leqslant i,j\leqslant n}|a_{ij}^{(p)}|\leqslant(n\alpha)^p
+        \qquad(p\geqslant1).}
         \]
 
 2. En déduire que \(\forall(i,j)\in[\![1,n]\!]^2\), la série \(\sum\limits_{p\geqslant0}(-1)^p a_{ij}^{(p)}\) est absolument convergente.
@@ -779,23 +804,22 @@ Soit \(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\) telle que
 
     !!! sol ""
 
-        <strong>Solution.</strong> Pour \((i,j)\) fixé, le terme général de la série s'écrit \((-1)^p a_{ij}^{(p)}\). D'après la question 1,
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>固定 \((i,j)\)，级数的通项为 \((-1)^p a_{ij}^{(p)}\)。由第 1 问，
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        |(-1)^p a_{ij}^{(p)}|=|a_{ij}^{(p)}|\leqslant(n\alpha)^p.
+        |(-1)^pa_{ij}^{(p)}|=|a_{ij}^{(p)}|\leqslant(n\alpha)^p.
         \]
 
-        Pour \(p=0\), on a \(a_{ij}^{(0)}=\delta_{ij}\), donc \(|a_{ij}^{(0)}|\leqslant1=(n\alpha)^0\) : l'inégalité vaut encore. Or \(\alpha<1/n\) par hypothèse, donc \(n\alpha<1\) et la série géométrique \(\sum(n\alpha)^p\) converge. Par comparaison, la série \(\sum(-1)^p a_{ij}^{(p)}\) est absolument convergente.
+        Or \(\alpha<1/n\), donc \(n\alpha<1\). La série géométrique \(\sum(n\alpha)^p\) converge. Par comparaison de séries à termes positifs, la série \(\sum(-1)^pa_{ij}^{(p)}\) est absolument convergente.
 
-        当 \(p=0\) 时，\(a_{ij}^{(0)}=\delta_{ij}\)，故 \(|a_{ij}^{(0)}|\leqslant1=(n\alpha)^0\)：不等式仍然成立。又由假设 \(\alpha<1/n\)，故 \(n\alpha<1\)，几何级数 \(\sum(n\alpha)^p\) 收敛。由比较判别法，级数 \(\sum(-1)^p a_{ij}^{(p)}\) 绝对收敛。
+        而 \(\alpha<1/n\)，故 \(n\alpha<1\)。几何级数 \(\sum(n\alpha)^p\) 收敛。由正项级数的比较判别法，级数 \(\sum(-1)^pa_{ij}^{(p)}\) 绝对收敛。
         {: .zh }
 
         \[
-        \boxed{\forall(i,j)\in[\![1,n]\!]^2,\qquad
-        \sum_{p\geqslant0}(-1)^p a_{ij}^{(p)}\ \text{converge absolument}.}
+        \boxed{\forall(i,j),\qquad \sum_{p\geqslant0}(-1)^pa_{ij}^{(p)}\ \text{est absolument convergente}.}
         \]
 
 3. Soit \(N\in\mathbb{N}^*\). Développer \((1+X)\sum\limits_{p=0}^{2N}(-X)^p\).
@@ -806,25 +830,19 @@ Soit \(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\) telle que
 
     !!! sol ""
 
-        <strong>Solution.</strong> En développant, les termes se télescopent :
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>展开后各项两两相消：
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
-        (1+X)\sum_{p=0}^{2N}(-X)^p
-        =\sum_{p=0}^{2N}(-X)^p+\sum_{p=0}^{2N}(-X)^{p+1}
-        =\sum_{p=0}^{2N}(-X)^p-\sum_{p=1}^{2N+1}(-X)^p,
+        (1+X)\sum_{p=0}^{2N}(-X)^p=\sum_{p=0}^{2N}(-X)^p+X\sum_{p=0}^{2N}(-X)^p.
         \]
 
-        d'où
+        Les termes intermédiaires se télescopent et il reste
 
-        故
+        中间各项两两相消，剩下
         {: .zh }
-
-        \[
-        (1+X)\sum_{p=0}^{2N}(-X)^p=1-(-X)^{2N+1}=1+X^{2N+1}.
-        \]
 
         \[
         \boxed{(1+X)\sum_{p=0}^{2N}(-X)^p=1+X^{2N+1}.}
@@ -838,49 +856,63 @@ Soit \(A=(a_{ij})\in\mathcal{M}_n(\mathbb{C})\) telle que
 
     !!! sol ""
 
-        <strong>Solution.</strong> Substituons \(X=A\) dans l'identité polynomiale de la question 3 :
+        <strong>Solution.</strong> En évaluant l'identité précédente en \(X=A\), on obtient
 
-        <strong>解答。</strong>在第 3 问的多项式恒等式中令 \(X=A\)：
+        <strong>解答。</strong>在上式中令 \(X=A\)，得
         {: .zh }
 
         \[
         (I_n+A)\sum_{p=0}^{2N}(-A)^p=I_n+A^{2N+1}.
         \]
 
-        D'après la question 1 appliquée à \(p=2N+1\), chaque coefficient de \(A^{2N+1}\) est majoré en module par \((n\alpha)^{2N+1}\), quantité qui tend vers \(0\) car \(n\alpha<1\). Donc \(A^{2N+1}\to0_n\) coefficient par coefficient.
+        Comme les coefficients de \(A^m\) sont majorés par \((n\alpha)^m\) et que \(n\alpha<1\), on a
 
-        由第 1 问应用于 \(p=2N+1\)，\(A^{2N+1}\) 的每个系数在模下都不超过 \((n\alpha)^{2N+1}\)；由于 \(n\alpha<1\)，该量趋于 \(0\)。故 \(A^{2N+1}\to0_n\)（按系数收敛）。
-        {: .zh }
-
-        La série \(\sum\limits_{p\geqslant0}(-A)^p\) converge donc coefficient par coefficient (absolument, d'après la question 2). En passant à la limite \(N\to+\infty\) dans l'identité précédente, on obtient
-
-        因此级数 \(\sum\limits_{p\geqslant0}(-A)^p\) 按系数绝对收敛（由第 2 问）。在上述恒等式中令 \(N\to+\infty\) 取极限，得
+        由于 \(A^m\) 的系数都不超过 \((n\alpha)^m\)，且 \(n\alpha<1\)，有
         {: .zh }
 
         \[
-        (I_n+A)\,S=I_n,
-        \qquad
-        S=\sum_{p=0}^{+\infty}(-A)^p=\sum_{p=0}^{+\infty}(-1)^pA^p.
+        A^{2N+1}\longrightarrow0\qquad(N\to+\infty).
         \]
 
-        Le même argument avec la somme à gauche donne \(S(I_n+A)=I_n\) (en dimension finie, l'égalité \((I_n+A)S=I_n\) suffit déjà). Ainsi \(I_n+A\) est inversible et
+        Donc
 
-        用左乘的同一论证还给出 \(S(I_n+A)=I_n\)（在有限维情形，\((I_n+A)S=I_n\) 已足够）。因此 \(I_n+A\) 可逆，且
+        因此
         {: .zh }
 
         \[
-        \boxed{(I_n+A)^{-1}=\sum_{p=0}^{+\infty}(-1)^pA^p
-        =\sum_{p=0}^{+\infty}(-A)^p.}
+        (I_n+A)\sum_{p=0}^{2N}(-A)^p\longrightarrow I_n.
         \]
 
-        Ce développement généralise la formule de la somme géométrique ; il montre que \(I_n+A\) est inversible dès que la « norme » de \(A\) est assez petite.
+        La série matricielle \(\sum_{p\geqslant0}(-A)^p\) converge absolument coefficient par coefficient. En passant à la limite,
 
-        该展开推广了几何级数求和公式；它表明只要 \(A\) 的「范数」足够小，\(I_n+A\) 就可逆。
+        矩阵级数 \(\sum_{p\geqslant0}(-A)^p\) 按系数绝对收敛。取极限得
         {: .zh }
+
+        \[
+        (I_n+A)\sum_{p=0}^{+\infty}(-A)^p=I_n.
+        \]
+
+        De même, comme \(A\) commute avec ses puissances,
+
+        同样，由于 \(A\) 与其各次幂可交换，
+        {: .zh }
+
+        \[
+        \left(\sum_{p=0}^{+\infty}(-A)^p\right)(I_n+A)=I_n.
+        \]
+
+        Ainsi \(I_n+A\) est inversible et
+
+        因此 \(I_n+A\) 可逆，且
+        {: .zh }
+
+        \[
+        \boxed{(I_n+A)^{-1}=\sum_{p=0}^{+\infty}(-A)^p=\sum_{p=0}^{+\infty}(-1)^pA^p.}
+        \]
 
 ### Exercice 8 <span class="heading-zh">练习 8</span>
 
-<p class="exo-type">inversion d'une matrice　矩阵求逆</p>
+<p class="exo-type">Inversion d'une matrice　矩阵求逆</p>
 
 Soit
 {: .fr-exo }
@@ -905,20 +937,13 @@ Calculer \(A^2\), \(A^2-I_4\) et \(A^3-A\) puis en déduire \(A^{-1}\).
 
 !!! sol ""
 
-    <strong>Solution.</strong> Un calcul direct donne
+    <strong>Solution.</strong> On calcule
 
-    <strong>解答。</strong>直接计算得
+    <strong>解答。</strong>计算得
     {: .zh }
 
     \[
     A^2=
-    \begin{pmatrix}
-    3&0&-2&2\\
-    4&-1&-2&2\\
-    4&2&-4&5\\
-    0&2&-1&2
-    \end{pmatrix}^{2}
-    =
     \begin{pmatrix}
     1&0&0&0\\
     0&1&0&0\\
@@ -927,9 +952,9 @@ Calculer \(A^2\), \(A^2-I_4\) et \(A^3-A\) puis en déduire \(A^{-1}\).
     \end{pmatrix}.
     \]
 
-    d'où
+    Donc
 
-    从而
+    因此
     {: .zh }
 
     \[
@@ -942,47 +967,64 @@ Calculer \(A^2\), \(A^2-I_4\) et \(A^3-A\) puis en déduire \(A^{-1}\).
     \end{pmatrix}.
     \]
 
-    Ensuite, en multipliant \(A^2-I_4\) par \(A\),
+    On calcule ensuite
 
-    接着，用 \(A\) 左乘 \(A^2-I_4\)，
+    接着计算
     {: .zh }
 
     \[
-    A^3-A=A(A^2-I_4)=
+    A^3-A=
     \begin{pmatrix}
     0&0&0&0\\
     0&0&0&0\\
     4&0&-2&2\\
     4&0&-2&2
-    \end{pmatrix}
-    =A^2-I_4.
+    \end{pmatrix}.
     \]
 
-    On a donc \(A^3-A^2-A+I_4=0_4\), c'est-à-dire
+    Ainsi,
 
-    因此 \(A^3-A^2-A+I_4=0_4\)，即
+    于是
     {: .zh }
 
     \[
-    A(A^2-A-I_4)=-I_4.
+    A^3-A=A^2-I_4,
     \]
 
-    En multipliant par \(-1\),
+    c'est-à-dire
 
-    两边乘以 \(-1\)，
+    即
     {: .zh }
 
     \[
-    A(I_4+A-A^2)=I_4.
+    A^3-A^2-A+I_4=0.
     \]
 
-    Ainsi \(A\) est inversible et
+    De
 
-    因此 \(A\) 可逆，且
+    由
     {: .zh }
 
     \[
-    \boxed{A^{-1}=I_4+A-A^2=
+    A(A^2-A-I_4)=-I_4
+    \]
+
+    on tire
+
+    得到
+    {: .zh }
+
+    \[
+    A^{-1}=A+I_4-A^2.
+    \]
+
+    Finalement,
+
+    最终
+    {: .zh }
+
+    \[
+    \boxed{A^{-1}=
     \begin{pmatrix}
     3&0&-2&2\\
     4&-1&-2&2\\
@@ -990,11 +1032,6 @@ Calculer \(A^2\), \(A^2-I_4\) et \(A^3-A\) puis en déduire \(A^{-1}\).
     -4&2&1&0
     \end{pmatrix}.}
     \]
-
-    Vérification : le produit \(A(I_4+A-A^2)\) redonne bien \(I_4\). On peut aussi remarquer que l'identité \(A^3-A^2-A+I_4=0_4\) se factorise en \((A-I_4)^2(A+I_4)=0_4\).
-
-    验证：乘积 \(A(I_4+A-A^2)\) 确实等于 \(I_4\)。还可注意恒等式 \(A^3-A^2-A+I_4=0_4\) 可分解为 \((A-I_4)^2(A+I_4)=0_4\)。
-    {: .zh }
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"
 
