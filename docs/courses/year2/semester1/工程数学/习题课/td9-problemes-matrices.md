@@ -19,7 +19,7 @@ comments: true
 
 ### Exercice 1 <span class="heading-zh">练习 1</span>
 
-<p class="exo-type">matrices 2×2　2×2 矩阵</p>
+<p class="exo-type">Matrices 2×2　2×2 矩阵</p>
 
 On considère \(M=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\mathcal{M}_2(\mathbb{R})\) telle que \(\delta=ad-bc<0\).
 {: .fr-exo }
@@ -41,43 +41,45 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> On calcule \(M^2\), puis on forme \(P(M)=M^2-\tau M+\delta I_2\) coefficient par coefficient.
+        <strong>Solution.</strong> On calcule directement :
 
-        <strong>解答。</strong>先计算 \(M^2\)，再逐系数计算 \(P(M)=M^2-\tau M+\delta I_2\)。
-
-        \[
-        M^2=
-        \begin{pmatrix}
-        a^2+bc & ab+bd\\
-        ac+cd & bc+d^2
-        \end{pmatrix}.
-        \]
-
-        En développant chaque coefficient,
-
-        展开每个系数，
+        <strong>解答。</strong>直接计算：
         {: .zh }
 
         \[
-        \begin{aligned}
-        P(M)&=M^2-(a+d)M+(ad-bc)I_2\\
-        &=
-        \begin{pmatrix}a^2+bc & ab+bd\\ ac+cd & bc+d^2\end{pmatrix}
-        -(a+d)\begin{pmatrix}a&b\\c&d\end{pmatrix}
-        +(ad-bc)\begin{pmatrix}1&0\\0&1\end{pmatrix}\\
-        &=
-        \begin{pmatrix}
-        a^2+bc-a^2-ad+ad-bc & ab+bd-ab-bd\\
-        ac+cd-ac-cd & bc+d^2-ad-d^2+ad-bc
-        \end{pmatrix}\\
-        &=
-        \begin{pmatrix}0&0\\0&0\end{pmatrix}=O_2.
-        \end{aligned}
+        M^2=\begin{pmatrix}a^2+bc&ab+bd\\ac+cd&bc+d^2\end{pmatrix}.
         \]
 
-        On peut aussi reconnaître l'identité de Cayley–Hamilton pour une matrice \(2\times2\) : \(M^2-(\operatorname{tr}M)M+(\det M)I_2=O_2\), avec \(\operatorname{tr}M=\tau\) et \(\det M=\delta\).
+        D'une part,
 
-        也可识别为 \(2\times2\) 矩阵的 Cayley–Hamilton 恒等式：\(M^2-(\operatorname{tr}M)M+(\det M)I_2=O_2\)，其中 \(\operatorname{tr}M=\tau\)、\(\det M=\delta\)。
+        一方面，
+        {: .zh }
+
+        \[
+        \tau M=(a+d)M=\begin{pmatrix}a^2+ad&ab+bd\\ac+cd&ad+d^2\end{pmatrix},
+        \]
+
+        et
+
+        且
+        {: .zh }
+
+        \[
+        \delta I_2=(ad-bc)I_2=\begin{pmatrix}ad-bc&0\\0&ad-bc\end{pmatrix}.
+        \]
+
+        Donc
+
+        因此
+        {: .zh }
+
+        \[
+        M^2-\tau M+\delta I_2=\begin{pmatrix}0&0\\0&0\end{pmatrix}.
+        \]
+
+        Ainsi,
+
+        于是
         {: .zh }
 
         \[
@@ -92,28 +94,32 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> Les réels \(\lambda\) et \(\mu\) cherchés sont les racines du polynôme \(x^2-\tau x+\delta\), dont le discriminant vaut
+        <strong>Solution.</strong> Les réels \(\lambda\) et \(\mu\) cherchés sont les racines du polynôme \(X^2-\tau X+\delta\). Son discriminant vaut
 
-        <strong>解答。</strong>所求实数 \(\lambda,\mu\) 是多项式 \(x^2-\tau x+\delta\) 的根，其判别式为
+        <strong>解答。</strong>所求实数 \(\lambda,\mu\) 是多项式 \(X^2-\tau X+\delta\) 的根。其判别式为
         {: .zh }
 
         \[
         \Delta=\tau^2-4\delta.
         \]
 
-        Comme \(\delta<0\), on a \(-4\delta>0\), donc \(\Delta=\tau^2-4\delta>0\) : le polynôme admet deux racines réelles distinctes
+        Or \(\delta<0\), donc \(-4\delta>0\), et par suite
 
-        由于 \(\delta<0\)，有 \(-4\delta>0\)，故 \(\Delta=\tau^2-4\delta>0\)：多项式有两个互异实根
+        由于 \(\delta<0\)，故 \(-4\delta>0\)，从而
         {: .zh }
 
         \[
-        \boxed{\lambda=\frac{\tau+\sqrt{\Delta}}{2},\qquad \mu=\frac{\tau-\sqrt{\Delta}}{2},\qquad \Delta=\tau^2-4\delta>0.}
+        \Delta=\tau^2-4\delta>0.
         \]
 
-        Par les relations entre coefficients et racines, elles vérifient bien \(\lambda+\mu=\tau\) et \(\lambda\mu=\delta\). De plus \(\lambda\neq\mu\) car \(\sqrt{\Delta}>0\).
+        Le polynôme admet donc deux racines réelles distinctes \(\lambda\) et \(\mu\), et l'on a
 
-        由根与系数的关系，它们确实满足 \(\lambda+\mu=\tau\)、\(\lambda\mu=\delta\)。又因 \(\sqrt{\Delta}>0\)，故 \(\lambda\neq\mu\)。
+        因此该多项式有两个互异实根 \(\lambda\) 与 \(\mu\)，且
         {: .zh }
+
+        \[
+        \boxed{\lambda+\mu=\tau,\qquad \lambda\mu=\delta,\qquad \lambda\neq\mu.}
+        \]
 
 3. Par la suite, on considère \(A=M-\lambda I_2\) et \(B=M-\mu I_2\). Montrer que \(AB=O_2\). Les matrices \(A\) ou \(B\) sont-elles inversibles ?
     {: .fr-exo }
@@ -123,9 +129,9 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> Par distributivité, et comme \(I_2\) commute avec \(M\),
+        <strong>Solution.</strong> On a
 
-        <strong>解答。</strong>由分配律，且 \(I_2\) 与 \(M\) 可交换，
+        <strong>解答。</strong>有
         {: .zh }
 
         \[
@@ -133,33 +139,54 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
         =M^2-\tau M+\delta I_2=P(M)=O_2.
         \]
 
-        Pour l'inversibilité, le polynôme caractéristique de \(M\) est
+        Donc
 
-        关于可逆性，\(M\) 的特征多项式为
+        因此
         {: .zh }
 
         \[
-        \det(M-xI_2)=x^2-\tau x+\delta=P(x).
+        \boxed{AB=O_2.}
         \]
 
-        Comme \(P(\lambda)=P(\mu)=0\), on en déduit
+        Montrons que \(A\) n'est pas inversible. Supposons \(A\) inversible. Alors, en multipliant \(AB=O_2\) à gauche par \(A^{-1}\), on obtient \(B=O_2\). Donc
 
-        由于 \(P(\lambda)=P(\mu)=0\)，可得
+        证明 \(A\) 不可逆。设 \(A\) 可逆，则在 \(AB=O_2\) 左边乘以 \(A^{-1}\)，得 \(B=O_2\)。于是
         {: .zh }
 
         \[
-        \det A=\det(M-\lambda I_2)=P(\lambda)=0,
-        \qquad
-        \det B=\det(M-\mu I_2)=P(\mu)=0.
+        M-\mu I_2=O_2,
         \]
 
-        Ainsi \(A\) et \(B\) ne sont pas inversibles. Elles sont de plus non nulles : si \(A=O_2\), alors \(M=\lambda I_2\) et \(\delta=\lambda^2\geqslant0\) ; si \(B=O_2\), alors \(M=\mu I_2\) et \(\delta=\mu^2\geqslant0\) ; dans les deux cas on contredit \(\delta<0\).
+        c'est-à-dire \(M=\mu I_2\). Mais alors
 
-        因此 \(A\) 与 \(B\) 都不可逆。它们还都非零：若 \(A=O_2\)，则 \(M=\lambda I_2\)，从而 \(\delta=\lambda^2\geqslant0\)；若 \(B=O_2\)，则 \(M=\mu I_2\)，从而 \(\delta=\mu^2\geqslant0\)；两种情形都与 \(\delta<0\) 矛盾。
+        即 \(M=\mu I_2\)。但此时
         {: .zh }
 
         \[
-        \boxed{AB=O_2,\qquad A\ \text{et}\ B\ \text{ne sont pas inversibles (et sont non nulles).}}
+        \delta=\mu^2\geqslant0,
+        \]
+
+        ce qui contredit \(\delta<0\). Donc \(A\) n'est pas inversible.
+
+        这与 \(\delta<0\) 矛盾。故 \(A\) 不可逆。
+        {: .zh }
+
+        De même, si \(B\) était inversible, alors \(A=O_2\), donc \(M=\lambda I_2\), et
+
+        同样，若 \(B\) 可逆，则 \(A=O_2\)，故 \(M=\lambda I_2\)，且
+        {: .zh }
+
+        \[
+        \delta=\lambda^2\geqslant0,
+        \]
+
+        ce qui est encore impossible. Donc \(B\) n'est pas inversible.
+
+        这仍不可能。故 \(B\) 不可逆。
+        {: .zh }
+
+        \[
+        \boxed{A\ \text{et}\ B\ \text{ne sont pas inversibles.}}
         \]
 
 4. Montrer que \(\forall n\in\mathbb{N}^*\), \(A^n=(\mu-\lambda)^{n-1}A\). Déterminer une expression similaire pour \(B^n\), \(\forall n\in\mathbb{N}^*\).
@@ -170,31 +197,49 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> D'après \(AB=O_2\) et \(M=A+\lambda I_2\),
+        <strong>Solution.</strong> De \(AB=O_2\), on déduit
 
-        <strong>解答。</strong>由 \(AB=O_2\) 及 \(M=A+\lambda I_2\)，
+        <strong>解答。</strong>由 \(AB=O_2\)，推出
         {: .zh }
 
         \[
-        O_2=AB=A(M-\mu I_2)=A\bigl(A+(\lambda-\mu)I_2\bigr)=A^2+(\lambda-\mu)A,
+        A(M-\mu I_2)=O_2,
         \]
 
-        donc \(A^2=(\mu-\lambda)A\). On montre par récurrence sur \(n\geqslant1\) que \(A^n=(\mu-\lambda)^{n-1}A\) : la propriété est vraie pour \(n=1\), et si \(A^n=(\mu-\lambda)^{n-1}A\), alors
+        donc
 
-        故 \(A^2=(\mu-\lambda)A\)。对 \(n\geqslant1\) 归纳证明 \(A^n=(\mu-\lambda)^{n-1}A\)：\(n=1\) 时成立；若 \(A^n=(\mu-\lambda)^{n-1}A\)，则
+        故
         {: .zh }
 
         \[
-        A^{n+1}=A\cdot A^n=(\mu-\lambda)^{n-1}A^2=(\mu-\lambda)^{n}A.
+        AM=\mu A.
         \]
 
-        De même, \(BA=O_2\) donne \(B(M-\lambda I_2)=O_2\), d'où \(B^2=(\lambda-\mu)B\), puis par récurrence
+        Ainsi,
 
-        同样，由 \(BA=O_2\) 得 \(B(M-\lambda I_2)=O_2\)，从而 \(B^2=(\lambda-\mu)B\)，再归纳得
+        于是
         {: .zh }
 
         \[
-        \boxed{\forall n\in\mathbb{N}^*,\qquad A^n=(\mu-\lambda)^{n-1}A,\qquad B^n=(\lambda-\mu)^{n-1}B.}
+        A^2=A(M-\lambda I_2)=AM-\lambda A=(\mu-\lambda)A.
+        \]
+
+        Par récurrence, pour tout \(n\geqslant1\),
+
+        由递推，对一切 \(n\geqslant1\)，
+        {: .zh }
+
+        \[
+        \boxed{A^n=(\mu-\lambda)^{n-1}A.}
+        \]
+
+        De même, en échangeant \(\lambda\) et \(\mu\),
+
+        同样，交换 \(\lambda\) 与 \(\mu\)，
+        {: .zh }
+
+        \[
+        \boxed{B^n=(\lambda-\mu)^{n-1}B\qquad(n\geqslant1).}
         \]
 
 5. Trouver \(\alpha,\beta\in\mathbb{R}\) tels que \(M=\alpha A+\beta B\). On exprimera \(\alpha\) et \(\beta\) en fonction de \(\lambda\) et \(\mu\).
@@ -205,32 +250,32 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> En remplaçant \(A\) et \(B\) par leurs expressions,
+        <strong>Solution.</strong> On cherche \(\alpha,\beta\) tels que
 
-        <strong>解答。</strong>将 \(A\)、\(B\) 的表达式代入，
+        <strong>解答。</strong>寻求 \(\alpha,\beta\) 使
         {: .zh }
 
         \[
-        M=\alpha(M-\lambda I_2)+\beta(M-\mu I_2)=(\alpha+\beta)M-(\alpha\lambda+\beta\mu)I_2.
+        M=\alpha(M-\lambda I_2)+\beta(M-\mu I_2).
         \]
 
-        Comme \(M\) n'est pas une matrice scalaire (sinon \(M=cI_2\) et \(\delta=c^2\geqslant0\)), les matrices \(M\) et \(I_2\) sont linéairement indépendantes. Par identification,
+        En identifiant,
 
-        由于 \(M\) 不是数量矩阵（否则 \(M=cI_2\)，\(\delta=c^2\geqslant0\)），\(M\) 与 \(I_2\) 线性无关。比较系数得
+        比较系数得
         {: .zh }
 
         \[
         \alpha+\beta=1,\qquad \alpha\lambda+\beta\mu=0.
         \]
 
-        On résout ce système : \(\beta=-\dfrac{\lambda}{\mu-\lambda}\) et \(\alpha=1-\beta=\dfrac{\mu}{\mu-\lambda}\).
+        On obtient
 
-        解此方程组：\(\beta=-\dfrac{\lambda}{\mu-\lambda}\)，\(\alpha=1-\beta=\dfrac{\mu}{\mu-\lambda}\)。
+        解得
         {: .zh }
 
         \[
-        \boxed{\alpha=\frac{\mu}{\mu-\lambda},\qquad \beta=-\frac{\lambda}{\mu-\lambda},\qquad
-        M=\frac{\mu A-\lambda B}{\mu-\lambda}.}
+        \boxed{\alpha=\frac{\mu}{\mu-\lambda},\qquad
+        \beta=\frac{\lambda}{\lambda-\mu}.}
         \]
 
 6. En utilisant le binôme de Newton, montrer que \(\forall n\in\mathbb{N}^*\), \(M^n=(\alpha A)^n+(\beta B)^n\).
@@ -241,22 +286,22 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> Comme \(AB=BA=O_2\), les matrices \(A\) et \(B\) commutent. La formule du binôme de Newton s'applique :
+        <strong>Solution.</strong> Comme \(A\) et \(B\) commutent et que \(AB=O_2\), la formule du binôme donne
 
-        <strong>解答。</strong>由于 \(AB=BA=O_2\)，\(A\) 与 \(B\) 可交换，故牛顿二项式公式适用：
+        <strong>解答。</strong>由于 \(A\) 与 \(B\) 可交换且 \(AB=O_2\)，二项式公式给出
         {: .zh }
 
         \[
-        (\alpha A+\beta B)^n=\sum_{k=0}^{n}\binom{n}{k}(\alpha A)^k(\beta B)^{n-k}.
+        M^n=(\alpha A+\beta B)^n=\sum_{k=0}^{n}\binom{n}{k}(\alpha A)^k(\beta B)^{n-k}.
         \]
 
-        Pour \(1\leqslant k\leqslant n-1\), le terme contient le produit \(A^kB^{n-k}=A^{k-1}(AB)B^{n-k-1}=O_2\). Seuls subsistent les termes \(k=0\) et \(k=n\) :
+        Tous les termes avec \(1\leqslant k\leqslant n-1\) contiennent un facteur \(AB\) et sont donc nuls. Il reste
 
-        当 \(1\leqslant k\leqslant n-1\) 时，该项含乘积 \(A^kB^{n-k}=A^{k-1}(AB)B^{n-k-1}=O_2\)。因此只剩 \(k=0\) 与 \(k=n\) 两项：
+        一切满足 \(1\leqslant k\leqslant n-1\) 的项都含有因子 \(AB\)，故为零。剩下
         {: .zh }
 
         \[
-        \boxed{\forall n\in\mathbb{N}^*,\qquad M^n=(\alpha A+\beta B)^n=(\alpha A)^n+(\beta B)^n.}
+        \boxed{M^n=(\alpha A)^n+(\beta B)^n=\alpha^nA^n+\beta^nB^n.}
         \]
 
 7. En déduire que, pour tout \(n\geqslant1\), \(M^n\) est de la forme \(x_nM+y_nI_2\) où les réels \(x_n,y_n\) s'expriment en fonction de \(\lambda\), \(\mu\) et \(n\).
@@ -267,9 +312,9 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
 
     !!! sol ""
 
-        <strong>Solution.</strong> En combinant les questions 4 et 6,
+        <strong>Solution.</strong> D'après les questions précédentes,
 
-        <strong>解答。</strong>结合第 4、6 问，
+        <strong>解答。</strong>由前几问，
         {: .zh }
 
         \[
@@ -282,20 +327,7 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
         {: .zh }
 
         \[
-        \alpha^n(\mu-\lambda)^{n-1}
-        =\left(\frac{\mu}{\mu-\lambda}\right)^n(\mu-\lambda)^{n-1}
-        =\frac{\mu^n}{\mu-\lambda},
-        \]
-
-        et, comme \((\lambda-\mu)^{n-1}=(-1)^{n-1}(\mu-\lambda)^{n-1}\),
-
-        且由于 \((\lambda-\mu)^{n-1}=(-1)^{n-1}(\mu-\lambda)^{n-1}\)，
-        {: .zh }
-
-        \[
-        \beta^n(\lambda-\mu)^{n-1}
-        =\left(-\frac{\lambda}{\mu-\lambda}\right)^n(\lambda-\mu)^{n-1}
-        =-\frac{\lambda^n}{\mu-\lambda}.
+        A=M-\lambda I_2,\qquad B=M-\mu I_2.
         \]
 
         Donc
@@ -304,40 +336,50 @@ Soit le réel \(\tau=a+d\) et la fonction polynomiale \(P:x\mapsto x^2-\tau x+\d
         {: .zh }
 
         \[
-        M^n=\frac{\mu^nA-\lambda^nB}{\mu-\lambda}
-        =\frac{\mu^n(M-\lambda I_2)-\lambda^n(M-\mu I_2)}{\mu-\lambda}.
+        M^n=x_nM+y_nI_2,
         \]
 
-        En regroupant les termes en \(M\) et en \(I_2\),
+        avec
 
-        合并 \(M\) 与 \(I_2\) 的项，
+        其中
         {: .zh }
 
         \[
-        M^n=\frac{\mu^n-\lambda^n}{\mu-\lambda}M
-        +\frac{\lambda^n\mu-\lambda\mu^n}{\mu-\lambda}I_2.
+        x_n=\alpha^n(\mu-\lambda)^{n-1}+\beta^n(\lambda-\mu)^{n-1},
         \]
 
-        Comme \(\lambda\mu=\delta\), on obtient, pour tout \(n\geqslant1\),
+        et
 
-        由于 \(\lambda\mu=\delta\)，对一切 \(n\geqslant1\) 得到
+        且
         {: .zh }
 
         \[
-        \boxed{
-        M^n=x_nM+y_nI_2,\qquad
-        x_n=\frac{\mu^n-\lambda^n}{\mu-\lambda},\qquad
-        y_n=\frac{\delta\left(\lambda^{n-1}-\mu^{n-1}\right)}{\mu-\lambda}.}
+        y_n=-\lambda\alpha^n(\mu-\lambda)^{n-1}-\mu\beta^n(\lambda-\mu)^{n-1}.
         \]
 
-        Vérification : pour \(n=1\), \(x_1=1\) et \(y_1=0\) ; pour \(n=2\), \(x_2=\tau\) et \(y_2=-\delta\), ce qui redonne \(M^2=\tau M-\delta I_2\).
+        Avec \(\alpha=\dfrac{\mu}{\mu-\lambda}\) et \(\beta=\dfrac{\lambda}{\lambda-\mu}\), on obtient
 
-        验证：\(n=1\) 时 \(x_1=1\)、\(y_1=0\)；\(n=2\) 时 \(x_2=\tau\)、\(y_2=-\delta\)，正是 \(M^2=\tau M-\delta I_2\)。
+        代入 \(\alpha=\dfrac{\mu}{\mu-\lambda}\) 与 \(\beta=\dfrac{\lambda}{\lambda-\mu}\)，得
         {: .zh }
+
+        \[
+        \boxed{x_n=\frac{\lambda^n-\mu^n}{\lambda-\mu},\qquad
+        y_n=\frac{\lambda\mu^n-\mu\lambda^n}{\lambda-\mu}.}
+        \]
+
+        Ainsi,
+
+        于是
+        {: .zh }
+
+        \[
+        \boxed{M^n=\frac{\lambda^n-\mu^n}{\lambda-\mu}\,M
+        +\frac{\lambda\mu^n-\mu\lambda^n}{\lambda-\mu}\,I_2\qquad(n\geqslant1).}
+        \]
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
 
-<p class="exo-type">équation matricielle　矩阵方程</p>
+<p class="exo-type">Équation sur les matrices　矩阵方程</p>
 
 On veut résoudre l'équation matricielle
 {: .fr-exo }
@@ -363,10 +405,14 @@ où on fixe l'entier \(n\geqslant2\), la matrice \(U=\begin{pmatrix}1&1\\1&1\end
 
     !!! sol ""
 
-        <strong>Solution.</strong> L'équation ne fait intervenir que des puissances de \(X\) et la matrice \(U\in\mathcal{M}_2(\mathbb{R})\). Pour que \(X^{n+1}\) et \(X^n\) soient définies, \(X\) doit être une matrice carrée ; leur somme, qui a la taille de \(X\), doit être égale à \(U\), donc \(X\in\mathcal{M}_2(\mathbb{R})\).
+        <strong>Solution.</strong> La matrice \(X\) doit être carrée pour que \(X^n\) et \(X^{n+1}\) soient définies. Si \(X\in\mathcal{M}_p(\mathbb{R})\), alors \(X^{n+1}+X^n\) est une matrice \(p\times p\). Or cette matrice est égale à \(U\in\mathcal{M}_2(\mathbb{R})\). Donc \(p=2\), c'est-à-dire
 
-        <strong>解答。</strong>方程只涉及 \(X\) 的幂与矩阵 \(U\in\mathcal{M}_2(\mathbb{R})\)。要使 \(X^{n+1}\)、\(X^n\) 有定义，\(X\) 必须是方阵；而它们的和与 \(X\) 同阶，又必须等于 \(U\)，故 \(X\in\mathcal{M}_2(\mathbb{R})\)。
+        <strong>解答。</strong>要使 \(X^n\) 与 \(X^{n+1}\) 有定义，\(X\) 必须是方阵。若 \(X\in\mathcal{M}_p(\mathbb{R})\)，则 \(X^{n+1}+X^n\) 是 \(p\times p\) 矩阵。而该矩阵等于 \(U\in\mathcal{M}_2(\mathbb{R})\)。故 \(p=2\)，即
         {: .zh }
+
+        \[
+        \boxed{X\in\mathcal{M}_2(\mathbb{R}).}
+        \]
 
 2. Soient \(P=\begin{pmatrix}1&1\\1&-1\end{pmatrix}\) et \(D=\begin{pmatrix}2&0\\0&0\end{pmatrix}\). On note \(\mathcal{S}'_n\) l'ensemble des solutions de
     {: .fr-exo }
@@ -378,101 +424,126 @@ où on fixe l'entier \(n\geqslant2\), la matrice \(U=\begin{pmatrix}1&1\\1&1\end
     (E'_n)\quad Y^{n+1}+Y^n=D
     \]
 
-    <strong>(a)</strong> Calculer \(P^2\). En déduire que \(P\) est inversible et donner son inverse.
-    {: .fr-exo }
+    1. Calculer \(P^2\). En déduire que \(P\) est inversible et donner son inverse.
+        {: .fr-exo }
 
-    <strong>(a)</strong> 计算 \(P^2\)。由此推出 \(P\) 可逆并求出其逆。
-    {: .zh }
-
-    !!! sol ""
-
-        <strong>Solution.</strong>
-
-        <strong>解答。</strong>
+        计算 \(P^2\)。由此推出 \(P\) 可逆并求出其逆。
         {: .zh }
 
-        \[
-        P^2=
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        =
-        \begin{pmatrix}2&0\\0&2\end{pmatrix}
-        =2I_2.
-        \]
+        !!! sol ""
 
-        On en déduit \(P\cdot\frac12P=I_2=\frac12P\cdot P\), donc \(P\) est inversible et
+            <strong>Solution.</strong> On calcule
 
-        由此 \(P\cdot\frac12P=I_2=\frac12P\cdot P\)，故 \(P\) 可逆，且
+            <strong>解答。</strong>计算得
+            {: .zh }
+
+            \[
+            P^2=\begin{pmatrix}1&1\\1&-1\end{pmatrix}
+            \begin{pmatrix}1&1\\1&-1\end{pmatrix}
+            =\begin{pmatrix}2&0\\0&2\end{pmatrix}=2I_2.
+            \]
+
+            Donc
+
+            因此
+            {: .zh }
+
+            \[
+            \boxed{P^{-1}=\frac12P.}
+            \]
+
+            En particulier, \(P\) est inversible.
+
+            特别地，\(P\) 可逆。
+            {: .zh }
+
+    2. Calculer \(P^{-1}UP\).
+        {: .fr-exo }
+
+        计算 \(P^{-1}UP\)。
         {: .zh }
 
-        \[
-        \boxed{P^{-1}=\frac12P=
-        \begin{pmatrix}\frac12&\frac12\\[3pt]\frac12&-\frac12\end{pmatrix}.}
-        \]
+        !!! sol ""
 
-    <strong>(b)</strong> Calculer \(P^{-1}UP\).
-    {: .fr-exo }
+            <strong>Solution.</strong> On a
 
-    <strong>(b)</strong> 计算 \(P^{-1}UP\)。
-    {: .zh }
+            <strong>解答。</strong>有
+            {: .zh }
 
-    !!! sol ""
+            \[
+            P^{-1}UP=\frac12PUP.
+            \]
 
-        <strong>Solution.</strong> En utilisant \(P^{-1}=\frac12P\),
+            Or
 
-        <strong>解答。</strong>利用 \(P^{-1}=\frac12P\)，
+            而
+            {: .zh }
+
+            \[
+            UP=\begin{pmatrix}1&1\\1&1\end{pmatrix}
+            \begin{pmatrix}1&1\\1&-1\end{pmatrix}
+            =\begin{pmatrix}2&0\\2&0\end{pmatrix},
+            \]
+
+            donc
+
+            故
+            {: .zh }
+
+            \[
+            PUP=\begin{pmatrix}1&1\\1&-1\end{pmatrix}
+            \begin{pmatrix}2&0\\2&0\end{pmatrix}
+            =\begin{pmatrix}4&0\\0&0\end{pmatrix}.
+            \]
+
+            Ainsi,
+
+            于是
+            {: .zh }
+
+            \[
+            \boxed{P^{-1}UP=\begin{pmatrix}2&0\\0&0\end{pmatrix}=D.}
+            \]
+
+    3. Montrer que toutes les solutions de \((E_n)\) sont de la forme \(X=PYP^{-1}\) où \(Y\in\mathcal{S}'_n\).
+        {: .fr-exo }
+
+        证明 \((E_n)\) 的所有解都可写成 \(X=PYP^{-1}\)，其中 \(Y\in\mathcal{S}'_n\)。
         {: .zh }
 
-        \[
-        P^{-1}UP=\frac12PUP
-        =\frac12
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        \begin{pmatrix}1&1\\1&1\end{pmatrix}
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        =\frac12
-        \begin{pmatrix}4&0\\0&0\end{pmatrix}
-        =
-        \begin{pmatrix}2&0\\0&0\end{pmatrix}.
-        \]
+        !!! sol ""
 
-        \[
-        \boxed{P^{-1}UP=D.}
-        \]
+            <strong>Solution.</strong> Soit \(Y\in\mathcal{S}'_n\) et posons \(X=PYP^{-1}\). Alors
 
-    <strong>(c\)</strong> Montrer que toutes les solutions de \((E_n)\) sont de la forme \(X=PYP^{-1}\) où \(Y\in\mathcal{S}'_n\).
-    {: .fr-exo }
+            <strong>解答。</strong>设 \(Y\in\mathcal{S}'_n\)，令 \(X=PYP^{-1}\)。则
+            {: .zh }
 
-    <strong>(c\)</strong> 证明 \((E_n)\) 的所有解都可写成 \(X=PYP^{-1}\)，其中 \(Y\in\mathcal{S}'_n\)。
-    {: .zh }
+            \[
+            X^{n+1}+X^n=P(Y^{n+1}+Y^n)P^{-1}=PDP^{-1}=U,
+            \]
 
-    !!! sol ""
+            car \(D=P^{-1}UP\). Donc \(X\) est solution de \((E_n)\).
 
-        <strong>Solution.</strong> Soit \(X\) une solution de \((E_n)\) et posons \(Y=P^{-1}XP\), c'est-à-dire \(X=PYP^{-1}\). Pour tout \(k\in\mathbb{N}\), \(X^k=PY^kP^{-1}\), donc
+            因为 \(D=P^{-1}UP\)。故 \(X\) 是 \((E_n)\) 的解。
+            {: .zh }
 
-        <strong>解答。</strong>设 \(X\) 为 \((E_n)\) 的解，令 \(Y=P^{-1}XP\)，即 \(X=PYP^{-1}\)。对任意 \(k\in\mathbb{N}\)，\(X^k=PY^kP^{-1}\)，故
-        {: .zh }
+            Réciproquement, si \(X\) est solution de \((E_n)\), posons \(Y=P^{-1}XP\). Alors
 
-        \[
-        P\left(Y^{n+1}+Y^n\right)P^{-1}=X^{n+1}+X^n=U.
-        \]
+            反之，若 \(X\) 是 \((E_n)\) 的解，令 \(Y=P^{-1}XP\)。则
+            {: .zh }
 
-        En multipliant à gauche par \(P^{-1}\) et à droite par \(P\),
+            \[
+            Y^{n+1}+Y^n=P^{-1}(X^{n+1}+X^n)P=P^{-1}UP=D.
+            \]
 
-        左乘 \(P^{-1}\)、右乘 \(P\)，
-        {: .zh }
+            Donc \(Y\in\mathcal{S}'_n\) et \(X=PYP^{-1}\). Ainsi,
 
-        \[
-        Y^{n+1}+Y^n=P^{-1}UP=D,
-        \]
+            故 \(Y\in\mathcal{S}'_n\) 且 \(X=PYP^{-1}\)。因此
+            {: .zh }
 
-        donc \(Y\in\mathcal{S}'_n\). Réciproquement, si \(Y\in\mathcal{S}'_n\), alors \(X=PYP^{-1}\) vérifie \(X^{n+1}+X^n=PDP^{-1}=U\) car \(U=PDP^{-1}\). Les solutions de \((E_n)\) sont donc exactement les \(X=PYP^{-1}\) avec \(Y\in\mathcal{S}'_n\).
-
-        故 \(Y\in\mathcal{S}'_n\)。反之，若 \(Y\in\mathcal{S}'_n\)，则 \(X=PYP^{-1}\) 满足 \(X^{n+1}+X^n=PDP^{-1}=U\)，因为 \(U=PDP^{-1}\)。因此 \((E_n)\) 的解恰为所有 \(X=PYP^{-1}\)（\(Y\in\mathcal{S}'_n\)）。
-        {: .zh }
-
-        \[
-        \boxed{\text{Les solutions de }(E_n)\text{ sont les }X=PYP^{-1},\ Y\in\mathcal{S}'_n.}
-        \]
+            \[
+            \boxed{\text{les solutions de }(E_n)\text{ sont exactement les }X=PYP^{-1},\ Y\in\mathcal{S}'_n.}
+            \]
 
 3. On fixe \(Y\in\mathcal{S}'_n\), et on pose \(\begin{pmatrix}a&b\\c&d\end{pmatrix}=Y\).
     {: .fr-exo }
@@ -480,113 +551,151 @@ où on fixe l'entier \(n\geqslant2\), la matrice \(U=\begin{pmatrix}1&1\\1&1\end
     固定 \(Y\in\mathcal{S}'_n\)，并记 \(\begin{pmatrix}a&b\\c&d\end{pmatrix}=Y\)。
     {: .zh }
 
-    <strong>(a)</strong> Justifier que \(Y\) et \(D\) commutent.
-    {: .fr-exo }
+    1. Justifier que \(Y\) et \(D\) commutent.
+        {: .fr-exo }
 
-    <strong>(a)</strong> 说明 \(Y\) 与 \(D\) 可交换。
-    {: .zh }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> Comme \(Y\in\mathcal{S}'_n\),
-
-        <strong>解答。</strong>由于 \(Y\in\mathcal{S}'_n\)，
+        说明 \(Y\) 与 \(D\) 可交换。
         {: .zh }
 
-        \[
-        D=Y^{n+1}+Y^n=Y^n(Y+I_2)=(Y+I_2)Y^n.
-        \]
+        !!! sol ""
 
-        La matrice \(D\) est donc un polynôme en \(Y\) ; elle commute avec \(Y\).
+            <strong>Solution.</strong> On a
 
-        因此 \(D\) 是 \(Y\) 的多项式，故与 \(Y\) 可交换。
+            <strong>解答。</strong>有
+            {: .zh }
+
+            \[
+            D=Y^{n+1}+Y^n.
+            \]
+
+            Donc \(D\) est un polynôme en \(Y\), et par conséquent \(D\) commute avec \(Y\) :
+
+            故 \(D\) 是 \(Y\) 的多项式，因此 \(D\) 与 \(Y\) 可交换：
+            {: .zh }
+
+            \[
+            \boxed{YD=DY.}
+            \]
+
+    2. En déduire que \(b=c=0\).
+        {: .fr-exo }
+
+        由此推出 \(b=c=0\)。
         {: .zh }
 
-        \[
-        \boxed{YD=DY.}
-        \]
+        !!! sol ""
 
-    <strong>(b)</strong> En déduire que \(b=c=0\).
-    {: .fr-exo }
+            <strong>Solution.</strong> On écrit
 
-    <strong>(b)</strong> 由此推出 \(b=c=0\)。
-    {: .zh }
+            <strong>解答。</strong>写出
+            {: .zh }
 
-    !!! sol ""
+            \[
+            Y=\begin{pmatrix}a&b\\c&d\end{pmatrix},\qquad D=\begin{pmatrix}2&0\\0&0\end{pmatrix}.
+            \]
 
-        <strong>Solution.</strong> En écrivant \(Y=\begin{pmatrix}a&b\\c&d\end{pmatrix}\) et \(D=\begin{pmatrix}2&0\\0&0\end{pmatrix}\),
+            Alors
 
-        <strong>解答。</strong>写出 \(Y=\begin{pmatrix}a&b\\c&d\end{pmatrix}\)、\(D=\begin{pmatrix}2&0\\0&0\end{pmatrix}\)，
+            则
+            {: .zh }
+
+            \[
+            YD=\begin{pmatrix}2a&0\\2c&0\end{pmatrix},\qquad
+            DY=\begin{pmatrix}2a&2b\\0&0\end{pmatrix}.
+            \]
+
+            L'égalité \(YD=DY\) donne
+
+            等式 \(YD=DY\) 给出
+            {: .zh }
+
+            \[
+            2b=0,\qquad 2c=0,
+            \]
+
+            donc
+
+            故
+            {: .zh }
+
+            \[
+            \boxed{b=c=0.}
+            \]
+
+            Ainsi \(Y\) est diagonale.
+
+            因此 \(Y\) 为对角矩阵。
+            {: .zh }
+
+    3. Montrer que \(a\) est solution de \((E''_n)\quad x^{n+1}+x^n=2\).
+        {: .fr-exo }
+
+        证明 \(a\) 是方程 \((E''_n)\quad x^{n+1}+x^n=2\) 的解。
         {: .zh }
 
-        \[
-        YD=
-        \begin{pmatrix}2a&0\\2c&0\end{pmatrix},
-        \qquad
-        DY=
-        \begin{pmatrix}2a&2b\\0&0\end{pmatrix}.
-        \]
+        !!! sol ""
 
-        L'égalité \(YD=DY\) impose \(2b=0\) et \(2c=0\), donc \(b=c=0\). Ainsi \(Y=\begin{pmatrix}a&0\\0&d\end{pmatrix}\) est diagonale.
+            <strong>Solution.</strong> Comme \(Y=\begin{pmatrix}a&0\\0&d\end{pmatrix}\), on a
 
-        由 \(YD=DY\) 得 \(2b=0\)、\(2c=0\)，故 \(b=c=0\)。因此 \(Y=\begin{pmatrix}a&0\\0&d\end{pmatrix}\) 为对角矩阵。
+            <strong>解答。</strong>由于 \(Y=\begin{pmatrix}a&0\\0&d\end{pmatrix}\)，有
+            {: .zh }
+
+            \[
+            Y^{n+1}+Y^n=\begin{pmatrix}a^{n+1}+a^n&0\\0&d^{n+1}+d^n\end{pmatrix}.
+            \]
+
+            Or cette matrice est égale à \(D=\begin{pmatrix}2&0\\0&0\end{pmatrix}\). Donc
+
+            而该矩阵等于 \(D=\begin{pmatrix}2&0\\0&0\end{pmatrix}\)。故
+            {: .zh }
+
+            \[
+            a^{n+1}+a^n=2.
+            \]
+
+            Ainsi,
+
+            于是
+            {: .zh }
+
+            \[
+            \boxed{a\ \text{est solution de }(E''_n):\ x^{n+1}+x^n=2.}
+            \]
+
+    4. Quelles sont les valeurs possibles pour \(d\) ?
+        {: .fr-exo }
+
+        \(d\) 可能取哪些值？
         {: .zh }
 
-        \[
-        \boxed{b=c=0.}
-        \]
+        !!! sol ""
 
-    <strong>(c\)</strong> Montrer que \(a\) est solution de \((E''_n)\quad x^{n+1}+x^n=2\).
-    {: .fr-exo }
+            <strong>Solution.</strong> On a également
 
-    <strong>(c\)</strong> 证明 \(a\) 是方程 \((E''_n)\quad x^{n+1}+x^n=2\) 的解。
-    {: .zh }
+            <strong>解答。</strong>同样有
+            {: .zh }
 
-    !!! sol ""
+            \[
+            d^{n+1}+d^n=0,
+            \]
 
-        <strong>Solution.</strong> Pour \(Y=\operatorname{Diag}(a,d)\), on a \(Y^k=\operatorname{Diag}(a^k,d^k)\), donc
+            c'est-à-dire
 
-        <strong>解答。</strong>对 \(Y=\operatorname{Diag}(a,d)\)，有 \(Y^k=\operatorname{Diag}(a^k,d^k)\)，故
-        {: .zh }
+            即
+            {: .zh }
 
-        \[
-        Y^{n+1}+Y^n=\operatorname{Diag}\left(a^{n+1}+a^n,\ d^{n+1}+d^n\right)=D=\operatorname{Diag}(2,0).
-        \]
+            \[
+            d^n(d+1)=0.
+            \]
 
-        En identifiant le premier coefficient,
+            Comme \(n\geqslant1\), on en déduit
 
-        比较第一个系数，
-        {: .zh }
+            由于 \(n\geqslant1\)，推出
+            {: .zh }
 
-        \[
-        \boxed{a^{n+1}+a^n=2.}
-        \]
-
-    <strong>(d)</strong> Quelles sont les valeurs possibles pour \(d\) ?
-    {: .fr-exo }
-
-    <strong>(d)</strong> \(d\) 可能取哪些值？
-    {: .zh }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> En identifiant le second coefficient,
-
-        <strong>解答。</strong>比较第二个系数，
-        {: .zh }
-
-        \[
-        d^{n+1}+d^n=0\iff d^n(d+1)=0.
-        \]
-
-        Comme \(n\geqslant1\), on en déduit \(d=0\) ou \(d=-1\).
-
-        由于 \(n\geqslant1\)，故 \(d=0\) 或 \(d=-1\)。
-        {: .zh }
-
-        \[
-        \boxed{d\in\{0,-1\}.}
-        \]
+            \[
+            \boxed{d=0\quad\text{ou}\quad d=-1.}
+            \]
 
 4. On considère la fonction \(f_n:x\mapsto x^{n+1}+x^n\).
     {: .fr-exo }
@@ -594,112 +703,84 @@ où on fixe l'entier \(n\geqslant2\), la matrice \(U=\begin{pmatrix}1&1\\1&1\end
     考虑函数 \(f_n:x\mapsto x^{n+1}+x^n\)。
     {: .zh }
 
-    <strong>(a)</strong> Étudier la fonction \(f_n\) selon la parité de \(n\).
-    {: .fr-exo }
+    1. Étudier la fonction \(f_n\) selon la parité de \(n\).
+        {: .fr-exo }
 
-    <strong>(a)</strong> 按 \(n\) 的奇偶性研究函数 \(f_n\)。
-    {: .zh }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> La fonction \(f_n(x)=x^n(x+1)\) est définie et dérivable sur \(\mathbb{R}\), et
-
-        <strong>解答。</strong>函数 \(f_n(x)=x^n(x+1)\) 在 \(\mathbb{R}\) 上可导，且
+        按 \(n\) 的奇偶性研究函数 \(f_n\)。
         {: .zh }
 
-        \[
-        f_n'(x)=(n+1)x^n+nx^{n-1}=x^{n-1}\bigl((n+1)x+n\bigr).
-        \]
+        !!! sol ""
 
-        Les points critiques sont \(x=0\) et \(x=-\dfrac{n}{n+1}\). Le signe de \(f_n'\) dépend de la parité de \(n-1\).
+            <strong>Solution.</strong> On a
 
-        临界点为 \(x=0\) 与 \(x=-\dfrac{n}{n+1}\)。\(f_n'\) 的符号取决于 \(n-1\) 的奇偶性。
+            <strong>解答。</strong>有
+            {: .zh }
+
+            \[
+            f_n(x)=x^n(x+1),\qquad f_n'(x)=x^{n-1}\bigl((n+1)x+n\bigr).
+            \]
+
+            La dérivée s'annule en \(x=0\) et en \(x=-\dfrac{n}{n+1}\).
+
+            导数在 \(x=0\) 与 \(x=-\dfrac{n}{n+1}\) 处为零。
+            {: .zh }
+
+            Si \(n\) est pair, on obtient le tableau de variation suivant :
+
+            若 \(n\) 为偶数，得如下变化表：
+            {: .zh }
+
+            \[
+            \begin{array}{c|ccccccc}
+            x & -\infty & & -\frac{n}{n+1} & & 0 & & +\infty\\ \hline
+            f_n'(x) & & + & 0 & - & 0 & + & \\ \hline
+            f_n(x) & -\infty & \nearrow & \frac{n^n}{(n+1)^{n+1}} & \searrow & 0 & \nearrow & +\infty
+            \end{array}
+            \]
+
+            Si \(n\) est impair, on obtient le tableau de variation suivant :
+
+            若 \(n\) 为奇数，得如下变化表：
+            {: .zh }
+
+            \[
+            \begin{array}{c|ccccccc}
+            x & -\infty & & -\frac{n}{n+1} & & 0 & & +\infty\\ \hline
+            f_n'(x) & & - & 0 & + & 0 & + & \\ \hline
+            f_n(x) & +\infty & \searrow & -\frac{n^n}{(n+1)^{n+1}} & \nearrow & 0 & \nearrow & +\infty
+            \end{array}
+            \]
+
+    2. Déterminer le nombre de solutions de \((E''_n)\).
+        {: .fr-exo }
+
+        确定 \((E''_n)\) 的解的个数。
         {: .zh }
 
-        <strong>Cas \(n\) pair.</strong> Alors \(n-1\) est impair : \(x^{n-1}\) est du signe de \(x\). On obtient :
+        !!! sol ""
 
-        <strong>情形 \(n\) 为偶数。</strong> 此时 \(n-1\) 为奇数：\(x^{n-1}\) 与 \(x\) 同号。可得：
-        {: .zh }
+            <strong>Solution.</strong> D'après les tableaux de variation :
 
-        - sur \(\left]-\infty,-\frac{n}{n+1}\right]\), \(f_n\) croît de \(-\infty\) à \(\frac{n^n}{(n+1)^{n+1}}\) ;
+            <strong>解答。</strong>由变化表：
+            {: .zh }
 
-          在 \(\left]-\infty,-\frac{n}{n+1}\right]\) 上，\(f_n\) 从 \(-\infty\) 递增到 \(\frac{n^n}{(n+1)^{n+1}}\)；
-          {: .zh }
+            - si \(n\) est pair, le maximum sur \(]-\infty,0]\) vaut \(\dfrac{n^n}{(n+1)^{n+1}}<2\). Donc \(f_n(x)=2\) n'a pas de solution négative. Sur \([0,+\infty[\), \(f_n\) est strictement croissante de \(0\) à \(+\infty\), donc l'équation \(f_n(x)=2\) admet une unique solution positive.
 
-        - sur \(\left[-\frac{n}{n+1},0\right]\), \(f_n\) décroît de \(\frac{n^n}{(n+1)^{n+1}}\) à \(0\) ;
+              若 \(n\) 为偶数，在 \(]-\infty,0]\) 上的最大值为 \(\dfrac{n^n}{(n+1)^{n+1}}<2\)。因此 \(f_n(x)=2\) 没有负解。在 \([0,+\infty[\) 上，\(f_n\) 从 \(0\) 严格递增到 \(+\infty\)，故方程 \(f_n(x)=2\) 有唯一正解。
+              {: .zh }
 
-          在 \(\left[-\frac{n}{n+1},0\right]\) 上，\(f_n\) 从 \(\frac{n^n}{(n+1)^{n+1}}\) 递减到 \(0\)；
-          {: .zh }
+            - si \(n\) est impair, \(f_n\) est strictement décroissante de \(+\infty\) à une valeur négative sur \(]-\infty,-\frac{n}{n+1}]\), donc l'équation \(f_n(x)=2\) admet une unique solution négative. Sur \([0,+\infty[\), \(f_n\) est strictement croissante de \(0\) à \(+\infty\), donc l'équation admet une unique solution positive.
 
-        - sur \([0,+\infty[\), \(f_n\) croît de \(0\) à \(+\infty\).
+              若 \(n\) 为奇数，\(f_n\) 在 \(]-\infty,-\frac{n}{n+1}]\) 上从 \(+\infty\) 严格递减到负值，故方程 \(f_n(x)=2\) 有唯一负解。在 \([0,+\infty[\) 上，\(f_n\) 从 \(0\) 严格递增到 \(+\infty\)，故方程有唯一正解。
+              {: .zh }
 
-          在 \([0,+\infty[\) 上，\(f_n\) 从 \(0\) 递增到 \(+\infty\)。
-          {: .zh }
-
-        Le maximum local vaut \(\frac{n^n}{(n+1)^{n+1}}=\left(\frac{n}{n+1}\right)^n\frac{1}{n+1}<1<2\). La fonction ne prend donc la valeur \(2\) que sur \([0,+\infty[\), où elle est strictement croissante.
-
-        局部最大值为 \(\frac{n^n}{(n+1)^{n+1}}=\left(\frac{n}{n+1}\right)^n\frac{1}{n+1}<1<2\)。因此 \(f_n\) 只在 \([0,+\infty[\) 上取到值 \(2\)，且在该区间严格递增。
-        {: .zh }
-
-        <strong>Cas \(n\) impair.</strong> Alors \(n-1\) est pair : \(x^{n-1}\geqslant0\). On obtient :
-
-        <strong>情形 \(n\) 为奇数。</strong> 此时 \(n-1\) 为偶数：\(x^{n-1}\geqslant0\)。可得：
-        {: .zh }
-
-        - sur \(\left]-\infty,-\frac{n}{n+1}\right]\), \(f_n\) décroît de \(+\infty\) à \(-\frac{n^n}{(n+1)^{n+1}}\) ;
-
-          在 \(\left]-\infty,-\frac{n}{n+1}\right]\) 上，\(f_n\) 从 \(+\infty\) 递减到 \(-\frac{n^n}{(n+1)^{n+1}}\)；
-          {: .zh }
-
-        - sur \(\left[-\frac{n}{n+1},+\infty\right[\), \(f_n\) croît de \(-\frac{n^n}{(n+1)^{n+1}}\) à \(+\infty\) (la dérivée s'annule en \(0\) sans changer de signe).
-
-          在 \(\left[-\frac{n}{n+1},+\infty\right[\) 上，\(f_n\) 从 \(-\frac{n^n}{(n+1)^{n+1}}\) 递增到 \(+\infty\)（导数在 \(0\) 处为零但不改变符号）。
-          {: .zh }
-
-        Le minimum local est négatif, donc la droite d'équation \(y=2\) coupe la courbe une fois sur chaque branche monotone.
-
-        局部最小值为负数，因此直线 \(y=2\) 与曲线在每条单调分支上各相交一次。
-        {: .zh }
-
-        \[
-        \boxed{
-        \begin{aligned}
-        &n\ \text{pair} : && f_n\ \text{admet un maximum local } \frac{n^n}{(n+1)^{n+1}}\text{ et un minimum local } 0;\\
-        &n\ \text{impair} : && f_n\ \text{admet un minimum local } -\frac{n^n}{(n+1)^{n+1}}.
-        \end{aligned}}
-        \]
-
-    <strong>(b)</strong> Déterminer le nombre de solutions de \((E''_n)\).
-    {: .fr-exo }
-
-    <strong>(b)</strong> 确定 \((E''_n)\) 的解的个数。
-    {: .zh }
-
-    !!! sol ""
-
-        <strong>Solution.</strong> L'équation \((E''_n)\) s'écrit \(f_n(x)=2\). D'après l'étude précédente :
-
-        <strong>解答。</strong>方程 \((E''_n)\) 即 \(f_n(x)=2\)。由上述研究：
-        {: .zh }
-
-        - si \(n\) est pair, \(f_n\) ne dépasse pas son maximum local \(<2\) sur \(\mathbb{R}_-^*\) et croît strictement de \(0\) à \(+\infty\) sur \([0,+\infty[\) : il y a exactement une solution, positive ;
-
-          若 \(n\) 为偶数，\(f_n\) 在 \(\mathbb{R}_-^*\) 上不超过其局部最大值 \(<2\)，而在 \([0,+\infty[\) 上从 \(0\) 严格递增到 \(+\infty\)：恰有一个解，且为正数；
-          {: .zh }
-
-        - si \(n\) est impair, \(f_n\) décroît de \(+\infty\) à un minimum négatif puis croît jusqu'à \(+\infty\) : il y a exactement deux solutions, l'une négative et l'autre positive.
-
-          若 \(n\) 为奇数，\(f_n\) 从 \(+\infty\) 递减到负的最小值，再递增到 \(+\infty\)：恰有两个解，一负一正。
-          {: .zh }
-
-        \[
-        \boxed{
-        \#(E''_n)=
-        \begin{cases}
-        1 & \text{si } n \text{ est pair},\\[2pt]
-        2 & \text{si } n \text{ est impair}.
-        \end{cases}}
-        \]
+            \[
+            \boxed{
+              \begin{cases}
+              n\ \text{pair} : & (E''_n)\ \text{a une seule solution réelle};\\
+              n\ \text{impair} : & (E''_n)\ \text{a deux solutions réelles}.
+              \end{cases}}
+            \]
 
 5. Dans le cas \(n=3\), on note \(\alpha\) la solution négative de \((E''_3)\). Déterminer les solutions de \((E'_3)\) puis celles de \((E_3)\) en exprimant leurs coefficients à l'aide de \(\alpha\).
     {: .fr-exo }
@@ -709,91 +790,93 @@ où on fixe l'entier \(n\geqslant2\), la matrice \(U=\begin{pmatrix}1&1\\1&1\end
 
     !!! sol ""
 
-        <strong>Solution.</strong> Pour \(n=3\), l'équation \((E''_3)\) s'écrit \(x^4+x^3=2\), c'est-à-dire \(x^4+x^3-2=0\). On factorise :
+        <strong>Solution.</strong> Pour \(n=3\), l'équation \((E''_3)\) est
 
-        <strong>解答。</strong>当 \(n=3\) 时，\((E''_3)\) 为 \(x^4+x^3=2\)，即 \(x^4+x^3-2=0\)。因式分解：
+        <strong>解答。</strong>当 \(n=3\) 时，方程 \((E''_3)\) 为
         {: .zh }
 
         \[
-        x^4+x^3-2=(x-1)(x^3+2x^2+2x+2).
+        x^4+x^3=2.
         \]
 
-        Le facteur cubique est strictement croissant (sa dérivée \(3x^2+4x+2\) a pour discriminant \(-8<0\)) et change de signe entre \(-2\) et \(-\frac34\) ; il admet donc une unique racine réelle, qui est \(\alpha\in\left]-2,-\frac34\right[\). Ainsi
+        La solution positive est \(1\), et la solution négative est notée \(\alpha\). Donc
 
-        三次因子严格递增（其导数 \(3x^2+4x+2\) 的判别式为 \(-8<0\)），且在 \(-2\) 与 \(-\frac34\) 之间变号，故有唯一实根 \(\alpha\in\left]-2,-\frac34\right[\)。因此
+        正解为 \(1\)，负解记为 \(\alpha\)。因此
         {: .zh }
 
         \[
-        \boxed{(E''_3)\ \text{a pour solutions}\ x=1\ \text{et}\ x=\alpha.}
+        \alpha^4+\alpha^3=2,\qquad \alpha<-1.
         \]
 
-        Les solutions \(Y\in\mathcal{S}'_3\) sont les matrices diagonales \(\operatorname{Diag}(a,d)\) avec \(a\in\{1,\alpha\}\) et \(d\in\{0,-1\}\) :
+        D'après les questions précédentes, \(Y\in\mathcal{S}'_3\) est diagonale :
 
-        \(\mathcal{S}'_3\) 中的解为对角矩阵 \(\operatorname{Diag}(a,d)\)，其中 \(a\in\{1,\alpha\}\)、\(d\in\{0,-1\}\)：
+        由前几问，\(Y\in\mathcal{S}'_3\) 为对角矩阵：
+        {: .zh }
+
+        \[
+        Y=\begin{pmatrix}a&0\\0&d\end{pmatrix},
+        \]
+
+        avec
+
+        其中
+        {: .zh }
+
+        \[
+        a\in\{1,\alpha\},\qquad d\in\{0,-1\}.
+        \]
+
+        Donc
+
+        因此
         {: .zh }
 
         \[
         \boxed{\mathcal{S}'_3=
         \left\{
-        \operatorname{Diag}(1,0),\
-        \operatorname{Diag}(1,-1),\
-        \operatorname{Diag}(\alpha,0),\
-        \operatorname{Diag}(\alpha,-1)
+        \begin{pmatrix}1&0\\0&0\end{pmatrix},
+        \begin{pmatrix}1&0\\0&-1\end{pmatrix},
+        \begin{pmatrix}\alpha&0\\0&0\end{pmatrix},
+        \begin{pmatrix}\alpha&0\\0&-1\end{pmatrix}
         \right\}.}
         \]
 
-        Pour \(Y=\operatorname{Diag}(a,d)\), la question 2(c\) donne \(X=PYP^{-1}=\frac12PYP\), et
+        Les solutions de \((E_3)\) sont \(X=PYP^{-1}\), avec \(P^{-1}=\frac12P\). Pour
 
-        对 \(Y=\operatorname{Diag}(a,d)\)，由第 2(c\) 问，\(X=PYP^{-1}=\frac12PYP\)，且
+        \((E_3)\) 的解为 \(X=PYP^{-1}\)，其中 \(P^{-1}=\frac12P\)。对
         {: .zh }
 
         \[
-        PYP=
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        \begin{pmatrix}a&0\\0&d\end{pmatrix}
-        \begin{pmatrix}1&1\\1&-1\end{pmatrix}
-        =
-        \begin{pmatrix}a+d&a-d\\a-d&a+d\end{pmatrix},
+        Y=\begin{pmatrix}a&0\\0&d\end{pmatrix},
         \]
 
-        d'où
+        on obtient
 
-        故
+        得到
         {: .zh }
 
         \[
-        X=\frac12
-        \begin{pmatrix}
-        a+d & a-d\\
-        a-d & a+d
-        \end{pmatrix}.
+        X=\frac12\begin{pmatrix}a+d&a-d\\a-d&a+d\end{pmatrix}.
         \]
 
-        En remplaçant \((a,d)\) par les quatre couples possibles, on obtient les solutions de \((E_3)\) :
+        Ainsi,
 
-        将四组 \((a,d)\) 代入，即得 \((E_3)\) 的解：
+        于是
         {: .zh }
 
         \[
-        \boxed{
-        \begin{aligned}
-        X&=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix}
-        \quad\text{ou}\quad
-        X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\\
-        X&=\frac{\alpha}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix}
-        \quad\text{ou}\quad
-        X=\frac12\begin{pmatrix}\alpha-1&\alpha+1\\ \alpha+1&\alpha-1\end{pmatrix}.
-        \end{aligned}}
+        \boxed{\mathcal{S}_3=
+        \left\{
+        \frac12\begin{pmatrix}1&1\\1&1\end{pmatrix},
+        \begin{pmatrix}0&1\\1&0\end{pmatrix},
+        \frac{\alpha}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix},
+        \frac12\begin{pmatrix}\alpha-1&\alpha+1\\ \alpha+1&\alpha-1\end{pmatrix}
+        \right\}.}
         \]
-
-        On vérifie que chacune de ces quatre matrices satisfait bien \(X^4+X^3=U\).
-
-        可验证这四个矩阵都满足 \(X^4+X^3=U\)。
-        {: .zh }
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
-<p class="exo-type">matrices triangulaires supérieures　上三角矩阵</p>
+<p class="exo-type">Matrices triangulaires supérieures　上三角矩阵</p>
 
 On considère la matrice \(U=\begin{pmatrix}1&u_1&u_2\\0&1&u_3\\0&0&1\end{pmatrix}\in\mathcal{M}_3(\mathbb{R})\).
 {: .fr-exo }
@@ -809,50 +892,50 @@ Calculer l'inverse de \(U\) sachant qu'il est du type \(U'=\begin{pmatrix}1&u'_1
 
 !!! sol ""
 
-    <strong>Solution.</strong> On impose \(UU'=I_3\). En développant le produit,
+    <strong>Solution.</strong> On cherche \(U'\) de la forme
 
-    <strong>解答。</strong>令 \(UU'=I_3\)。展开乘积，
+    <strong>解答。</strong>寻求形如
     {: .zh }
 
     \[
-    UU'=
-    \begin{pmatrix}1&u_1&u_2\\0&1&u_3\\0&0&1\end{pmatrix}
-    \begin{pmatrix}1&u'_1&u'_2\\0&1&u'_3\\0&0&1\end{pmatrix}
-    =
-    \begin{pmatrix}
-    1 & u_1+u'_1 & u_2+u_1u'_3+u'_2\\
-    0 & 1 & u_3+u'_3\\
-    0 & 0 & 1
-    \end{pmatrix}.
+    U'=\begin{pmatrix}1&u'_1&u'_2\\0&1&u'_3\\0&0&1\end{pmatrix}
     \]
 
-    En identifiant à \(I_3\),
+    telle que \(UU'=I_3\). En effectuant le produit, on obtient
 
-    与 \(I_3\) 比较，
+    的 \(U'\)，使 \(UU'=I_3\)。作乘积得
     {: .zh }
 
     \[
-    u_1+u'_1=0,\qquad u_3+u'_3=0,\qquad u_2+u_1u'_3+u'_2=0.
+    \begin{cases}
+    u'_1+u_1=0,\\
+    u'_2+u_1u'_3+u_2=0,\\
+    u'_3+u_3=0.
+    \end{cases}
     \]
 
-    D'où \(u'_1=-u_1\), \(u'_3=-u_3\) et \(u'_2=-u_2+u_1u_3\). On vérifie alors que \(U'U=I_3\) avec ces valeurs ; par conséquent
+    Donc
 
-    故 \(u'_1=-u_1\)、\(u'_3=-u_3\)、\(u'_2=-u_2+u_1u_3\)。用这些值可验证 \(U'U=I_3\)；因此
+    因此
+    {: .zh }
+
+    \[
+    u'_1=-u_1,\qquad u'_3=-u_3,\qquad u'_2=u_1u_3-u_2.
+    \]
+
+    Ainsi,
+
+    于是
     {: .zh }
 
     \[
     \boxed{U^{-1}=
     \begin{pmatrix}
-    1 & -u_1 & u_1u_3-u_2\\
-    0 & 1 & -u_3\\
-    0 & 0 & 1
+    1&-u_1&u_1u_3-u_2\\
+    0&1&-u_3\\
+    0&0&1
     \end{pmatrix}.}
     \]
-
-    On peut aussi écrire \(U=I_3+N\) avec \(N=\begin{pmatrix}0&u_1&u_2\\0&0&u_3\\0&0&0\end{pmatrix}\) nilpotente d'indice au plus \(3\) : \(U^{-1}=I_3-N+N^2\).
-
-    也可写成 \(U=I_3+N\)，其中 \(N=\begin{pmatrix}0&u_1&u_2\\0&0&u_3\\0&0&0\end{pmatrix}\) 是幂零指数至多为 \(3\) 的矩阵，从而 \(U^{-1}=I_3-N+N^2\)。
-    {: .zh }
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"
 
@@ -876,7 +959,7 @@ Calculer l'inverse de \(U\) sachant qu'il est du type \(U'=\begin{pmatrix}1&u'_1
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
-<p class="exo-type">suites et matrices　数列与矩阵</p>
+<p class="exo-type">Suites et matrices　数列与矩阵</p>
 
 Soient \(\mu\geqslant0\), et \((a_n),(b_n),(c_n)\) trois suites définies par \((a_0,b_0,c_0)\in\mathbb{R}^3\) et \(\forall n\in\mathbb{N}\)
 {: .fr-exo }
@@ -904,21 +987,10 @@ On pose \(\forall n\in\mathbb{N}\), \(X_n=\begin{pmatrix}a_n\\b_n\\c_n\end{pmatr
 
     !!! sol ""
 
-        <strong>Solution.</strong> Par identification des coefficients des trois formules,
+        <strong>Solution.</strong> On lit directement
 
-        <strong>解答。</strong>比较三个公式的系数，
+        <strong>解答。</strong>直接读出
         {: .zh }
-
-        \[
-        X_{n+1}=
-        \frac{1}{\mu+2}
-        \begin{pmatrix}
-        \mu&1&1\\
-        1&\mu&1\\
-        1&1&\mu
-        \end{pmatrix}
-        X_n.
-        \]
 
         \[
         \boxed{M=\frac{1}{\mu+2}
@@ -937,22 +1009,22 @@ On pose \(\forall n\in\mathbb{N}\), \(X_n=\begin{pmatrix}a_n\\b_n\\c_n\end{pmatr
 
     !!! sol ""
 
-        <strong>Solution.</strong> On procède par récurrence sur \(n\). Pour \(n=0\), \(X_0=M^0X_0\). Si \(X_n=M^nX_0\), alors
+        <strong>Solution.</strong> On a \(X_1=MX_0\). Si \(X_n=M^nX_0\), alors
 
-        <strong>解答。</strong>对 \(n\) 归纳。\(n=0\) 时 \(X_0=M^0X_0\)。若 \(X_n=M^nX_0\)，则
+        <strong>解答。</strong>\(X_1=MX_0\)。若 \(X_n=M^nX_0\)，则
         {: .zh }
 
         \[
         X_{n+1}=MX_n=MM^nX_0=M^{n+1}X_0.
         \]
 
-        D'où, pour tout \(n\in\mathbb{N}\), \(X_n=M^nX_0\).
+        Par récurrence, pour tout \(n\in\mathbb{N}\),
 
-        故对一切 \(n\in\mathbb{N}\)，\(X_n=M^nX_0\)。
+        由递推，对一切 \(n\in\mathbb{N}\)，
         {: .zh }
 
         \[
-        \boxed{\forall n\in\mathbb{N},\quad X_n=M^nX_0.}
+        \boxed{X_n=M^nX_0.}
         \]
 
 3. Calculer \(M^n\) en fonction de \(n\in\mathbb{N}\).
@@ -963,47 +1035,52 @@ On pose \(\forall n\in\mathbb{N}\), \(X_n=\begin{pmatrix}a_n\\b_n\\c_n\end{pmatr
 
     !!! sol ""
 
-        <strong>Solution.</strong> Posons \(J=\begin{pmatrix}1&1&1\\1&1&1\\1&1&1\end{pmatrix}\). Alors \(J^2=3J\) et
+        <strong>Solution.</strong> Posons
 
-        <strong>解答。</strong>令 \(J=\begin{pmatrix}1&1&1\\1&1&1\\1&1&1\end{pmatrix}\)，则 \(J^2=3J\)，且
+        <strong>解答。</strong>令
         {: .zh }
 
         \[
-        M=\frac{1}{\mu+2}\bigl((\mu-1)I_3+J\bigr).
+        J=\begin{pmatrix}1&1&1\\1&1&1\\1&1&1\end{pmatrix}.
         \]
 
-        Comme \(I_3\) et \(J\) commutent, la formule du binôme de Newton donne
+        Alors
 
-        由于 \(I_3\) 与 \(J\) 可交换，由牛顿二项式公式
+        则
         {: .zh }
 
         \[
-        M^n=\frac{1}{(\mu+2)^n}\sum_{k=0}^{n}\binom{n}{k}(\mu-1)^{n-k}J^k.
+        M=\alpha I_3+\beta J,\qquad
+        \alpha=\frac{\mu-1}{\mu+2},\qquad \beta=\frac{1}{\mu+2}.
         \]
 
-        Or \(J^0=I_3\) et, pour \(k\geqslant1\), \(J^k=3^{k-1}J\). Donc
+        On a \(J^2=3J\), donc pour \(p\geqslant1\), \(J^p=3^{p-1}J\). Comme \(I_3\) et \(J\) commutent,
 
-        而 \(J^0=I_3\)，且对 \(k\geqslant1\) 有 \(J^k=3^{k-1}J\)。故
+        有 \(J^2=3J\)，故对 \(p\geqslant1\)，\(J^p=3^{p-1}J\)。由于 \(I_3\) 与 \(J\) 可交换，
         {: .zh }
 
         \[
-        M^n=\frac{1}{(\mu+2)^n}\left((\mu-1)^nI_3
-        +\frac{1}{3}\left((\mu+2)^n-(\mu-1)^n\right)J\right).
+        M^n=\alpha^nI_3+\beta\left(\sum_{k=1}^{n}\binom{n}{k}\alpha^{n-k}(3\beta)^{k-1}\right)J.
         \]
 
-        En posant \(r=\dfrac{\mu-1}{\mu+2}\),
+        Or \(\alpha+3\beta=1\), donc
 
-        令 \(r=\dfrac{\mu-1}{\mu+2}\)，则
+        而 \(\alpha+3\beta=1\)，故
         {: .zh }
 
         \[
-        \boxed{M^n=r^nI_3+\frac{1-r^n}{3}J
-        =
-        \begin{pmatrix}
-        \dfrac{1+2r^n}{3} & \dfrac{1-r^n}{3} & \dfrac{1-r^n}{3}\\[8pt]
-        \dfrac{1-r^n}{3} & \dfrac{1+2r^n}{3} & \dfrac{1-r^n}{3}\\[8pt]
-        \dfrac{1-r^n}{3} & \dfrac{1-r^n}{3} & \dfrac{1+2r^n}{3}
-        \end{pmatrix}.}
+        M^n=\alpha^nI_3+\frac{1-\alpha^n}{3}J.
+        \]
+
+        Ainsi,
+
+        于是
+        {: .zh }
+
+        \[
+        \boxed{M^n=\left(\frac{\mu-1}{\mu+2}\right)^n I_3
+        +\frac{1-\left(\frac{\mu-1}{\mu+2}\right)^n}{3}
+        \begin{pmatrix}1&1&1\\1&1&1\\1&1&1\end{pmatrix}.}
         \]
 
 4. Calculer \(a_n\) en fonction de \(n\in\mathbb{N}\).
@@ -1014,33 +1091,43 @@ On pose \(\forall n\in\mathbb{N}\), \(X_n=\begin{pmatrix}a_n\\b_n\\c_n\end{pmatr
 
     !!! sol ""
 
-        <strong>Solution.</strong> La première ligne de \(X_n=M^nX_0\) donne
+        <strong>Solution.</strong> Comme \(X_n=M^nX_0\), la première composante vaut
 
-        <strong>解答。</strong>由 \(X_n=M^nX_0\) 的第一行，
+        <strong>解答。</strong>由于 \(X_n=M^nX_0\)，第一个分量等于
         {: .zh }
 
         \[
-        a_n=\frac{1+2r^n}{3}a_0+\frac{1-r^n}{3}b_0+\frac{1-r^n}{3}c_0.
+        a_n=\left(\alpha^n+\frac{1-\alpha^n}{3}\right)a_0
+        +\frac{1-\alpha^n}{3}b_0+\frac{1-\alpha^n}{3}c_0,
         \]
 
-        En regroupant,
+        avec
 
-        合并同类项，
+        其中
         {: .zh }
 
         \[
-        a_n=\frac{a_0+b_0+c_0+r^n(2a_0-b_0-c_0)}{3}.
+        \alpha=\frac{\mu-1}{\mu+2}.
         \]
+
+        Donc
+
+        因此
+        {: .zh }
 
         \[
-        \boxed{a_n=\frac{a_0+b_0+c_0}{3}+r^n\,\frac{2a_0-b_0-c_0}{3},
-        \qquad r=\frac{\mu-1}{\mu+2}.}
+        \boxed{a_n=\frac{1+2\alpha^n}{3}a_0+\frac{1-\alpha^n}{3}(b_0+c_0),
+        \qquad \alpha=\frac{\mu-1}{\mu+2}.}
         \]
 
-        Vérification : pour \(n=0\), on retrouve bien \(a_0\).
+        On peut aussi écrire
 
-        验证：当 \(n=0\) 时确实回到 \(a_0\)。
+        也可写成
         {: .zh }
+
+        \[
+        \boxed{a_n=\frac{a_0+b_0+c_0+\alpha^n(2a_0-b_0-c_0)}{3}.}
+        \]
 
 !!! warning "Vocabulaire clé<br><span class='zh-title'>重点词汇</span>"
 
