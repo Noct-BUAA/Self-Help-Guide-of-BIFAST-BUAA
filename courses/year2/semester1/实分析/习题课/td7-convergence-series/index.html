@@ -6883,149 +6883,345 @@
 
 <div class="admonition info">
 <p class="admonition-title">阅读说明</p>
-<p>每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。<strong>加粗</strong>为关键词，括号内为中文释义。方框内为按法国习题课标准方式撰写的参考解答：先引用定理，再逐步推导，最后框出结论。</p>
-<p>本页为第 7 次习题课的题目与参考解答，与第 3 章「数项级数」配套。</p>
+<p>每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。<strong>加粗</strong>为关键词，括号内为中文释义。</p>
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">课前准备练习</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Critère de Riemann　黎曼判别法</p>
 
-<p class="fr-exo">Soit <span class="arithmatex">\(\beta&gt;1\)</span>. Montrer que <span class="arithmatex">\(\displaystyle\sum\frac{\ln n}{n^{\beta}}\)</span> converge. On pourra utiliser le <strong>critère de Riemann</strong>.</p>
-<p class="zh">设 <span class="arithmatex">\(\beta&gt;1\)</span>。证明 <span class="arithmatex">\(\displaystyle\sum\frac{\ln n}{n^{\beta}}\)</span> 收敛。可以借助<strong>黎曼判别法</strong>（critère de Riemann）。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(\beta&gt;1\)</span>. Montrer que <span class="arithmatex">\(\sum\frac{\ln n}{n^{\beta}}\)</span> converge. On pourra utiliser le critère de Riemann.</p>
+<p class="zh">设 <span class="arithmatex">\(\beta&gt;1\)</span>。证明 <span class="arithmatex">\(\sum\frac{\ln n}{n^{\beta}}\)</span> 收敛。可借助黎曼判别法。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> L'idée est de comparer le terme général à une série de Riemann d'exposant intermédiaire entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(\beta\)</span>. Soit <span class="arithmatex">\(\varepsilon=\dfrac{\beta-1}{2}&gt;0\)</span>; alors <span class="arithmatex">\(\beta-\varepsilon=\dfrac{\beta+1}{2}&gt;1\)</span>.</p>
-<p class="zh"><strong>解.</strong> 思路是把通项与一个指数介于 <span class="arithmatex">\(1\)</span> 与 <span class="arithmatex">\(\beta\)</span> 之间的黎曼级数比较。取 <span class="arithmatex">\(\varepsilon=\dfrac{\beta-1}{2}&gt;0\)</span>，则 <span class="arithmatex">\(\beta-\varepsilon=\dfrac{\beta+1}{2}&gt;1\)</span>。</p>
-<p class="fr-exo">Par <strong>croissances comparées</strong>, <span class="arithmatex">\(\ln n=o\left(n^{\varepsilon}\right)\)</span>, donc</p>
-<p class="zh">由<strong>增长比较</strong>（croissances comparées），<span class="arithmatex">\(\ln n=o\left(n^{\varepsilon}\right)\)</span>，故</p>
+<p class="fr-exo"><strong>Solution.</strong> Soit <span class="arithmatex">\(\gamma\)</span> tel que <span class="arithmatex">\(1&lt;\gamma&lt;\beta\)</span>. Alors</p>
+<p class="zh"><strong>解.</strong> 取 <span class="arithmatex">\(\gamma\)</span> 使 <span class="arithmatex">\(1&lt;\gamma&lt;\beta\)</span>。则</p>
 <div class="arithmatex">\[
-\frac{\ln n}{n^{\beta}}
-=\frac{\ln n}{n^{\varepsilon}}\cdot\frac{1}{n^{\beta-\varepsilon}}
-=o\left(\frac{1}{n^{\beta-\varepsilon}}\right).
+\frac{\ln n}{n^{\beta}}=\frac{1}{n^{\gamma}}\cdot\frac{\ln n}{n^{\beta-\gamma}}
+=o\left(\frac{1}{n^{\gamma}}\right),
 \]</div>
-<p class="fr-exo">Or <span class="arithmatex">\(\beta-\varepsilon=\dfrac{\beta+1}{2}&gt;1\)</span>, donc la <strong>série de Riemann</strong> <span class="arithmatex">\(\sum\dfrac{1}{n^{\beta-\varepsilon}}\)</span> converge. Les deux séries sont à termes positifs; par le <strong>critère de comparaison</strong> (version petit <span class="arithmatex">\(o\)</span>),</p>
-<p class="zh">而 <span class="arithmatex">\(\beta-\varepsilon=\dfrac{\beta+1}{2}&gt;1\)</span>，故<strong>黎曼级数</strong> <span class="arithmatex">\(\sum\dfrac{1}{n^{\beta-\varepsilon}}\)</span> 收敛。两列级数均为正项；由<strong>比较判别法</strong>（<span class="arithmatex">\(o\)</span> 版本），</p>
+<p class="fr-exo">car <span class="arithmatex">\(\frac{\ln n}{n^{\beta-\gamma}}\to0\)</span> par croissances comparées, puisque <span class="arithmatex">\(\beta-\gamma&gt;0\)</span>.</p>
+<p class="zh">因为由增长比较 <span class="arithmatex">\(\frac{\ln n}{n^{\beta-\gamma}}\to0\)</span>，其中 <span class="arithmatex">\(\beta-\gamma&gt;0\)</span>。</p>
+<p class="fr-exo">Or la série de Riemann <span class="arithmatex">\(\sum\frac{1}{n^{\gamma}}\)</span> converge car <span class="arithmatex">\(\gamma&gt;1\)</span>. Par comparaison de séries à termes positifs, la série</p>
+<p class="zh">而黎曼级数 <span class="arithmatex">\(\sum\frac{1}{n^{\gamma}}\)</span> 因 <span class="arithmatex">\(\gamma&gt;1\)</span> 而收敛。由正项级数的比较， 级数</p>
 <div class="arithmatex">\[
-\boxed{\sum_{n=1}^{+\infty}\frac{\ln n}{n^{\beta}}\ \text{converge}.}
+\boxed{\sum\frac{\ln n}{n^{\beta}}\ \text{converge}}.
 \]</div>
-<p><p class="cqfd">∎</p></p>
 </div>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Équivalents　等价量</p>
 
-<p class="fr-exo"><strong>1.</strong> Pour les séries suivantes, donner un <strong>équivalent</strong> du <strong>reste</strong> si elle converge, de la <strong>somme partielle</strong> si elle diverge.</p>
-<p class="zh"><strong>1.</strong> 对下列级数，若收敛给出<strong>余项</strong>（reste）的<strong>等价量</strong>（équivalent），若发散给出<strong>部分和</strong>（somme partielle）的等价量。</p>
+<p class="fr-exo"><strong>1.</strong> Pour les séries suivantes, donner un équivalent du reste si elle converge, de la somme partielle si elle diverge.</p>
+<p class="zh">对下列级数，若收敛给出余项的等价量，若发散给出部分和的等价量。</p>
 <div class="arithmatex">\[
-\text{(a)}\ \sum\frac1n,\quad
+\text{(a)}\ \sum\frac{1}{n},\quad
 \text{(b)}\ \sum\frac{1}{n^2},\quad
 \text{(c)}\ \sum\frac{1}{n^3},\quad
 \text{(d)}\ \sum\frac{1}{\sqrt n},\quad
 \text{(e)}\ \sum\frac{1}{2^n},\quad
 \text{(f)}\ \sum\frac{1}{n\ln n}.
 \]</div>
-<p class="fr-exo">Pour la suite de l'exercice, on fixe <span class="arithmatex">\(N\in\mathbb{N}\)</span> suffisamment grand pour que les questions suivantes aient un sens.</p>
-<p class="zh">练习后续部分固定充分大的 <span class="arithmatex">\(N\in\mathbb{N}\)</span>，使以下问题有意义。</p>
-<p class="fr-exo"><strong>2.</strong> Pour chacune des trois séries convergentes, on note <span class="arithmatex">\(R_n\)</span> le reste. Pour chacune, estimer à partir de quel entier <span class="arithmatex">\(n\)</span> on a <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> puis classer ces trois séries par <strong>vitesse de convergence croissante</strong>.</p>
-<p class="zh"><strong>2.</strong> 对三个收敛级数分别记 <span class="arithmatex">\(R_n\)</span> 为余项。估计各自从哪个整数 <span class="arithmatex">\(n\)</span> 起有 <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span>，再按<strong>收敛速度</strong>（vitesse de convergence）递增的顺序给这三个级数排序。</p>
-<p class="fr-exo"><strong>3.</strong> Pour chacune des trois séries divergentes, on note <span class="arithmatex">\(S_n\)</span> la somme partielle. Pour chacune, estimer à partir de quel entier <span class="arithmatex">\(n\)</span> on a <span class="arithmatex">\(S_n\geqslant N\)</span> puis classer ces trois séries par <strong>vitesse de divergence croissante</strong>.</p>
-<p class="zh"><strong>3.</strong> 对三个发散级数分别记 <span class="arithmatex">\(S_n\)</span> 为部分和。估计各自从哪个整数 <span class="arithmatex">\(n\)</span> 起有 <span class="arithmatex">\(S_n\geqslant N\)</span>，再按<strong>发散速度</strong>（vitesse de divergence）递增的顺序给这三个级数排序。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> Toutes les séries proposées sont à termes positifs; on encadre les sommes par des intégrales de fonctions décroissantes (<strong>comparaison série–intégrale</strong>). Pour <span class="arithmatex">\(f\)</span> positive décroissante sur <span class="arithmatex">\([1,+\infty[\)</span>,</p>
-<p class="zh"><strong>解.</strong> <strong>1.</strong> 所列级数均为<strong>正项级数</strong>；我们用递减函数的积分夹逼部分和与余项（<strong>级数–积分比较</strong>，comparaison série–intégrale）。对 <span class="arithmatex">\([1,+\infty[\)</span> 上正的递减函数 <span class="arithmatex">\(f\)</span>，有</p>
+<p class="fr-exo"><strong>Solution.</strong> On note <span class="arithmatex">\(S_n\)</span> la somme partielle et <span class="arithmatex">\(R_n\)</span> le reste lorsque la série converge.</p>
+<p class="zh"><strong>解.</strong> 记 <span class="arithmatex">\(S_n\)</span> 为部分和；当级数收敛时，记 <span class="arithmatex">\(R_n\)</span> 为余项。</p>
+<p class="fr-exo"><strong>(a)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n}\)</span></p>
+<p class="zh"><strong>(a)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n}\)</span></p>
+<p class="fr-exo">Puisque la fonction <span class="arithmatex">\(x\mapsto\frac{1}{x}\)</span> est continue et décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span>, on sait que la série <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> a même nature que la suite <span class="arithmatex">\(\left(\int_1^n\frac{dt}{t}\right)_{n\geqslant1}\)</span> par comparaison série-intégrale. Or :</p>
+<p class="zh">由于函数 <span class="arithmatex">\(x\mapsto\frac{1}{x}\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续且递减，由级数–积分比较， 级数 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> 与数列 <span class="arithmatex">\(\left(\int_1^n\frac{dt}{t}\right)_{n\geqslant1}\)</span> 同性质。而</p>
 <div class="arithmatex">\[
-\int_1^{n+1}f(x)\,dx\leqslant\sum_{k=1}^{n}f(k)\leqslant f(1)+\int_1^{n}f(x)\,dx,
+\lim_{n\to+\infty}\int_1^n\frac{dt}{t}=\lim_{n\to+\infty}[\ln(t)]_1^n
+=\lim_{n\to+\infty}\ln(n)=+\infty.
 \]</div>
+<p class="fr-exo">Par conséquent, <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> diverge vers <span class="arithmatex">\(+\infty\)</span>. Plus précisément, on a :</p>
+<p class="zh">因此 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> 发散到 <span class="arithmatex">\(+\infty\)</span>。更精确地，有</p>
 <div class="arithmatex">\[
-\int_{n+1}^{+\infty}f(x)\,dx\leqslant\sum_{k=n+1}^{+\infty}f(k)\leqslant\int_n^{+\infty}f(x)\,dx.
+\forall k\geqslant1,\qquad
+\frac{1}{k+1}=\int_k^{k+1}\frac{dt}{k+1}\leqslant\int_k^{k+1}\frac{dt}{t}
+\leqslant\int_k^{k+1}\frac{dt}{k}=\frac{1}{k}.
 \]</div>
-<p class="fr-exo"><strong>(a)</strong> La <strong>série harmonique</strong> diverge. Avec <span class="arithmatex">\(f(x)=\dfrac1x\)</span>,</p>
-<p class="zh"><strong>(a)</strong> <strong>调和级数</strong>（série harmonique）发散。取 <span class="arithmatex">\(f(x)=\dfrac1x\)</span>，</p>
+<p class="fr-exo">Donc, pour tout <span class="arithmatex">\(n\)</span> suffisamment grand :</p>
+<p class="zh">因此，对一切充分大的 <span class="arithmatex">\(n\)</span>：</p>
 <div class="arithmatex">\[
-\ln(n+1)\leqslant H_n=\sum_{k=1}^{n}\frac1k\leqslant1+\ln n,
+\sum_{k=1}^{n}\frac{1}{k}\geqslant\sum_{k=1}^{n}\int_k^{k+1}\frac{dt}{t}
+=\int_1^{n+1}\frac{dt}{t}=[\ln(t)]_1^{n+1}=\ln(n+1)
 \]</div>
-<p class="fr-exo">d'où, en divisant par <span class="arithmatex">\(\ln n\)</span> et en passant à la limite,</p>
-<p class="zh">两边除以 <span class="arithmatex">\(\ln n\)</span> 再取极限，得</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-\boxed{H_n\sim\ln n\quad(n\to+\infty).}
+\sum_{k=1}^{n}\frac{1}{k}=1+\sum_{k=1}^{n-1}\frac{1}{k+1}
+\leqslant1+\sum_{k=1}^{n-1}\int_k^{k+1}\frac{dt}{t}
+=1+\int_1^n\frac{dt}{t}=1+[\ln(t)]_1^n=1+\ln(n).
 \]</div>
-<p class="fr-exo"><strong>(b)</strong> Le reste de <span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> vérifie</p>
-<p class="zh"><strong>(b)</strong> <span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> 的余项满足</p>
+<p class="fr-exo">Donc :</p>
+<p class="zh">因此：</p>
 <div class="arithmatex">\[
-\frac{1}{n+1}\leqslant R_n=\sum_{k=n+1}^{+\infty}\frac{1}{k^2}\leqslant\frac1n,
+1+\frac{\ln\left(1+\frac{1}{n}\right)}{\ln(n)}
+=\frac{\ln(n+1)}{\ln(n)}
+\leqslant\frac{\sum_{k=1}^{n}\frac{1}{k}}{\ln(n)}
+\leqslant\frac{1+\ln(n)}{\ln(n)}
+=\frac{1}{\ln(n)}+1.
+\]</div>
+<p class="fr-exo">D'après le théorème de limite par encadrement, on en déduit que :</p>
+<p class="zh">由夹逼定理，推出：</p>
+<div class="arithmatex">\[
+\lim_{n\to+\infty}\frac{\sum_{k=1}^{n}\frac{1}{k}}{\ln(n)}=1
 \qquad\text{donc}\qquad
-\boxed{R_n\sim\frac1n.}
+\boxed{S_n=\sum_{k=1}^{n}\frac{1}{k}\sim_{n\to+\infty}\ln(n)}.
 \]</div>
-<p class="fr-exo"><strong>&copy;</strong> De même, pour <span class="arithmatex">\(\sum\dfrac{1}{n^3}\)</span>,</p>
-<p class="zh"><strong>&copy;</strong> 同理，对 <span class="arithmatex">\(\sum\dfrac{1}{n^3}\)</span> 有</p>
+<p class="fr-exo">On a trouvé un équivalent de la somme partielle de la série divergente <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> par comparaison série-intégrale. En particulier, la vitesse de divergence de <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> quand <span class="arithmatex">\(n\to+\infty\)</span> est de l'ordre de <span class="arithmatex">\(\ln(n)\)</span>.</p>
+<p class="zh">我们通过级数–积分比较，得到了发散级数 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> 部分和的等价量。特别地，<span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n}\)</span> 当 <span class="arithmatex">\(n\to+\infty\)</span> 时的发散速度是 <span class="arithmatex">\(\ln(n)\)</span> 量级。</p>
+<p class="fr-exo"><strong>(b)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n^2}\)</span></p>
+<p class="zh"><strong>(b)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n^2}\)</span></p>
+<p class="fr-exo">Puisque la fonction <span class="arithmatex">\(x\mapsto\frac{1}{x^2}\)</span> est continue et décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span>, on sait que la série <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> a même nature que la suite <span class="arithmatex">\(\left(\int_1^n\frac{dt}{t^2}\right)_{n\geqslant1}\)</span> par comparaison série-intégrale. Or :</p>
+<p class="zh">由于函数 <span class="arithmatex">\(x\mapsto\frac{1}{x^2}\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续且递减，由级数–积分比较， 级数 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> 与数列 <span class="arithmatex">\(\left(\int_1^n\frac{dt}{t^2}\right)_{n\geqslant1}\)</span> 同性质。而</p>
 <div class="arithmatex">\[
-\frac{1}{2(n+1)^2}\leqslant R_n=\sum_{k=n+1}^{+\infty}\frac{1}{k^3}
-\leqslant\frac{1}{2n^2},
-\qquad\text{donc}\qquad
-\boxed{R_n\sim\frac{1}{2n^2}.}
+\lim_{n\to+\infty}\int_1^n\frac{dt}{t^2}
+=\lim_{n\to+\infty}\left[-\frac{1}{t}\right]_1^n
+=\lim_{n\to+\infty}1-\frac{1}{n}=1.
 \]</div>
-<p class="fr-exo"><strong>(d)</strong> Pour <span class="arithmatex">\(\sum\dfrac{1}{\sqrt n}\)</span>,</p>
-<p class="zh"><strong>(d)</strong> 对 <span class="arithmatex">\(\sum\dfrac{1}{\sqrt n}\)</span>，有</p>
+<p class="fr-exo">Par conséquent, <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> est convergente. Plus précisément, on a :</p>
+<p class="zh">因此 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> 收敛。更精确地，有</p>
 <div class="arithmatex">\[
-2\bigl(\sqrt{n+1}-1\bigr)\leqslant S_n=\sum_{k=1}^{n}\frac{1}{\sqrt k}
-\leqslant2\sqrt n-1,
-\qquad\text{donc}\qquad
-\boxed{S_n\sim2\sqrt n.}
+\forall k\geqslant1,\qquad
+\frac{1}{(k+1)^2}=\int_k^{k+1}\frac{dt}{(k+1)^2}\leqslant\int_k^{k+1}\frac{dt}{t^2}
+\leqslant\int_k^{k+1}\frac{dt}{k^2}=\frac{1}{k^2}.
 \]</div>
-<p class="fr-exo"><strong>(e)</strong> La série géométrique se calcule exactement :</p>
-<p class="zh"><strong>(e)</strong> 几何级数可精确求和：</p>
+<p class="fr-exo">Donc, pour tout <span class="arithmatex">\(n\)</span> suffisamment grand et tout <span class="arithmatex">\(N\geqslant n+1\)</span> :</p>
+<p class="zh">因此，对一切充分大的 <span class="arithmatex">\(n\)</span> 与一切 <span class="arithmatex">\(N\geqslant n+1\)</span>：</p>
 <div class="arithmatex">\[
-R_n=\sum_{k=n+1}^{+\infty}\frac{1}{2^k}
-=\frac{2^{-(n+1)}}{1-\frac12}
-=2^{-n}
-\qquad\text{(valeur exacte).}
+\sum_{k=n+1}^{N}\frac{1}{k^2}\geqslant\sum_{k=n+1}^{N}\int_k^{k+1}\frac{dt}{t^2}
+=\int_{n+1}^{N+1}\frac{dt}{t^2}
+=\left[-\frac{1}{t}\right]_{n+1}^{N+1}
+=\frac{1}{n+1}-\frac{1}{N+1}
 \]</div>
-<p class="fr-exo"><strong>(f)</strong> Avec <span class="arithmatex">\(f(x)=\dfrac{1}{x\ln x}\)</span>, décroissante sur <span class="arithmatex">\([2,+\infty[\)</span>, et <span class="arithmatex">\(\displaystyle\int\frac{dx}{x\ln x}=\ln\ln x\)</span>, on obtient</p>
-<p class="zh"><strong>(f)</strong> 取 <span class="arithmatex">\(f(x)=\dfrac{1}{x\ln x}\)</span>（在 <span class="arithmatex">\([2,+\infty[\)</span> 上递减），并利用 <span class="arithmatex">\(\displaystyle\int\frac{dx}{x\ln x}=\ln\ln x\)</span>，得</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-\ln\ln(n+1)-\ln\ln2\leqslant S_n=\sum_{k=2}^{n}\frac{1}{k\ln k}
-\leqslant\frac{1}{2\ln2}+\ln\ln n-\ln\ln2,
+\sum_{k=n+1}^{N}\frac{1}{k^2}=\sum_{k=n}^{N-1}\frac{1}{(k+1)^2}
+\leqslant\sum_{k=n}^{N-1}\int_k^{k+1}\frac{dt}{t^2}
+=\int_n^{N}\frac{dt}{t^2}
+=\left[-\frac{1}{t}\right]_n^{N}
+=\frac{1}{n}-\frac{1}{N}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(N\to+\infty\)</span>, on obtient :</p>
+<p class="zh">令 <span class="arithmatex">\(N\to+\infty\)</span>，得到：</p>
+<div class="arithmatex">\[
+\frac{1}{n+1}\leqslant\sum_{k=n+1}^{+\infty}\frac{1}{k^2}\leqslant\frac{1}{n}
 \]</div>
 <p class="fr-exo">donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{S_n\sim\ln\ln n.}
+\frac{1}{1+\frac{1}{n}}=\frac{n}{n+1}
+\leqslant n\sum_{k=n+1}^{+\infty}\frac{1}{k^2}\leqslant1.
 \]</div>
-<p class="fr-exo"><strong>2.</strong> Le seuil <span class="arithmatex">\(n\)</span> tel que <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> s'obtient en résolvant l'équivalent trouvé :</p>
-<p class="zh"><strong>2.</strong> 令 <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> 的阈值 <span class="arithmatex">\(n\)</span> 可由所求等价量解出：</p>
+<p class="fr-exo">D'après le théorème de limite par encadrement, on en déduit que :</p>
+<p class="zh">由夹逼定理，推出：</p>
 <div class="arithmatex">\[
-\text{(b)}\quad R_n\sim\frac1n\leqslant10^{-N}\iff n\geqslant10^{N};
-\qquad
-\text{(c)}\quad R_n\sim\frac{1}{2n^2}\leqslant10^{-N}
-\iff n\geqslant\frac{10^{N/2}}{\sqrt2};
+\lim_{n\to+\infty}n\sum_{k=n+1}^{+\infty}\frac{1}{k^2}=1
+\qquad\text{donc}\qquad
+\boxed{R_n=\sum_{k=n+1}^{+\infty}\frac{1}{k^2}\sim_{n\to+\infty}\frac{1}{n}}.
 \]</div>
+<p class="fr-exo">On a trouvé un équivalent du reste de la série convergente <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> par comparaison série-intégrale. En particulier, la vitesse de convergence de <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> quand <span class="arithmatex">\(n\to+\infty\)</span> est de l'ordre de <span class="arithmatex">\(\frac{1}{n}\)</span>.</p>
+<p class="zh">我们通过级数–积分比较，得到了收敛级数 <span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> 余项的等价量。特别地，<span class="arithmatex">\(\sum_{n\geqslant1}\frac{1}{n^2}\)</span> 当 <span class="arithmatex">\(n\to+\infty\)</span> 时的收敛速度是 <span class="arithmatex">\(\frac{1}{n}\)</span> 量级。</p>
+<p class="fr-exo"><strong>(c)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n^3}\)</span></p>
+<p class="zh"><strong>(c)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n^3}\)</span></p>
+<p class="fr-exo">La série de Riemann <span class="arithmatex">\(\sum1/n^3\)</span> converge et si <span class="arithmatex">\(n\in\mathbb{N}^*\)</span>,</p>
+<p class="zh">黎曼级数 <span class="arithmatex">\(\sum1/n^3\)</span> 收敛，且若 <span class="arithmatex">\(n\in\mathbb{N}^*\)</span>，</p>
 <div class="arithmatex">\[
-\text{(e)}\quad R_n=2^{-n}\leqslant10^{-N}
-\iff n\geqslant N\,\frac{\ln10}{\ln2}\approx3{,}32\,N.
+\frac{1}{(n+1)^3}\leqslant\int_n^{n+1}\frac{dx}{x^3}\leqslant\frac{1}{n^3}.
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(3{,}32\,N\ll10^{N/2}\ll10^{N}\)</span> pour <span class="arithmatex">\(N\)</span> grand, le classement par vitesse de convergence croissante est</p>
-<p class="zh">由于 <span class="arithmatex">\(N\)</span> 很大时 <span class="arithmatex">\(3{,}32\,N\ll10^{N/2}\ll10^{N}\)</span>，按收敛速度递增的顺序为</p>
+<p class="fr-exo">D'où, si <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>,</p>
+<p class="zh">于是，若 <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{\sum\frac{1}{n^2}\ \text{(la plus lente)}\ \longrightarrow\
-\sum\frac{1}{n^3}\ \longrightarrow\
-\sum\frac{1}{2^n}\ \text{(la plus rapide)}.}
+\sum_{n=N+1}^{+\infty}\frac{1}{n^3}\leqslant\int_N^{+\infty}\frac{dx}{x^3}
+=\left[-\frac{1}{2x^2}\right]_N^{+\infty}\leqslant\sum_{n=N}^{+\infty}\frac{1}{n^3}
 \]</div>
-<p class="fr-exo"><strong>3.</strong> De même, pour les séries divergentes,</p>
-<p class="zh"><strong>3.</strong> 同理，对发散级数有</p>
+<p class="fr-exo">c'est-à-dire</p>
+<p class="zh">即</p>
 <div class="arithmatex">\[
-\text{(a)}\quad S_n\sim\ln n\geqslant N\iff n\geqslant e^{N};
-\qquad
-\text{(d)}\quad S_n\sim2\sqrt n\geqslant N\iff n\geqslant\frac{N^2}{4};
+R_N\leqslant\frac{1}{2N^2}\leqslant R_{N-1}
 \]</div>
+<p class="fr-exo">ou encore</p>
+<p class="zh">或写成</p>
 <div class="arithmatex">\[
-\text{(f)}\quad S_n\sim\ln\ln n\geqslant N\iff n\geqslant e^{e^{N}}.
+\frac{1}{2(N+1)^2}\leqslant R_N\leqslant\frac{1}{2N^2}.
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(\dfrac{N^2}{4}\ll e^{N}\ll e^{e^{N}}\)</span>, le classement par vitesse de divergence croissante est</p>
-<p class="zh">由于 <span class="arithmatex">\(\dfrac{N^2}{4}\ll e^{N}\ll e^{e^{N}}\)</span>，按发散速度递增的顺序为</p>
+<p class="fr-exo">Par encadrement, on a donc</p>
+<p class="zh">由夹逼得</p>
 <div class="arithmatex">\[
-\boxed{\sum\frac{1}{n\ln n}\ \text{(la plus lente)}\ \longrightarrow\
-\sum\frac1n\ \longrightarrow\
-\sum\frac{1}{\sqrt n}\ \text{(la plus rapide)}.}
+\boxed{R_n\sim\frac{1}{2n^2}}.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo"><strong>(d)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{\sqrt n}\)</span></p>
+<p class="zh"><strong>(d)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{\sqrt n}\)</span></p>
+<p class="fr-exo">Si <span class="arithmatex">\(n\in\mathbb{N}^*\)</span>, on a <span class="arithmatex">\(\forall x\in[n,n+1]\)</span>, <span class="arithmatex">\(\frac{1}{\sqrt{n+1}}\leqslant\frac{1}{\sqrt x}\leqslant\frac{1}{\sqrt n}\)</span>, donc</p>
+<p class="zh">若 <span class="arithmatex">\(n\in\mathbb{N}^*\)</span>，则 <span class="arithmatex">\(\forall x\in[n,n+1]\)</span>， <span class="arithmatex">\(\frac{1}{\sqrt{n+1}}\leqslant\frac{1}{\sqrt x}\leqslant\frac{1}{\sqrt n}\)</span>，故</p>
+<div class="arithmatex">\[
+\frac{1}{\sqrt{n+1}}\leqslant\int_n^{n+1}\frac{dx}{\sqrt x}\leqslant\frac{1}{\sqrt n}.
+\]</div>
+<p class="fr-exo">D'où, si <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>,</p>
+<p class="zh">于是，若 <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>，</p>
+<div class="arithmatex">\[
+\sum_{n=2}^{N+1}\frac{1}{\sqrt n}\leqslant\sum_{n=1}^{N}\int_n^{n+1}\frac{dx}{\sqrt x}
+\leqslant\sum_{n=1}^{N}\frac{1}{\sqrt n}
+\]</div>
+<p class="fr-exo">c'est-à-dire</p>
+<p class="zh">即</p>
+<div class="arithmatex">\[
+S_{N+1}-1\leqslant\int_1^{N+1}\frac{dx}{\sqrt x}
+=[2\sqrt x]_1^{N+1}=2\sqrt{N+1}-2\leqslant S_N
+\]</div>
+<p class="fr-exo">ou encore</p>
+<p class="zh">或写成</p>
+<div class="arithmatex">\[
+2\sqrt{N+1}-2\leqslant S_N\leqslant2\sqrt N-1.
+\]</div>
+<p class="fr-exo">Par encadrement, on a donc</p>
+<p class="zh">由夹逼得</p>
+<div class="arithmatex">\[
+\boxed{S_n\sim2\sqrt n}.
+\]</div>
+<p class="fr-exo"><strong>(e)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{2^n}\)</span></p>
+<p class="zh"><strong>(e)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{2^n}\)</span></p>
+<p class="fr-exo">La série <span class="arithmatex">\(\sum1/2^n\)</span> converge et</p>
+<p class="zh">级数 <span class="arithmatex">\(\sum1/2^n\)</span> 收敛，且</p>
+<div class="arithmatex">\[
+\boxed{R_n=\sum_{k=n+1}^{+\infty}\frac{1}{2^k}
+=\frac{1}{2^n}\sum_{k=1}^{+\infty}\frac{1}{2^k}=\frac{1}{2^n}}.
+\]</div>
+<p class="fr-exo"><strong>(f)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n\ln n}\)</span></p>
+<p class="zh"><strong>(f)</strong> <span class="arithmatex">\(\displaystyle\sum_{n\geqslant1}\frac{1}{n\ln n}\)</span></p>
+<p class="fr-exo">Si <span class="arithmatex">\(n\geqslant2\)</span>, on a <span class="arithmatex">\(\forall x\in[n,n+1]\)</span>, <span class="arithmatex">\(\frac{1}{(n+1)\ln(n+1)}\leqslant\frac{1}{x\ln x}\leqslant\frac{1}{n\ln n}\)</span>, donc</p>
+<p class="zh">若 <span class="arithmatex">\(n\geqslant2\)</span>，则 <span class="arithmatex">\(\forall x\in[n,n+1]\)</span>， <span class="arithmatex">\(\frac{1}{(n+1)\ln(n+1)}\leqslant\frac{1}{x\ln x}\leqslant\frac{1}{n\ln n}\)</span>，故</p>
+<div class="arithmatex">\[
+\frac{1}{(n+1)\ln(n+1)}\leqslant\int_n^{n+1}\frac{dx}{x\ln x}
+\leqslant\frac{1}{n\ln n}.
+\]</div>
+<p class="fr-exo">D'où, si <span class="arithmatex">\(N\geqslant2\)</span>,</p>
+<p class="zh">于是，若 <span class="arithmatex">\(N\geqslant2\)</span>，</p>
+<div class="arithmatex">\[
+\sum_{n=3}^{N+1}\frac{1}{n\ln n}\leqslant\sum_{n=2}^{N}\int_n^{n+1}\frac{dx}{x\ln x}
+\leqslant\sum_{n=2}^{N}\frac{1}{n\ln n}
+\]</div>
+<p class="fr-exo">c'est-à-dire</p>
+<p class="zh">即</p>
+<div class="arithmatex">\[
+S_{N+1}-\frac{1}{2\ln2}\leqslant\int_2^{N+1}\frac{dx}{x\ln x}
+=[\ln(\ln x)]_2^{N+1}
+=\ln(\ln(N+1))-\ln(\ln2)\leqslant S_N
+\]</div>
+<p class="fr-exo">ou encore</p>
+<p class="zh">或写成</p>
+<div class="arithmatex">\[
+\ln(\ln(N+1))-\ln(\ln2)\leqslant S_N
+\leqslant\ln(\ln N)-\ln(\ln2)+\frac{1}{2\ln2}.
+\]</div>
+<p class="fr-exo">On remarque que</p>
+<p class="zh">注意到</p>
+<div class="arithmatex">\[
+\ln(\ln(N+1))=\ln\left(\ln N+\ln\left(1+\frac{1}{N}\right)\right)
+=\ln(\ln N)+\ln\left(1+\frac{\ln\left(1+\frac{1}{N}\right)}{\ln N}\right).
+\]</div>
+<p class="fr-exo">Par encadrement, on a donc</p>
+<p class="zh">由夹逼得</p>
+<div class="arithmatex">\[
+\boxed{S_n\sim\ln(\ln n)}.
+\]</div>
+</div>
+<p class="fr-exo">Pour la suite de l'exercice, on fixe <span class="arithmatex">\(N\in\mathbb{N}\)</span> suffisamment grand pour que les questions suivantes aient un sens.</p>
+<p class="zh">练习后续部分固定充分大的 <span class="arithmatex">\(N\in\mathbb{N}\)</span>，使以下问题有意义。</p>
+<p class="fr-exo"><strong>2.</strong> Pour chacune des trois séries convergentes, on note <span class="arithmatex">\(R_n\)</span> le reste. Pour chacune, estimer à partir de quel entier <span class="arithmatex">\(n\)</span> on a <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> puis classer ces trois séries par vitesse de convergence croissante.</p>
+<p class="zh">对三个收敛级数分别记 <span class="arithmatex">\(R_n\)</span> 为余项。估计各自从哪个整数 <span class="arithmatex">\(n\)</span> 起有 <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span>，再按收敛速度递增的顺序给这三个级数排序。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Les trois séries convergentes sont <span class="arithmatex">\(\sum1/n^2\)</span>, <span class="arithmatex">\(\sum1/n^3\)</span> et <span class="arithmatex">\(\sum1/2^n\)</span>.</p>
+<p class="zh"><strong>解.</strong> 三个收敛级数为 <span class="arithmatex">\(\sum1/n^2\)</span>、<span class="arithmatex">\(\sum1/n^3\)</span> 与 <span class="arithmatex">\(\sum1/2^n\)</span>。</p>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/n^2\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/n^2\)</span>，</p>
+<div class="arithmatex">\[
+R_n\sim\frac{1}{n},
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\gtrsim10^{N}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/n^3\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/n^3\)</span>，</p>
+<div class="arithmatex">\[
+R_n\sim\frac{1}{2n^2},
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\gtrsim\frac{10^{N/2}}{\sqrt2}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/2^n\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/2^n\)</span>，</p>
+<div class="arithmatex">\[
+R_n=2^{-n},
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(R_n\leqslant10^{-N}\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\geqslant\frac{N\ln10}{\ln2}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(N\)</span> grand,</p>
+<p class="zh">当 <span class="arithmatex">\(N\)</span> 很大时，</p>
+<div class="arithmatex">\[
+\frac{N\ln10}{\ln2}\ll\frac{10^{N/2}}{\sqrt2}\ll10^{N}.
+\]</div>
+<p class="fr-exo">Ainsi, par vitesse de convergence croissante, on classe :</p>
+<p class="zh">因此按收敛速度递增的顺序为：</p>
+<div class="arithmatex">\[
+\boxed{\sum\frac{1}{n^2}\ (\text{lente}),\qquad
+\sum\frac{1}{n^3},\qquad
+\sum\frac{1}{2^n}\ (\text{rapide}).}
+\]</div>
+</div>
+<p class="fr-exo"><strong>3.</strong> Pour chacune des trois séries divergentes, on note <span class="arithmatex">\(S_n\)</span> la somme partielle. Pour chacune, estimer à partir de quel entier <span class="arithmatex">\(n\)</span> on a <span class="arithmatex">\(S_n\geqslant N\)</span> puis classer ces trois séries par vitesse de divergence croissante.</p>
+<p class="zh">对三个发散级数分别记 <span class="arithmatex">\(S_n\)</span> 为部分和。估计各自从哪个整数 <span class="arithmatex">\(n\)</span> 起有 <span class="arithmatex">\(S_n\geqslant N\)</span>，再按发散速度递增的顺序给这三个级数排序。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Les trois séries divergentes sont <span class="arithmatex">\(\sum1/n\)</span>, <span class="arithmatex">\(\sum1/\sqrt n\)</span> et <span class="arithmatex">\(\sum1/(n\ln n)\)</span>.</p>
+<p class="zh"><strong>解.</strong> 三个发散级数为 <span class="arithmatex">\(\sum1/n\)</span>、<span class="arithmatex">\(\sum1/\sqrt n\)</span> 与 <span class="arithmatex">\(\sum1/(n\ln n)\)</span>。</p>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/n\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/n\)</span>，</p>
+<div class="arithmatex">\[
+S_n\sim\ln n,
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(S_n\geqslant N\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\gtrsim e^{N}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/\sqrt n\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/\sqrt n\)</span>，</p>
+<div class="arithmatex">\[
+S_n\sim2\sqrt n,
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(S_n\geqslant N\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\gtrsim\frac{N^2}{4}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(\sum1/(n\ln n)\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(\sum1/(n\ln n)\)</span>，</p>
+<div class="arithmatex">\[
+S_n\sim\ln\ln n,
+\]</div>
+<p class="fr-exo">donc <span class="arithmatex">\(S_n\geqslant N\)</span> dès que</p>
+<p class="zh">故只要</p>
+<div class="arithmatex">\[
+n\gtrsim e^{e^N}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(N\)</span> grand,</p>
+<p class="zh">当 <span class="arithmatex">\(N\)</span> 很大时，</p>
+<div class="arithmatex">\[
+\frac{N^2}{4}\ll e^{N}\ll e^{e^N}.
+\]</div>
+<p class="fr-exo">Ainsi, par vitesse de divergence croissante, on classe :</p>
+<p class="zh">因此按发散速度递增的顺序为：</p>
+<div class="arithmatex">\[
+\boxed{\sum\frac{1}{n\ln n}\ (\text{lente}),\qquad
+\sum\frac{1}{n},\qquad
+\sum\frac{1}{\sqrt n}\ (\text{rapide}).}
+\]</div>
 </div>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Série à paramètre　含参级数</p>
@@ -7033,139 +7229,203 @@ R_n=\sum_{k=n+1}^{+\infty}\frac{1}{2^k}
 <p class="fr-exo">Soit <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span>. On considère la suite de terme général <span class="arithmatex">\(u_n=e^{-n^{\alpha}}\)</span> définie pour <span class="arithmatex">\(n\geqslant1\)</span>.</p>
 <p class="zh">设 <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span>，考虑对 <span class="arithmatex">\(n\geqslant1\)</span> 定义的通项为 <span class="arithmatex">\(u_n=e^{-n^{\alpha}}\)</span> 的数列。</p>
 <p class="fr-exo"><strong>1.</strong> Montrer que si <span class="arithmatex">\(\alpha\leqslant0\)</span> alors <span class="arithmatex">\(\sum u_n\)</span> diverge.</p>
-<p class="zh"><strong>1.</strong> 证明：若 <span class="arithmatex">\(\alpha\leqslant0\)</span>，则 <span class="arithmatex">\(\sum u_n\)</span> 发散。</p>
-<p class="fr-exo"><strong>2.</strong> On suppose <span class="arithmatex">\(\alpha&gt;0\)</span>. Montrer que <span class="arithmatex">\(u_n=o\left(\dfrac{1}{n^2}\right)\)</span> et en déduire la nature de <span class="arithmatex">\(\sum u_n\)</span>.</p>
-<p class="zh"><strong>2.</strong> 设 <span class="arithmatex">\(\alpha&gt;0\)</span>。证明 <span class="arithmatex">\(u_n=o\left(\dfrac{1}{n^2}\right)\)</span>，并由此推出 <span class="arithmatex">\(\sum u_n\)</span> 的性质（收敛或发散）。</p>
+<p class="zh">证明：若 <span class="arithmatex">\(\alpha\leqslant0\)</span>，则 <span class="arithmatex">\(\sum u_n\)</span> 发散。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> Si <span class="arithmatex">\(\alpha&lt;0\)</span>, alors <span class="arithmatex">\(n^{\alpha}\to0\)</span> et <span class="arithmatex">\(u_n=e^{-n^{\alpha}}\to e^{0}=1\neq0\)</span>. Si <span class="arithmatex">\(\alpha=0\)</span>, <span class="arithmatex">\(u_n=e^{-1}\)</span> pour tout <span class="arithmatex">\(n\)</span>. Dans les deux cas, le terme général ne tend pas vers <span class="arithmatex">\(0\)</span>; la série <strong>diverge grossièrement</strong>.</p>
-<p class="zh"><strong>解.</strong> <strong>1.</strong> 若 <span class="arithmatex">\(\alpha&lt;0\)</span>，则 <span class="arithmatex">\(n^{\alpha}\to0\)</span>，<span class="arithmatex">\(u_n=e^{-n^{\alpha}}\to e^{0}=1\neq0\)</span>。若 <span class="arithmatex">\(\alpha=0\)</span>，则对任意 <span class="arithmatex">\(n\)</span> 有 <span class="arithmatex">\(u_n=e^{-1}\)</span>。两种情形下通项都不趋于 <span class="arithmatex">\(0\)</span>，故级数<strong>粗发散</strong>（diverge grossièrement）。</p>
-<p class="fr-exo"><strong>2.</strong> Si <span class="arithmatex">\(\alpha&gt;0\)</span>, alors <span class="arithmatex">\(n^{\alpha}\to+\infty\)</span>. Or</p>
-<p class="zh"><strong>2.</strong> 若 <span class="arithmatex">\(\alpha&gt;0\)</span>，则 <span class="arithmatex">\(n^{\alpha}\to+\infty\)</span>。而</p>
+<p class="fr-exo"><strong>Solution.</strong> Si <span class="arithmatex">\(\alpha=0\)</span>, alors <span class="arithmatex">\(u_n=e^{-1}\)</span> pour tout <span class="arithmatex">\(n\)</span>, donc <span class="arithmatex">\(u_n\not\to0\)</span> et la série diverge.</p>
+<p class="zh"><strong>解.</strong> 若 <span class="arithmatex">\(\alpha=0\)</span>，则对任意 <span class="arithmatex">\(n\)</span> 有 <span class="arithmatex">\(u_n=e^{-1}\)</span>，故 <span class="arithmatex">\(u_n\not\to0\)</span>， 级数发散。</p>
+<p class="fr-exo">Si <span class="arithmatex">\(\alpha&lt;0\)</span>, alors <span class="arithmatex">\(n^{\alpha}\to0\)</span>, donc</p>
+<p class="zh">若 <span class="arithmatex">\(\alpha&lt;0\)</span>，则 <span class="arithmatex">\(n^{\alpha}\to0\)</span>，故</p>
 <div class="arithmatex">\[
-n^2u_n=\exp\bigl(2\ln n-n^{\alpha}\bigr)\longrightarrow0
+u_n=e^{-n^{\alpha}}\longrightarrow e^0=1.
 \]</div>
-<p class="fr-exo">car l'exponentielle l'emporte sur tout polynôme (croissances comparées) : <span class="arithmatex">\(n^{\alpha}\gg\ln n\)</span>. Ainsi <span class="arithmatex">\(u_n=o\left(\dfrac{1}{n^2}\right)\)</span>.</p>
-<p class="zh">因为指数增长快于任何多项式（增长比较）：<span class="arithmatex">\(n^{\alpha}\gg\ln n\)</span>。因此 <span class="arithmatex">\(u_n=o\left(\dfrac{1}{n^2}\right)\)</span>。</p>
-<p class="fr-exo">La série <span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> est une série de Riemann convergente (exposant <span class="arithmatex">\(2&gt;1\)</span>) et les termes <span class="arithmatex">\(u_n\)</span> sont positifs; par <strong>comparaison</strong> (version petit <span class="arithmatex">\(o\)</span>),</p>
-<p class="zh">级数 <span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> 是收敛的黎曼级数（指数 <span class="arithmatex">\(2&gt;1\)</span>），且各项 <span class="arithmatex">\(u_n\)</span> 为正；由<strong>比较判别法</strong>（<span class="arithmatex">\(o\)</span> 版本），</p>
+<p class="fr-exo">Le terme général ne tend pas vers <span class="arithmatex">\(0\)</span>. La série diverge.</p>
+<p class="zh">通项不趋于 <span class="arithmatex">\(0\)</span>。级数发散。</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{\sum_{n=1}^{+\infty}e^{-n^{\alpha}}\ \text{converge pour tout }\alpha&gt;0.}
+\boxed{\text{si }\alpha\leqslant0,\quad \sum u_n\ \text{diverge}}.
 \]</div>
-<p class="fr-exo">Le résultat vaut donc pour <span class="arithmatex">\(\alpha&gt;0\)</span> arbitrairement petit : la convergence est très rapide.</p>
-<p class="zh">因此结论对任意小的 <span class="arithmatex">\(\alpha&gt;0\)</span> 都成立：收敛非常快。</p>
-<p><p class="cqfd">∎</p></p>
+</div>
+<p class="fr-exo"><strong>2.</strong> On suppose <span class="arithmatex">\(\alpha&gt;0\)</span>. Montrer que <span class="arithmatex">\(u_n=o\left(\frac{1}{n^2}\right)\)</span> et en déduire la nature de <span class="arithmatex">\(\sum u_n\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(\alpha&gt;0\)</span>。证明 <span class="arithmatex">\(u_n=o\left(\frac{1}{n^2}\right)\)</span>，并由此推出 <span class="arithmatex">\(\sum u_n\)</span> 的性质。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Pour <span class="arithmatex">\(\alpha&gt;0\)</span>,</p>
+<p class="zh"><strong>解.</strong> 当 <span class="arithmatex">\(\alpha&gt;0\)</span> 时，</p>
+<div class="arithmatex">\[
+n^2u_n=n^2e^{-n^{\alpha}}=\exp\left(2\ln n-n^{\alpha}\right).
+\]</div>
+<p class="fr-exo">Or <span class="arithmatex">\(n^{\alpha}\)</span> domine <span class="arithmatex">\(2\ln n\)</span> quand <span class="arithmatex">\(n\to+\infty\)</span>, donc</p>
+<p class="zh">而 <span class="arithmatex">\(n^{\alpha}\)</span> 当 <span class="arithmatex">\(n\to+\infty\)</span> 时支配 <span class="arithmatex">\(2\ln n\)</span>，故</p>
+<div class="arithmatex">\[
+2\ln n-n^{\alpha}\longrightarrow-\infty.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+n^2u_n\longrightarrow0,
+\]</div>
+<p class="fr-exo">c'est-à-dire</p>
+<p class="zh">即</p>
+<div class="arithmatex">\[
+\boxed{u_n=o\left(\frac{1}{n^2}\right)}.
+\]</div>
+<p class="fr-exo">Comme la série <span class="arithmatex">\(\sum1/n^2\)</span> converge et que <span class="arithmatex">\(u_n\geqslant0\)</span>, la série <span class="arithmatex">\(\sum u_n\)</span> converge par comparaison. Donc</p>
+<p class="zh">由于级数 <span class="arithmatex">\(\sum1/n^2\)</span> 收敛且 <span class="arithmatex">\(u_n\geqslant0\)</span>，由比较判别法， 级数 <span class="arithmatex">\(\sum u_n\)</span> 收敛。因此</p>
+<div class="arithmatex">\[
+\boxed{\text{pour }\alpha&gt;0,\quad \sum u_n\ \text{converge}}.
+\]</div>
 </div>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Comparaison avec le carré　与平方比较</p>
 
-<p class="fr-exo">Soit <span class="arithmatex">\(\sum u_n\)</span> une série à <strong>termes positifs</strong> convergente. Montrer alors que <span class="arithmatex">\(\sum u_n^2\)</span> est convergente.</p>
-<p class="zh">设 <span class="arithmatex">\(\sum u_n\)</span> 是收敛的<strong>正项级数</strong>（série à termes positifs）。证明 <span class="arithmatex">\(\sum u_n^2\)</span> 也收敛。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(\sum u_n\)</span> une série à termes positifs convergente. Montrer alors que <span class="arithmatex">\(\sum u_n^2\)</span> est convergente.</p>
+<p class="zh">设 <span class="arithmatex">\(\sum u_n\)</span> 是收敛的正项级数。证明 <span class="arithmatex">\(\sum u_n^2\)</span> 也收敛。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> La série <span class="arithmatex">\(\sum u_n\)</span> converge, donc son terme général tend vers <span class="arithmatex">\(0\)</span> : <span class="arithmatex">\(u_n\to0\)</span>. Il existe donc un rang <span class="arithmatex">\(N\)</span> tel que</p>
-<p class="zh"><strong>解.</strong> 级数 <span class="arithmatex">\(\sum u_n\)</span> 收敛，故其通项趋于 <span class="arithmatex">\(0\)</span>：<span class="arithmatex">\(u_n\to0\)</span>。因此存在某个秩 <span class="arithmatex">\(N\)</span>，使得</p>
+<p class="fr-exo"><strong>Solution.</strong> Comme la série <span class="arithmatex">\(\sum u_n\)</span> converge, son terme général tend vers <span class="arithmatex">\(0\)</span> :</p>
+<p class="zh"><strong>解.</strong> 由于级数 <span class="arithmatex">\(\sum u_n\)</span> 收敛，其通项趋于 <span class="arithmatex">\(0\)</span>：</p>
 <div class="arithmatex">\[
-\forall n\geqslant N,\qquad 0\leqslant u_n\leqslant1.
+u_n\longrightarrow0.
 \]</div>
-<p class="fr-exo">Pour <span class="arithmatex">\(n\geqslant N\)</span>, on a alors <span class="arithmatex">\(u_n^2\leqslant u_n\)</span>. Les deux séries sont à termes positifs et <span class="arithmatex">\(\sum u_n\)</span> converge; par le <strong>théorème de comparaison</strong>,</p>
-<p class="zh">当 <span class="arithmatex">\(n\geqslant N\)</span> 时便有 <span class="arithmatex">\(u_n^2\leqslant u_n\)</span>。两列级数均为正项且 <span class="arithmatex">\(\sum u_n\)</span> 收敛；由<strong>比较判别法</strong>，</p>
+<p class="fr-exo">Il existe donc <span class="arithmatex">\(N\in\mathbb{N}\)</span> tel que, pour tout <span class="arithmatex">\(n\geqslant N\)</span>,</p>
+<p class="zh">因此存在 <span class="arithmatex">\(N\in\mathbb{N}\)</span>，使得对任意 <span class="arithmatex">\(n\geqslant N\)</span> 有</p>
 <div class="arithmatex">\[
-\boxed{\sum_{n=1}^{+\infty}u_n^2\ \text{converge}.}
+0\leqslant u_n\leqslant1.
 \]</div>
-<p class="fr-exo"><strong>Remarque.</strong> La réciproque est fausse : <span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> converge mais <span class="arithmatex">\(\sum\dfrac1n\)</span> diverge.</p>
-<p class="zh"><strong>注.</strong> 逆命题不成立：<span class="arithmatex">\(\sum\dfrac{1}{n^2}\)</span> 收敛，而 <span class="arithmatex">\(\sum\dfrac1n\)</span> 发散。</p>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">Pour <span class="arithmatex">\(n\geqslant N\)</span>, on a alors</p>
+<p class="zh">当 <span class="arithmatex">\(n\geqslant N\)</span> 时，便有</p>
+<div class="arithmatex">\[
+0\leqslant u_n^2\leqslant u_n.
+\]</div>
+<p class="fr-exo">La série <span class="arithmatex">\(\sum u_n\)</span> converge, donc par comparaison de séries à termes positifs, la série <span class="arithmatex">\(\sum u_n^2\)</span> converge.</p>
+<p class="zh">级数 <span class="arithmatex">\(\sum u_n\)</span> 收敛，故由正项级数的比较判别法，级数 <span class="arithmatex">\(\sum u_n^2\)</span> 收敛。</p>
+<div class="arithmatex">\[
+\boxed{\sum u_n^2\ \text{converge}}.
+\]</div>
 </div>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
-<p class="exo-type">Critère de Riemann (2)　黎曼判别法应用</p>
+<p class="exo-type">Convergence de séries avec le critère de Riemann　用黎曼判别法判断级数收敛</p>
 
 <p class="fr-exo">Déterminer si les séries suivantes convergent ou divergent :</p>
 <p class="zh">判断下列级数收敛还是发散：</p>
 <ol>
-<li><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\Bigl(\sqrt{n^2+1}-\sqrt[3]{n^3+1}\Bigr)\)</span></li>
-<li><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\)</span></li>
-<li><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(1-\cos\frac1n\right)\)</span></li>
-<li><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(\sqrt[n]{a}-1\right)^{\alpha}\)</span> où <span class="arithmatex">\(a&gt;1\)</span> et <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span></li>
-<li><span class="arithmatex">\(\displaystyle\sum_{n=2}^{+\infty}\left(\sqrt[n]{n}-1\right)^{\alpha}\)</span> où <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span></li>
+<li>
+<p><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\Bigl(\sqrt{n^2+1}-\sqrt[3]{n^3+1}\Bigr)\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(1-\cos\frac1n\right)\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(\displaystyle\sum_{n=1}^{+\infty}\left(\sqrt[n]{a}-1\right)^{\alpha}\)</span> où <span class="arithmatex">\(a&gt;1\)</span> et <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(\displaystyle\sum_{n=2}^{+\infty}\left(\sqrt[n]{n}-1\right)^{\alpha}\)</span> où <span class="arithmatex">\(\alpha\in\mathbb{R}\)</span></p>
+</li>
 </ol>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> La méthode est toujours la même : chercher un équivalent du terme général à l'aide de développements asymptotiques, puis appliquer le <strong>critère de Riemann</strong>.</p>
-<p class="zh"><strong>解.</strong> 方法始终相同：用渐近展开求通项的等价量，再应用<strong>黎曼判别法</strong>。</p>
-<p class="fr-exo"><strong>1.</strong> On factorise <span class="arithmatex">\(n\)</span> dans chaque racine :</p>
-<p class="zh"><strong>1.</strong> 在每个根式中提出 <span class="arithmatex">\(n\)</span>：</p>
+<p class="fr-exo"><strong>1.</strong> <strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解.</strong> 有</p>
 <div class="arithmatex">\[
 \sqrt{n^2+1}=n\left(1+\frac{1}{n^2}\right)^{1/2}
-=n+\frac{1}{2n}+O\left(\frac{1}{n^3}\right),
+=n+\frac{1}{2n}+o\left(\frac{1}{n}\right),
 \]</div>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
 \sqrt[3]{n^3+1}=n\left(1+\frac{1}{n^3}\right)^{1/3}
-=n+\frac{1}{3n^2}+O\left(\frac{1}{n^5}\right).
+=n+\frac{1}{3n^2}+o\left(\frac{1}{n^2}\right).
 \]</div>
-<p class="fr-exo">d'où</p>
-<p class="zh">故</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-u_n=\frac{1}{2n}-\frac{1}{3n^2}+O\left(\frac{1}{n^3}\right)
-\sim\frac{1}{2n}&gt;0.
+\sqrt{n^2+1}-\sqrt[3]{n^3+1}
+=\frac{1}{2n}+o\left(\frac{1}{n}\right)\sim\frac{1}{2n}.
 \]</div>
-<p class="fr-exo">Comme la série harmonique <span class="arithmatex">\(\sum\dfrac{1}{2n}\)</span> diverge, il en va de même de <span class="arithmatex">\(\sum u_n\)</span> (termes positifs, équivalence). La série <strong>diverge</strong>.</p>
-<p class="zh">由于调和级数 <span class="arithmatex">\(\sum\dfrac{1}{2n}\)</span> 发散，故 <span class="arithmatex">\(\sum u_n\)</span> 也发散（正项、等价判别法）。级数<strong>发散</strong>。</p>
-<p class="fr-exo"><strong>2.</strong> On écrit <span class="arithmatex">\(u_n=r_n^{n^2}\)</span> avec <span class="arithmatex">\(r_n=\dfrac{n^2+1}{n^2+n+1}=1-\dfrac{n}{n^2+n+1}\in\,]0,1[\)</span>, et l'on développe le logarithme :</p>
-<p class="zh"><strong>2.</strong> 令 <span class="arithmatex">\(u_n=r_n^{n^2}\)</span>，其中 <span class="arithmatex">\(r_n=\dfrac{n^2+1}{n^2+n+1}=1-\dfrac{n}{n^2+n+1}\in\,]0,1[\)</span>，并对对数展开：</p>
+<p class="fr-exo">La série se comporte comme la série harmonique, donc elle diverge.</p>
+<p class="zh">级数与调和级数同性质，因此发散。</p>
 <div class="arithmatex">\[
-\ln u_n=n^2\ln\left(1-\frac{n}{n^2+n+1}\right)
-=-\frac{n^3}{n^2+n+1}-\frac{n^4}{2(n^2+n+1)^2}+O\left(\frac1n\right).
+\boxed{\text{La série diverge.}}
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(\dfrac{n^3}{n^2+n+1}=n-1+O\left(\dfrac{1}{n^2}\right)\)</span> et <span class="arithmatex">\(\dfrac{n^4}{(n^2+n+1)^2}\to1\)</span>,</p>
-<p class="zh">由于 <span class="arithmatex">\(\dfrac{n^3}{n^2+n+1}=n-1+O\left(\dfrac{1}{n^2}\right)\)</span> 且 <span class="arithmatex">\(\dfrac{n^4}{(n^2+n+1)^2}\to1\)</span>，</p>
+</div>
+<div class="admonition sol">
+<p class="fr-exo"><strong>2.</strong> <strong>Solution.</strong> On écrit</p>
+<p class="zh"><strong>解.</strong> 写成</p>
 <div class="arithmatex">\[
-\ln u_n=-n+\frac12+o(1),
-\qquad\text{donc}\qquad
-u_n\sim e^{1/2}\,e^{-n}.
+\frac{n^2+1}{n^2+n+1}=1-\frac{n}{n^2+n+1}=1-\frac{1}{n}+o\left(\frac{1}{n}\right).
 \]</div>
-<p class="fr-exo">La série <span class="arithmatex">\(\sum e^{-n}\)</span> est géométrique convergente; par équivalence (termes positifs), <span class="arithmatex">\(\sum u_n\)</span> <strong>converge</strong>.</p>
-<p class="zh">级数 <span class="arithmatex">\(\sum e^{-n}\)</span> 是收敛的几何级数；由等价判别法（正项），<span class="arithmatex">\(\sum u_n\)</span> <strong>收敛</strong>。</p>
-<p class="fr-exo"><strong>3.</strong> Au voisinage de <span class="arithmatex">\(0\)</span>, <span class="arithmatex">\(1-\cos t\sim\dfrac{t^2}{2}\)</span>. Donc</p>
-<p class="zh"><strong>3.</strong> 在 <span class="arithmatex">\(0\)</span> 附近 <span class="arithmatex">\(1-\cos t\sim\dfrac{t^2}{2}\)</span>。因此</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-u_n=1-\cos\frac1n\sim\frac{1}{2n^2}.
+\ln\left[\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\right]
+=n^2\ln\left(1-\frac{1}{n}+o\left(\frac{1}{n}\right)\right)
+=-n+o(n).
 \]</div>
-<p class="fr-exo">C'est une série de Riemann d'exposant <span class="arithmatex">\(2&gt;1\)</span> : la série <strong>converge</strong>.</p>
-<p class="zh">这是指数为 <span class="arithmatex">\(2&gt;1\)</span> 的黎曼级数：级数<strong>收敛</strong>。</p>
-<p class="fr-exo"><strong>4.</strong> Comme <span class="arithmatex">\(\sqrt[n]{a}=e^{(\ln a)/n}\)</span> et que <span class="arithmatex">\(e^t-1\sim t\)</span> quand <span class="arithmatex">\(t\to0\)</span>,</p>
-<p class="zh"><strong>4.</strong> 由于 <span class="arithmatex">\(\sqrt[n]{a}=e^{(\ln a)/n}\)</span>，且 <span class="arithmatex">\(t\to0\)</span> 时 <span class="arithmatex">\(e^t-1\sim t\)</span>，</p>
+<p class="fr-exo">Ainsi, il existe <span class="arithmatex">\(N\in\mathbb{N}\)</span> tel que <span class="arithmatex">\(\forall n\geqslant N\)</span>, <span class="arithmatex">\(\ln\left[\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\right]&lt;-\frac{n}{2}\)</span>.</p>
+<p class="zh">于是存在 <span class="arithmatex">\(N\in\mathbb{N}\)</span>，使得 <span class="arithmatex">\(\forall n\geqslant N\)</span>， <span class="arithmatex">\(\ln\left[\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\right]&lt;-\frac{n}{2}\)</span>。</p>
+<p class="fr-exo">La série <span class="arithmatex">\(\sum e^{-n/2}\)</span> converge donc, par comparaison de séries à termes positifs, la série <span class="arithmatex">\(\sum\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\)</span> converge aussi.</p>
+<p class="zh">级数 <span class="arithmatex">\(\sum e^{-n/2}\)</span> 收敛，故由正项级数的比较判别法，级数 <span class="arithmatex">\(\sum\left(\frac{n^2+1}{n^2+n+1}\right)^{n^2}\)</span> 也收敛。</p>
 <div class="arithmatex">\[
-\sqrt[n]{a}-1=e^{(\ln a)/n}-1\sim\frac{\ln a}{n}.
+\boxed{\text{La série converge.}}
 \]</div>
-<p class="fr-exo">Si <span class="arithmatex">\(\alpha&gt;0\)</span>, <span class="arithmatex">\(u_n\sim(\ln a)^{\alpha}n^{-\alpha}\)</span> : c'est une série de Riemann, qui converge si et seulement si <span class="arithmatex">\(\alpha&gt;1\)</span>. Si <span class="arithmatex">\(\alpha\leqslant0\)</span>, alors <span class="arithmatex">\(\sqrt[n]{a}-1\to0^{+}\)</span> et <span class="arithmatex">\(u_n\)</span> ne tend pas vers <span class="arithmatex">\(0\)</span> (il tend vers <span class="arithmatex">\(+\infty\)</span> si <span class="arithmatex">\(\alpha&lt;0\)</span>, et vaut <span class="arithmatex">\(1\)</span> si <span class="arithmatex">\(\alpha=0\)</span>) : la série diverge grossièrement. En conclusion,</p>
-<p class="zh">若 <span class="arithmatex">\(\alpha&gt;0\)</span>，则 <span class="arithmatex">\(u_n\sim(\ln a)^{\alpha}n^{-\alpha}\)</span>：这是黎曼级数，收敛当且仅当 <span class="arithmatex">\(\alpha&gt;1\)</span>。若 <span class="arithmatex">\(\alpha\leqslant0\)</span>，则 <span class="arithmatex">\(\sqrt[n]{a}-1\to0^{+}\)</span>，而 <span class="arithmatex">\(u_n\)</span> 不趋于 <span class="arithmatex">\(0\)</span>（<span class="arithmatex">\(\alpha&lt;0\)</span> 时趋于 <span class="arithmatex">\(+\infty\)</span>，<span class="arithmatex">\(\alpha=0\)</span> 时恒为 <span class="arithmatex">\(1\)</span>）：级数粗发散。综上，</p>
+</div>
+<div class="admonition sol">
+<p class="fr-exo"><strong>3.</strong> <strong>Solution.</strong> Au voisinage de <span class="arithmatex">\(0\)</span>,</p>
+<p class="zh"><strong>解.</strong> 在 <span class="arithmatex">\(0\)</span> 附近，</p>
 <div class="arithmatex">\[
-\boxed{\sum_{n=1}^{+\infty}\left(\sqrt[n]{a}-1\right)^{\alpha}\ \text{converge}
-\iff\alpha&gt;1.}
+1-\cos x\sim\frac{x^2}{2}.
 \]</div>
-<p class="fr-exo"><strong>5.</strong> Cette fois <span class="arithmatex">\(\sqrt[n]{n}=e^{(\ln n)/n}\)</span>, donc</p>
-<p class="zh"><strong>5.</strong> 此处 <span class="arithmatex">\(\sqrt[n]{n}=e^{(\ln n)/n}\)</span>，因此</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\sqrt[n]{n}-1=e^{(\ln n)/n}-1\sim\frac{\ln n}{n}.
+1-\cos\frac{1}{n}\sim\frac{1}{2n^2}.
 \]</div>
-<p class="fr-exo">Si <span class="arithmatex">\(\alpha&gt;0\)</span>, <span class="arithmatex">\(u_n\sim\dfrac{(\ln n)^{\alpha}}{n^{\alpha}}\)</span>. Pour <span class="arithmatex">\(\alpha&gt;1\)</span>, on choisit <span class="arithmatex">\(\varepsilon=\dfrac{\alpha-1}{2}&gt;0\)</span> : comme <span class="arithmatex">\((\ln n)^{\alpha}=o\left(n^{\varepsilon}\right)\)</span>,</p>
-<p class="zh">若 <span class="arithmatex">\(\alpha&gt;0\)</span>，则 <span class="arithmatex">\(u_n\sim\dfrac{(\ln n)^{\alpha}}{n^{\alpha}}\)</span>。当 <span class="arithmatex">\(\alpha&gt;1\)</span> 时取 <span class="arithmatex">\(\varepsilon=\dfrac{\alpha-1}{2}&gt;0\)</span>：由于 <span class="arithmatex">\((\ln n)^{\alpha}=o\left(n^{\varepsilon}\right)\)</span>，</p>
+<p class="fr-exo">La série converge par comparaison avec <span class="arithmatex">\(\sum1/n^2\)</span>.</p>
+<p class="zh">由与 <span class="arithmatex">\(\sum1/n^2\)</span> 的比较，级数收敛。</p>
 <div class="arithmatex">\[
-u_n=o\left(\frac{1}{n^{\alpha-\varepsilon}}\right),
-\qquad\text{avec}\qquad
-\alpha-\varepsilon=\frac{\alpha+1}{2}&gt;1,
+\boxed{\text{La série converge.}}
 \]</div>
-<p class="fr-exo">donc la série converge (comparaison avec une série de Riemann). Si <span class="arithmatex">\(0&lt;\alpha\leqslant1\)</span>, alors pour <span class="arithmatex">\(n\geqslant3\)</span>, <span class="arithmatex">\((\ln n)^{\alpha}\geqslant1\)</span>, donc <span class="arithmatex">\(u_n\geqslant\dfrac{c}{n^{\alpha}}\)</span> pour <span class="arithmatex">\(n\)</span> grand, et <span class="arithmatex">\(\sum\dfrac{1}{n^{\alpha}}\)</span> diverge car <span class="arithmatex">\(\alpha\leqslant1\)</span> : la série diverge. Si <span class="arithmatex">\(\alpha\leqslant0\)</span>, le terme général ne tend pas vers <span class="arithmatex">\(0\)</span> et la série diverge grossièrement. En conclusion,</p>
-<p class="zh">故级数收敛（与黎曼级数比较）。若 <span class="arithmatex">\(0&lt;\alpha\leqslant1\)</span>，则当 <span class="arithmatex">\(n\geqslant3\)</span> 时 <span class="arithmatex">\((\ln n)^{\alpha}\geqslant1\)</span>，故 <span class="arithmatex">\(n\)</span> 充分大时 <span class="arithmatex">\(u_n\geqslant\dfrac{c}{n^{\alpha}}\)</span>，而 <span class="arithmatex">\(\sum\dfrac{1}{n^{\alpha}}\)</span> 在 <span class="arithmatex">\(\alpha\leqslant1\)</span> 时发散：级数发散。若 <span class="arithmatex">\(\alpha\leqslant0\)</span>，通项不趋于 <span class="arithmatex">\(0\)</span>，级数粗发散。综上，</p>
+</div>
+<div class="admonition sol">
+<p class="fr-exo"><strong>4.</strong> <strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解.</strong> 有</p>
 <div class="arithmatex">\[
-\boxed{\sum_{n=2}^{+\infty}\left(\sqrt[n]{n}-1\right)^{\alpha}\ \text{converge}
-\iff\alpha&gt;1.}
+\sqrt[n]{a}-1=e^{\frac{\ln a}{n}}-1\sim\frac{\ln a}{n}.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\left(\sqrt[n]{a}-1\right)^{\alpha}\sim\frac{(\ln a)^{\alpha}}{n^{\alpha}}.
+\]</div>
+<p class="fr-exo">La série converge si et seulement si <span class="arithmatex">\(\alpha&gt;1\)</span>. Si <span class="arithmatex">\(\alpha\leqslant1\)</span>, elle diverge (pour <span class="arithmatex">\(\alpha\leqslant0\)</span>, le terme général ne tend même pas vers <span class="arithmatex">\(0\)</span>).</p>
+<p class="zh">级数收敛当且仅当 <span class="arithmatex">\(\alpha&gt;1\)</span>。若 <span class="arithmatex">\(\alpha\leqslant1\)</span>，级数发散（当 <span class="arithmatex">\(\alpha\leqslant0\)</span> 时，通项甚至不趋于 <span class="arithmatex">\(0\)</span>）。</p>
+<div class="arithmatex">\[
+\boxed{\text{Convergence si et seulement si }\alpha&gt;1.}
+\]</div>
+</div>
+<div class="admonition sol">
+<p class="fr-exo"><strong>5.</strong> <strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解.</strong> 有</p>
+<div class="arithmatex">\[
+\sqrt[n]{n}-1=e^{\frac{\ln n}{n}}-1\sim\frac{\ln n}{n}.
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\left(\sqrt[n]{n}-1\right)^{\alpha}\sim\frac{(\ln n)^{\alpha}}{n^{\alpha}}.
+\]</div>
+<p class="fr-exo">La série converge si et seulement si <span class="arithmatex">\(\alpha&gt;1\)</span>. Si <span class="arithmatex">\(\alpha\leqslant1\)</span>, elle diverge (pour <span class="arithmatex">\(\alpha\leqslant0\)</span>, le terme général ne tend pas vers <span class="arithmatex">\(0\)</span>).</p>
+<p class="zh">级数收敛当且仅当 <span class="arithmatex">\(\alpha&gt;1\)</span>。若 <span class="arithmatex">\(\alpha\leqslant1\)</span>，级数发散（当 <span class="arithmatex">\(\alpha\leqslant0\)</span> 时，通项不趋于 <span class="arithmatex">\(0\)</span>）。</p>
+<div class="arithmatex">\[
+\boxed{\text{Convergence si et seulement si }\alpha&gt;1.}
+\]</div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span></p>
 <ul>
 <li><strong>critère de Riemann</strong>：黎曼判别法</li>
-<li><strong>série de Riemann</strong>：黎曼级数 <span class="arithmatex">\(\sum 1/n^\alpha\)</span></li>
+<li><strong>série de Riemann</strong>：黎曼级数</li>
 <li><strong>série harmonique</strong>：调和级数</li>
 <li><strong>série à termes positifs</strong>：正项级数</li>
 <li><strong>équivalent</strong>：等价量</li>
@@ -7173,24 +7433,12 @@ u_n=o\left(\frac{1}{n^{\alpha-\varepsilon}}\right),
 <li><strong>somme partielle</strong>：部分和</li>
 <li><strong>vitesse de convergence</strong>：收敛速度</li>
 <li><strong>vitesse de divergence</strong>：发散速度</li>
-<li><strong>comparaison série–intégrale</strong>：级数–积分比较</li>
+<li><strong>comparaison série--intégrale</strong>：级数–积分比较</li>
 <li><strong>croissances comparées</strong>：增长比较</li>
-<li>
-<p><strong>développement asymptotique</strong>：渐近展开</p>
-</li>
-<li>
-<p><strong>diverge grossièrement</strong>：粗发散（通项不趋于 0）</p>
-</li>
-<li><strong>terme général</strong>：通项</li>
-<li><strong>la nature de</strong>：……的性质（收敛/发散）</li>
-<li><strong>déterminer si</strong>：判断是否</li>
-<li><strong>tel que</strong>：使得</li>
-<li><strong>estimer</strong>：估计</li>
+<li><strong>développement asymptotique</strong>：渐近展开</li>
+<li><strong>par encadrement</strong>：由夹逼</li>
 <li><strong>classer par</strong>：按……排序</li>
 <li><strong>à partir de quel entier</strong>：从哪个整数起</li>
-<li><strong>on note</strong>：记</li>
-<li><strong>on fixe</strong>：固定</li>
-<li><strong>on pourra utiliser</strong>：可以借助（提示）</li>
 <li><strong>en déduire</strong>：由此推出</li>
 </ul>
 </div>
@@ -7199,14 +7447,80 @@ u_n=o\left(\frac{1}{n^{\alpha-\varepsilon}}\right),
 <p class="exo-type">Approximation avec l'intégrale　用积分逼近</p>
 
 <p class="fr-exo"><strong>1.</strong> Soit <span class="arithmatex">\(f\)</span> une fonction définie sur <span class="arithmatex">\([1,+\infty[\)</span>, positive et décroissante. On pose</p>
-<p class="zh"><strong>1.</strong> 设 <span class="arithmatex">\(f\)</span> 是定义在 <span class="arithmatex">\([1,+\infty[\)</span> 上的正<strong>递减</strong>函数。令</p>
+<p class="zh">设 <span class="arithmatex">\(f\)</span> 是定义在 <span class="arithmatex">\([1,+\infty[\)</span> 上的正递减函数。令</p>
 <div class="arithmatex">\[
-S_N=\sum_{n=1}^{N}f(n)\qquad\text{et}\qquad I_N=\int_1^Nf(x)\,dx.
+S_N=\sum_{n=1}^{N}f(n)\qquad\text{et}\qquad I_N=\int_1^N f(x)\,dx.
 \]</div>
 <p class="fr-exo">Prouver que la suite <span class="arithmatex">\((S_N-I_N)\)</span> est décroissante et que sa limite appartient à l'intervalle <span class="arithmatex">\([0,f(1)]\)</span>.</p>
 <p class="zh">证明数列 <span class="arithmatex">\((S_N-I_N)\)</span> 递减，且其极限属于区间 <span class="arithmatex">\([0,f(1)]\)</span>。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Posons <span class="arithmatex">\(D_N=S_N-I_N\)</span>. Pour <span class="arithmatex">\(N\geqslant1\)</span>,</p>
+<p class="zh"><strong>解.</strong> 令 <span class="arithmatex">\(D_N=S_N-I_N\)</span>。当 <span class="arithmatex">\(N\geqslant1\)</span> 时，</p>
+<div class="arithmatex">\[
+D_{N+1}-D_N=f(N+1)-\int_N^{N+1}f(x)\,dx.
+\]</div>
+<p class="fr-exo">Comme <span class="arithmatex">\(f\)</span> est décroissante, pour <span class="arithmatex">\(x\in[N,N+1]\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(f\)</span> 递减，对 <span class="arithmatex">\(x\in[N,N+1]\)</span> 有</p>
+<div class="arithmatex">\[
+f(x)\geqslant f(N+1).
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\int_N^{N+1}f(x)\,dx\geqslant f(N+1),
+\]</div>
+<p class="fr-exo">d'où</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+D_{N+1}-D_N\leqslant0.
+\]</div>
+<p class="fr-exo">La suite <span class="arithmatex">\((D_N)\)</span> est donc décroissante.</p>
+<p class="zh">因此数列 <span class="arithmatex">\((D_N)\)</span> 递减。</p>
+<p class="fr-exo">D'autre part, pour <span class="arithmatex">\(x\in[n,n+1]\)</span>,</p>
+<p class="zh">另一方面，对 <span class="arithmatex">\(x\in[n,n+1]\)</span>，</p>
+<div class="arithmatex">\[
+f(x)\leqslant f(n),
+\]</div>
+<p class="fr-exo">donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\int_n^{n+1}f(x)\,dx\leqslant f(n).
+\]</div>
+<p class="fr-exo">En sommant pour <span class="arithmatex">\(n=1,\dots,N-1\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(n=1,\dots,N-1\)</span> 求和，得</p>
+<div class="arithmatex">\[
+\int_1^N f(x)\,dx\leqslant\sum_{n=1}^{N-1}f(n)\leqslant S_N.
+\]</div>
+<p class="fr-exo">Ainsi <span class="arithmatex">\(D_N\geqslant0\)</span>.</p>
+<p class="zh">于是 <span class="arithmatex">\(D_N\geqslant0\)</span>。</p>
+<p class="fr-exo">De même, pour <span class="arithmatex">\(x\in[n,n+1]\)</span>,</p>
+<p class="zh">同理，对 <span class="arithmatex">\(x\in[n,n+1]\)</span>，</p>
+<div class="arithmatex">\[
+f(x)\geqslant f(n+1),
+\]</div>
+<p class="fr-exo">donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\int_n^{n+1}f(x)\,dx\geqslant f(n+1).
+\]</div>
+<p class="fr-exo">En sommant pour <span class="arithmatex">\(n=1,\dots,N-1\)</span>,</p>
+<p class="zh">对 <span class="arithmatex">\(n=1,\dots,N-1\)</span> 求和，得</p>
+<div class="arithmatex">\[
+\int_1^N f(x)\,dx\geqslant\sum_{n=2}^{N}f(n)=S_N-f(1),
+\]</div>
+<p class="fr-exo">d'où</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+D_N\leqslant f(1).
+\]</div>
+<p class="fr-exo">La suite <span class="arithmatex">\((D_N)\)</span> est décroissante et minorée par <span class="arithmatex">\(0\)</span>, donc elle converge, et sa limite appartient à <span class="arithmatex">\([0,f(1)]\)</span>.</p>
+<p class="zh">数列 <span class="arithmatex">\((D_N)\)</span> 递减且以 <span class="arithmatex">\(0\)</span> 为下界，故收敛，其极限属于 <span class="arithmatex">\([0,f(1)]\)</span>。</p>
+<div class="arithmatex">\[
+\boxed{0\leqslant\lim_{N\to+\infty}(S_N-I_N)\leqslant f(1)}.
+\]</div>
+</div>
 <p class="fr-exo"><strong>2.</strong> Prouver que la limite de la suite</p>
-<p class="zh"><strong>2.</strong> 证明数列</p>
+<p class="zh">证明数列</p>
 <div class="arithmatex">\[
 1+\frac{1}{2^{\alpha}}+\cdots+\frac{1}{n^{\alpha}}-\int_1^{n}\frac{dx}{x^{\alpha}},
 \qquad 0&lt;\alpha&lt;1,
@@ -7214,136 +7528,155 @@ S_N=\sum_{n=1}^{N}f(n)\qquad\text{et}\qquad I_N=\int_1^Nf(x)\,dx.
 <p class="fr-exo">appartient à l'intervalle <span class="arithmatex">\(]0,1[\)</span>.</p>
 <p class="zh">的极限属于区间 <span class="arithmatex">\(]0,1[\)</span>。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> Pour <span class="arithmatex">\(x\in[n,n+1]\)</span>, la décroissance de <span class="arithmatex">\(f\)</span> donne <span class="arithmatex">\(f(n+1)\leqslant f(x)\leqslant f(n)\)</span>; en intégrant sur <span class="arithmatex">\([n,n+1]\)</span>,</p>
-<p class="zh"><strong>解.</strong> <strong>1.</strong> 对 <span class="arithmatex">\(x\in[n,n+1]\)</span>，由 <span class="arithmatex">\(f\)</span> 递减得 <span class="arithmatex">\(f(n+1)\leqslant f(x)\leqslant f(n)\)</span>；在 <span class="arithmatex">\([n,n+1]\)</span> 上积分得</p>
+<p class="fr-exo"><strong>Solution.</strong> On applique la question précédente à</p>
+<p class="zh"><strong>解.</strong> 对</p>
 <div class="arithmatex">\[
-f(n+1)\leqslant\int_n^{n+1}f(x)\,dx\leqslant f(n).
+f(x)=\frac{1}{x^{\alpha}},
 \]</div>
-<p class="fr-exo"><strong>Décroissance.</strong> En retranchant deux termes consécutifs,</p>
-<p class="zh"><strong>递减性.</strong> 将相邻两项相减，</p>
+<p class="fr-exo">qui est positive et décroissante sur <span class="arithmatex">\([1,+\infty[\)</span>. La suite</p>
+<p class="zh">应用前一问；它在 <span class="arithmatex">\([1,+\infty[\)</span> 上为正且递减。数列</p>
 <div class="arithmatex">\[
-(S_{N+1}-I_{N+1})-(S_N-I_N)
-=f(N+1)-\int_N^{N+1}f(x)\,dx\leqslant0,
+D_n=\sum_{k=1}^{n}\frac{1}{k^{\alpha}}-\int_1^{n}\frac{dx}{x^{\alpha}}
 \]</div>
-<p class="fr-exo">donc la suite <span class="arithmatex">\((S_N-I_N)\)</span> est décroissante.</p>
-<p class="zh">故数列 <span class="arithmatex">\((S_N-I_N)\)</span> 递减。</p>
-<p class="fr-exo"><strong>Encadrement.</strong> En sommant l'inégalité <span class="arithmatex">\(\displaystyle\int_n^{n+1}f\leqslant f(n)\)</span> pour <span class="arithmatex">\(n=1,\dots,N-1\)</span>, on obtient <span class="arithmatex">\(I_N\leqslant S_N-f(N)\)</span>; en sommant <span class="arithmatex">\(\displaystyle\int_n^{n+1}f\geqslant f(n+1)\)</span>, on obtient <span class="arithmatex">\(I_N\geqslant S_N-f(1)\)</span>. Ainsi</p>
-<p class="zh"><strong>夹逼.</strong> 对 <span class="arithmatex">\(n=1,\dots,N-1\)</span> 求和不等式 <span class="arithmatex">\(\displaystyle\int_n^{n+1}f\leqslant f(n)\)</span> 得 <span class="arithmatex">\(I_N\leqslant S_N-f(N)\)</span>；求和 <span class="arithmatex">\(\displaystyle\int_n^{n+1}f\geqslant f(n+1)\)</span> 得 <span class="arithmatex">\(I_N\geqslant S_N-f(1)\)</span>。因此</p>
+<p class="fr-exo">est donc décroissante et sa limite <span class="arithmatex">\(L\)</span> vérifie</p>
+<p class="zh">因此递减，其极限 <span class="arithmatex">\(L\)</span> 满足</p>
 <div class="arithmatex">\[
-0\leqslant f(N)\leqslant S_N-I_N\leqslant f(1).
+0\leqslant L\leqslant f(1)=1.
 \]</div>
-<p class="fr-exo">La suite est décroissante et minorée par <span class="arithmatex">\(0\)</span> : elle converge, et sa limite <span class="arithmatex">\(L\)</span>, toutes les valeurs <span class="arithmatex">\(S_N-I_N\)</span> appartenant au segment <span class="arithmatex">\([0,f(1)]\)</span>, vérifie</p>
-<p class="zh">该数列递减且以 <span class="arithmatex">\(0\)</span> 为下界：故收敛；又所有值 <span class="arithmatex">\(S_N-I_N\)</span> 都落在区间 <span class="arithmatex">\([0,f(1)]\)</span> 内，故其极限 <span class="arithmatex">\(L\)</span> 满足</p>
+<p class="fr-exo">De plus, <span class="arithmatex">\(D_1=1\)</span> et la suite est strictement décroissante car <span class="arithmatex">\(f\)</span> est strictement décroissante. Donc <span class="arithmatex">\(L&lt;1\)</span>.</p>
+<p class="zh">此外，<span class="arithmatex">\(D_1=1\)</span>，且由于 <span class="arithmatex">\(f\)</span> 严格递减，数列严格递减。故 <span class="arithmatex">\(L&lt;1\)</span>。</p>
+<p class="fr-exo">Enfin, en minorant la somme par une intégrale,</p>
+<p class="zh">最后，用积分给出和的下界，</p>
 <div class="arithmatex">\[
-\boxed{L\in[0,f(1)].}
+\sum_{k=2}^{n}\frac{1}{k^{\alpha}}\geqslant\int_2^{n+1}\frac{dx}{x^{\alpha}}.
 \]</div>
-<p class="fr-exo"><strong>2.</strong> On applique le <strong>1.</strong> à <span class="arithmatex">\(f(x)=x^{-\alpha}\)</span>, qui est positive et décroissante sur <span class="arithmatex">\([1,+\infty[\)</span> car <span class="arithmatex">\(\alpha&gt;0\)</span> : la limite <span class="arithmatex">\(L\)</span> appartient à <span class="arithmatex">\([0,f(1)]=[0,1]\)</span>.</p>
-<p class="zh"><strong>2.</strong> 对 <span class="arithmatex">\(f(x)=x^{-\alpha}\)</span> 应用第 <strong>1.</strong> 问：由于 <span class="arithmatex">\(\alpha&gt;0\)</span>，它在 <span class="arithmatex">\([1,+\infty[\)</span> 上为正且递减；故极限 <span class="arithmatex">\(L\)</span> 属于 <span class="arithmatex">\([0,f(1)]=[0,1]\)</span>。</p>
-<p class="fr-exo"><strong><span class="arithmatex">\(L&gt;0\)</span>.</strong> Posons <span class="arithmatex">\(a_n=\dfrac{1}{n^{\alpha}}-\displaystyle\int_n^{n+1}\dfrac{dx}{x^{\alpha}}\geqslant0\)</span>. Alors</p>
-<p class="zh"><strong><span class="arithmatex">\(L&gt;0\)</span>.</strong> 令 <span class="arithmatex">\(a_n=\dfrac{1}{n^{\alpha}}-\displaystyle\int_n^{n+1}\dfrac{dx}{x^{\alpha}}\geqslant0\)</span>。则</p>
+<p class="fr-exo">On en déduit</p>
+<p class="zh">推出</p>
 <div class="arithmatex">\[
-S_N-I_N=\sum_{n=1}^{N-1}a_n+f(N)\geqslant a_1.
+D_n\geqslant1+\int_2^{n+1}\frac{dx}{x^{\alpha}}-\int_1^{n}\frac{dx}{x^{\alpha}}.
 \]</div>
-<p class="fr-exo">Or, sur <span class="arithmatex">\(]1,2[\)</span>, <span class="arithmatex">\(x^{-\alpha}&lt;1\)</span>, donc</p>
-<p class="zh">而在 <span class="arithmatex">\(]1,2[\)</span> 上 <span class="arithmatex">\(x^{-\alpha}&lt;1\)</span>，故</p>
+<p class="fr-exo">En passant à la limite,</p>
+<p class="zh">取极限得</p>
 <div class="arithmatex">\[
-a_1=1-\int_1^2\frac{dx}{x^{\alpha}}
-&gt;1-\int_1^2 1\,dx=0.
+L\geqslant1+\frac{1-2^{1-\alpha}}{1-\alpha}.
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(L\geqslant a_1&gt;0\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(L\geqslant a_1&gt;0\)</span>。</p>
-<p class="fr-exo"><strong><span class="arithmatex">\(L&lt;1\)</span>.</strong> La fonction <span class="arithmatex">\(x\mapsto x^{-\alpha}\)</span> étant strictement décroissante, l'inégalité de décroissance ci-dessus est stricte : <span class="arithmatex">\(f(N+1)&lt;\displaystyle\int_N^{N+1}f\)</span>, donc la suite <span class="arithmatex">\((S_N-I_N)\)</span> est <strong>strictement</strong> décroissante. Comme <span class="arithmatex">\(S_1-I_1=f(1)=1\)</span>,</p>
-<p class="zh"><strong><span class="arithmatex">\(L&lt;1\)</span>.</strong> 函数 <span class="arithmatex">\(x\mapsto x^{-\alpha}\)</span> 严格递减，故上述递减不等式是严格的：<span class="arithmatex">\(f(N+1)&lt;\displaystyle\int_N^{N+1}f\)</span>，即数列 <span class="arithmatex">\((S_N-I_N)\)</span> <strong>严格</strong>递减。又 <span class="arithmatex">\(S_1-I_1=f(1)=1\)</span>，故</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(0&lt;\alpha&lt;1\)</span>, on a <span class="arithmatex">\(2^{1-\alpha}&lt;1+(1-\alpha)\)</span> par convexité de <span class="arithmatex">\(\exp\)</span>, donc</p>
+<p class="zh">由于 <span class="arithmatex">\(0&lt;\alpha&lt;1\)</span>，由 <span class="arithmatex">\(\exp\)</span> 的凸性有 <span class="arithmatex">\(2^{1-\alpha}&lt;1+(1-\alpha)\)</span>，故</p>
 <div class="arithmatex">\[
-L&lt;S_1-I_1=1.
+\frac{2^{1-\alpha}-1}{1-\alpha}&lt;1,
 \]</div>
-<p class="fr-exo">En conclusion,</p>
-<p class="zh">综上，</p>
+<p class="fr-exo">et par suite</p>
+<p class="zh">从而</p>
 <div class="arithmatex">\[
-\boxed{L\in\,]0,1[.}
+1+\frac{1-2^{1-\alpha}}{1-\alpha}&gt;0.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{L\in\,]0,1[}.
+\]</div>
 </div>
 <h3 id="exercice-7-7">Exercice 7 <span class="heading-zh">练习 7</span><a class="headerlink" href="#exercice-7-7" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Critère par comparaison　比较判别法</p>
 
 <p class="fr-exo">Soient <span class="arithmatex">\(\sum a_n\)</span> et <span class="arithmatex">\(\sum b_n\)</span> deux séries à termes strictement positifs vérifiant</p>
-<p class="zh">设 <span class="arithmatex">\(\sum a_n\)</span> 与 <span class="arithmatex">\(\sum b_n\)</span> 是两个<strong>严格正项级数</strong>，满足</p>
+<p class="zh">设 <span class="arithmatex">\(\sum a_n\)</span> 与 <span class="arithmatex">\(\sum b_n\)</span> 是两个严格正项级数，满足</p>
 <div class="arithmatex">\[
+{\color{ExoBlue}
 \exists n_0\in\mathbb{N},\qquad\forall n\geqslant n_0,\qquad
-\frac{a_{n+1}}{a_n}\leqslant\frac{b_{n+1}}{b_n}.
+\frac{a_{n+1}}{a_n}\leqslant\frac{b_{n+1}}{b_n}.}
 \]</div>
 <p class="fr-exo">Prouver que si <span class="arithmatex">\(\sum b_n\)</span> converge, alors <span class="arithmatex">\(\sum a_n\)</span> converge aussi.</p>
 <p class="zh">证明：若 <span class="arithmatex">\(\sum b_n\)</span> 收敛，则 <span class="arithmatex">\(\sum a_n\)</span> 也收敛。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> Pour <span class="arithmatex">\(n\geqslant n_0\)</span>, l'hypothèse s'écrit <span class="arithmatex">\(\dfrac{a_{n+1}}{a_n}\leqslant\dfrac{b_{n+1}}{b_n}\)</span>. En multipliant ces inégalités pour <span class="arithmatex">\(k=n_0,n_0+1,\dots,n-1\)</span>, le produit est <strong>télescopique</strong> :</p>
-<p class="zh"><strong>解.</strong> 当 <span class="arithmatex">\(n\geqslant n_0\)</span> 时，假设可写成 <span class="arithmatex">\(\dfrac{a_{n+1}}{a_n}\leqslant\dfrac{b_{n+1}}{b_n}\)</span>。将 <span class="arithmatex">\(k=n_0,n_0+1,\dots,n-1\)</span> 的这些不等式相乘，乘积<strong>裂项</strong>：</p>
+<p class="fr-exo"><strong>Solution.</strong> Pour <span class="arithmatex">\(n\geqslant n_0\)</span>, on a</p>
+<p class="zh"><strong>解.</strong> 当 <span class="arithmatex">\(n\geqslant n_0\)</span> 时，有</p>
 <div class="arithmatex">\[
-\frac{a_n}{a_{n_0}}
-=\prod_{k=n_0}^{n-1}\frac{a_{k+1}}{a_k}
-\leqslant\prod_{k=n_0}^{n-1}\frac{b_{k+1}}{b_k}
-=\frac{b_n}{b_{n_0}}.
+\frac{a_{n+1}}{a_n}\leqslant\frac{b_{n+1}}{b_n}.
 \]</div>
-<p class="fr-exo">Comme les termes sont strictement positifs, on en déduit</p>
-<p class="zh">由于各项严格为正，由此得</p>
+<p class="fr-exo">En multipliant ces inégalités pour <span class="arithmatex">\(k=n_0,\dots,n-1\)</span>, on obtient</p>
+<p class="zh">对 <span class="arithmatex">\(k=n_0,\dots,n-1\)</span> 将这些不等式相乘，得</p>
 <div class="arithmatex">\[
-0&lt;a_n\leqslant\frac{a_{n_0}}{b_{n_0}}\,b_n
-\qquad(n\geqslant n_0).
+\frac{a_n}{a_{n_0}}\leqslant\frac{b_n}{b_{n_0}}.
 \]</div>
-<p class="fr-exo">La suite <span class="arithmatex">\((b_n)\)</span> étant à termes positifs et <span class="arithmatex">\(\sum b_n\)</span> convergente, le <strong>théorème de comparaison</strong> pour les séries à termes positifs montre que <span class="arithmatex">\(\sum a_n\)</span> converge (les termes d'indice <span class="arithmatex">\(&lt;n_0\)</span> ne changent pas la nature de la série).</p>
-<p class="zh">由于 <span class="arithmatex">\((b_n)\)</span> 为正项数列且 <span class="arithmatex">\(\sum b_n\)</span> 收敛，正项级数的<strong>比较判别法</strong>表明 <span class="arithmatex">\(\sum a_n\)</span> 收敛（指标小于 <span class="arithmatex">\(n_0\)</span> 的有限项不改变级数的性质）。</p>
+<p class="fr-exo">Donc, pour tout <span class="arithmatex">\(n\geqslant n_0\)</span>,</p>
+<p class="zh">因此对任意 <span class="arithmatex">\(n\geqslant n_0\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{\sum b_n\ \text{converge}\ \Longrightarrow\ \sum a_n\ \text{converge}.}
+a_n\leqslant\frac{a_{n_0}}{b_{n_0}}b_n.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">Comme la série <span class="arithmatex">\(\sum b_n\)</span> converge et que les termes sont positifs, la série <span class="arithmatex">\(\sum a_n\)</span> converge par comparaison.</p>
+<p class="zh">由于级数 <span class="arithmatex">\(\sum b_n\)</span> 收敛且各项为正，由比较判别法，级数 <span class="arithmatex">\(\sum a_n\)</span> 收敛。</p>
+<div class="arithmatex">\[
+\boxed{\sum b_n\ \text{converge}\qquad\Longrightarrow\qquad\sum a_n\ \text{converge}}.
+\]</div>
 </div>
 <h3 id="exercice-8-8">Exercice 8 <span class="heading-zh">练习 8</span><a class="headerlink" href="#exercice-8-8" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Test intégral　积分判别法</p>
 
-<p class="fr-exo">Soit <span class="arithmatex">\(f:\mathbb{R}_+^*\to\mathbb{R}_+^*\)</span> une fonction dérivable telle que sa dérivée <span class="arithmatex">\(f'\)</span> soit <strong>décroissante</strong> et tende vers <span class="arithmatex">\(0\)</span> en <span class="arithmatex">\(+\infty\)</span>.</p>
-<p class="zh">设 <span class="arithmatex">\(f:\mathbb{R}_+^*\to\mathbb{R}_+^*\)</span> 是可导函数，其导数 <span class="arithmatex">\(f'\)</span> <strong>递减</strong>且在 <span class="arithmatex">\(+\infty\)</span> 处趋于 <span class="arithmatex">\(0\)</span>。</p>
-<p class="fr-exo">Montrer l'<strong>équivalence</strong> :</p>
-<p class="zh">证明如下<strong>等价关系</strong>（即两列级数同时收敛或同时发散）：</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(f:\mathbb{R}_+^*\to\mathbb{R}_+^*\)</span> une fonction dérivable telle que sa dérivée <span class="arithmatex">\(f'\)</span> soit décroissante et tende vers <span class="arithmatex">\(0\)</span> en <span class="arithmatex">\(+\infty\)</span>.\[3pt] Montrer l'équivalence :</p>
+<p class="zh">设 <span class="arithmatex">\(f:\mathbb{R}_+^*\to\mathbb{R}_+^*\)</span> 是可导函数，其导数 <span class="arithmatex">\(f'\)</span> 递减且在 <span class="arithmatex">\(+\infty\)</span> 处趋于 <span class="arithmatex">\(0\)</span>。\[3pt] 证明等价关系：</p>
 <div class="arithmatex">\[
-\sum f'(n)\ \text{converge}
-\qquad\Longleftrightarrow\qquad
-\sum\frac{f'(n)}{f(n)}\ \text{converge}.
+{\color{ExoBlue}
+\sum f'(n)\ \text{converge}\qquad\Longleftrightarrow\qquad
+\sum\frac{f'(n)}{f(n)}\ \text{converge}.}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> La fonction <span class="arithmatex">\(f'\)</span> est décroissante et tend vers <span class="arithmatex">\(0\)</span> en <span class="arithmatex">\(+\infty\)</span>; une fonction décroissante est minorée par sa limite en <span class="arithmatex">\(+\infty\)</span>, donc</p>
-<p class="zh"><strong>解.</strong> <strong>1.</strong> 函数 <span class="arithmatex">\(f'\)</span> 递减且当 <span class="arithmatex">\(x\to+\infty\)</span> 时趋于 <span class="arithmatex">\(0\)</span>；递减函数以其在 <span class="arithmatex">\(+\infty\)</span> 处的极限为下界，故</p>
+<p class="fr-exo"><strong>Solution.</strong> Comme <span class="arithmatex">\(f'\)</span> est décroissante et tend vers <span class="arithmatex">\(0\)</span> en <span class="arithmatex">\(+\infty\)</span>, on a <span class="arithmatex">\(f'(x)\geqslant0\)</span> pour tout <span class="arithmatex">\(x\)</span>. Donc <span class="arithmatex">\(f\)</span> est croissante et strictement positive. On a donc deux cas</p>
+<p class="zh"><strong>解.</strong> 由于 <span class="arithmatex">\(f'\)</span> 递减且在 <span class="arithmatex">\(+\infty\)</span> 处趋于 <span class="arithmatex">\(0\)</span>，对一切 <span class="arithmatex">\(x\)</span> 有 <span class="arithmatex">\(f'(x)\geqslant0\)</span>。因此 <span class="arithmatex">\(f\)</span> 递增且严格为正。于是有两种情形</p>
 <div class="arithmatex">\[
-\forall x&gt;0,\qquad f'(x)\geqslant0.
+\begin{cases}
+\text{soit } f(n)\longrightarrow\ell\in\mathbb{R}_+^*\\
+\text{soit } f(n)\longrightarrow+\infty
+\end{cases}
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(f\)</span> est croissante; comme <span class="arithmatex">\(f\)</span> est à valeurs dans <span class="arithmatex">\(\mathbb{R}_+^*\)</span>, on a en particulier <span class="arithmatex">\(f(x)\geqslant f(1)&gt;0\)</span> pour <span class="arithmatex">\(x\geqslant1\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(f\)</span> 递增；又因 <span class="arithmatex">\(f\)</span> 取值于 <span class="arithmatex">\(\mathbb{R}_+^*\)</span>，特别地对 <span class="arithmatex">\(x\geqslant1\)</span> 有 <span class="arithmatex">\(f(x)\geqslant f(1)&gt;0\)</span>。</p>
-<p class="fr-exo"><strong>2.</strong> Posons <span class="arithmatex">\(g(x)=\dfrac{f'(x)}{f(x)}\)</span> pour <span class="arithmatex">\(x\geqslant1\)</span>. La fonction <span class="arithmatex">\(g\)</span> est positive et <strong>décroissante</strong> : c'est le quotient d'une fonction positive décroissante (<span class="arithmatex">\(f'\)</span>) par une fonction positive croissante (<span class="arithmatex">\(f\)</span>).</p>
-<p class="zh"><strong>2.</strong> 令 <span class="arithmatex">\(x\geqslant1\)</span> 时 <span class="arithmatex">\(g(x)=\dfrac{f'(x)}{f(x)}\)</span>。函数 <span class="arithmatex">\(g\)</span> 为正且<strong>递减</strong>：它是正的递减函数（<span class="arithmatex">\(f'\)</span>）与正的递增函数（<span class="arithmatex">\(f\)</span>）之商。</p>
-<p class="fr-exo"><strong>3.</strong> D'après le <strong>test intégral</strong> (exercice 6) appliqué à la fonction positive décroissante <span class="arithmatex">\(f'\)</span>,</p>
-<p class="zh"><strong>3.</strong> 对正的递减函数 <span class="arithmatex">\(f'\)</span> 应用<strong>积分判别法</strong>（见练习 6），</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(\forall n\geqslant2\)</span>, <span class="arithmatex">\(\forall x\in[n-1,n]\)</span>, <span class="arithmatex">\(f'(n)\leqslant f'(x)\)</span>, donc <span class="arithmatex">\(\forall n\geqslant2\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(\forall n\geqslant2\)</span>、<span class="arithmatex">\(\forall x\in[n-1,n]\)</span>，<span class="arithmatex">\(f'(n)\leqslant f'(x)\)</span>， 故 <span class="arithmatex">\(\forall n\geqslant2\)</span>，</p>
 <div class="arithmatex">\[
-\sum f'(n)\ \text{converge}
-\iff\left(\int_1^Nf'(x)\,dx\right)_{N}\ \text{converge}
-\iff\bigl(f(N)\bigr)_{N}\ \text{converge},
+\int_n^{n+1}f'(x)\,dx\leqslant f'(n)\leqslant\int_{n-1}^{n}f'(x)\,dx
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(f(N)=f(1)+\displaystyle\int_1^Nf'(x)\,dx\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(f(N)=f(1)+\displaystyle\int_1^Nf'(x)\,dx\)</span>。</p>
-<p class="fr-exo"><strong>4.</strong> De même, en appliquant le test intégral à <span class="arithmatex">\(g\)</span>,</p>
-<p class="zh"><strong>4.</strong> 同理，对 <span class="arithmatex">\(g\)</span> 应用积分判别法，</p>
+<p class="fr-exo">et si <span class="arithmatex">\(N\in\mathbb{N}^*\)</span> la somme partielle</p>
+<p class="zh">且若 <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>，部分和</p>
 <div class="arithmatex">\[
-\sum g(n)\ \text{converge}
-\iff\left(\int_1^N\frac{f'(x)}{f(x)}\,dx\right)_{N}\ \text{converge}
-\iff\bigl(\ln f(N)\bigr)_{N}\ \text{converge},
+S_N=\sum_{n=1}^{N}f'(n)\leqslant f'(1)+\int_1^{N}f'(x)\,dx=f'(1)+f(N)-f(1)
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(\displaystyle\int_1^N\frac{f'(x)}{f(x)}\,dx=\ln f(N)-\ln f(1)\)</span>. Or <span class="arithmatex">\(f(N)\)</span> converge si et seulement si <span class="arithmatex">\(\ln f(N)\)</span> converge : en effet <span class="arithmatex">\(f\)</span> est croissante à valeurs dans <span class="arithmatex">\([f(1),+\infty[\)</span>, et <span class="arithmatex">\(\ln\)</span> est continue strictement croissante sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(\displaystyle\int_1^N\frac{f'(x)}{f(x)}\,dx=\ln f(N)-\ln f(1)\)</span>。而 <span class="arithmatex">\(f(N)\)</span> 收敛当且仅当 <span class="arithmatex">\(\ln f(N)\)</span> 收敛：<span class="arithmatex">\(f\)</span> 递增且取值于 <span class="arithmatex">\([f(1),+\infty[\)</span>，而 <span class="arithmatex">\(\ln\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续且严格递增。</p>
-<p class="fr-exo"><strong>5.</strong> Les deux séries ont donc la même nature :</p>
-<p class="zh"><strong>5.</strong> 因此两列级数同性质：</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-\boxed{\sum f'(n)\ \text{converge}
-\iff\sum\frac{f'(n)}{f(n)}\ \text{converge}.}
+S_N\geqslant\int_1^{N+1}f'(x)\,dx=f(N+1)-f(1).
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">D'où</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+(S_N)\ \text{converge}\qquad\Longleftrightarrow\qquad
+\lim_{N\to+\infty}f(N)&lt;+\infty.
+\]</div>
+<p class="fr-exo">De même pour la série <span class="arithmatex">\(\sum\frac{f'(n)}{f(n)}\)</span>, comme <span class="arithmatex">\(x\mapsto\frac{f'(x)}{f(x)}\)</span> est décroissante car produit de deux fonctions décroissantes. On a donc <span class="arithmatex">\(\forall n\geqslant2\)</span>,</p>
+<p class="zh">同理，对级数 <span class="arithmatex">\(\sum\frac{f'(n)}{f(n)}\)</span>，由于 <span class="arithmatex">\(x\mapsto\frac{f'(x)}{f(x)}\)</span> 是两个递减函数之积，故递减。因此 <span class="arithmatex">\(\forall n\geqslant2\)</span>，</p>
+<div class="arithmatex">\[
+\int_n^{n+1}\frac{f'(x)}{f(x)}\,dx\leqslant\frac{f'(n)}{f(n)}
+\leqslant\int_{n-1}^{n}\frac{f'(x)}{f(x)}\,dx.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>, on a donc la somme partielle</p>
+<p class="zh">对 <span class="arithmatex">\(N\in\mathbb{N}^*\)</span>，部分和满足</p>
+<div class="arithmatex">\[
+\ln(f(N+1))-\ln(f(1))\leqslant S'_N=\sum_{n=1}^{N}\frac{f'(n)}{f(n)}
+\leqslant\frac{f'(1)}{f(1)}+\int_1^{N}\frac{f'(x)}{f(x)}\,dx
+\]</div>
+<div class="arithmatex">\[
+\leqslant\frac{f'(1)}{f(1)}+\ln(f(N))-\ln(f(1)).
+\]</div>
+<p class="fr-exo">D'où</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+(S'_N)\ \text{converge}\qquad\Longleftrightarrow\qquad
+\lim_{N\to+\infty}f(N)&lt;+\infty.
+\]</div>
+<p class="fr-exo">On a donc bien</p>
+<p class="zh">于是确有</p>
+<div class="arithmatex">\[
+\boxed{\sum f'(n)\ \text{converge}\qquad\Longleftrightarrow\qquad
+\sum\frac{f'(n)}{f(n)}\ \text{converge}}.
+\]</div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第二部分（Exercices supplémentaires）核心术语</span></p>
@@ -7353,29 +7686,13 @@ L&lt;S_1-I_1=1.
 <li><strong>fonction positive décroissante</strong>：正的递减函数</li>
 <li><strong>suite décroissante</strong>：递减数列</li>
 <li><strong>encadrement</strong>：夹逼；上下界估计</li>
-<li><strong>limite</strong>：极限</li>
 <li><strong>appartient à l'intervalle</strong>：属于区间</li>
 <li><strong>critère par comparaison</strong>：比较判别法</li>
 <li><strong>termes strictement positifs</strong>：严格正项</li>
 <li><strong>produit télescopique</strong>：裂项乘积</li>
 <li><strong>équivalence</strong>：等价（充要）</li>
-<li>
-<p><strong>on pose</strong>：令</p>
-</li>
-<li>
-<p><strong>dérivée</strong>：导数</p>
-</li>
-<li><strong>tendre vers 0 en <span class="arithmatex">\(+\infty\)</span></strong>：在 <span class="arithmatex">\(+\infty\)</span> 处趋于 0</li>
-<li><strong>on intègre / en intégrant</strong>：积分 / 积分后</li>
-<li><strong>on somme</strong>：求和</li>
-<li><strong>prouver que</strong>：证明</li>
-<li><strong>montrer que</strong>：证明</li>
-<li><strong>en déduire</strong>：由此推出</li>
-<li><strong>si et seulement si</strong>：当且仅当</li>
+<li><strong>fonction croissante</strong>：递增函数</li>
 <li><strong>la même nature</strong>：同性质（同时收敛/发散）</li>
-<li><strong>ne change pas la nature</strong>：不改变级数性质</li>
-<li><strong>d'où</strong>：从而</li>
-<li><strong>par conséquent</strong>：因此</li>
 </ul>
 </div>
 

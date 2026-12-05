@@ -6839,8 +6839,7 @@
 
 <div class="admonition info">
 <p class="admonition-title">阅读说明</p>
-<p>每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。<strong>加粗</strong>为关键词，括号内为中文释义。方框内为按法国习题课标准方式撰写的参考解答：先引用定理，再逐步推导，最后框出结论。</p>
-<p>本页为第 9 次习题课的题目与参考解答，与第 4 章「函数的极限与连续性」配套。</p>
+<p>每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。<strong>加粗</strong>为关键词，括号内为中文释义。</p>
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">课前准备练习</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
@@ -6865,133 +6864,170 @@
 \quad\text{(distinguer }\lim_{x\to0^+}\text{ et }\lim_{x\to0^-}\text{)}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>(a)</strong> Pour <span class="arithmatex">\(x\neq0\)</span> voisin de <span class="arithmatex">\(0\)</span>, on multiplie par la <strong>quantité conjuguée</strong> :</p>
-<p class="zh"><strong>解.</strong> <strong>(a)</strong> 对 <span class="arithmatex">\(0\)</span> 附近（<span class="arithmatex">\(x\neq0\)</span>）的 <span class="arithmatex">\(x\)</span>，乘以<strong>共轭表达式</strong>：</p>
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解.</strong></p>
+<p class="fr-exo"><strong>(a)</strong> On multiplie par la quantité conjuguée :</p>
+<p class="zh"><strong>(a)</strong> 乘以共轭量：</p>
 <div class="arithmatex">\[
 \frac{\sqrt{1+x}-\sqrt{1-x}}{x}
-=\frac{(1+x)-(1-x)}{x\bigl(\sqrt{1+x}+\sqrt{1-x}\bigr)}
-=\frac{2x}{x\bigl(\sqrt{1+x}+\sqrt{1-x}\bigr)}
+=\frac{(1+x)-(1-x)}{x\left(\sqrt{1+x}+\sqrt{1-x}\right)}
 =\frac{2}{\sqrt{1+x}+\sqrt{1-x}}.
 \]</div>
-<p class="fr-exo">Par continuité de la fonction racine carrée, <span class="arithmatex">\(\sqrt{1+x}+\sqrt{1-x}\to2\)</span>, donc</p>
-<p class="zh">由平方根函数的连续性，<span class="arithmatex">\(\sqrt{1+x}+\sqrt{1-x}\to2\)</span>，故</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to0}\frac{\sqrt{1+x}-\sqrt{1-x}}{x}=\frac{2}{2}=1.}
+\boxed{\lim_{x\to0}\frac{\sqrt{1+x}-\sqrt{1-x}}{x}=1}.
 \]</div>
-<p class="fr-exo"><strong>(b)</strong> Pour <span class="arithmatex">\(x&gt;1\)</span>, on factorise <span class="arithmatex">\(x^2\)</span> sous la racine :</p>
-<p class="zh"><strong>(b)</strong> 当 <span class="arithmatex">\(x&gt;1\)</span> 时，把 <span class="arithmatex">\(x^2\)</span> 提出根号：</p>
+<p class="fr-exo"><strong>(b)</strong> Pour <span class="arithmatex">\(x&gt;1\)</span>,</p>
+<p class="zh"><strong>(b)</strong> 当 <span class="arithmatex">\(x&gt;1\)</span> 时，</p>
 <div class="arithmatex">\[
-\sqrt{\frac{x^3}{x-1}}-x
-=\sqrt{\frac{x^2}{1-\frac1x}}-x
-=x\left(\frac{1}{\sqrt{1-\frac1x}}-1\right).
+\sqrt{\frac{x^3}{x-1}}=x\sqrt{\frac{x}{x-1}}
+=x\left(1-\frac{1}{x}\right)^{-1/2}
+=x\left(1+\frac{1}{2x}+o\left(\frac{1}{x}\right)\right)
+=x+\frac{1}{2}+o(1).
 \]</div>
-<p class="fr-exo">Avec <span class="arithmatex">\(u=\frac1x\to0^+\)</span> et le développement <span class="arithmatex">\((1-u)^{-1/2}=1+\frac u2+\frac{3u^2}{8}+O(u^3)\)</span> :</p>
-<p class="zh">令 <span class="arithmatex">\(u=\frac1x\to0^+\)</span>，用展开 <span class="arithmatex">\((1-u)^{-1/2}=1+\frac u2+\frac{3u^2}{8}+O(u^3)\)</span>：</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-x\left(\frac{1}{\sqrt{1-\frac1x}}-1\right)
-=x\left(\frac{1}{2x}+\frac{3}{8x^2}+O\Bigl(\frac1{x^3}\Bigr)\right)
-=\frac12+\frac{3}{8x}+O\Bigl(\frac1{x^2}\Bigr)\longrightarrow\frac12.
+\boxed{\lim_{x\to+\infty}\left(\sqrt{\frac{x^3}{x-1}}-x\right)=\frac{1}{2}}.
 \]</div>
+<p class="fr-exo"><strong>(c)</strong> On écrit</p>
+<p class="zh"><strong>(c)</strong> 写成</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to+\infty}\left(\sqrt{\frac{x^3}{x-1}}-x\right)=\frac12.}
+\sin x-\cos x=\sqrt{2}\sin\left(x-\frac{\pi}{4}\right).
 \]</div>
-<p class="fr-exo"><strong>(c)</strong> On écrit <span class="arithmatex">\(\sin x-\cos x=\sqrt2\sin\bigl(x-\frac\pi4\bigr)\)</span> : le quotient est un <strong>taux d'accroissement</strong> décalé,</p>
-<p class="zh"><strong>(c)</strong> 利用 <span class="arithmatex">\(\sin x-\cos x=\sqrt2\sin\bigl(x-\frac\pi4\bigr)\)</span>：该商是一个平移后的<strong>差商</strong>，</p>
+<p class="fr-exo">Puis on pose <span class="arithmatex">\(x=\frac{\pi}{4}+h\)</span>, alors</p>
+<p class="zh">再令 <span class="arithmatex">\(x=\frac{\pi}{4}+h\)</span>，则</p>
 <div class="arithmatex">\[
-\frac{\sin x-\cos x}{x-\frac\pi4}
-=\sqrt2\,\frac{\sin\bigl(x-\frac\pi4\bigr)}{x-\frac\pi4}
-\longrightarrow\sqrt2\cdot1=\sqrt2 .
+\frac{\sin x-\cos x}{x-\frac{\pi}{4}}
+=\sqrt{2}\frac{\sin\left(x-\frac{\pi}{4}\right)}{x-\frac{\pi}{4}}
+=\sqrt{2}\frac{\sin(h)}{h}\longrightarrow\sqrt{2}.
 \]</div>
-<p class="fr-exo">(C'est aussi la dérivée de <span class="arithmatex">\(x\mapsto\sin x-\cos x\)</span> en <span class="arithmatex">\(\frac\pi4\)</span>, qui vaut <span class="arithmatex">\(\cos\frac\pi4+\sin\frac\pi4=\sqrt2\)</span>.)</p>
-<p class="zh">（这也等于 <span class="arithmatex">\(x\mapsto\sin x-\cos x\)</span> 在 <span class="arithmatex">\(\frac\pi4\)</span> 处的导数，其值为 <span class="arithmatex">\(\cos\frac\pi4+\sin\frac\pi4=\sqrt2\)</span>。）</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to\pi/4}\frac{\sin x-\cos x}{x-\frac\pi4}=\sqrt2.}
+\boxed{\lim_{x\to\frac{\pi}{4}}\frac{\sin x-\cos x}{x-\frac{\pi}{4}}=\sqrt{2}}.
 \]</div>
-<p class="fr-exo"><strong>(d)</strong> Posons <span class="arithmatex">\(h=x-\frac\pi3\to0\)</span>. Alors</p>
-<p class="zh"><strong>(d)</strong> 令 <span class="arithmatex">\(h=x-\frac\pi3\to0\)</span>。则</p>
+<p class="fr-exo"><strong>(d)</strong> Posons <span class="arithmatex">\(h=x-\frac{\pi}{3}\)</span>. Alors <span class="arithmatex">\(x=\frac{\pi}{3}+h\)</span> et <span class="arithmatex">\(h\to0\)</span>. On a</p>
+<p class="zh"><strong>(d)</strong> 令 <span class="arithmatex">\(h=x-\frac{\pi}{3}\)</span>。则 <span class="arithmatex">\(x=\frac{\pi}{3}+h\)</span> 且 <span class="arithmatex">\(h\to0\)</span>。有</p>
 <div class="arithmatex">\[
 \sin(3x)=\sin(\pi+3h)=-\sin(3h)\sim-3h,
 \]</div>
-<p class="fr-exo">et, en développant le cosinus,</p>
-<p class="zh">又由余弦展开，</p>
+<p class="fr-exo">et on a</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-1-2\cos x
-=1-2\cos\Bigl(\frac\pi3+h\Bigr)
-=1-\cos h+\sqrt3\,\sin h
-\sim\frac{h^2}{2}+\sqrt3\,h\sim\sqrt3\,h,
+\cos\left(\frac{\pi}{3}+h\right)=\cos\frac{\pi}{3}\cos h-\sin\frac{\pi}{3}\sin h
+=\frac{1}{2}\cos h-\frac{\sqrt{3}}{2}\sin h
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(\frac{h^2}{2}=o(h)\)</span>. Le quotient est donc équivalent à <span class="arithmatex">\(\frac{-3h}{\sqrt3\,h}=-\sqrt3\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(\frac{h^2}{2}=o(h)\)</span>。故该商等价于 <span class="arithmatex">\(\frac{-3h}{\sqrt3\,h}=-\sqrt3\)</span>。</p>
+<p class="fr-exo">avec <span class="arithmatex">\(1-\cos h\sim\frac{h^2}{2}\)</span> et <span class="arithmatex">\(\sin h\sim h\)</span>, donc</p>
+<p class="zh">其中 <span class="arithmatex">\(1-\cos h\sim\frac{h^2}{2}\)</span>、<span class="arithmatex">\(\sin h\sim h\)</span>，故</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to\pi/3}\frac{\sin(3x)}{1-2\cos x}=-\sqrt3.}
+1-2\cos x\sim\sqrt{3}h
 \]</div>
-<p class="fr-exo"><strong>(e)</strong> Pour <span class="arithmatex">\(x&gt;0\)</span>, <span class="arithmatex">\(x^x=e^{x\ln x}\)</span> et <span class="arithmatex">\(x\ln x\to0\)</span>. Par continuité de l'exponentielle,</p>
-<p class="zh"><strong>(e)</strong> 当 <span class="arithmatex">\(x&gt;0\)</span> 时 <span class="arithmatex">\(x^x=e^{x\ln x}\)</span>，且 <span class="arithmatex">\(x\ln x\to0\)</span>。由指数函数的连续性，</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to0^+}x^x=e^{0}=1.}
+\frac{\sin(3x)}{1-2\cos x}\sim\frac{-3h}{\sqrt{3}h}=-\sqrt{3}.
 \]</div>
-<p class="fr-exo"><strong>(f)</strong> On utilise <span class="arithmatex">\(1-\cos x=2\sin^2\frac x2\)</span>, donc <span class="arithmatex">\(\sqrt{1-\cos x}=\sqrt2\,\bigl|\sin\frac x2\bigr|\)</span>, et <span class="arithmatex">\(\sin x=2\sin\frac x2\cos\frac x2\)</span> :</p>
-<p class="zh"><strong>(f)</strong> 利用 <span class="arithmatex">\(1-\cos x=2\sin^2\frac x2\)</span>，故 <span class="arithmatex">\(\sqrt{1-\cos x}=\sqrt2\,\bigl|\sin\frac x2\bigr|\)</span>，且 <span class="arithmatex">\(\sin x=2\sin\frac x2\cos\frac x2\)</span>：</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\frac{\sin x}{\sqrt{1-\cos x}}
-=\frac{2\sin\frac x2\cos\frac x2}{\sqrt2\,\bigl|\sin\frac x2\bigr|}
-=\sqrt2\,\cos\frac x2\cdot\varepsilon(x),
+\boxed{\lim_{x\to\frac{\pi}{3}}\frac{\sin(3x)}{1-2\cos x}=-\sqrt{3}}.
+\]</div>
+<p class="fr-exo"><strong>(e)</strong> On écrit</p>
+<p class="zh"><strong>(e)</strong> 写成</p>
+<div class="arithmatex">\[
+x^x=e^{x\ln x}.
+\]</div>
+<p class="fr-exo">Or, d'après le théorème des croissances comparées,</p>
+<p class="zh">而由增长比较定理，</p>
+<div class="arithmatex">\[
+x\ln x\longrightarrow0\qquad(x\to0^+).
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to0^+}x^x=1}.
+\]</div>
+<p class="fr-exo"><strong>(f)</strong> On sait</p>
+<p class="zh"><strong>(f)</strong> 已知</p>
+<div class="arithmatex">\[
+1-\cos x\sim\frac{x^2}{2}
+\qquad\text{et}\qquad
+\sin x\sim x
+\]</div>
+<p class="fr-exo">donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\sqrt{1-\cos x}\sim\frac{|x|}{\sqrt{2}}.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\frac{\sin x}{\sqrt{1-\cos x}}\sim\sqrt{2}\,\frac{x}{|x|}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(x&gt;0\)</span> assez petit,</p>
+<p class="zh">当 <span class="arithmatex">\(x&gt;0\)</span> 足够小时，</p>
+<div class="arithmatex">\[
+\frac{\sin x}{\sqrt{1-\cos x}}\sim\sqrt{2}.
+\]</div>
+<p class="fr-exo">Pour <span class="arithmatex">\(x&lt;0\)</span> assez petit,</p>
+<p class="zh">当 <span class="arithmatex">\(x&lt;0\)</span> 足够小时，</p>
+<div class="arithmatex">\[
+\frac{\sin x}{\sqrt{1-\cos x}}\sim-\sqrt{2}.
+\]</div>
+<p class="fr-exo">On obtient donc</p>
+<p class="zh">因此得到</p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to0^+}\frac{\sin x}{\sqrt{1-\cos x}}=\sqrt{2},
 \qquad
-\varepsilon(x)=\frac{\sin\frac x2}{\bigl|\sin\frac x2\bigr|}=\pm1 .
+\lim_{x\to0^-}\frac{\sin x}{\sqrt{1-\cos x}}=-\sqrt{2}}.
 \]</div>
-<p class="fr-exo">Si <span class="arithmatex">\(x&gt;0\)</span> assez petit, <span class="arithmatex">\(\varepsilon(x)=+1\)</span> et <span class="arithmatex">\(\cos\frac x2\to1\)</span>, donc la limite à droite vaut <span class="arithmatex">\(\sqrt2\)</span>. Si <span class="arithmatex">\(x&lt;0\)</span>, <span class="arithmatex">\(\varepsilon(x)=-1\)</span>, donc la limite à gauche vaut <span class="arithmatex">\(-\sqrt2\)</span>.</p>
-<p class="zh">若 <span class="arithmatex">\(x&gt;0\)</span> 足够小，则 <span class="arithmatex">\(\varepsilon(x)=+1\)</span> 且 <span class="arithmatex">\(\cos\frac x2\to1\)</span>，故右极限为 <span class="arithmatex">\(\sqrt2\)</span>；若 <span class="arithmatex">\(x&lt;0\)</span>，则 <span class="arithmatex">\(\varepsilon(x)=-1\)</span>，故左极限为 <span class="arithmatex">\(-\sqrt2\)</span>。</p>
-<div class="arithmatex">\[
-\boxed{\lim_{x\to0^+}\frac{\sin x}{\sqrt{1-\cos x}}=\sqrt2,
-\qquad
-\lim_{x\to0^-}\frac{\sin x}{\sqrt{1-\cos x}}=-\sqrt2.}
-\]</div>
-<p class="fr-exo">En particulier, <span class="arithmatex">\(x\mapsto\frac{\sin x}{\sqrt{1-\cos x}}\)</span> <strong>n'a pas de limite</strong> en <span class="arithmatex">\(0\)</span>.</p>
-<p class="zh">特别地，<span class="arithmatex">\(x\mapsto\frac{\sin x}{\sqrt{1-\cos x}}\)</span> 在 <span class="arithmatex">\(0\)</span> 处<strong>没有极限</strong>。</p>
-<p><p class="cqfd">∎</p></p>
 </div>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Fonction implicite　隐函数</p>
 
-<p class="fr-exo">Pour tout <span class="arithmatex">\(t&gt;0\)</span>, on considère l'équation d'inconnue <span class="arithmatex">\(x\in\mathbb R\)</span> suivante :</p>
-<p class="zh">对任意 <span class="arithmatex">\(t&gt;0\)</span>，考虑下列关于未知量 <span class="arithmatex">\(x\in\mathbb R\)</span> 的方程：</p>
+<p class="fr-exo">Pour tout <span class="arithmatex">\(t&gt;0\)</span>, on considère l'équation d'inconnue <span class="arithmatex">\(x\in\mathbb{R}\)</span> suivante :</p>
+<p class="zh">对任意 <span class="arithmatex">\(t&gt;0\)</span>，考虑下列关于未知量 <span class="arithmatex">\(x\in\mathbb{R}\)</span> 的方程：</p>
 <div class="arithmatex">\[
-x^2+e^{tx}-2-\frac1t=0 \qquad (E_t)
+x^2+e^{tx}-2-\frac{1}{t}=0 \qquad (E_t)
 \]</div>
-<p class="fr-exo">On pose la fonction <span class="arithmatex">\(g_t:x\mapsto x^2+e^{tx}-2-\frac1t\)</span>.</p>
-<p class="zh">并令函数 <span class="arithmatex">\(g_t:x\mapsto x^2+e^{tx}-2-\frac1t\)</span>。</p>
+<p class="fr-exo">On pose la fonction <span class="arithmatex">\(g_t:x\mapsto x^2+e^{tx}-2-\frac{1}{t}\)</span></p>
+<p class="zh">并令函数 <span class="arithmatex">\(g_t:x\mapsto x^2+e^{tx}-2-\frac{1}{t}\)</span>。</p>
 <p class="fr-exo"><strong>1.</strong> On fixe <span class="arithmatex">\(t&gt;0\)</span> dans cette question.</p>
-<p class="zh"><strong>1.</strong> 本问中固定 <span class="arithmatex">\(t&gt;0\)</span>。</p>
+<p class="zh">本问中固定 <span class="arithmatex">\(t&gt;0\)</span>。</p>
 <p class="fr-exo"><strong>(a)</strong> Justifier que <span class="arithmatex">\(g_t'\)</span> s'annule en un unique point qu'on notera <span class="arithmatex">\(\alpha_t\)</span>.</p>
 <p class="zh"><strong>(a)</strong> 证明 <span class="arithmatex">\(g_t'\)</span> 在唯一一点取零值，记该点为 <span class="arithmatex">\(\alpha_t\)</span>。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> La fonction <span class="arithmatex">\(g_t\)</span> est définie continue deux fois dérivable sur <span class="arithmatex">\(\mathbb{R}\)</span> car composée de fonctions continues deux fois dérivables sur <span class="arithmatex">\(\mathbb{R}\)</span> et <span class="arithmatex">\(\forall x\in\mathbb{R}\)</span>,</p>
+<p class="zh"><strong>解.</strong> 函数 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上有定义、连续且二次可导，因为它是 <span class="arithmatex">\(\mathbb{R}\)</span> 上连续且二次可导函数的复合；并且 <span class="arithmatex">\(\forall x\in\mathbb{R}\)</span>，</p>
+<div class="arithmatex">\[
+g_t'(x)=2x+te^{tx},
+\qquad
+g_t''(x)=2+t^2e^{tx}&gt;0.
+\]</div>
+<p class="fr-exo">La fonction <span class="arithmatex">\(g_t'\)</span> est donc strictement croissante sur <span class="arithmatex">\(\mathbb{R}\)</span>. De plus, d'après les croissances comparées,</p>
+<p class="zh">因此 <span class="arithmatex">\(g_t'\)</span> 在 <span class="arithmatex">\(\mathbb{R}\)</span> 上严格递增。此外，由增长比较定理，</p>
+<div class="arithmatex">\[
+\lim_{x\to-\infty}g_t'(x)=-\infty,
+\qquad
+\lim_{x\to+\infty}g_t'(x)=+\infty.
+\]</div>
+<p class="fr-exo">Par le théorème des valeurs intermédiaires, <span class="arithmatex">\(g_t'\)</span> s'annule en un unique point, noté <span class="arithmatex">\(\alpha_t\)</span>.</p>
+<p class="zh">由介值定理，<span class="arithmatex">\(g_t'\)</span> 在唯一一点取零值，记该点为 <span class="arithmatex">\(\alpha_t\)</span>。</p>
+</div>
 <p class="fr-exo"><strong>(b)</strong> Dresser le tableau des variations de <span class="arithmatex">\(g_t\)</span>.</p>
 <p class="zh"><strong>(b)</strong> 列出 <span class="arithmatex">\(g_t\)</span> 的变化表。</p>
-<p class="fr-exo"><strong>(c)</strong> Déterminer le nombre de solutions de <span class="arithmatex">\((E_t)\)</span> en justifiant votre réponse.</p>
-<p class="zh"><strong>(c)</strong> 确定 <span class="arithmatex">\((E_t)\)</span> 的解的个数，并说明理由。</p>
-<p class="fr-exo">Pour la suite de l'exercice, on note <span class="arithmatex">\(f(t)\)</span> l'unique solution positive de <span class="arithmatex">\((E_t)\)</span>.</p>
-<p class="zh">以下记 <span class="arithmatex">\(f(t)\)</span> 为 <span class="arithmatex">\((E_t)\)</span> 的唯一正解。</p>
-<p class="fr-exo"><strong>2.</strong> Soient <span class="arithmatex">\(s&gt;t&gt;0\)</span>. Déterminer le signe de <span class="arithmatex">\(g_t(f(s))\)</span> puis en déduire les variations de <span class="arithmatex">\(f\)</span>.</p>
-<p class="zh"><strong>2.</strong> 设 <span class="arithmatex">\(s&gt;t&gt;0\)</span>。确定 <span class="arithmatex">\(g_t(f(s))\)</span> 的符号，并由此推出 <span class="arithmatex">\(f\)</span> 的单调性。</p>
-<p class="fr-exo"><strong>3.</strong> Montrer que <span class="arithmatex">\(f\)</span> admet des limites en <span class="arithmatex">\(0^+\)</span> et en <span class="arithmatex">\(+\infty\)</span>. Déterminer ces limites.</p>
-<p class="zh"><strong>3.</strong> 证明 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(0^+\)</span> 与 <span class="arithmatex">\(+\infty\)</span> 处有极限，并求出这些极限。</p>
-<p class="fr-exo"><strong>4.</strong> En s'inspirant de la question précédente, montrer que <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
-<p class="zh"><strong>4.</strong> 仿照前一问，证明 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续。</p>
-<p class="fr-exo"><strong>5.</strong> Déterminer un équivalent de <span class="arithmatex">\(f(t)\)</span> quand <span class="arithmatex">\(t\to+\infty\)</span>, puis quand <span class="arithmatex">\(t\to0^+\)</span>.</p>
-<p class="fr-exo"><em>Indication : pour l'équivalent en <span class="arithmatex">\(0^+\)</span>, commencer par montrer que <span class="arithmatex">\(tf(t)\to0\)</span>.</em></p>
-<p class="zh"><strong>5.</strong> 求 <span class="arithmatex">\(f(t)\)</span> 当 <span class="arithmatex">\(t\to+\infty\)</span> 时的等价量，再求当 <span class="arithmatex">\(t\to0^+\)</span> 时的等价量。</p>
-<p class="zh"><em>提示：对 <span class="arithmatex">\(0^+\)</span> 处的等价量，先证明 <span class="arithmatex">\(tf(t)\to0\)</span>。</em></p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1. (a)</strong> La fonction <span class="arithmatex">\(g_t\)</span> est de classe <span class="arithmatex">\(\mathcal C^\infty\)</span> sur <span class="arithmatex">\(\mathbb R\)</span> et</p>
-<p class="zh"><strong>解.</strong> <strong>1. (a)</strong> 函数 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(\mathbb R\)</span> 上为 <span class="arithmatex">\(\mathcal C^\infty\)</span> 类，且</p>
+<p class="fr-exo"><strong>Solution.</strong> Comme <span class="arithmatex">\(g_t'\)</span> est strictement croissante et s'annule en <span class="arithmatex">\(\alpha_t\)</span>, on a</p>
+<p class="zh"><strong>解.</strong> 由于 <span class="arithmatex">\(g_t'\)</span> 严格递增且在 <span class="arithmatex">\(\alpha_t\)</span> 处取零值，有</p>
 <div class="arithmatex">\[
-g_t'(x)=2x+t\,e^{tx},
+g_t'(x)&lt;0\quad\text{pour }x&lt;\alpha_t,
 \qquad
-g_t''(x)=2+t^2e^{tx}&gt;0 .
+g_t'(x)&gt;0\quad\text{pour }x&gt;\alpha_t.
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(g_t'\)</span> est <strong>strictement croissante</strong> sur <span class="arithmatex">\(\mathbb R\)</span>. De plus <span class="arithmatex">\(g_t'(0)=t&gt;0\)</span> et <span class="arithmatex">\(g_t'(x)\to-\infty\)</span> quand <span class="arithmatex">\(x\to-\infty\)</span> (car <span class="arithmatex">\(2x\to-\infty\)</span> et <span class="arithmatex">\(t e^{tx}\to0\)</span>). Par le <strong>théorème des valeurs intermédiaires</strong>, <span class="arithmatex">\(g_t'\)</span> s'annule en un unique point <span class="arithmatex">\(\alpha_t\)</span>, et l'on a <span class="arithmatex">\(\alpha_t&lt;0\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(g_t'\)</span> 在 <span class="arithmatex">\(\mathbb R\)</span> 上<strong>严格递增</strong>。此外 <span class="arithmatex">\(g_t'(0)=t&gt;0\)</span>，而当 <span class="arithmatex">\(x\to-\infty\)</span> 时 <span class="arithmatex">\(g_t'(x)\to-\infty\)</span>（因为 <span class="arithmatex">\(2x\to-\infty\)</span> 且 <span class="arithmatex">\(te^{tx}\to0\)</span>）。由<strong>介值定理</strong>，<span class="arithmatex">\(g_t'\)</span> 在唯一一点 <span class="arithmatex">\(\alpha_t\)</span> 处取零值，且 <span class="arithmatex">\(\alpha_t&lt;0\)</span>。</p>
-<p class="fr-exo"><strong>(b)</strong> Sur <span class="arithmatex">\(]-\infty,\alpha_t]\)</span> on a <span class="arithmatex">\(g_t'&lt;0\)</span> : <span class="arithmatex">\(g_t\)</span> est strictement décroissante ; sur <span class="arithmatex">\([\alpha_t,+\infty[\)</span> on a <span class="arithmatex">\(g_t'&gt;0\)</span> : <span class="arithmatex">\(g_t\)</span> est strictement croissante. D'où le tableau :</p>
-<p class="zh"><strong>(b)</strong> 在 <span class="arithmatex">\(]-\infty,\alpha_t]\)</span> 上 <span class="arithmatex">\(g_t'&lt;0\)</span>：<span class="arithmatex">\(g_t\)</span> 严格递减；在 <span class="arithmatex">\([\alpha_t,+\infty[\)</span> 上 <span class="arithmatex">\(g_t'&gt;0\)</span>：<span class="arithmatex">\(g_t\)</span> 严格递增。故变化表为：</p>
+<p class="fr-exo">La fonction <span class="arithmatex">\(g_t\)</span> est donc strictement décroissante sur <span class="arithmatex">\(]-\infty,\alpha_t]\)</span> et strictement croissante sur <span class="arithmatex">\([\alpha_t,+\infty[\)</span>.</p>
+<p class="zh">因此函数 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(]-\infty,\alpha_t]\)</span> 上严格递减，在 <span class="arithmatex">\([\alpha_t,+\infty[\)</span> 上严格递增。</p>
 <div class="arithmatex">\[
 \begin{array}{c|ccccc}
 x &amp; -\infty &amp; &amp; \alpha_t &amp; &amp; +\infty \\ \hline
@@ -6999,112 +7035,196 @@ g_t'(x) &amp; &amp; - &amp; 0 &amp; + &amp; \\ \hline
 g_t(x) &amp; +\infty &amp; \searrow &amp; g_t(\alpha_t) &amp; \nearrow &amp; +\infty
 \end{array}
 \]</div>
-<p class="fr-exo">En particulier <span class="arithmatex">\(g_t(\alpha_t)\leqslant g_t(0)=-1-\frac1t&lt;0\)</span> : le minimum est <strong>strictement négatif</strong>.</p>
-<p class="zh">特别地，<span class="arithmatex">\(g_t(\alpha_t)\leqslant g_t(0)=-1-\frac1t&lt;0\)</span>：最小值<strong>严格为负</strong>。</p>
-<p class="fr-exo"><strong>(c)</strong> La fonction <span class="arithmatex">\(g_t\)</span> est continue sur <span class="arithmatex">\(\mathbb R\)</span> et <span class="arithmatex">\(\lim_{x\to-\infty}g_t(x)=\lim_{x\to+\infty}g_t(x)=+\infty\)</span>.</p>
-<p class="zh"><strong>(c)</strong> <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(\mathbb R\)</span> 上连续，且 <span class="arithmatex">\(\lim_{x\to-\infty}g_t(x)=\lim_{x\to+\infty}g_t(x)=+\infty\)</span>。</p>
-<p class="fr-exo">Sur <span class="arithmatex">\(]-\infty,\alpha_t]\)</span>, <span class="arithmatex">\(g_t\)</span> est continue et strictement décroissante, de <span class="arithmatex">\(+\infty\)</span> vers <span class="arithmatex">\(g_t(\alpha_t)&lt;0\)</span> : par le <strong>théorème de la bijection</strong>, l'équation <span class="arithmatex">\(g_t(x)=0\)</span> admet <strong>exactement une</strong> solution dans <span class="arithmatex">\(]-\infty,\alpha_t[\)</span>.</p>
-<p class="zh">在 <span class="arithmatex">\(]-\infty,\alpha_t]\)</span> 上，<span class="arithmatex">\(g_t\)</span> 连续且严格递减，从 <span class="arithmatex">\(+\infty\)</span> 降到 <span class="arithmatex">\(g_t(\alpha_t)&lt;0\)</span>：由<strong>双射定理</strong>，方程 <span class="arithmatex">\(g_t(x)=0\)</span> 在 <span class="arithmatex">\(]-\infty,\alpha_t[\)</span> 内<strong>恰有一个</strong>解。</p>
-<p class="fr-exo">De même, sur <span class="arithmatex">\([\alpha_t,+\infty[\)</span>, <span class="arithmatex">\(g_t\)</span> est continue et strictement croissante, de <span class="arithmatex">\(g_t(\alpha_t)&lt;0\)</span> vers <span class="arithmatex">\(+\infty\)</span> : <strong>exactement une</strong> solution dans <span class="arithmatex">\(]\alpha_t,+\infty[\)</span>.</p>
-<p class="zh">同理，在 <span class="arithmatex">\([\alpha_t,+\infty[\)</span> 上，<span class="arithmatex">\(g_t\)</span> 连续且严格递增，从 <span class="arithmatex">\(g_t(\alpha_t)&lt;0\)</span> 升到 <span class="arithmatex">\(+\infty\)</span>：在 <span class="arithmatex">\(]\alpha_t,+\infty[\)</span> 内<strong>恰有一个</strong>解。</p>
-<p class="fr-exo">Donc <span class="arithmatex">\((E_t)\)</span> admet <strong>exactement deux solutions</strong>.</p>
-<p class="zh">因此 <span class="arithmatex">\((E_t)\)</span> <strong>恰有两个解</strong>。</p>
-<p class="fr-exo">Comme <span class="arithmatex">\(g_t(0)=-1-\frac1t&lt;0\)</span> et que <span class="arithmatex">\(g_t\)</span> est strictement croissante sur <span class="arithmatex">\([0,+\infty[\)</span>, la solution de <span class="arithmatex">\(]\alpha_t,+\infty[\)</span> est en fait <strong>strictement positive</strong> ; l'autre est <span class="arithmatex">\(&lt;\alpha_t&lt;0\)</span>. La solution positive <span class="arithmatex">\(f(t)\)</span> est donc bien définie, et <span class="arithmatex">\(f(t)&gt;0\)</span>.</p>
-<p class="zh">由于 <span class="arithmatex">\(g_t(0)=-1-\frac1t&lt;0\)</span> 且 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\([0,+\infty[\)</span> 上严格递增，位于 <span class="arithmatex">\(]\alpha_t,+\infty[\)</span> 内的解实际上<strong>严格为正</strong>；另一个解 <span class="arithmatex">\(&lt;\alpha_t&lt;0\)</span>。因此正解 <span class="arithmatex">\(f(t)\)</span> 确实唯一存在，且 <span class="arithmatex">\(f(t)&gt;0\)</span>。</p>
-<p class="fr-exo"><strong>2.</strong> Soit <span class="arithmatex">\(s&gt;t&gt;0\)</span>. Comme <span class="arithmatex">\(f(s)\)</span> est solution de <span class="arithmatex">\((E_s)\)</span>,</p>
-<p class="zh"><strong>2.</strong> 设 <span class="arithmatex">\(s&gt;t&gt;0\)</span>。由于 <span class="arithmatex">\(f(s)\)</span> 是 <span class="arithmatex">\((E_s)\)</span> 的解，</p>
+</div>
+<p class="fr-exo"><strong>(c)</strong> Déterminer le nombre de solutions de <span class="arithmatex">\((E_t)\)</span> en justifiant votre réponse.</p>
+<p class="zh"><strong>(c)</strong> 确定 <span class="arithmatex">\((E_t)\)</span> 的解的个数，并说明理由。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> On a</p>
+<p class="zh"><strong>解.</strong> 有</p>
 <div class="arithmatex">\[
-f(s)^2+e^{sf(s)}-2-\frac1s=0 .
+g_t(0)=1-2-\frac{1}{t}=-1-\frac{1}{t}&lt;0.
 \]</div>
-<p class="fr-exo">Par différence,</p>
-<p class="zh">两式相减得</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(g_t\)</span> atteint son minimum en <span class="arithmatex">\(\alpha_t\)</span>, on a</p>
+<p class="zh">由于 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(\alpha_t\)</span> 处取得最小值，有</p>
 <div class="arithmatex">\[
-g_t\bigl(f(s)\bigr)
-=f(s)^2+e^{tf(s)}-2-\frac1t
-=\underbrace{\bigl(e^{tf(s)}-e^{sf(s)}\bigr)}_{&lt;0}
-+\underbrace{\Bigl(\frac1s-\frac1t\Bigr)}_{&lt;0}
-&lt;0 ,
+g_t(\alpha_t)\leqslant g_t(0)&lt;0.
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(f(s)&gt;0\)</span> et <span class="arithmatex">\(t&lt;s\)</span> donnent <span class="arithmatex">\(tf(s)&lt;sf(s)\)</span>, donc <span class="arithmatex">\(e^{tf(s)}&lt;e^{sf(s)}\)</span> ; et <span class="arithmatex">\(s&gt;t\)</span> donne <span class="arithmatex">\(\frac1s&lt;\frac1t\)</span>.</p>
-<p class="zh">因为 <span class="arithmatex">\(f(s)&gt;0\)</span> 且 <span class="arithmatex">\(t&lt;s\)</span>，故 <span class="arithmatex">\(tf(s)&lt;sf(s)\)</span>，从而 <span class="arithmatex">\(e^{tf(s)}&lt;e^{sf(s)}\)</span>；又 <span class="arithmatex">\(s&gt;t\)</span> 给出 <span class="arithmatex">\(\frac1s&lt;\frac1t\)</span>。</p>
-<p class="fr-exo">Or <span class="arithmatex">\(g_t'(x)=2x+te^{tx}&gt;0\)</span> pour tout <span class="arithmatex">\(x\geqslant0\)</span> : <span class="arithmatex">\(g_t\)</span> est strictement croissante sur <span class="arithmatex">\([0,+\infty[\)</span>. Comme <span class="arithmatex">\(f(s)&gt;0\)</span>, <span class="arithmatex">\(f(t)&gt;0\)</span> et <span class="arithmatex">\(g_t\bigl(f(s)\bigr)&lt;0=g_t\bigl(f(t)\bigr)\)</span>, on en déduit</p>
-<p class="zh">又因对一切 <span class="arithmatex">\(x\geqslant0\)</span> 有 <span class="arithmatex">\(g_t'(x)=2x+te^{tx}&gt;0\)</span>：<span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\([0,+\infty[\)</span> 上严格递增。由 <span class="arithmatex">\(f(s)&gt;0\)</span>、<span class="arithmatex">\(f(t)&gt;0\)</span> 及 <span class="arithmatex">\(g_t\bigl(f(s)\bigr)&lt;0=g_t\bigl(f(t)\bigr)\)</span>，推出</p>
+<p class="fr-exo">D'autre part,</p>
+<p class="zh">另一方面，</p>
+<div class="arithmatex">\[
+\lim_{x\to-\infty}g_t(x)=+\infty,
+\qquad
+\lim_{x\to+\infty}g_t(x)=+\infty.
+\]</div>
+<p class="fr-exo">La fonction <span class="arithmatex">\(g_t\)</span> est continue, strictement décroissante puis strictement croissante, avec un minimum négatif. Elle s'annule donc exactement deux fois : une fois sur <span class="arithmatex">\(]-\infty,0[\)</span> et une fois sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
+<p class="zh">函数 <span class="arithmatex">\(g_t\)</span> 连续，先严格递减再严格递增，且最小值严格为负。因此它恰有两次取零值：一次在 <span class="arithmatex">\(]-\infty,0[\)</span> 上，一次在 <span class="arithmatex">\(]0,+\infty[\)</span> 上。</p>
+<div class="arithmatex">\[
+\boxed{(E_t)\text{ admet exactement deux solutions réelles : une négative et une positive.}}
+\]</div>
+</div>
+<p class="fr-exo">Pour la suite de l'exercice, on note <span class="arithmatex">\(f(t)\)</span> l'unique solution positive de <span class="arithmatex">\((E_t)\)</span>.</p>
+<p class="zh">以下记 <span class="arithmatex">\(f(t)\)</span> 为 <span class="arithmatex">\((E_t)\)</span> 的唯一正解。</p>
+<p class="fr-exo"><strong>2.</strong> Soient <span class="arithmatex">\(s&gt;t&gt;0\)</span>. Déterminer le signe de <span class="arithmatex">\(g_t(f(s))\)</span> puis en déduire les variations de <span class="arithmatex">\(f\)</span>.</p>
+<p class="zh">设 <span class="arithmatex">\(s&gt;t&gt;0\)</span>。确定 <span class="arithmatex">\(g_t(f(s))\)</span> 的符号，并由此推出 <span class="arithmatex">\(f\)</span> 的单调性。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Soient <span class="arithmatex">\(s&gt;t&gt;0\)</span>. On a</p>
+<p class="zh"><strong>解.</strong> 设 <span class="arithmatex">\(s&gt;t&gt;0\)</span>。有</p>
+<div class="arithmatex">\[
+g_s(f(s))=0,
+\]</div>
+<p class="fr-exo">c'est-à-dire</p>
+<p class="zh">即</p>
+<div class="arithmatex">\[
+f(s)^2+e^{sf(s)}-2-\frac{1}{s}=0.
+\]</div>
+<p class="fr-exo">Alors</p>
+<p class="zh">则</p>
+<div class="arithmatex">\[
+g_t(f(s))=f(s)^2+e^{tf(s)}-2-\frac{1}{t}.
+\]</div>
+<p class="fr-exo">En utilisant l'égalité précédente,</p>
+<p class="zh">利用前一等式，</p>
+<div class="arithmatex">\[
+g_t(f(s))=\left(e^{tf(s)}-e^{sf(s)}\right)+\left(\frac{1}{s}-\frac{1}{t}\right).
+\]</div>
+<p class="fr-exo">Comme <span class="arithmatex">\(s&gt;t\)</span> et <span class="arithmatex">\(f(s)&gt;0\)</span>, on a</p>
+<p class="zh">由于 <span class="arithmatex">\(s&gt;t\)</span> 且 <span class="arithmatex">\(f(s)&gt;0\)</span>，有</p>
+<div class="arithmatex">\[
+e^{tf(s)}&lt;e^{sf(s)},
+\]</div>
+<p class="fr-exo">donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+e^{tf(s)}-e^{sf(s)}&lt;0.
+\]</div>
+<p class="fr-exo">De plus, <span class="arithmatex">\(s&gt;t&gt;0\)</span> donne</p>
+<p class="zh">此外，<span class="arithmatex">\(s&gt;t&gt;0\)</span> 给出</p>
+<div class="arithmatex">\[
+\frac{1}{s}-\frac{1}{t}&lt;0.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{g_t(f(s))&lt;0}.
+\]</div>
+<p class="fr-exo">On sait que <span class="arithmatex">\(g_t\)</span> est strictement croissante sur <span class="arithmatex">\([\alpha_t,+\infty[\)</span>. Or <span class="arithmatex">\(g_t(0)&lt;0\)</span> et <span class="arithmatex">\(g_t'(0)=t&gt;0\)</span>, donc <span class="arithmatex">\(\alpha_t&lt;0\)</span>. Comme <span class="arithmatex">\(g_t\)</span> est strictement croissante sur <span class="arithmatex">\(\mathbb{R}_+\)</span> l'inégalité <span class="arithmatex">\(g_t(f(s))&lt;0=g_t(f(t))\)</span> donne</p>
+<p class="zh">已知 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\([\alpha_t,+\infty[\)</span> 上严格递增。而 <span class="arithmatex">\(g_t(0)&lt;0\)</span>， <span class="arithmatex">\(g_t'(0)=t&gt;0\)</span>，故 <span class="arithmatex">\(\alpha_t&lt;0\)</span>。由于 <span class="arithmatex">\(g_t\)</span> 在 <span class="arithmatex">\(\mathbb{R}_+\)</span> 上严格递增， 由不等式 <span class="arithmatex">\(g_t(f(s))&lt;0=g_t(f(t))\)</span> 得</p>
 <div class="arithmatex">\[
 f(s)&lt;f(t).
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(f\)</span> est <strong>strictement décroissante</strong> sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
-<p class="zh">因此 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上<strong>严格递减</strong>。</p>
-<p class="fr-exo"><strong>3.</strong> D'après la question 2, <span class="arithmatex">\(f\)</span> est décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span> : elle admet donc des limites en <span class="arithmatex">\(0^+\)</span> et en <span class="arithmatex">\(+\infty\)</span>.</p>
-<p class="zh"><strong>3.</strong> 由第 2 问，<span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上递减：故它在 <span class="arithmatex">\(0^+\)</span> 与 <span class="arithmatex">\(+\infty\)</span> 处均有极限。</p>
-<p class="fr-exo"><strong>En <span class="arithmatex">\(0^+\)</span> :</strong> de <span class="arithmatex">\(f(t)^2&lt;f(t)^2+e^{tf(t)}=2+\frac1t\)</span> on tire <span class="arithmatex">\(f(t)\leqslant\sqrt{2+\frac1t}\)</span>, donc</p>
-<p class="zh"><strong>在 <span class="arithmatex">\(0^+\)</span> 处：</strong>由 <span class="arithmatex">\(f(t)^2&lt;f(t)^2+e^{tf(t)}=2+\frac1t\)</span> 得 <span class="arithmatex">\(f(t)\leqslant\sqrt{2+\frac1t}\)</span>，从而</p>
+<p class="fr-exo">La fonction <span class="arithmatex">\(f\)</span> est donc strictement décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
+<p class="zh">因此函数 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上严格递减。</p>
+</div>
+<p class="fr-exo"><strong>3.</strong> Montrer que <span class="arithmatex">\(f\)</span> admet des limites en <span class="arithmatex">\(0^+\)</span> et en <span class="arithmatex">\(+\infty\)</span>. Déterminer ces limites.</p>
+<p class="zh">证明 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(0^+\)</span> 与 <span class="arithmatex">\(+\infty\)</span> 处有极限，并求出这些极限。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> La fonction <span class="arithmatex">\(f\)</span> est monotone décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span>, d'après le théorème de limite monotone elle admet donc des limites dans <span class="arithmatex">\(\overline{\mathbb{R}}\)</span> en <span class="arithmatex">\(0^+\)</span> et <span class="arithmatex">\(+\infty\)</span>.</p>
+<p class="zh"><strong>解.</strong> 函数 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上单调递减，由单调极限定理，它在 <span class="arithmatex">\(0^+\)</span> 与 <span class="arithmatex">\(+\infty\)</span> 处有（扩充实数范围内的）极限。</p>
+<p class="fr-exo">— Quand <span class="arithmatex">\(t\to+\infty\)</span> : si <span class="arithmatex">\(f(t)\)</span> ne tendait pas vers <span class="arithmatex">\(0\)</span> mais vers <span class="arithmatex">\(\ell&gt;0\)</span>, on aurait <span class="arithmatex">\(e^{tf(t)}\to+\infty\)</span>, alors que</p>
+<p class="zh">— 当 <span class="arithmatex">\(t\to+\infty\)</span> 时：若 <span class="arithmatex">\(f(t)\)</span> 不趋于 <span class="arithmatex">\(0\)</span> 而趋于 <span class="arithmatex">\(\ell&gt;0\)</span>，则 <span class="arithmatex">\(e^{tf(t)}\to+\infty\)</span>，然而</p>
 <div class="arithmatex">\[
-0\leqslant tf(t)\leqslant\sqrt{2t^2+t}\leqslant\sqrt3
-\qquad\text{pour } 0&lt;t\leqslant1 .
+f(t)^2+e^{tf(t)}=2+\frac{1}{t}\longrightarrow2,
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(e^{tf(t)}\leqslant e^{\sqrt3}\)</span> pour <span class="arithmatex">\(0&lt;t\leqslant1\)</span>, et l'équation <span class="arithmatex">\(f(t)^2=2+\frac1t-e^{tf(t)}\)</span> donne</p>
-<p class="zh">于是当 <span class="arithmatex">\(0&lt;t\leqslant1\)</span> 时 <span class="arithmatex">\(e^{tf(t)}\leqslant e^{\sqrt3}\)</span>，由方程 <span class="arithmatex">\(f(t)^2=2+\frac1t-e^{tf(t)}\)</span> 得</p>
+<p class="fr-exo">ce qui est impossible. Donc</p>
+<p class="zh">这是不可能的。因此</p>
 <div class="arithmatex">\[
-f(t)^2\geqslant2+\frac1t-e^{\sqrt3}\longrightarrow+\infty,
-\qquad\text{donc}\qquad
-\lim_{t\to0^+}f(t)=+\infty .
+\boxed{\lim_{t\to+\infty}f(t)=0}.
 \]</div>
-<p class="fr-exo"><strong>En <span class="arithmatex">\(+\infty\)</span> :</strong> l'équation donne <span class="arithmatex">\(e^{tf(t)}=2+\frac1t-f(t)^2\leqslant2+\frac1t\leqslant3\)</span> pour <span class="arithmatex">\(t\geqslant1\)</span>, d'où <span class="arithmatex">\(tf(t)\leqslant\ln3\)</span> et</p>
-<p class="zh"><strong>在 <span class="arithmatex">\(+\infty\)</span> 处：</strong>方程给出 <span class="arithmatex">\(e^{tf(t)}=2+\frac1t-f(t)^2\leqslant2+\frac1t\leqslant3\)</span>（<span class="arithmatex">\(t\geqslant1\)</span>），故 <span class="arithmatex">\(tf(t)\leqslant\ln3\)</span>，且</p>
+<p class="fr-exo">— Quand <span class="arithmatex">\(t\to0^+\)</span> : on a</p>
+<p class="zh">— 当 <span class="arithmatex">\(t\to0^+\)</span> 时：有</p>
 <div class="arithmatex">\[
-0&lt;f(t)\leqslant\frac{\ln3}{t}\longrightarrow0,
-\qquad\text{donc}\qquad
-\lim_{t\to+\infty}f(t)=0 .
+f(t)^2+e^{tf(t)}=2+\frac{1}{t}\longrightarrow+\infty.
 \]</div>
+<p class="fr-exo">Si <span class="arithmatex">\(f(t)\)</span> ne tendait pas vers <span class="arithmatex">\(+\infty\)</span> mais vers <span class="arithmatex">\(\ell&gt;0\)</span> on aurait</p>
+<p class="zh">若 <span class="arithmatex">\(f(t)\)</span> 不趋于 <span class="arithmatex">\(+\infty\)</span> 而趋于 <span class="arithmatex">\(\ell&gt;0\)</span>，则会有</p>
 <div class="arithmatex">\[
-\boxed{\lim_{t\to0^+}f(t)=+\infty,
-\qquad
-\lim_{t\to+\infty}f(t)=0 .}
+f(t)^2+e^{tf(t)}\longrightarrow\ell^2+1\neq+\infty
 \]</div>
-<p class="fr-exo"><strong>4.</strong> Soit <span class="arithmatex">\(t_0&gt;0\)</span>. La fonction <span class="arithmatex">\(f\)</span> étant décroissante sur <span class="arithmatex">\(]0,+\infty[\)</span>, les limites à gauche <span class="arithmatex">\(\ell^-=\lim_{t\to t_0^-}f(t)\)</span> et à droite <span class="arithmatex">\(\ell^+=\lim_{t\to t_0^+}f(t)\)</span> existent, et</p>
-<p class="zh"><strong>4.</strong> 设 <span class="arithmatex">\(t_0&gt;0\)</span>。由于 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上递减，左极限 <span class="arithmatex">\(\ell^-=\lim_{t\to t_0^-}f(t)\)</span> 与右极限 <span class="arithmatex">\(\ell^+=\lim_{t\to t_0^+}f(t)\)</span> 均存在，且</p>
-<div class="arithmatex">\[
-\ell^-\geqslant f(t_0)\geqslant\ell^+\geqslant0 .
-\]</div>
-<p class="fr-exo">Elles sont finies car <span class="arithmatex">\(f\)</span> est bornée sur le segment <span class="arithmatex">\(\bigl[\frac{t_0}2,2t_0\bigr]\)</span>. En passant à la limite dans l'équation <span class="arithmatex">\(f(t)^2+e^{tf(t)}=2+\frac1t\)</span> quand <span class="arithmatex">\(t\to t_0^-\)</span>, puis quand <span class="arithmatex">\(t\to t_0^+\)</span>, on obtient</p>
-<p class="zh">它们有限，因为 <span class="arithmatex">\(f\)</span> 在区间 <span class="arithmatex">\(\bigl[\frac{t_0}2,2t_0\bigr]\)</span> 上有界。在方程 <span class="arithmatex">\(f(t)^2+e^{tf(t)}=2+\frac1t\)</span> 中分别令 <span class="arithmatex">\(t\to t_0^-\)</span> 与 <span class="arithmatex">\(t\to t_0^+\)</span> 取极限，得</p>
-<div class="arithmatex">\[
-(\ell^-)^2+e^{t_0\ell^-}=2+\frac1{t_0}
-\qquad\text{et}\qquad
-(\ell^+)^2+e^{t_0\ell^+}=2+\frac1{t_0}.
-\]</div>
-<p class="fr-exo">Or <span class="arithmatex">\(\varphi:x\mapsto x^2+e^{t_0x}\)</span> est <strong>strictement croissante</strong> sur <span class="arithmatex">\([0,+\infty[\)</span> (car <span class="arithmatex">\(\varphi'(x)=2x+t_0e^{t_0x}&gt;0\)</span>). L'équation <span class="arithmatex">\(\varphi(x)=2+\frac1{t_0}\)</span> admet donc <strong>au plus une</strong> solution dans <span class="arithmatex">\([0,+\infty[\)</span> : c'est <span class="arithmatex">\(f(t_0)\)</span>. Par conséquent <span class="arithmatex">\(\ell^-=\ell^+=f(t_0)\)</span>.</p>
-<p class="zh">而 <span class="arithmatex">\(\varphi:x\mapsto x^2+e^{t_0x}\)</span> 在 <span class="arithmatex">\([0,+\infty[\)</span> 上<strong>严格递增</strong>（因为 <span class="arithmatex">\(\varphi'(x)=2x+t_0e^{t_0x}&gt;0\)</span>）。故方程 <span class="arithmatex">\(\varphi(x)=2+\frac1{t_0}\)</span> 在 <span class="arithmatex">\([0,+\infty[\)</span> 内<strong>至多有一个</strong>解：即 <span class="arithmatex">\(f(t_0)\)</span>。于是 <span class="arithmatex">\(\ell^-=\ell^+=f(t_0)\)</span>。</p>
-<p class="fr-exo">La fonction <span class="arithmatex">\(f\)</span> est donc continue en <span class="arithmatex">\(t_0\)</span> pour tout <span class="arithmatex">\(t_0&gt;0\)</span>, c'est-à-dire <strong>continue sur <span class="arithmatex">\(]0,+\infty[\)</span></strong>.</p>
-<p class="zh">因此 <span class="arithmatex">\(f\)</span> 在任意 <span class="arithmatex">\(t_0&gt;0\)</span> 处连续，即 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上<strong>连续</strong>。</p>
-<p class="fr-exo"><strong>5.</strong> <strong>En <span class="arithmatex">\(+\infty\)</span> :</strong> d'après la question 3, <span class="arithmatex">\(f(t)\to0\)</span>, donc <span class="arithmatex">\(f(t)^2\to0\)</span> et <span class="arithmatex">\(e^{tf(t)}=2+\frac1t-f(t)^2\sim2\)</span>. En passant au logarithme,</p>
-<p class="zh"><strong>5.</strong> <strong>在 <span class="arithmatex">\(+\infty\)</span> 处：</strong>由第 3 问，<span class="arithmatex">\(f(t)\to0\)</span>，故 <span class="arithmatex">\(f(t)^2\to0\)</span> 且 <span class="arithmatex">\(e^{tf(t)}=2+\frac1t-f(t)^2\sim2\)</span>。取对数得</p>
-<div class="arithmatex">\[
-tf(t)=\ln\Bigl(2+\frac1t-f(t)^2\Bigr)=\ln2+o(1),
-\]</div>
-<p class="fr-exo">d'où</p>
+<p class="fr-exo">donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{f(t)\sim_{t\to+\infty}\frac{\ln2}{t}.}
+\boxed{\lim_{t\to0^+}f(t)=+\infty}.
 \]</div>
-<p class="fr-exo"><strong>En <span class="arithmatex">\(0^+\)</span> :</strong> suivons l'indication et montrons d'abord que <span class="arithmatex">\(tf(t)\to0\)</span>. Comme <span class="arithmatex">\(f(t)&gt;0\)</span>, l'équation donne <span class="arithmatex">\(f(t)^2&lt;2+\frac1t\)</span>, d'où</p>
-<p class="zh"><strong>在 <span class="arithmatex">\(0^+\)</span> 处：</strong>按提示先证明 <span class="arithmatex">\(tf(t)\to0\)</span>。由于 <span class="arithmatex">\(f(t)&gt;0\)</span>，方程给出 <span class="arithmatex">\(f(t)^2&lt;2+\frac1t\)</span>，故</p>
+</div>
+<p class="fr-exo"><strong>4.</strong> En s'inspirant de la question précédente, montrer que <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
+<p class="zh">仿照前一问，证明 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> Montrons que <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
+<p class="zh"><strong>解.</strong> 证明 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续。</p>
+<p class="fr-exo">Soit <span class="arithmatex">\(t&gt;0\)</span>. La fonction <span class="arithmatex">\(f\)</span> monotone sur <span class="arithmatex">\(\mathbb{R}_+^*\)</span> admet une limite à droite <span class="arithmatex">\(\ell_1\in\overline{\mathbb{R}}_+\)</span> et à gauche <span class="arithmatex">\(\ell_2\in\overline{\mathbb{R}}_+\)</span> d'après le théorème de limite monotone.</p>
+<p class="zh">设 <span class="arithmatex">\(t&gt;0\)</span>。单调函数 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(\mathbb{R}_+^*\)</span> 上的右极限 <span class="arithmatex">\(\ell_1\in\overline{\mathbb{R}}_+\)</span> 与左极限 <span class="arithmatex">\(\ell_2\in\overline{\mathbb{R}}_+\)</span> 均存在（单调极限定理）。</p>
+<p class="fr-exo">Alors, <span class="arithmatex">\(\ell_1\)</span> et <span class="arithmatex">\(\ell_2\)</span> vérifient</p>
+<p class="zh">则 <span class="arithmatex">\(\ell_1\)</span> 与 <span class="arithmatex">\(\ell_2\)</span> 满足</p>
 <div class="arithmatex">\[
-0\leqslant tf(t)\leqslant t\sqrt{2+\frac1t}=\sqrt{2t^2+t}\longrightarrow0 .
+\lim_{s\to t^+}f(s)^2+e^{sf(s)}-2-\frac{1}{s}
+=\ell_1^2+e^{t\ell_1}-2-\frac{1}{t}=0
 \]</div>
-<p class="fr-exo">Ainsi <span class="arithmatex">\(tf(t)\to0\)</span>, puis <span class="arithmatex">\(e^{tf(t)}\to1\)</span>. En multipliant l'équation par <span class="arithmatex">\(t\)</span> :</p>
-<p class="zh">于是 <span class="arithmatex">\(tf(t)\to0\)</span>，进而 <span class="arithmatex">\(e^{tf(t)}\to1\)</span>。把方程乘以 <span class="arithmatex">\(t\)</span>：</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-tf(t)^2+t\,e^{tf(t)}=2t+1
-\quad\Longrightarrow\quad
-tf(t)^2=2t+1-t\,e^{tf(t)}\longrightarrow1,
+\lim_{s\to t^-}f(s)^2+e^{sf(s)}-2-\frac{1}{s}
+=\ell_2^2+e^{t\ell_2}-2-\frac{1}{t}=0
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(t\,e^{tf(t)}\to0\cdot1=0\)</span>. Donc <span class="arithmatex">\(f(t)^2\sim\frac1t\)</span>, et comme <span class="arithmatex">\(f(t)&gt;0\)</span>,</p>
-<p class="zh">因为 <span class="arithmatex">\(t\,e^{tf(t)}\to0\cdot1=0\)</span>。故 <span class="arithmatex">\(f(t)^2\sim\frac1t\)</span>；又 <span class="arithmatex">\(f(t)&gt;0\)</span>，所以</p>
+<p class="fr-exo">Or la solution positive de <span class="arithmatex">\((E_t)\)</span> est unique, donc <span class="arithmatex">\(\ell_1=\ell_2=f(t)\)</span>. C'est-à-dire <span class="arithmatex">\(f\)</span> est continue en <span class="arithmatex">\(t\)</span>.</p>
+<p class="zh">而 <span class="arithmatex">\((E_t)\)</span> 的正解唯一，故 <span class="arithmatex">\(\ell_1=\ell_2=f(t)\)</span>。也就是说 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(t\)</span> 处连续。</p>
+<p class="fr-exo">Ainsi <span class="arithmatex">\(f\)</span> est continue sur <span class="arithmatex">\(]0,+\infty[\)</span>.</p>
+<p class="zh">因此 <span class="arithmatex">\(f\)</span> 在 <span class="arithmatex">\(]0,+\infty[\)</span> 上连续。</p>
+</div>
+<p class="fr-exo"><strong>5.</strong> Déterminer un équivalent de <span class="arithmatex">\(f(t)\)</span> quand <span class="arithmatex">\(t\to+\infty\)</span>, puis quand <span class="arithmatex">\(t\to0^+\)</span>.\[2pt] <em>Indication : pour l'équivalent en <span class="arithmatex">\(0^+\)</span>, commencer par montrer que <span class="arithmatex">\(tf(t)\to0\)</span>.</em></p>
+<p class="zh">求 <span class="arithmatex">\(f(t)\)</span> 当 <span class="arithmatex">\(t\to+\infty\)</span> 时的等价量，再求当 <span class="arithmatex">\(t\to0^+\)</span> 时的等价量。\[2pt] <em>提示：对 <span class="arithmatex">\(0^+\)</span> 处的等价量，先证明 <span class="arithmatex">\(tf(t)\to0\)</span>。</em></p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解.</strong></p>
+<p class="fr-exo">— <strong>Quand <span class="arithmatex">\(t\to+\infty\)</span></strong>. On a vu que <span class="arithmatex">\(f(t)\to0\)</span>. L'équation donne</p>
+<p class="zh">— <strong>当 <span class="arithmatex">\(t\to+\infty\)</span> 时</strong>。已证 <span class="arithmatex">\(f(t)\to0\)</span>。方程给出</p>
 <div class="arithmatex">\[
-\boxed{f(t)\sim_{t\to0^+}\frac1{\sqrt t}.}
+e^{tf(t)}=2+\frac{1}{t}-f(t)^2\longrightarrow2.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+tf(t)\longrightarrow\ln2.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{f(t)\sim_{t\to+\infty}\frac{\ln2}{t}}.
+\]</div>
+<p class="fr-exo">— <strong>Quand <span class="arithmatex">\(t\to0^+\)</span></strong>. On commence par montrer que <span class="arithmatex">\(tf(t)\to0\)</span>. En effet, de</p>
+<p class="zh">— <strong>当 <span class="arithmatex">\(t\to0^+\)</span> 时</strong>。先证明 <span class="arithmatex">\(tf(t)\to0\)</span>。事实上，由</p>
+<div class="arithmatex">\[
+f(t)^2+e^{tf(t)}=2+\frac{1}{t},
+\]</div>
+<p class="fr-exo">on déduit</p>
+<p class="zh">可得</p>
+<div class="arithmatex">\[
+f(t)^2\leqslant2+\frac{1}{t}.
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+tf(t)\leqslant t\sqrt{2+\frac{1}{t}}=\sqrt{2t^2+t}\longrightarrow0.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+tf(t)\longrightarrow0.
+\]</div>
+<p class="fr-exo">Par conséquent,</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+\lim_{t\to0^+}e^{tf(t)}=1.
+\]</div>
+<p class="fr-exo">L'équation donne alors</p>
+<p class="zh">此时方程给出</p>
+<div class="arithmatex">\[
+f(t)^2=2+\frac{1}{t}-e^{tf(t)}\sim\frac{1}{t}+1\sim\frac{1}{t}.
+\]</div>
+<p class="fr-exo">Comme <span class="arithmatex">\(f(t)&gt;0\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(f(t)&gt;0\)</span>，</p>
+<div class="arithmatex">\[
+\boxed{f(t)\sim_{t\to0^+}\frac{1}{\sqrt{t}}}.
+\]</div>
 </div>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Équivalents　等价量</p>
@@ -7119,62 +7239,59 @@ tf(t)^2=2t+1-t\,e^{tf(t)}\longrightarrow1,
 <div class="arithmatex">\[
 \text{(c)}\ f:x\mapsto\ln(\sin x),\ \ x&gt;0
 \qquad\qquad
-\text{(d)}\ f:x\mapsto\cos(ax)-\cos(bx)\quad (a,b\in\mathbb R,\ a^2\neq b^2)
+\text{(d)}\ f:x\mapsto\cos(ax)-\cos(bx)\quad (a,b\in\mathbb{R},\ a^2\neq b^2)
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>(a)</strong> Comme <span class="arithmatex">\(\sin x\to0\)</span> quand <span class="arithmatex">\(x\to0\)</span>, on utilise le développement de <span class="arithmatex">\(\cos\)</span> en <span class="arithmatex">\(0\)</span> :</p>
-<p class="zh"><strong>解.</strong> <strong>(a)</strong> 当 <span class="arithmatex">\(x\to0\)</span> 时 <span class="arithmatex">\(\sin x\to0\)</span>，利用 <span class="arithmatex">\(\cos\)</span> 在 <span class="arithmatex">\(0\)</span> 处的展开：</p>
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解.</strong></p>
+<p class="fr-exo"><strong>(a)</strong> On a <span class="arithmatex">\(\lim\limits_{x\to0}\cos(\sin x)=1\)</span>. Donc</p>
+<p class="zh"><strong>(a)</strong> 有 <span class="arithmatex">\(\lim\limits_{x\to0}\cos(\sin x)=1\)</span>。因此</p>
 <div class="arithmatex">\[
-\cos(\sin x)=1-\frac{\sin^2x}{2}+o(\sin^2x)=1-\frac{x^2}{2}+o(x^2),
+\boxed{f(x)\sim_{x\to0}1}.
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(\sin^2x\sim x^2\)</span>. L'équivalent est donc la constante <span class="arithmatex">\(1\)</span> ; plus précisément,</p>
-<p class="zh">因为 <span class="arithmatex">\(\sin^2x\sim x^2\)</span>。故等价量为常数 <span class="arithmatex">\(1\)</span>；更精确地，</p>
+<p class="fr-exo"><strong>(b)</strong> On a</p>
+<p class="zh"><strong>(b)</strong> 有</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}1,
-\qquad\text{et même}\qquad
-f(x)=1-\frac{x^2}{2}+o(x^2).}
+\cos x=1-\frac{x^2}{2}+o(x^2),
 \]</div>
-<p class="fr-exo"><strong>(b)</strong> On a <span class="arithmatex">\(\cos x-1\sim-\frac{x^2}{2}\to0\)</span>, et <span class="arithmatex">\(\ln(1+u)\sim u\)</span> quand <span class="arithmatex">\(u\to0\)</span> ; donc</p>
-<p class="zh"><strong>(b)</strong> 有 <span class="arithmatex">\(\cos x-1\sim-\frac{x^2}{2}\to0\)</span>，且当 <span class="arithmatex">\(u\to0\)</span> 时 <span class="arithmatex">\(\ln(1+u)\sim u\)</span>；故</p>
+<p class="fr-exo">donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\ln(\cos x)=\ln\bigl(1+(\cos x-1)\bigr)\sim\cos x-1\sim-\frac{x^2}{2}.
+\ln(\cos x)=\ln\left(1-\frac{x^2}{2}+o(x^2)\right)\sim-\frac{x^2}{2}.
 \]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}-\frac{x^2}{2}.}
+\boxed{f(x)\sim_{x\to0}-\frac{x^2}{2}}.
 \]</div>
-<p class="fr-exo"><strong>(c)</strong> Pour <span class="arithmatex">\(x&gt;0\)</span>, on écrit <span class="arithmatex">\(\sin x=x\cdot\frac{\sin x}{x}\)</span> avec <span class="arithmatex">\(\frac{\sin x}{x}\to1\)</span>, donc</p>
-<p class="zh"><strong>(c)</strong> 当 <span class="arithmatex">\(x&gt;0\)</span> 时，写 <span class="arithmatex">\(\sin x=x\cdot\frac{\sin x}{x}\)</span>，其中 <span class="arithmatex">\(\frac{\sin x}{x}\to1\)</span>，故</p>
+<p class="fr-exo"><strong>(c)</strong> Pour <span class="arithmatex">\(x&gt;0\)</span>,</p>
+<p class="zh"><strong>(c)</strong> 当 <span class="arithmatex">\(x&gt;0\)</span> 时，</p>
 <div class="arithmatex">\[
-\ln(\sin x)=\ln x+\ln\Bigl(\frac{\sin x}{x}\Bigr).
+\sin x=x\frac{\sin x}{x}\sim x.
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(\ln\bigl(\frac{\sin x}{x}\bigr)\to\ln1=0\)</span> et <span class="arithmatex">\(\ln x\to-\infty\)</span>,</p>
-<p class="zh">由于 <span class="arithmatex">\(\ln\bigl(\frac{\sin x}{x}\bigr)\to\ln1=0\)</span> 且 <span class="arithmatex">\(\ln x\to-\infty\)</span>，</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\frac{\ln(\sin x)}{\ln x}
-=1+\frac{\ln\bigl(\frac{\sin x}{x}\bigr)}{\ln x}\longrightarrow1,
+\ln(\sin x)=\ln x+\ln\left(\frac{\sin x}{x}\right)\sim\ln x,
 \]</div>
+<p class="fr-exo">car <span class="arithmatex">\(\frac{\sin x}{x}\to1\)</span>, donc <span class="arithmatex">\(\ln\left(\frac{\sin x}{x}\right)\to0\)</span>.</p>
+<p class="zh">因为 <span class="arithmatex">\(\frac{\sin x}{x}\to1\)</span>，故 <span class="arithmatex">\(\ln\left(\frac{\sin x}{x}\right)\to0\)</span>。</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0^+}\ln x .}
+\boxed{f(x)\sim_{x\to0^+}\ln x}.
 \]</div>
-<p class="fr-exo"><strong>(d)</strong> Par la formule de factorisation,</p>
-<p class="zh"><strong>(d)</strong> 由和差化积公式，</p>
-<div class="arithmatex">\[
-\cos(ax)-\cos(bx)
-=-2\sin\Bigl(\frac{(a+b)x}{2}\Bigr)\sin\Bigl(\frac{(a-b)x}{2}\Bigr).
-\]</div>
-<p class="fr-exo">Avec <span class="arithmatex">\(\sin u\sim u\)</span> quand <span class="arithmatex">\(u\to0\)</span> :</p>
-<p class="zh">利用当 <span class="arithmatex">\(u\to0\)</span> 时 <span class="arithmatex">\(\sin u\sim u\)</span>：</p>
+<p class="fr-exo"><strong>(d)</strong> On écrit</p>
+<p class="zh"><strong>(d)</strong> 写成</p>
 <div class="arithmatex">\[
 \cos(ax)-\cos(bx)
-\sim-2\cdot\frac{(a+b)x}{2}\cdot\frac{(a-b)x}{2}
-=-\frac{a^2-b^2}{2}\,x^2 .
+=\left(1-\frac{a^2x^2}{2}+o(x^2)\right)
+-\left(1-\frac{b^2x^2}{2}+o(x^2)\right)
+=\frac{b^2-a^2}{2}x^2+o(x^2).
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(a^2\neq b^2\)</span>, le coefficient est non nul : c'est bien un équivalent simple.</p>
-<p class="zh">由于 <span class="arithmatex">\(a^2\neq b^2\)</span>，该系数非零：这确实是简单等价量。</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(a^2\neq b^2\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(a^2\neq b^2\)</span>，</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}\frac{b^2-a^2}{2}\,x^2 .}
+\boxed{f(x)\sim_{x\to0}\frac{b^2-a^2}{2}x^2}.
 \]</div>
-<p><p class="cqfd">∎</p></p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span></p>
@@ -7182,31 +7299,19 @@ f(x)=1-\frac{x^2}{2}+o(x^2).}
 <li><strong>limite en un point</strong>：函数在某点的极限</li>
 <li><strong>limite à droite / à gauche</strong>：右极限 / 左极限</li>
 <li><strong>forme indéterminée</strong>：未定式</li>
-<li><strong>lever une indétermination</strong>：消除未定式</li>
 <li><strong>quantité conjuguée</strong>：共轭量（有理化因子）</li>
-<li><strong>taux d'accroissement</strong>：差商（变化率）</li>
-<li><strong>développement limité (DL)</strong>：局部展开（泰勒展开）</li>
+<li><strong>développement limité (DL)</strong>：渐近展开</li>
 <li><strong>équivalent</strong>：等价量</li>
 <li><strong>au voisinage de <span class="arithmatex">\(0\)</span></strong>：在 <span class="arithmatex">\(0\)</span> 附近</li>
 <li><strong>fonction implicite</strong>：隐函数</li>
 <li><strong>tableau de variations</strong>：变化表</li>
-<li>
-<p><strong>théorème des valeurs intermédiaires</strong>：介值定理</p>
-</li>
-<li>
-<p><strong>théorème de la bijection</strong>：双射定理（严格单调连续函数的可逆性）</p>
-</li>
+<li><strong>théorème des valeurs intermédiaires</strong>：介值定理</li>
+<li><strong>théorème de la limite monotone</strong>：单调极限定理</li>
 <li><strong>strictement croissante / décroissante</strong>：严格递增 / 递减</li>
 <li><strong>s'annuler</strong>：取零值</li>
-<li><strong>racine d'une équation</strong>：方程的根</li>
 <li><strong>solution positive</strong>：正解</li>
-<li><strong>par continuité de …</strong>：由……的连续性</li>
-<li><strong>on en déduit</strong>：由此推出</li>
 <li><strong>croissances comparées</strong>：增长比较</li>
-<li><strong>changer de variable</strong>：换元</li>
-<li><strong>factoriser</strong>：因式分解</li>
-<li><strong>en <span class="arithmatex">\(+\infty\)</span></strong>：在无穷远处</li>
-<li><strong>conclure</strong>：得出结论</li>
+<li><strong>on en déduit</strong>：由此推出</li>
 </ul>
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充练习</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
@@ -7218,77 +7323,120 @@ f(x)=1-\frac{x^2}{2}+o(x^2).}
 <div class="arithmatex">\[
 \text{(a)}\ \lim_{x\to\frac{\pi}{2}}\tan x\,\tan(2x)
 \qquad\qquad
-\text{(b)}\ \lim_{x\to\frac12}(2x^2-3x+1)\tan(\pi x)
+\text{(b)}\ \lim_{x\to\frac{1}{2}}(2x^2-3x+1)\tan(\pi x)
 \]</div>
 <div class="arithmatex">\[
-\text{(c)}\ \lim_{x\to0}\frac{\ln(\cos(ax))}{\ln(\cos(bx))},\ \ a,b\in\mathbb R^*
+\text{(c)}\ \lim_{x\to0}\frac{\ln(\cos(ax))}{\ln(\cos(bx))},\ \ a,b\in\mathbb{R}^*
 \qquad\qquad
-\text{(d)}\ \lim_{x\to\frac{\pi}{2}}\frac{\ln(\sin^2x)}{\bigl(\frac{\pi}{2}-x\bigr)^2}
+\text{(d)}\ \lim_{x\to\frac{\pi}{2}}\frac{\ln(\sin^2 x)}{\left(\frac{\pi}{2}-x\right)^2}
 \]</div>
 <div class="arithmatex">\[
 \text{(e)}\ \lim_{x\to0^+}\frac{x\ln x}{x^x-1}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>(a)</strong> Posons <span class="arithmatex">\(h=x-\frac\pi2\to0\)</span>. Alors</p>
-<p class="zh"><strong>解.</strong> <strong>(a)</strong> 令 <span class="arithmatex">\(h=x-\frac\pi2\to0\)</span>。则</p>
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解.</strong></p>
+<p class="fr-exo"><strong>(a)</strong> Posons <span class="arithmatex">\(h=x-\frac{\pi}{2}\)</span>. Alors <span class="arithmatex">\(x=\frac{\pi}{2}+h\)</span> et <span class="arithmatex">\(h\to0\)</span>. On a</p>
+<p class="zh"><strong>(a)</strong> 令 <span class="arithmatex">\(h=x-\frac{\pi}{2}\)</span>。则 <span class="arithmatex">\(x=\frac{\pi}{2}+h\)</span> 且 <span class="arithmatex">\(h\to0\)</span>。有</p>
 <div class="arithmatex">\[
-\tan x=\tan\Bigl(\frac\pi2+h\Bigr)=-\cot h\sim-\frac1h,
-\qquad
-\tan(2x)=\tan(\pi+2h)=\tan(2h)\sim2h .
-\]</div>
-<p class="fr-exo">Donc</p>
-<p class="zh">因此</p>
-<div class="arithmatex">\[
-\tan x\,\tan(2x)\sim\Bigl(-\frac1h\Bigr)(2h)=-2,
-\qquad
-\boxed{\lim_{x\to\pi/2}\tan x\,\tan(2x)=-2.}
-\]</div>
-<p class="fr-exo"><strong>(b)</strong> Posons <span class="arithmatex">\(h=x-\frac12\to0\)</span>. On factorise</p>
-<p class="zh"><strong>(b)</strong> 令 <span class="arithmatex">\(h=x-\frac12\to0\)</span>。因式分解得</p>
-<div class="arithmatex">\[
-2x^2-3x+1=(2x-1)(x-1)=2h\,\Bigl(h-\frac12\Bigr)\sim2h\cdot\Bigl(-\frac12\Bigr)=-h,
+\tan x=\tan\left(\frac{\pi}{2}+h\right)=-\cot h\sim-\frac{1}{h},
 \]</div>
 <p class="fr-exo">et</p>
 <p class="zh">且</p>
 <div class="arithmatex">\[
-\tan(\pi x)=\tan\Bigl(\frac\pi2+\pi h\Bigr)=-\cot(\pi h)\sim-\frac1{\pi h}.
+\tan(2x)=\tan(\pi+2h)=\tan(2h)\sim2h.
 \]</div>
 <p class="fr-exo">Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-(2x^2-3x+1)\tan(\pi x)\sim(-h)\Bigl(-\frac1{\pi h}\Bigr)=\frac1\pi,
-\qquad
-\boxed{\lim_{x\to1/2}(2x^2-3x+1)\tan(\pi x)=\frac1\pi.}
+\tan x\,\tan(2x)\sim\left(-\frac{1}{h}\right)(2h)=-2.
 \]</div>
-<p class="fr-exo"><strong>(c)</strong> D'après l'exercice 3 (b), <span class="arithmatex">\(\ln(\cos(ax))\sim-\frac{a^2x^2}{2}\)</span> et <span class="arithmatex">\(\ln(\cos(bx))\sim-\frac{b^2x^2}{2}\)</span> (avec <span class="arithmatex">\(a,b\neq0\)</span>). Donc</p>
-<p class="zh"><strong>(c)</strong> 由练习 3 (b)，<span class="arithmatex">\(\ln(\cos(ax))\sim-\frac{a^2x^2}{2}\)</span>，<span class="arithmatex">\(\ln(\cos(bx))\sim-\frac{b^2x^2}{2}\)</span>（<span class="arithmatex">\(a,b\neq0\)</span>）。因此</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to\frac{\pi}{2}}\tan x\,\tan(2x)=-2}.
+\]</div>
+<p class="fr-exo"><strong>(b)</strong> On factorise</p>
+<p class="zh"><strong>(b)</strong> 因式分解得</p>
+<div class="arithmatex">\[
+2x^2-3x+1=(2x-1)(x-1).
+\]</div>
+<p class="fr-exo">Posons <span class="arithmatex">\(h=x-\frac{1}{2}\)</span>. Alors <span class="arithmatex">\(2x-1=2h\)</span>, <span class="arithmatex">\(x-1=-\frac{1}{2}+h\)</span>, et</p>
+<p class="zh">令 <span class="arithmatex">\(h=x-\frac{1}{2}\)</span>。则 <span class="arithmatex">\(2x-1=2h\)</span>，<span class="arithmatex">\(x-1=-\frac{1}{2}+h\)</span>，且</p>
+<div class="arithmatex">\[
+\tan(\pi x)=\tan\left(\frac{\pi}{2}+\pi h\right)=-\cot(\pi h)\sim-\frac{1}{\pi h}.
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+(2x^2-3x+1)\tan(\pi x)
+=(2h)\left(-\frac{1}{2}+h\right)\left(-\frac{1}{\pi h}\right)\longrightarrow\frac{1}{\pi}.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to\frac{1}{2}}(2x^2-3x+1)\tan(\pi x)=\frac{1}{\pi}}.
+\]</div>
+<p class="fr-exo"><strong>(c)</strong> Au voisinage de <span class="arithmatex">\(0\)</span>,</p>
+<p class="zh"><strong>(c)</strong> 在 <span class="arithmatex">\(0\)</span> 附近，</p>
+<div class="arithmatex">\[
+\ln(\cos(cx))\sim-\frac{c^2x^2}{2}\qquad(c\neq0).
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
 \frac{\ln(\cos(ax))}{\ln(\cos(bx))}
-\sim\frac{-a^2x^2/2}{-b^2x^2/2}=\frac{a^2}{b^2},
-\qquad
-\boxed{\lim_{x\to0}\frac{\ln(\cos(ax))}{\ln(\cos(bx))}=\frac{a^2}{b^2}.}
+\sim\frac{-a^2x^2/2}{-b^2x^2/2}=\frac{a^2}{b^2}.
 \]</div>
-<p class="fr-exo"><strong>(d)</strong> Posons <span class="arithmatex">\(h=x-\frac\pi2\to0\)</span>. Alors <span class="arithmatex">\(\sin^2x=\cos^2h\)</span>, et par l'exercice 3 (b),</p>
-<p class="zh"><strong>(d)</strong> 令 <span class="arithmatex">\(h=x-\frac\pi2\to0\)</span>。则 <span class="arithmatex">\(\sin^2x=\cos^2h\)</span>，由练习 3 (b)，</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\ln(\sin^2x)=2\ln(\cos h)\sim2\cdot\Bigl(-\frac{h^2}{2}\Bigr)=-h^2 .
+\boxed{\lim_{x\to0}\frac{\ln(\cos(ax))}{\ln(\cos(bx))}=\frac{a^2}{b^2}}.
+\]</div>
+<p class="fr-exo"><strong>(d)</strong> Posons <span class="arithmatex">\(h=\frac{\pi}{2}-x\)</span>. Alors <span class="arithmatex">\(x=\frac{\pi}{2}-h\)</span> et <span class="arithmatex">\(h\to0\)</span>. On a</p>
+<p class="zh"><strong>(d)</strong> 令 <span class="arithmatex">\(h=\frac{\pi}{2}-x\)</span>。则 <span class="arithmatex">\(x=\frac{\pi}{2}-h\)</span> 且 <span class="arithmatex">\(h\to0\)</span>。有</p>
+<div class="arithmatex">\[
+\sin x=\cos h,
+\qquad
+\sin^2x=\cos^2h=1-\sin^2h=1-h^2+o(h^2).
 \]</div>
 <p class="fr-exo">Donc</p>
 <p class="zh">因此</p>
 <div class="arithmatex">\[
-\frac{\ln(\sin^2x)}{\bigl(\frac\pi2-x\bigr)^2}
-=\frac{\ln(\sin^2x)}{h^2}\longrightarrow-1,
-\qquad
-\boxed{\lim_{x\to\pi/2}\frac{\ln(\sin^2x)}{\bigl(\frac\pi2-x\bigr)^2}=-1.}
+\ln(\sin^2x)=\ln(1-h^2+o(h^2))\sim-h^2.
 \]</div>
-<p class="fr-exo"><strong>(e)</strong> Quand <span class="arithmatex">\(x\to0^+\)</span>, <span class="arithmatex">\(u=x\ln x\to0\)</span>, donc <span class="arithmatex">\(x^x-1=e^{x\ln x}-1\sim x\ln x\)</span>. Comme <span class="arithmatex">\(x\ln x\neq0\)</span> pour <span class="arithmatex">\(0&lt;x&lt;1\)</span>,</p>
-<p class="zh"><strong>(e)</strong> 当 <span class="arithmatex">\(x\to0^+\)</span> 时 <span class="arithmatex">\(u=x\ln x\to0\)</span>，故 <span class="arithmatex">\(x^x-1=e^{x\ln x}-1\sim x\ln x\)</span>。由于 <span class="arithmatex">\(0&lt;x&lt;1\)</span> 时 <span class="arithmatex">\(x\ln x\neq0\)</span>，</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-\frac{x\ln x}{x^x-1}\sim\frac{x\ln x}{x\ln x}=1,
-\qquad
-\boxed{\lim_{x\to0^+}\frac{x\ln x}{x^x-1}=1.}
+\frac{\ln(\sin^2x)}{\left(\frac{\pi}{2}-x\right)^2}
+=\frac{\ln(\sin^2x)}{h^2}\longrightarrow-1.
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to\frac{\pi}{2}}\frac{\ln(\sin^2x)}{\left(\frac{\pi}{2}-x\right)^2}=-1}.
+\]</div>
+<p class="fr-exo"><strong>(e)</strong> On a</p>
+<p class="zh"><strong>(e)</strong> 有</p>
+<div class="arithmatex">\[
+x\ln x\longrightarrow0\qquad(x\to0^+),
+\]</div>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
+<div class="arithmatex">\[
+x^x=e^{x\ln x}=1+x\ln x+o(x\ln x).
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+x^x-1\sim x\ln x.
+\]</div>
+<p class="fr-exo">Par suite,</p>
+<p class="zh">从而</p>
+<div class="arithmatex">\[
+\frac{x\ln x}{x^x-1}\longrightarrow1.
+\]</div>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to0^+}\frac{x\ln x}{x^x-1}=1}.
+\]</div>
 </div>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Équivalents　等价量</p>
@@ -7306,67 +7454,86 @@ f(x)=1-\frac{x^2}{2}+o(x^2).}
 \text{(d)}\ f:x\mapsto\frac{1}{\sqrt{2+3x}}-\frac{1}{\sqrt{2-3x}}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>(a)</strong> On utilise <span class="arithmatex">\((1+u)^\alpha=1+\alpha u+O(u^2)\)</span> quand <span class="arithmatex">\(u\to0\)</span> :</p>
-<p class="zh"><strong>解.</strong> <strong>(a)</strong> 利用当 <span class="arithmatex">\(u\to0\)</span> 时 <span class="arithmatex">\((1+u)^\alpha=1+\alpha u+O(u^2)\)</span>：</p>
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解.</strong></p>
+<p class="fr-exo"><strong>(a)</strong> On utilise</p>
+<p class="zh"><strong>(a)</strong> 利用</p>
 <div class="arithmatex">\[
-\sqrt[4]{16+x}=2\Bigl(1+\frac x{16}\Bigr)^{1/4}
-=2\Bigl(1+\frac x{64}+O(x^2)\Bigr),
+(1+u)^\alpha=1+\alpha u+o(u).
 \]</div>
+<p class="fr-exo">Alors</p>
+<p class="zh">则</p>
 <div class="arithmatex">\[
-\sqrt[3]{8+x}=2\Bigl(1+\frac x8\Bigr)^{1/3}
-=2\Bigl(1+\frac x{24}+O(x^2)\Bigr).
+\sqrt[4]{16+x}=2\left(1+\frac{x}{16}\right)^{1/4}
+=2\left(1+\frac{x}{64}+o(x)\right),
 \]</div>
-<p class="fr-exo">Par différence,</p>
-<p class="zh">两式相减，</p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
 <div class="arithmatex">\[
-f(x)=2x\Bigl(\frac1{64}-\frac1{24}\Bigr)+O(x^2)
-=2x\cdot\frac{3-8}{192}+O(x^2)
-=-\frac{5x}{96}+O(x^2),
+\sqrt[3]{8+x}=2\left(1+\frac{x}{8}\right)^{1/3}
+=2\left(1+\frac{x}{24}+o(x)\right).
 \]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}-\frac{5}{96}\,x .}
+f(x)=2\left(\frac{1}{64}-\frac{1}{24}\right)x+o(x)
+=-\frac{5}{96}x+o(x).
 \]</div>
-<p class="fr-exo"><strong>(b)</strong> On écrit <span class="arithmatex">\(a^x=e^{x\ln a}\)</span> et <span class="arithmatex">\(b^x=e^{x\ln b}\)</span> ; comme <span class="arithmatex">\(u=x\ln a\to0\)</span>, on a <span class="arithmatex">\(e^u-1\sim u\)</span>. Donc</p>
-<p class="zh"><strong>(b)</strong> 写 <span class="arithmatex">\(a^x=e^{x\ln a}\)</span>，<span class="arithmatex">\(b^x=e^{x\ln b}\)</span>；由于 <span class="arithmatex">\(u=x\ln a\to0\)</span>，有 <span class="arithmatex">\(e^u-1\sim u\)</span>。故</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-a^x-b^x=e^{x\ln a}-e^{x\ln b}
-\sim x\ln a-x\ln b=x\ln\frac ab .
+\boxed{f(x)\sim_{x\to0}-\frac{5}{96}x}.
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(a\neq b\)</span>, <span class="arithmatex">\(\ln\frac ab\neq0\)</span> : c'est bien un équivalent non nul.</p>
-<p class="zh">由于 <span class="arithmatex">\(a\neq b\)</span>，<span class="arithmatex">\(\ln\frac ab\neq0\)</span>：这是非零等价量。</p>
+<p class="fr-exo"><strong>(b)</strong> On écrit</p>
+<p class="zh"><strong>(b)</strong> 写成</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}x\ln\frac ab .}
+a^x-b^x=e^{x\ln a}-e^{x\ln b}\sim x(\ln a-\ln b)=x\ln\frac{a}{b}.
 \]</div>
-<p class="fr-exo"><strong>(c)</strong> On écrit</p>
-<p class="zh"><strong>(c)</strong> 写</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(a\neq b\)</span>,</p>
+<p class="zh">由于 <span class="arithmatex">\(a\neq b\)</span>，</p>
 <div class="arithmatex">\[
-\frac{\pi}{2x+1}=\pi-\frac{2\pi x}{2x+1}=\pi+u,
-\qquad
-u=-\frac{2\pi x}{2x+1}\sim-2\pi x\longrightarrow0 .
+\boxed{f(x)\sim_{x\to0}x\ln\frac{a}{b}}.
 \]</div>
-<p class="fr-exo">Par <span class="arithmatex">\(\pi\)</span>-périodicité de la tangente, <span class="arithmatex">\(\tan(\pi+u)=\tan u\sim u\)</span>, donc</p>
-<p class="zh">由正切的 <span class="arithmatex">\(\pi\)</span>-周期性，<span class="arithmatex">\(\tan(\pi+u)=\tan u\sim u\)</span>，故</p>
+<p class="fr-exo"><strong>(c)</strong> On a</p>
+<p class="zh"><strong>(c)</strong> 有</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}-2\pi x .}
+\frac{\pi}{2x+1}=\pi(1+2x)^{-1}=\pi(1-2x+o(x))=\pi-2\pi x+o(x).
 \]</div>
-<p class="fr-exo"><strong>(d)</strong> On factorise <span class="arithmatex">\(\sqrt2\)</span> :</p>
-<p class="zh"><strong>(d)</strong> 提出 <span class="arithmatex">\(\sqrt2\)</span>：</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-f(x)=\frac1{\sqrt2}\left[\Bigl(1+\frac{3x}{2}\Bigr)^{-1/2}
--\Bigl(1-\frac{3x}{2}\Bigr)^{-1/2}\right].
+\tan\frac{\pi}{2x+1}=\tan(\pi-2\pi x+o(x))=\tan(-2\pi x+o(x))\sim-2\pi x.
 \]</div>
-<p class="fr-exo">Avec <span class="arithmatex">\((1+u)^{-1/2}=1-\frac u2+O(u^2)\)</span> :</p>
-<p class="zh">利用 <span class="arithmatex">\((1+u)^{-1/2}=1-\frac u2+O(u^2)\)</span>：</p>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
 <div class="arithmatex">\[
-f(x)=\frac1{\sqrt2}\left[\Bigl(1-\frac{3x}{4}+O(x^2)\Bigr)
--\Bigl(1+\frac{3x}{4}+O(x^2)\Bigr)\right]
-=-\frac{3x}{2\sqrt2}+O(x^2),
+\boxed{f(x)\sim_{x\to0}-2\pi x}.
 \]</div>
+<p class="fr-exo"><strong>(d)</strong> On écrit</p>
+<p class="zh"><strong>(d)</strong> 写成</p>
 <div class="arithmatex">\[
-\boxed{f(x)\sim_{x\to0}-\frac{3}{2\sqrt2}\,x
-\ \Bigl(=-\frac{3\sqrt2}{4}\,x\Bigr).}
+\frac{1}{\sqrt{2+3x}}
+=\frac{1}{\sqrt{2}}\left(1+\frac{3x}{2}\right)^{-1/2}
+=\frac{1}{\sqrt{2}}\left(1-\frac{3x}{4}+o(x)\right),
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">et</p>
+<p class="zh">且</p>
+<div class="arithmatex">\[
+\frac{1}{\sqrt{2-3x}}
+=\frac{1}{\sqrt{2}}\left(1-\frac{3x}{2}\right)^{-1/2}
+=\frac{1}{\sqrt{2}}\left(1+\frac{3x}{4}+o(x)\right).
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+f(x)=\frac{1}{\sqrt{2}}\left(1-\frac{3x}{4}-1-\frac{3x}{4}+o(x)\right)
+=-\frac{3x}{2\sqrt{2}}+o(x).
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{f(x)\sim_{x\to0}-\frac{3x}{2\sqrt{2}}}.
+\]</div>
 </div>
 <h3 id="exercice-6-6">Exercice 6 <span class="heading-zh">练习 6</span><a class="headerlink" href="#exercice-6-6" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Majoration　放缩估计</p>
@@ -7374,47 +7541,49 @@ f(x)=\frac1{\sqrt2}\left[\Bigl(1-\frac{3x}{4}+O(x^2)\Bigr)
 <p class="fr-exo">Calculer la limite suivante en justifiant votre réponse</p>
 <p class="zh">计算下列极限并说明理由：</p>
 <div class="arithmatex">\[
-\lim_{x\to0^+}\Bigl(2\sin\sqrt x+\sqrt x\,\sin\frac1x\Bigr)^x .
+\lim_{x\to0^+}\left(2\sin\sqrt{x}+\sqrt{x}\sin\frac{1}{x}\right)^x
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> Notons <span class="arithmatex">\(u(x)=2\sin\sqrt x+\sqrt x\sin\frac1x\)</span> et remarquons que <span class="arithmatex">\(u(x)^x=e^{x\ln u(x)}\)</span> : on cherche donc la limite de <span class="arithmatex">\(x\ln u(x).\)</span></p>
-<p class="zh"><strong>解.</strong> 记 <span class="arithmatex">\(u(x)=2\sin\sqrt x+\sqrt x\sin\frac1x\)</span>，注意 <span class="arithmatex">\(u(x)^x=e^{x\ln u(x)}\)</span>：故只需研究 <span class="arithmatex">\(x\ln u(x)\)</span> 的极限。</p>
-<p class="fr-exo"><strong>Encadrement.</strong> Pour <span class="arithmatex">\(0\leqslant t\leqslant\frac\pi2\)</span> on a <span class="arithmatex">\(t-\frac{t^3}{6}\leqslant\sin t\leqslant t\)</span>. Donc, pour <span class="arithmatex">\(0&lt;x\leqslant1\)</span> (de sorte que <span class="arithmatex">\(\sqrt x\leqslant1\leqslant\frac\pi2\)</span>) :</p>
-<p class="zh"><strong>夹逼。</strong> 对 <span class="arithmatex">\(0\leqslant t\leqslant\frac\pi2\)</span>，有 <span class="arithmatex">\(t-\frac{t^3}{6}\leqslant\sin t\leqslant t\)</span>。故当 <span class="arithmatex">\(0&lt;x\leqslant1\)</span>（此时 <span class="arithmatex">\(\sqrt x\leqslant1\leqslant\frac\pi2\)</span>）时：</p>
+<p class="fr-exo"><strong>Solution.</strong> Posons, pour <span class="arithmatex">\(x&gt;0\)</span>,</p>
+<p class="zh"><strong>解.</strong> 对 <span class="arithmatex">\(x&gt;0\)</span>，令</p>
 <div class="arithmatex">\[
-2\sin\sqrt x\geqslant2\sqrt x-\frac{x^{3/2}}{3},
-\qquad\text{donc}\qquad
-u(x)\geqslant\sqrt x-\frac{x^{3/2}}{3}\geqslant\frac{\sqrt x}{2}&gt;0
+A(x)=2\sin\sqrt{x}+\sqrt{x}\sin\frac{1}{x}.
 \]</div>
-<p class="fr-exo">(la dernière inégalité vaut pour <span class="arithmatex">\(x\leqslant\frac32\)</span>), et</p>
-<p class="zh">（最后一个不等式在 <span class="arithmatex">\(x\leqslant\frac32\)</span> 时成立），且</p>
+<p class="fr-exo">On a</p>
+<p class="zh">有</p>
 <div class="arithmatex">\[
-u(x)\leqslant2\sqrt x+\sqrt x=3\sqrt x .
+A(x)=\sqrt{x}\left(2\frac{\sin\sqrt{x}}{\sqrt{x}}+\sin\frac{1}{x}\right).
 \]</div>
-<p class="fr-exo">Ainsi, pour <span class="arithmatex">\(0&lt;x\leqslant1\)</span> :</p>
-<p class="zh">于是当 <span class="arithmatex">\(0&lt;x\leqslant1\)</span> 时：</p>
+<p class="fr-exo">Or</p>
+<p class="zh">而</p>
 <div class="arithmatex">\[
-\frac{\sqrt x}{2}\leqslant u(x)\leqslant3\sqrt x .
+\frac{\sin\sqrt{x}}{\sqrt{x}}\longrightarrow1,
 \]</div>
-<p class="fr-exo">En prenant le logarithme et en multipliant par <span class="arithmatex">\(x&gt;0\)</span> :</p>
-<p class="zh">取对数并乘以 <span class="arithmatex">\(x&gt;0\)</span>：</p>
+<p class="fr-exo">et la fonction <span class="arithmatex">\(\sin(1/x)\)</span> est bornée par <span class="arithmatex">\([-1,1]\)</span>. Pour <span class="arithmatex">\(x&gt;0\)</span> assez petit, <span class="arithmatex">\(\sin\sqrt{x}\geqslant\frac{3}{4}\sqrt{x}\)</span>, et comme de plus <span class="arithmatex">\(\sin\sqrt{x}\leqslant\sqrt{x}\)</span>, la quantité entre parenthèses est bornée par <span class="arithmatex">\(\left[\frac{1}{2},3\right]\)</span>. Plus précisément, pour <span class="arithmatex">\(x&gt;0\)</span> assez petit,</p>
+<p class="zh">且函数 <span class="arithmatex">\(\sin(1/x)\)</span> 被 <span class="arithmatex">\([-1,1]\)</span> 界住。当 <span class="arithmatex">\(x&gt;0\)</span> 足够小时， <span class="arithmatex">\(\sin\sqrt{x}\geqslant\frac{3}{4}\sqrt{x}\)</span>，且又有 <span class="arithmatex">\(\sin\sqrt{x}\leqslant\sqrt{x}\)</span>，故括号中的量被 <span class="arithmatex">\(\left[\frac{1}{2},3\right]\)</span> 界住。更精确地，当 <span class="arithmatex">\(x&gt;0\)</span> 足够小时，</p>
 <div class="arithmatex">\[
-x\ln\Bigl(\frac{\sqrt x}{2}\Bigr)
-\leqslant x\ln u(x)\leqslant x\ln(3\sqrt x).
+\frac{1}{2}\sqrt{x}\leqslant A(x)\leqslant3\sqrt{x}.
 \]</div>
-<p class="fr-exo">Or, avec <span class="arithmatex">\(\ln\sqrt x=\frac12\ln x\)</span>,</p>
-<p class="zh">而由 <span class="arithmatex">\(\ln\sqrt x=\frac12\ln x\)</span>，</p>
+<p class="fr-exo">On en déduit</p>
+<p class="zh">由此推出</p>
 <div class="arithmatex">\[
-x\ln\Bigl(\frac{\sqrt x}{2}\Bigr)=x\Bigl(\frac12\ln x-\ln2\Bigr)\longrightarrow0,
-\qquad
-x\ln(3\sqrt x)=x\Bigl(\ln3+\frac12\ln x\Bigr)\longrightarrow0,
+\ln A(x)=\frac{1}{2}\ln x+o(\ln x).
 \]</div>
-<p class="fr-exo">car <span class="arithmatex">\(x\ln x\to0\)</span> quand <span class="arithmatex">\(x\to0^+\)</span>. Par le <strong>théorème des gendarmes</strong>, <span class="arithmatex">\(x\ln u(x)\to0\)</span>. Par continuité de l'exponentielle,</p>
-<p class="zh">因为当 <span class="arithmatex">\(x\to0^+\)</span> 时 <span class="arithmatex">\(x\ln x\to0\)</span>。由<strong>夹逼定理</strong>，<span class="arithmatex">\(x\ln u(x)\to0\)</span>。再由指数函数的连续性，</p>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
 <div class="arithmatex">\[
-\boxed{\lim_{x\to0^+}\Bigl(2\sin\sqrt x+\sqrt x\,\sin\frac1x\Bigr)^x=e^0=1.}
+x\ln A(x)=\frac{x}{2}\ln x+o(x\ln x)\longrightarrow0,
 \]</div>
-<p><p class="cqfd">∎</p></p>
+<p class="fr-exo">car <span class="arithmatex">\(x\ln x\to0\)</span> quand <span class="arithmatex">\(x\to0^+\)</span>. Par continuité de l'exponentielle,</p>
+<p class="zh">因为当 <span class="arithmatex">\(x\to0^+\)</span> 时 <span class="arithmatex">\(x\ln x\to0\)</span>。由指数函数的连续性，</p>
+<div class="arithmatex">\[
+A(x)^x=e^{x\ln A(x)}\longrightarrow e^0=1.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是</p>
+<div class="arithmatex">\[
+\boxed{\lim_{x\to0^+}\left(2\sin\sqrt{x}+\sqrt{x}\sin\frac{1}{x}\right)^x=1}.
+\]</div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第二部分（Exercices supplémentaires）核心术语</span></p>
@@ -7426,19 +7595,13 @@ x\ln(3\sqrt x)=x\Bigl(\ln3+\frac12\ln x\Bigr)\longrightarrow0,
 <li><strong>théorème des gendarmes</strong>：夹逼定理</li>
 <li><strong>majoration</strong>：上界估计（放大）</li>
 <li><strong>minorer</strong>：给出下界</li>
-<li>
-<p><strong>logarithme népérien</strong>：自然对数</p>
-</li>
-<li>
-<p><strong>fonction exponentielle</strong>：指数函数</p>
-</li>
+<li><strong>logarithme népérien</strong>：自然对数</li>
+<li><strong>fonction exponentielle</strong>：指数函数</li>
 <li><strong>élever à la puissance</strong>：乘幂</li>
 <li><strong>tendre vers</strong>：趋于</li>
 <li><strong>au voisinage de <span class="arithmatex">\(0^+\)</span></strong>：在 <span class="arithmatex">\(0^+\)</span> 附近</li>
 <li><strong>on obtient</strong>：得到</li>
-<li><strong>d'où</strong>：因此</li>
 <li><strong>justifier sa réponse</strong>：说明理由</li>
-<li><strong>conclure</strong>：得出结论</li>
 </ul>
 </div>
 
