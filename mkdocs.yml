@@ -189,6 +189,7 @@ nav:
             - TD8 特殊矩阵解答: courses/year2/semester1/工程数学/习题课/td8-matrices-speciales.md
             - TD9 矩阵问题解答: courses/year2/semester1/工程数学/习题课/td9-problemes-matrices.md
             - TD10 矩阵的秩解答: courses/year2/semester1/工程数学/习题课/td10-rang-matrices.md
+            - TD11 矩阵求逆解答: courses/year2/semester1/工程数学/习题课/td11-inversion-matrices.md
         - 电路基础:
           - 课程总览: courses/year2/semester1/电路基础/index.md
           - 期中冲刺讲义: courses/year2/semester1/电路基础/期中冲刺讲义.md
