@@ -700,3 +700,73 @@ Ces relations constituent les formules de transformation d'une source de tension
     - <strong>indépendant</strong>：独立的
     - <strong>linéaire</strong>：线性的
     - <strong>source de tension idéale</strong>：理想电压源
+
+## Corrigé de l'exercice 5.1 <span class="heading-zh">练习 5.1 解答</span>
+
+Le circuit de la figure 5.6 comporte deux sources indépendantes. Nous appliquons le <strong>théorème de superposition</strong> : on calcule la tension \(U\) produite par chaque source agissant seule, l'autre étant neutralisée, puis on additionne les deux contributions.
+
+图 5.6 的电路有两个独立源。应用<strong>叠加定理</strong>：分别求出每个电源单独作用（另一个置零）时产生的电压 \(U\)，再把两个分量相加。
+{: .zh }
+
+<span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-07a.svg" alt="（a）U₂ 置零后的电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-07a-dark.svg" alt="（a）U₂ 置零后的电路"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-07b.svg" alt="（b）U₁ 置零后的电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-07b-dark.svg" alt="（b）U₁ 置零后的电路"></span>
+
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">Figure 5.7 — Décomposition du circuit de la figure 5.6 par superposition. (a) \(U_2\) neutralisée (fil) · (b) \(U_1\) neutralisée (fil).</span><br>图 5.7：用叠加定理分解图 5.6 的电路。（a）\(U_2\) 置零（短路） · （b）\(U_1\) 置零（短路）。</p>
+
+<strong>Source \(U_2\) neutralisée.</strong> La source \(U_2\) est remplacée par un fil : le nœud de droite est relié à la masse, et \(R_2\) se retrouve en parallèle avec \(R_3\) entre \(B\) et la masse. La source \(U_1\) débite dans \(R_1\) en série avec \(R_2\parallel R_3\) :
+
+<strong>将 \(U_2\) 置零。</strong>电压源 \(U_2\) 用导线代替：右端节点接地，\(R_2\) 与 \(R_3\) 变为在 \(B\) 与地之间并联。电压源 \(U_1\) 向 \(R_1\) 与 \(R_2\parallel R_3\) 的串联组合供电：
+{: .zh }
+
+\[
+U'=U_1\,\frac{R_2\parallel R_3}{R_1+R_2\parallel R_3}
+=\frac{U_1R_2R_3}{R_1R_2+R_2R_3+R_3R_1}.
+\]
+
+<strong>Source \(U_1\) neutralisée.</strong> La source \(U_1\) est remplacée par un fil : le nœud de gauche est relié à la masse, et \(R_1\) se retrouve en parallèle avec \(R_3\) entre \(B\) et la masse. La source \(U_2\) débite dans \(R_2\) en série avec \(R_1\parallel R_3\) :
+
+<strong>将 \(U_1\) 置零。</strong>电压源 \(U_1\) 用导线代替：左端节点接地，\(R_1\) 与 \(R_3\) 变为在 \(B\) 与地之间并联。电压源 \(U_2\) 向 \(R_2\) 与 \(R_1\parallel R_3\) 的串联组合供电：
+{: .zh }
+
+\[
+U''=U_2\,\frac{R_1\parallel R_3}{R_2+R_1\parallel R_3}
+=\frac{U_2R_1R_3}{R_1R_2+R_2R_3+R_3R_1}.
+\]
+
+Par superposition, la tension cherchée vaut
+
+由叠加定理，所求电压为
+{: .zh }
+
+\[
+\boxed{\;U=U'+U''
+=\frac{R_3\,(R_2U_1+R_1U_2)}{R_1R_2+R_2R_3+R_3R_1}\;}
+\]
+
+<strong>Vérification par le théorème de Thévenin.</strong> Retirons \(R_3\) : le circuit formé par \(U_1\), \(R_1\), \(R_2\) et \(U_2\) est une seule maille. Le courant qui la parcourt vaut \((U_1-U_2)/(R_1+R_2)\) et la tension à vide au nœud \(B\) est
+
+<strong>用戴维南定理验证。</strong>移去 \(R_3\)：由 \(U_1\)、\(R_1\)、\(R_2\)、\(U_2\) 构成的电路成为单一回路，回路电流为 \((U_1-U_2)/(R_1+R_2)\)，节点 \(B\) 的开路电压为
+{: .zh }
+
+\[
+E_{\mathrm{Th}}=U_1-R_1\,\frac{U_1-U_2}{R_1+R_2}
+=\frac{R_2U_1+R_1U_2}{R_1+R_2}.
+\]
+
+<span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-08.svg" alt="从 R₃ 两端看进去的戴维宁等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/05-methodes-analyse-circuits-lineaires/fig-08-dark.svg" alt="从 R₃ 两端看进去的戴维宁等效"></span>
+
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">Figure 5.8 — Équivalent de Thévenin du circuit vu par \(R_3\).</span><br>图 5.8：从 \(R_3\) 两端看进去的戴维宁等效。</p>
+
+La résistance équivalente, sources neutralisées, est \(R_{\mathrm{Th}}=R_1\parallel R_2\). En rebranchant \(R_3\), on obtient
+
+将电源置零后，等效电阻为 \(R_{\mathrm{Th}}=R_1\parallel R_2\)。重新接上 \(R_3\)，得
+{: .zh }
+
+\[
+U=E_{\mathrm{Th}}\,\frac{R_3}{R_{\mathrm{Th}}+R_3}
+=\frac{R_3\,(R_2U_1+R_1U_2)}{R_1R_2+R_2R_3+R_3R_1},
+\]
+
+ce qui confirme le résultat obtenu par superposition.
+
+与叠加定理所得结果一致。∎
+{: .zh }
