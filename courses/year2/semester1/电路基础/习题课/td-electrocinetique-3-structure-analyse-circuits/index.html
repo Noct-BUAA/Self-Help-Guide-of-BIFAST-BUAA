@@ -7027,57 +7027,141 @@ U_S=5\times\frac{5}{20+5}=5\times\frac{1}{5}=1~\mathrm{V}.
 </li>
 </ol>
 <div class="admonition sol">
-<p><strong>1. Circuit en T.</strong> Appelons <span class="arithmatex">\(M\)</span> le nœud central (entre <span class="arithmatex">\(R_1\)</span>, <span class="arithmatex">\(R_2\)</span> et <span class="arithmatex">\(R_L\)</span>) et <span class="arithmatex">\(B\)</span> le nœud de droite (entre <span class="arithmatex">\(R_2\)</span> et la source de courant).</p>
-<p class="zh"><strong>1. T 形电路。</strong>记中央节点（连接 <span class="arithmatex">\(R_1\)</span>、<span class="arithmatex">\(R_2\)</span>、<span class="arithmatex">\(R_L\)</span>）为 <span class="arithmatex">\(M\)</span>，右侧节点（连接 <span class="arithmatex">\(R_2\)</span> 与电流源）为 <span class="arithmatex">\(B\)</span>。</p>
-<p>Le nœud <span class="arithmatex">\(B\)</span> n'est relié qu'à <span class="arithmatex">\(R_2\)</span> et à la source de courant idéale <span class="arithmatex">\(I_2\)</span> : la loi des nœuds en <span class="arithmatex">\(B\)</span> impose donc que le courant traversant <span class="arithmatex">\(R_2\)</span> (de <span class="arithmatex">\(M\)</span> vers <span class="arithmatex">\(B\)</span>) soit exactement <span class="arithmatex">\(I_2\)</span>, quelle que soit la valeur de <span class="arithmatex">\(R_2\)</span>.</p>
-<p class="zh">节点 <span class="arithmatex">\(B\)</span> 只与 <span class="arithmatex">\(R_2\)</span> 和理想电流源 <span class="arithmatex">\(I_2\)</span> 相连：由 <span class="arithmatex">\(B\)</span> 点的节点定律，流过 <span class="arithmatex">\(R_2\)</span>（从 <span class="arithmatex">\(M\)</span> 到 <span class="arithmatex">\(B\)</span>）的电流恒等于 <span class="arithmatex">\(I_2\)</span>，与 <span class="arithmatex">\(R_2\)</span> 的取值无关。</p>
-<p>Autrement dit, du point de vue du reste du circuit, la branche formée par <span class="arithmatex">\(R_2\)</span> en série avec la source de courant idéale est équivalente à la seule source de courant <span class="arithmatex">\(I_2\)</span> : la résistance <span class="arithmatex">\(R_2\)</span> n'intervient pas. C'est l'équivalent de Norton de cette branche (une source de courant idéale en série avec une résistance impose son courant à l'ensemble).</p>
-<p class="zh">换言之，从电路其余部分看，由 <span class="arithmatex">\(R_2\)</span> 与理想电流源串联构成的支路，等效于单独的电流源 <span class="arithmatex">\(I_2\)</span>：<span class="arithmatex">\(R_2\)</span> 不起作用。这就是该支路的诺顿等效（理想电流源与电阻串联时，电流由电流源决定）。</p>
-<p>En appliquant la loi des nœuds en <span class="arithmatex">\(M\)</span> :</p>
-<p class="zh">对节点 <span class="arithmatex">\(M\)</span> 应用节点定律：</p>
+<p><strong>1. Circuit en T.</strong> Nous déterminons <span class="arithmatex">\(U_L\)</span> de deux façons : d'abord par le <strong>théorème de superposition</strong>, puis par le <strong>théorème de Thévenin</strong> et son équivalent de <strong>Norton</strong>.</p>
+<p class="zh"><strong>1. T 形电路。</strong>用两种方法求 <span class="arithmatex">\(U_L\)</span>：先用<strong>叠加定理</strong>，再用<strong>戴维南定理</strong>及其<strong>诺顿</strong>等效。</p>
+<p><strong>a) Théorème de superposition.</strong> Le circuit contient deux sources indépendantes, <span class="arithmatex">\(U_1\)</span> et <span class="arithmatex">\(I_2\)</span>. On calcule la tension <span class="arithmatex">\(U_L\)</span> lorsque chacune agit seule, l'autre étant neutralisée, puis on additionne les deux contributions.</p>
+<p class="zh"><strong>a) 叠加定理。</strong>电路含两个独立源 <span class="arithmatex">\(U_1\)</span> 与 <span class="arithmatex">\(I_2\)</span>。分别让每个源单独作用（另一个置零），求出相应的 <span class="arithmatex">\(U_L\)</span>，再把两个分量相加。</p>
+<p><span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-07.svg" alt="（a1）I₂ 置零后的 T 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-07-dark.svg" alt="（a1）I₂ 置零后的 T 形电路"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-08.svg" alt="（a2）U₁ 置零后的 T 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-08-dark.svg" alt="（a2）U₁ 置零后的 T 形电路"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(a1) <span class="arithmatex">\(I_2\)</span> neutralisée (circuit ouvert) · (a2) <span class="arithmatex">\(U_1\)</span> neutralisée (court-circuit).</span><br>（a1）<span class="arithmatex">\(I_2\)</span> 置零（开路） · （a2）<span class="arithmatex">\(U_1\)</span> 置零（短路）。</p></p>
+<p><strong>Source <span class="arithmatex">\(I_2\)</span> neutralisée.</strong> La source de courant, remplacée par un circuit ouvert, est retirée : le nœud <span class="arithmatex">\(B\)</span> est ouvert et aucun courant ne traverse <span class="arithmatex">\(R_2\)</span>. Le circuit se réduit à <span class="arithmatex">\(U_1\)</span>, <span class="arithmatex">\(R_1\)</span> et <span class="arithmatex">\(R_L\)</span> en série :</p>
+<p class="zh"><strong>将 <span class="arithmatex">\(I_2\)</span> 置零。</strong>电流源用开路代替后移去：节点 <span class="arithmatex">\(B\)</span> 开路，<span class="arithmatex">\(R_2\)</span> 中无电流。电路化为 <span class="arithmatex">\(U_1\)</span>、<span class="arithmatex">\(R_1\)</span> 与 <span class="arithmatex">\(R_L\)</span> 串联：</p>
 <div class="arithmatex">\[
-\frac{V_M-U_1}{R_1}+\frac{V_M}{R_L}+I_2=0.
+U_L'=U_1\,\frac{R_L}{R_1+R_L}.
 \]</div>
-<p>d'où l'on tire</p>
-<p class="zh">由此得到</p>
+<p><strong>Source <span class="arithmatex">\(U_1\)</span> neutralisée.</strong> La source de tension est remplacée par un fil : le nœud d'entrée est relié à la masse, et <span class="arithmatex">\(R_1\)</span> se retrouve en parallèle avec <span class="arithmatex">\(R_L\)</span> entre <span class="arithmatex">\(M\)</span> et la masse. La source <span class="arithmatex">\(I_2\)</span> impose le courant <span class="arithmatex">\(I_2\)</span> dans <span class="arithmatex">\(R_2\)</span> (de <span class="arithmatex">\(M\)</span> vers <span class="arithmatex">\(B\)</span>). La loi des nœuds en <span class="arithmatex">\(M\)</span> donne :</p>
+<p class="zh"><strong>将 <span class="arithmatex">\(U_1\)</span> 置零。</strong>电压源用导线代替：输入端接地，<span class="arithmatex">\(R_1\)</span> 与 <span class="arithmatex">\(R_L\)</span> 变为在 <span class="arithmatex">\(M\)</span> 与地之间并联。电流源迫使 <span class="arithmatex">\(R_2\)</span> 中流过 <span class="arithmatex">\(I_2\)</span>（从 <span class="arithmatex">\(M\)</span> 到 <span class="arithmatex">\(B\)</span>）。对 <span class="arithmatex">\(M\)</span> 列节点方程：</p>
 <div class="arithmatex">\[
-U_L=V_M=\frac{U_1/R_1-I_2}{1/R_1+1/R_L}
+\frac{U_L''}{R_1}+\frac{U_L''}{R_L}+I_2=0
+\quad\Longrightarrow\quad
+U_L''=-I_2\,(R_1\parallel R_L)
+=-I_2\,\frac{R_1R_L}{R_1+R_L}.
+\]</div>
+<p>Par superposition, on additionne les deux contributions :</p>
+<p class="zh">由叠加定理，将两个分量相加：</p>
+<div class="arithmatex">\[
+U_L=U_L'+U_L''
+=\frac{U_1R_L}{R_1+R_L}-\frac{I_2R_1R_L}{R_1+R_L}
 =\frac{R_L\,(U_1-R_1I_2)}{R_1+R_L}.
 \]</div>
-<p>Cette expression ne contient pas <span class="arithmatex">\(R_2\)</span> : la tension <span class="arithmatex">\(U_L\)</span> est donc indépendante de <span class="arithmatex">\(R_2\)</span>.</p>
-<p class="zh">该表达式中不含 <span class="arithmatex">\(R_2\)</span>：因此电压 <span class="arithmatex">\(U_L\)</span> 与 <span class="arithmatex">\(R_2\)</span> 无关。<span class="arithmatex">\(\qquad\square\)</span></p>
-<p><strong>2. Circuit en <span class="arithmatex">\(\Pi\)</span>.</strong> Le nœud de gauche <span class="arithmatex">\(A\)</span> est relié directement aux bornes de la source de tension idéale <span class="arithmatex">\(U_1\)</span> : sa tension est donc fixée, <span class="arithmatex">\(V_A=U_1\)</span>, quelle que soit la résistance <span class="arithmatex">\(R_1\)</span>.</p>
-<p class="zh"><strong>2. Π 形电路。</strong>左侧节点 <span class="arithmatex">\(A\)</span> 直接接在理想电压源 <span class="arithmatex">\(U_1\)</span> 的两端：因此无论 <span class="arithmatex">\(R_1\)</span> 取何值，其电压都被固定为 <span class="arithmatex">\(V_A=U_1\)</span>。</p>
-<p>La résistance <span class="arithmatex">\(R_1\)</span>, branchée en parallèle sur une source de tension idéale, ne modifie que le courant débité par la source ; elle ne change ni les tensions ni les courants du reste du circuit. Le dipôle <span class="arithmatex">\(\{U_1\parallel R_1\}\)</span> est équivalent à la source <span class="arithmatex">\(U_1\)</span> seule.</p>
-<p class="zh">电阻 <span class="arithmatex">\(R_1\)</span> 并联在理想电压源两端，只会改变电源输出的电流，不会改变电路其余部分的电压和电流。二端网络 <span class="arithmatex">\(\{U_1\parallel R_1\}\)</span> 等效于单独的电压源 <span class="arithmatex">\(U_1\)</span>。</p>
-<p>En appliquant la loi des nœuds au nœud de droite <span class="arithmatex">\(B\)</span> :</p>
-<p class="zh">对右侧节点 <span class="arithmatex">\(B\)</span> 应用节点定律：</p>
+<p>Cette expression ne fait pas intervenir <span class="arithmatex">\(R_2\)</span> : la tension <span class="arithmatex">\(U_L\)</span> est donc indépendante de <span class="arithmatex">\(R_2\)</span>.</p>
+<p class="zh">该式不含 <span class="arithmatex">\(R_2\)</span>：因此电压 <span class="arithmatex">\(U_L\)</span> 与 <span class="arithmatex">\(R_2\)</span> 无关。</p>
+<p><strong>b) Vérification par Thévenin et Norton.</strong> Cherchons l'équivalent de Thévenin du circuit vu par <span class="arithmatex">\(R_L\)</span>, c'est-à-dire entre le nœud <span class="arithmatex">\(M\)</span> et la masse.</p>
+<p class="zh"><strong>b) 用戴维南与诺顿定理验证。</strong>求 <span class="arithmatex">\(R_L\)</span> 所接端口（节点 <span class="arithmatex">\(M\)</span> 与地之间）的戴维南等效。</p>
+<p><span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09.svg" alt="（a3）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09-dark.svg" alt="（a3）戴维南等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10.svg" alt="（a4）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10-dark.svg" alt="（a4）诺顿等效"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(a3) Équivalent de Thévenin · (a4) Équivalent de Norton.</span><br>（a3）戴维南等效 · （a4）诺顿等效。</p></p>
+<p><strong>Tension de Thévenin.</strong> On retire <span class="arithmatex">\(R_L\)</span> (circuit ouvert). Le courant dans <span class="arithmatex">\(R_2\)</span> reste imposé par la source et vaut <span class="arithmatex">\(I_2\)</span> ; la loi des nœuds en <span class="arithmatex">\(M\)</span> s'écrit alors</p>
+<p class="zh"><strong>戴维南电压。</strong>移去 <span class="arithmatex">\(R_L\)</span>（开路）。<span class="arithmatex">\(R_2\)</span> 中的电流仍由电流源决定，等于 <span class="arithmatex">\(I_2\)</span>；对 <span class="arithmatex">\(M\)</span> 列节点方程：</p>
 <div class="arithmatex">\[
-\frac{V_B-U_1}{R_L}+\frac{V_B}{R_2}+I_2=0.
+\frac{E_{\mathrm{Th}}-U_1}{R_1}+I_2=0
+\quad\Longrightarrow\quad
+E_{\mathrm{Th}}=U_1-R_1I_2.
 \]</div>
-<p>On en déduit</p>
-<p class="zh">由此得到</p>
+<p><strong>Résistance de Thévenin.</strong> On neutralise les deux sources (<span class="arithmatex">\(U_1\)</span> : fil ; <span class="arithmatex">\(I_2\)</span> : circuit ouvert). Vue de <span class="arithmatex">\(M\)</span>, la branche <span class="arithmatex">\(R_2\)</span> aboutit à un nœud ouvert : elle ne conduit aucun courant. Il ne reste que <span class="arithmatex">\(R_1\)</span> entre <span class="arithmatex">\(M\)</span> et la masse :</p>
+<p class="zh"><strong>戴维南电阻。</strong>将两个电源置零（<span class="arithmatex">\(U_1\)</span>：短路；<span class="arithmatex">\(I_2\)</span>：开路）。从 <span class="arithmatex">\(M\)</span> 看，<span class="arithmatex">\(R_2\)</span> 支路终止于开路节点，不导通电流；只剩 <span class="arithmatex">\(R_1\)</span> 接在 <span class="arithmatex">\(M\)</span> 与地之间：</p>
 <div class="arithmatex">\[
-V_B=\frac{U_1/R_L-I_2}{1/R_L+1/R_2},
+R_{\mathrm{Th}}=R_1.
 \]</div>
-<p>puis, comme <span class="arithmatex">\(I_L=(U_1-V_B)/R_L\)</span> :</p>
-<p class="zh">再代入 <span class="arithmatex">\(I_L=(U_1-V_B)/R_L\)</span>：</p>
+<p>Le diviseur de tension <span class="arithmatex">\(R_{\mathrm{Th}}\)</span>–<span class="arithmatex">\(R_L\)</span> redonne bien</p>
+<p class="zh">由 <span class="arithmatex">\(R_{\mathrm{Th}}\)</span> 与 <span class="arithmatex">\(R_L\)</span> 组成的分压器给出</p>
 <div class="arithmatex">\[
-I_L=\frac{U_1+R_2I_2}{R_L+R_2}.
+U_L=E_{\mathrm{Th}}\,\frac{R_L}{R_{\mathrm{Th}}+R_L}
+=\frac{R_L(U_1-R_1I_2)}{R_1+R_L}.
+\]</div>
+<p>L'équivalent de Norton s'en déduit par</p>
+<p class="zh">其诺顿等效为</p>
+<div class="arithmatex">\[
+I_N=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=\frac{U_1}{R_1}-I_2,
+\qquad
+R_N=R_{\mathrm{Th}}=R_1,
+\]</div>
+<p>et l'on retrouve <span class="arithmatex">\(U_L=I_N\,(R_N\parallel R_L)\)</span>. Aucune de ces expressions ne contient <span class="arithmatex">\(R_2\)</span>.</p>
+<p class="zh">并且同样得到 <span class="arithmatex">\(U_L=I_N\,(R_N\parallel R_L)\)</span>。这些表达式中都不含 <span class="arithmatex">\(R_2\)</span>。</p>
+<p><strong>2. Circuit en <span class="arithmatex">\(\Pi\)</span>.</strong> On procède de la même manière : superposition, puis équivalent de Norton (ou de Thévenin) vu par <span class="arithmatex">\(R_L\)</span>, entre les nœuds <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>.</p>
+<p class="zh"><strong>2. Π 形电路。</strong>方法相同：先用叠加定理，再求 <span class="arithmatex">\(R_L\)</span> 所接端口（节点 <span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 之间）的诺顿（或戴维南）等效。</p>
+<p><strong>a) Superposition.</strong> On neutralise successivement <span class="arithmatex">\(I_2\)</span> puis <span class="arithmatex">\(U_1\)</span>.</p>
+<p class="zh"><strong>a) 叠加。</strong>依次将 <span class="arithmatex">\(I_2\)</span>、<span class="arithmatex">\(U_1\)</span> 置零。</p>
+<p><span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-11.svg" alt="（b1）I₂ 置零后的 Π 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-11-dark.svg" alt="（b1）I₂ 置零后的 Π 形电路"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-12.svg" alt="（b2）U₁ 置零后的 Π 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-12-dark.svg" alt="（b2）U₁ 置零后的 Π 形电路"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(b1) <span class="arithmatex">\(I_2\)</span> neutralisée (circuit ouvert) · (b2) <span class="arithmatex">\(U_1\)</span> neutralisée (court-circuit).</span><br>（b1）<span class="arithmatex">\(I_2\)</span> 置零（开路） · （b2）<span class="arithmatex">\(U_1\)</span> 置零（短路）。</p></p>
+<p><strong>Source <span class="arithmatex">\(I_2\)</span> neutralisée.</strong> Le nœud <span class="arithmatex">\(B\)</span> n'est plus relié qu'à <span class="arithmatex">\(R_L\)</span> et <span class="arithmatex">\(R_2\)</span> : ces deux résistances sont en série. La source <span class="arithmatex">\(U_1\)</span> impose sa tension ; <span class="arithmatex">\(R_1\)</span>, branchée en parallèle sur une source idéale de tension, ne modifie pas le courant dans <span class="arithmatex">\(R_L\)</span>. On a donc</p>
+<p class="zh"><strong>将 <span class="arithmatex">\(I_2\)</span> 置零。</strong>节点 <span class="arithmatex">\(B\)</span> 只与 <span class="arithmatex">\(R_L\)</span>、<span class="arithmatex">\(R_2\)</span> 相连：二者串联。电压源 <span class="arithmatex">\(U_1\)</span> 保持其电压；<span class="arithmatex">\(R_1\)</span> 并联在理想电压源两端，不改变 <span class="arithmatex">\(R_L\)</span> 中的电流。因此</p>
+<div class="arithmatex">\[
+I_L'=\frac{U_1}{R_L+R_2}.
+\]</div>
+<p>Cette expression ne contient pas <span class="arithmatex">\(R_1\)</span>.</p>
+<p class="zh">该式不含 <span class="arithmatex">\(R_1\)</span>。</p>
+<p><strong>Source <span class="arithmatex">\(U_1\)</span> neutralisée.</strong> La source de tension est remplacée par un fil : le nœud <span class="arithmatex">\(A\)</span> est à la masse et <span class="arithmatex">\(R_1\)</span>, branchée entre <span class="arithmatex">\(A\)</span> et la masse, est court-circuitée. La source <span class="arithmatex">\(I_2\)</span> débite dans <span class="arithmatex">\(R_2\)</span> et <span class="arithmatex">\(R_L\)</span> en parallèle entre <span class="arithmatex">\(B\)</span> et la masse. La loi des nœuds en <span class="arithmatex">\(B\)</span> donne :</p>
+<p class="zh"><strong>将 <span class="arithmatex">\(U_1\)</span> 置零。</strong>电压源用导线代替：节点 <span class="arithmatex">\(A\)</span> 接地，接在 <span class="arithmatex">\(A\)</span> 与地之间的 <span class="arithmatex">\(R_1\)</span> 被短路。电流源 <span class="arithmatex">\(I_2\)</span> 向 <span class="arithmatex">\(B\)</span> 与地之间的 <span class="arithmatex">\(R_2\)</span>、<span class="arithmatex">\(R_L\)</span> 并联组合供电。对 <span class="arithmatex">\(B\)</span> 列节点方程：</p>
+<div class="arithmatex">\[
+\frac{V_B}{R_L}+\frac{V_B}{R_2}+I_2=0
+\quad\Longrightarrow\quad
+V_B=-I_2\,(R_L\parallel R_2),
+\]</div>
+<p>et, comme <span class="arithmatex">\(V_A=0\)</span> :</p>
+<p class="zh">又因 <span class="arithmatex">\(V_A=0\)</span>：</p>
+<div class="arithmatex">\[
+I_L''=\frac{V_A-V_B}{R_L}=-\frac{V_B}{R_L}
+=I_2\,\frac{R_2}{R_L+R_2}.
+\]</div>
+<p>Par superposition :</p>
+<p class="zh">由叠加定理：</p>
+<div class="arithmatex">\[
+I_L=I_L'+I_L''
+=\frac{U_1}{R_L+R_2}+\frac{I_2R_2}{R_L+R_2}
+=\frac{U_1+R_2I_2}{R_L+R_2}.
 \]</div>
 <p>Cette expression ne contient pas <span class="arithmatex">\(R_1\)</span> : le courant <span class="arithmatex">\(I_L\)</span> est donc indépendant de <span class="arithmatex">\(R_1\)</span>.</p>
-<p class="zh">该表达式中不含 <span class="arithmatex">\(R_1\)</span>：因此电流 <span class="arithmatex">\(I_L\)</span> 与 <span class="arithmatex">\(R_1\)</span> 无关。<span class="arithmatex">\(\qquad\square\)</span></p>
+<p class="zh">该式不含 <span class="arithmatex">\(R_1\)</span>：因此电流 <span class="arithmatex">\(I_L\)</span> 与 <span class="arithmatex">\(R_1\)</span> 无关。</p>
+<p><strong>b) Vérification par Norton et Thévenin.</strong> Cherchons l'équivalent de Norton du circuit vu par <span class="arithmatex">\(R_L\)</span>, entre <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span>.</p>
+<p class="zh"><strong>b) 用诺顿与戴维南定理验证。</strong>求 <span class="arithmatex">\(R_L\)</span> 所接端口（<span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 之间）的诺顿等效。</p>
+<p><span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-13.svg" alt="（b3）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-13-dark.svg" alt="（b3）诺顿等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-14.svg" alt="（b4）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-14-dark.svg" alt="（b4）戴维南等效"></span></p>
+<p><p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(b3) Équivalent de Norton · (b4) Équivalent de Thévenin.</span><br>（b3）诺顿等效 · （b4）戴维南等效。</p></p>
+<p><strong>Tension de Thévenin.</strong> On retire <span class="arithmatex">\(R_L\)</span> (circuit ouvert). La source <span class="arithmatex">\(U_1\)</span> fixe <span class="arithmatex">\(V_A=U_1\)</span> ; au nœud <span class="arithmatex">\(B\)</span>, la loi des nœuds s'écrit <span class="arithmatex">\(V_B/R_2+I_2=0\)</span>, donc <span class="arithmatex">\(V_B=-R_2I_2\)</span>. Ainsi</p>
+<p class="zh"><strong>戴维南电压。</strong>移去 <span class="arithmatex">\(R_L\)</span>（开路）。<span class="arithmatex">\(U_1\)</span> 固定 <span class="arithmatex">\(V_A=U_1\)</span>；对节点 <span class="arithmatex">\(B\)</span> 有 <span class="arithmatex">\(V_B/R_2+I_2=0\)</span>，故 <span class="arithmatex">\(V_B=-R_2I_2\)</span>。于是</p>
+<div class="arithmatex">\[
+E_{\mathrm{Th}}=V_A-V_B=U_1+R_2I_2.
+\]</div>
+<p><strong>Résistance de Thévenin.</strong> On neutralise <span class="arithmatex">\(U_1\)</span> (fil) et <span class="arithmatex">\(I_2\)</span> (circuit ouvert). Le nœud <span class="arithmatex">\(A\)</span> est alors à la masse ; <span class="arithmatex">\(R_1\)</span>, court-circuitée, n'intervient pas. Entre <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> il ne reste que <span class="arithmatex">\(R_2\)</span> :</p>
+<p class="zh"><strong>戴维南电阻。</strong>将 <span class="arithmatex">\(U_1\)</span>（短路）与 <span class="arithmatex">\(I_2\)</span>（开路）置零。此时 <span class="arithmatex">\(A\)</span> 接地，<span class="arithmatex">\(R_1\)</span> 被短路而不起作用；<span class="arithmatex">\(A\)</span>、<span class="arithmatex">\(B\)</span> 之间只剩 <span class="arithmatex">\(R_2\)</span>：</p>
+<div class="arithmatex">\[
+R_{\mathrm{Th}}=R_2.
+\]</div>
+<p>L'équivalent de Norton a donc pour paramètres</p>
+<p class="zh">诺顿等效的参数为</p>
+<div class="arithmatex">\[
+I_N=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=\frac{U_1}{R_2}+I_2,
+\qquad
+R_N=R_{\mathrm{Th}}=R_2.
+\]</div>
+<p>Le courant dans <span class="arithmatex">\(R_L\)</span> s'écrit alors</p>
+<p class="zh">流过 <span class="arithmatex">\(R_L\)</span> 的电流为</p>
+<div class="arithmatex">\[
+I_L=I_N\,\frac{R_N}{R_N+R_L}
+=\frac{U_1+R_2I_2}{R_2+R_L},
+\]</div>
+<p>ce qui redonne bien l'expression obtenue par superposition, indépendante de <span class="arithmatex">\(R_1\)</span>.</p>
+<p class="zh">与叠加定理所得结果一致，且与 <span class="arithmatex">\(R_1\)</span> 无关。<span class="arithmatex">\(\qquad\square\)</span></p>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 4 核心术语</span></p>
 <ul>
 <li><strong>montage en T / en <span class="arithmatex">\(\Pi\)</span></strong>：T 形电路 / Π 形电路</li>
+<li><strong>théorème de superposition</strong>：叠加定理</li>
+<li><strong>neutraliser une source</strong>：将电源置零</li>
+<li><strong>circuit ouvert / court-circuit</strong>：开路 / 短路</li>
 <li><strong>théorème de Thévenin / de Norton</strong>：戴维南定理 / 诺顿定理</li>
+<li><strong>tension de Thévenin / courant de Norton</strong>：戴维南电压 / 诺顿电流</li>
 <li><strong>dipôle équivalent</strong>：等效二端网络</li>
-<li><strong>loi des nœuds</strong>：节点定律</li>
-<li><strong>courant imposé</strong>：强制电流</li>
 <li><strong>source de courant idéale</strong>：理想电流源</li>
-<li><strong>branche en série / en parallèle</strong>：串联支路 / 并联支路</li>
 </ul>
 </div>
 <h2 id="exercice-5-le-pont-de-wheatstone-5">Exercice 5 : Le pont de Wheatstone <span class="heading-zh">练习 5：惠斯通电桥</span><a class="headerlink" href="#exercice-5-le-pont-de-wheatstone-5" title="Permanent link">&para;</a></h2>
