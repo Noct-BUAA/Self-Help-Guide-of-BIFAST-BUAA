@@ -266,6 +266,11 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
 
 !!! sol ""
 
+    <strong>Conventions.</strong> On applique les conventions du cours (chapitre 2) : pour un récepteur, le courant est orienté du potentiel élevé vers le potentiel faible et la tension du potentiel faible vers le potentiel élevé ; pour un générateur, le courant et la tension sont tous deux orientés du potentiel faible vers le potentiel élevé ; on note \(U_{AB}=V_A-V_B\). Pour \(R_L\), récepteur : dans le circuit en T, \(U_L\) est orientée de la borne inférieure vers \(M\) et le courant \(I_L\) de \(M\) vers la borne inférieure ; dans le circuit en \(\Pi\), \(I_L\) est orienté de \(A\) vers \(B\) et \(U_L\) de \(B\) vers \(A\). Dans les deux cas \(U_L=R_LI_L\).
+
+    <strong>约定。</strong>沿用课程第 2 章的约定：对接收器，电流从高电势指向低电势，电压从低电势指向高电势；对电源，电流与电压都从低电势指向高电势；并记 \(U_{AB}=V_A-V_B\)。对接收器 \(R_L\)：T 形电路中，\(U_L\) 由下端子指向 \(M\)，电流 \(I_L\) 由 \(M\) 指向下端子；Π 形电路中，\(I_L\) 由 \(A\) 指向 \(B\)，\(U_L\) 由 \(B\) 指向 \(A\)。两种情形下都有 \(U_L=R_LI_L\)。
+    {: .zh }
+
     <strong>1. Circuit en T.</strong> Nous déterminons \(U_L\) de deux façons : d'abord par le <strong>théorème de superposition</strong>, puis par le <strong>théorème de Thévenin</strong> et son équivalent de <strong>Norton</strong>.
 
     <strong>1. T 形电路。</strong>用两种方法求 \(U_L\)：先用<strong>叠加定理</strong>，再用<strong>戴维南定理</strong>及其<strong>诺顿</strong>等效。
@@ -289,9 +294,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     U_L'=U_1\,\frac{R_L}{R_1+R_L}.
     \]
 
-    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud d'entrée est relié à la masse, et \(R_1\) se retrouve en parallèle avec \(R_L\) entre \(M\) et la masse. La source \(I_2\) impose le courant \(I_2\) dans \(R_2\) (de \(M\) vers \(B\)). La loi des nœuds en \(M\) donne :
+    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud d'entrée est relié à la masse, et \(R_1\) se retrouve en parallèle avec \(R_L\) entre \(M\) et la masse. La source \(I_2\) impose le courant \(I_2\) dans \(R_2\), de \(M\) vers \(B\), c'est-à-dire sortant de \(M\). En prenant positifs les courants qui sortent du nœud, la loi des nœuds en \(M\) donne :
 
-    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：输入端接地，\(R_1\) 与 \(R_L\) 变为在 \(M\) 与地之间并联。电流源迫使 \(R_2\) 中流过 \(I_2\)（从 \(M\) 到 \(B\)）。对 \(M\) 列节点方程：
+    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：输入端接地，\(R_1\) 与 \(R_L\) 变为在 \(M\) 与地之间并联。电流源迫使 \(R_2\) 中流过 \(I_2\)，方向由 \(M\) 到 \(B\)，即流出节点 \(M\)。取流出节点的电流为正，对 \(M\) 列节点方程：
     {: .zh }
 
     \[
@@ -317,9 +322,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     该式不含 \(R_2\)：因此电压 \(U_L\) 与 \(R_2\) 无关。
     {: .zh }
 
-    <strong>b) Vérification par Thévenin et Norton.</strong> Cherchons l'équivalent de Thévenin du circuit vu par \(R_L\), c'est-à-dire entre le nœud \(M\) et la masse.
+    <strong>b) Vérification par Thévenin et Norton.</strong> Cherchons l'équivalent de Thévenin du circuit vu par \(R_L\), c'est-à-dire entre le nœud \(M\) (borne \(A\)) et la masse (borne \(B\)) : \(U_L=U_{AB}\) est la tension à vide entre ces deux bornes, et \(I_L\) le courant qui sort du circuit par \(A\).
 
-    <strong>b) 用戴维南与诺顿定理验证。</strong>求 \(R_L\) 所接端口（节点 \(M\) 与地之间）的戴维南等效。
+    <strong>b) 用戴维南与诺顿定理验证。</strong>求 \(R_L\) 所接端口（节点 \(M\) 为端子 \(A\)，地为端子 \(B\)）的戴维南等效：\(U_L=U_{AB}\) 就是两端子间的开路电压，\(I_L\) 为从 \(A\) 流出电路的电流。
     {: .zh }
 
     <span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09.svg" alt="（a3）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09-dark.svg" alt="（a3）戴维南等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10.svg" alt="（a4）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10-dark.svg" alt="（a4）诺顿等效"></span>
@@ -400,9 +405,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     该式不含 \(R_1\)。
     {: .zh }
 
-    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud \(A\) est à la masse et \(R_1\), branchée entre \(A\) et la masse, est court-circuitée. La source \(I_2\) débite dans \(R_2\) et \(R_L\) en parallèle entre \(B\) et la masse. La loi des nœuds en \(B\) donne :
+    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud \(A\) est à la masse et \(R_1\), branchée entre \(A\) et la masse, est court-circuitée. La source \(I_2\) prélève au nœud \(B\) un courant \(I_2\) dirigé vers la masse : les courants dans \(R_2\) et \(R_L\) entrent donc en \(B\), l'un depuis la masse, l'autre depuis \(A\). En prenant positifs les courants qui sortent du nœud, la loi des nœuds en \(B\) donne :
 
-    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：节点 \(A\) 接地，接在 \(A\) 与地之间的 \(R_1\) 被短路。电流源 \(I_2\) 向 \(B\) 与地之间的 \(R_2\)、\(R_L\) 并联组合供电。对 \(B\) 列节点方程：
+    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：节点 \(A\) 接地，接在 \(A\) 与地之间的 \(R_1\) 被短路。电流源从节点 \(B\) 取走强度为 \(I_2\) 的电流并送往地，因此 \(R_2\) 与 \(R_L\) 中的电流都流入 \(B\)：一个来自地，一个来自 \(A\)。取流出节点的电流为正，对 \(B\) 列节点方程：
     {: .zh }
 
     \[
