@@ -266,11 +266,6 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
 
 !!! sol ""
 
-    <strong>Conventions.</strong> On applique les conventions du cours (chapitre 2) : pour un récepteur, le courant est orienté du potentiel élevé vers le potentiel faible et la tension du potentiel faible vers le potentiel élevé ; pour un générateur, le courant et la tension sont tous deux orientés du potentiel faible vers le potentiel élevé ; on note \(U_{AB}=V_A-V_B\). Pour \(R_L\), récepteur : dans le circuit en T, \(U_L\) est orientée de la borne inférieure vers \(M\) et le courant \(I_L\) de \(M\) vers la borne inférieure ; dans le circuit en \(\Pi\), \(I_L\) est orienté de \(A\) vers \(B\) et \(U_L\) de \(B\) vers \(A\). Dans les deux cas \(U_L=R_LI_L\).
-
-    <strong>约定。</strong>沿用课程第 2 章的约定：对接收器，电流从高电势指向低电势，电压从低电势指向高电势；对电源，电流与电压都从低电势指向高电势；并记 \(U_{AB}=V_A-V_B\)。对接收器 \(R_L\)：T 形电路中，\(U_L\) 由下端子指向 \(M\)，电流 \(I_L\) 由 \(M\) 指向下端子；Π 形电路中，\(I_L\) 由 \(A\) 指向 \(B\)，\(U_L\) 由 \(B\) 指向 \(A\)。两种情形下都有 \(U_L=R_LI_L\)。
-    {: .zh }
-
     <strong>1. Circuit en T.</strong> Nous déterminons \(U_L\) de deux façons : d'abord par le <strong>théorème de superposition</strong>, puis par le <strong>théorème de Thévenin</strong> et son équivalent de <strong>Norton</strong>.
 
     <strong>1. T 形电路。</strong>用两种方法求 \(U_L\)：先用<strong>叠加定理</strong>，再用<strong>戴维南定理</strong>及其<strong>诺顿</strong>等效。
@@ -294,9 +289,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     U_L'=U_1\,\frac{R_L}{R_1+R_L}.
     \]
 
-    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud d'entrée est relié à la masse, et \(R_1\) se retrouve en parallèle avec \(R_L\) entre \(M\) et la masse. La source \(I_2\) impose le courant \(I_2\) dans \(R_2\), de \(M\) vers \(B\), c'est-à-dire sortant de \(M\). En prenant positifs les courants qui sortent du nœud, la loi des nœuds en \(M\) donne :
+    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud d'entrée est relié à la masse, et \(R_1\) se retrouve en parallèle avec \(R_L\) entre \(M\) et la masse. La source \(I_2\) impose le courant \(I_2\) dans \(R_2\) (de \(M\) vers \(B\)). La loi des nœuds en \(M\) donne :
 
-    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：输入端接地，\(R_1\) 与 \(R_L\) 变为在 \(M\) 与地之间并联。电流源迫使 \(R_2\) 中流过 \(I_2\)，方向由 \(M\) 到 \(B\)，即流出节点 \(M\)。取流出节点的电流为正，对 \(M\) 列节点方程：
+    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：输入端接地，\(R_1\) 与 \(R_L\) 变为在 \(M\) 与地之间并联。电流源迫使 \(R_2\) 中流过 \(I_2\)（从 \(M\) 到 \(B\)）。对 \(M\) 列节点方程：
     {: .zh }
 
     \[
@@ -317,43 +312,99 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     =\frac{R_L\,(U_1-R_1I_2)}{R_1+R_L}.
     \]
 
-    Cette expression ne fait pas intervenir \(R_2\) : la tension \(U_L\) est donc indépendante de \(R_2\).
+    Cette expression ne fait pas intervenir \(R_2\) : la tension \(U_L\) est donc indépendante de \(R_2\text{.}\)
 
     该式不含 \(R_2\)：因此电压 \(U_L\) 与 \(R_2\) 无关。
     {: .zh }
 
-    <strong>b) Vérification par Thévenin et Norton.</strong> Cherchons l'équivalent de Thévenin du circuit vu par \(R_L\), c'est-à-dire entre le nœud \(M\) (borne \(A\)) et la masse (borne \(B\)) : \(U_L=U_{AB}\) est la tension à vide entre ces deux bornes, et \(I_L\) le courant qui sort du circuit par \(A\).
+    Pour la vérification, adoptons un point de vue différent : celui du <strong>port</strong> par lequel \(R_L\) est branchée. La méthode générale est rappelée ci-dessous.
 
-    <strong>b) 用戴维南与诺顿定理验证。</strong>求 \(R_L\) 所接端口（节点 \(M\) 为端子 \(A\)，地为端子 \(B\)）的戴维南等效：\(U_L=U_{AB}\) 就是两端子间的开路电压，\(I_L\) 为从 \(A\) 流出电路的电流。
+    下面换一个视角来验证：从 \(R_L\) 接入的<strong>端口</strong>看电路。先把通用方法总结如下。
+    {: .zh }
+
+    !!! note "Méthode : le point de vue du port<br><span class='zh-title'>方法：端口视角</span>"
+
+        On retire la charge \(R_L\). Vue de ses deux bornes — le <strong>port</strong> —, tout le reste du circuit se comporte comme une <strong>boîte noire</strong> linéaire. Le théorème de Thévenin remplace cette boîte par une source de tension \(E_{\mathrm{Th}}\) en série avec une résistance \(R_{\mathrm{Th}}\) ; le théorème de Norton la remplace par une source de courant \(I_N\) en parallèle avec une résistance \(R_N\). Les deux modèles décrivent la <em>même</em> boîte et sont reliés par
+
+        把负载 \(R_L\) 取下。从它的两个端子（<strong>端口</strong>）往里看，其余整个电路就是一个线性<strong>黑箱</strong>。戴维南定理把黑箱等效为电压源 \(E_{\mathrm{Th}}\) 串联电阻 \(R_{\mathrm{Th}}\)；诺顿定理等效为电流源 \(I_N\) 并联电阻 \(R_N\)。两个模型描述的是<em>同一个</em>黑箱，满足
+        {: .zh }
+
+        \[
+        E_{\mathrm{Th}}=R_NI_N,
+        \qquad
+        R_{\mathrm{Th}}=R_N.
+        \]
+
+        Cette équivalence repose sur la linéarité du circuit : la caractéristique du port est une droite, \(U=E_{\mathrm{Th}}-R_{\mathrm{Th}}I\), déterminée par deux points seulement — la tension à vide (\(I=0\)) et le courant de court-circuit (\(U=0\)). D'où la méthode en cinq étapes :
+
+        该等效成立的依据是电路的线性：端口伏安特性是一条直线 \(U=E_{\mathrm{Th}}-R_{\mathrm{Th}}I\)，只需两个点就能确定——开路点（\(I=0\)）与短路点（\(U=0\)）。由此得到五步法：
+        {: .zh }
+
+        1. Repérer le port et retirer \(R_L\).　确定端口并取下 \(R_L\)。
+
+        2. Calculer \(E_{\mathrm{Th}}\), tension à vide du port.　求 \(E_{\mathrm{Th}}\)，即端口的开路电压。
+
+        3. Éteindre les sources indépendantes (tension \(\to\) fil, courant \(\to\) circuit ouvert), puis calculer \(R_{\mathrm{Th}}\), résistance vue du port.　将独立源置零（电压源→导线，电流源→开路），再求从端口看进去的 \(R_{\mathrm{Th}}\)。
+
+        4. En déduire \(I_N=E_{\mathrm{Th}}/R_{\mathrm{Th}}\) et \(R_N=R_{\mathrm{Th}}\) ; ou calculer directement \(I_N\) comme courant de court-circuit du port.　由此得 \(I_N=E_{\mathrm{Th}}/R_{\mathrm{Th}}\)、\(R_N=R_{\mathrm{Th}}\)；也可直接把端口短路，求 \(I_N\)。
+
+        5. Rebrancher \(R_L\) : diviseur de tension avec le modèle de Thévenin, diviseur de courant avec celui de Norton.　接回 \(R_L\)：戴维南模型用分压，诺顿模型用分流。
+
+        Justification des formules de conversion : à vide, le modèle de Norton donne \(U=I_NR_N\) et le modèle de Thévenin \(U=E_{\mathrm{Th}}\) ; en court-circuit, ils donnent respectivement \(I=I_N\) et \(I=E_{\mathrm{Th}}/R_{\mathrm{Th}}\). Les deux modèles devant reproduire les mêmes deux états, on identifie
+
+        换算公式的依据：开路时，诺顿模型给出 \(U=I_NR_N\)，戴维南模型给出 \(U=E_{\mathrm{Th}}\)；短路时，二者分别给出 \(I=I_N\) 与 \(I=E_{\mathrm{Th}}/R_{\mathrm{Th}}\)。两种模型必须重现相同的两个状态，故
+        {: .zh }
+
+        \[
+        E_{\mathrm{Th}}=I_NR_N,
+        \qquad
+        \frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=I_N
+        \quad\Longrightarrow\quad
+        R_N=R_{\mathrm{Th}},
+        \quad
+        I_N=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}.
+        \]
+
+        En particulier, \(I_N\) n'est rien d'autre que le courant de court-circuit du port.
+
+        特别地，\(I_N\) 正是端口的短路电流。
+        {: .zh }
+
+    <strong>b) Vérification par Thévenin et Norton.</strong> On applique cette méthode au circuit de la figure 3.2a, vu par \(R_L\) : le port est formé du nœud \(M\) et de la masse.
+
+    <strong>b) 用戴维南与诺顿定理验证。</strong>对图 3.2a 的电路，从 \(R_L\) 看进去：端口为节点 \(M\) 与地。
     {: .zh }
 
     <span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09.svg" alt="（a3）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09-dark.svg" alt="（a3）戴维南等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10.svg" alt="（a4）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10-dark.svg" alt="（a4）诺顿等效"></span>
 
     <p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(a3) Équivalent de Thévenin · (a4) Équivalent de Norton.</span><br>（a3）戴维南等效 · （a4）诺顿等效。</p>
 
-    <strong>Tension de Thévenin.</strong> On retire \(R_L\) (circuit ouvert). Le courant dans \(R_2\) reste imposé par la source et vaut \(I_2\) ; la loi des nœuds en \(M\) s'écrit alors
+    <strong>Étape 1 — Tension de Thévenin.</strong> On retire \(R_L\) (port ouvert). Le nœud \(M\) ne relie plus que \(R_1\) et \(R_2\) : la source \(I_2\) impose le courant \(I_2\) dans \(R_2\), de \(M\) vers \(B\). Comme \(M\) n'a pas d'autre issue, ce même courant doit arriver par \(R_1\) ; la chute de tension dans \(R_1\) vaut donc \(R_1I_2\), et le potentiel de \(M\) vaut \(U_1\) diminué de cette chute :
 
-    <strong>戴维南电压。</strong>移去 \(R_L\)（开路）。\(R_2\) 中的电流仍由电流源决定，等于 \(I_2\)；对 \(M\) 列节点方程：
+    <strong>第 1 步——戴维南电压。</strong>取下 \(R_L\)（端口开路）。节点 \(M\) 只剩 \(R_1\) 与 \(R_2\) 两条支路：电流源 \(I_2\) 迫使 \(R_2\) 中流过 \(I_2\)（从 \(M\) 到 \(B\)）。\(M\) 没有别的出口，因此同一电流只能从 \(R_1\) 流入；\(R_1\) 上的压降为 \(R_1I_2\)，\(M\) 点电位等于 \(U_1\) 减去这一压降：
     {: .zh }
 
     \[
-    \frac{E_{\mathrm{Th}}-U_1}{R_1}+I_2=0
-    \quad\Longrightarrow\quad
-    E_{\mathrm{Th}}=U_1-R_1I_2.
+    E_{\mathrm{Th}}=V_M=U_1-R_1I_2.
     \]
 
-    <strong>Résistance de Thévenin.</strong> On neutralise les deux sources (\(U_1\) : fil ; \(I_2\) : circuit ouvert). Vue de \(M\), la branche \(R_2\) aboutit à un nœud ouvert : elle ne conduit aucun courant. Il ne reste que \(R_1\) entre \(M\) et la masse :
+    La loi des nœuds en \(M\) redonne le même résultat : \(\dfrac{E_{\mathrm{Th}}-U_1}{R_1}+I_2=0\). <strong>Remarque :</strong> \(R_2\) n'apparaît pas, car une source de courant idéale impose le courant de sa branche ; \(R_2\), en série avec elle, ne modifie que la tension aux bornes de la source, pas le reste du circuit.
 
-    <strong>戴维南电阻。</strong>将两个电源置零（\(U_1\)：短路；\(I_2\)：开路）。从 \(M\) 看，\(R_2\) 支路终止于开路节点，不导通电流；只剩 \(R_1\) 接在 \(M\) 与地之间：
+    对 \(M\) 列节点方程也得到同样结果：\(\dfrac{E_{\mathrm{Th}}-U_1}{R_1}+I_2=0\)。<strong>注意：</strong>\(R_2\) 不出现，因为理想电流源把所在支路的电流钉死；与它串联的 \(R_2\) 只改变电流源两端的电压，不影响电路其余部分。
+    {: .zh }
+
+    <strong>Étape 2 — Résistance de Thévenin.</strong> On éteint les deux sources : \(U_1\) devient un fil, \(I_2\) un circuit ouvert. Vu de \(M\), la branche \(R_2\) aboutit au nœud \(B\) laissé en l'air : aucun courant ne peut y circuler, elle ne compte donc pas. Il ne reste que \(R_1\) entre \(M\) et la masse :
+
+    <strong>第 2 步——戴维南电阻。</strong>将两个电源置零：\(U_1\) 变成导线，\(I_2\) 变成开路。从 \(M\) 看，\(R_2\) 支路终止于悬空的节点 \(B\)，其中不可能有电流，因此不计入。只剩 \(R_1\) 接在 \(M\) 与地之间：
     {: .zh }
 
     \[
     R_{\mathrm{Th}}=R_1.
     \]
 
-    Le diviseur de tension \(R_{\mathrm{Th}}\)–\(R_L\) redonne bien
+    <strong>Étape 3 — Retour à la charge.</strong> On rebranche \(R_L\) sur l'équivalent de Thévenin : \(E_{\mathrm{Th}}\), \(R_{\mathrm{Th}}\) et \(R_L\) forment un diviseur de tension, d'où
 
-    由 \(R_{\mathrm{Th}}\) 与 \(R_L\) 组成的分压器给出
+    <strong>第 3 步——接回负载。</strong>把 \(R_L\) 接回戴维南等效电路：\(E_{\mathrm{Th}}\)、\(R_{\mathrm{Th}}\) 与 \(R_L\) 构成分压器，故
     {: .zh }
 
     \[
@@ -361,9 +412,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     =\frac{R_L(U_1-R_1I_2)}{R_1+R_L}.
     \]
 
-    L'équivalent de Norton s'en déduit par
+    <strong>Étape 4 — Équivalent de Norton.</strong> La conversion de Thévenin en Norton donne
 
-    其诺顿等效为
+    <strong>第 4 步——诺顿等效。</strong>由戴维南到诺顿的换算得
     {: .zh }
 
     \[
@@ -372,9 +423,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     R_N=R_{\mathrm{Th}}=R_1,
     \]
 
-    et l'on retrouve \(U_L=I_N\,(R_N\parallel R_L)\). Aucune de ces expressions ne contient \(R_2\).
+    et l'on retrouve \(U_L=I_N\,(R_N\parallel R_L)\). Aucune de ces expressions ne contient \(R_2\) : la tension \(U_L\) est donc indépendante de \(R_2\text{.}\)
 
-    并且同样得到 \(U_L=I_N\,(R_N\parallel R_L)\)。这些表达式中都不含 \(R_2\)。
+    并且同样得到 \(U_L=I_N\,(R_N\parallel R_L)\)。这些表达式中都不含 \(R_2\)：因此电压 \(U_L\) 与 \(R_2\) 无关。∎
     {: .zh }
 
     <strong>2. Circuit en \(\Pi\).</strong> On procède de la même manière : superposition, puis équivalent de Norton (ou de Thévenin) vu par \(R_L\), entre les nœuds \(A\) et \(B\).
@@ -400,14 +451,14 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     I_L'=\frac{U_1}{R_L+R_2}.
     \]
 
-    Cette expression ne contient pas \(R_1\).
+    Cette expression ne contient pas \(R_1\text{.}\)
 
     该式不含 \(R_1\)。
     {: .zh }
 
-    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud \(A\) est à la masse et \(R_1\), branchée entre \(A\) et la masse, est court-circuitée. La source \(I_2\) prélève au nœud \(B\) un courant \(I_2\) dirigé vers la masse : les courants dans \(R_2\) et \(R_L\) entrent donc en \(B\), l'un depuis la masse, l'autre depuis \(A\). En prenant positifs les courants qui sortent du nœud, la loi des nœuds en \(B\) donne :
+    <strong>Source \(U_1\) neutralisée.</strong> La source de tension est remplacée par un fil : le nœud \(A\) est à la masse et \(R_1\), branchée entre \(A\) et la masse, est court-circuitée. La source \(I_2\) débite dans \(R_2\) et \(R_L\) en parallèle entre \(B\) et la masse. La loi des nœuds en \(B\) donne :
 
-    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：节点 \(A\) 接地，接在 \(A\) 与地之间的 \(R_1\) 被短路。电流源从节点 \(B\) 取走强度为 \(I_2\) 的电流并送往地，因此 \(R_2\) 与 \(R_L\) 中的电流都流入 \(B\)：一个来自地，一个来自 \(A\)。取流出节点的电流为正，对 \(B\) 列节点方程：
+    <strong>将 \(U_1\) 置零。</strong>电压源用导线代替：节点 \(A\) 接地，接在 \(A\) 与地之间的 \(R_1\) 被短路。电流源 \(I_2\) 向 \(B\) 与地之间的 \(R_2\)、\(R_L\) 并联组合供电。对 \(B\) 列节点方程：
     {: .zh }
 
     \[
@@ -437,62 +488,169 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     =\frac{U_1+R_2I_2}{R_L+R_2}.
     \]
 
-    Cette expression ne contient pas \(R_1\) : le courant \(I_L\) est donc indépendant de \(R_1\).
+    Cette expression ne contient pas \(R_1\) : le courant \(I_L\) est donc indépendant de \(R_1\text{.}\)
 
     该式不含 \(R_1\)：因此电流 \(I_L\) 与 \(R_1\) 无关。
     {: .zh }
 
-    <strong>b) Vérification par Norton et Thévenin.</strong> Cherchons l'équivalent de Norton du circuit vu par \(R_L\), entre \(A\) et \(B\).
+    <strong>b) Vérification par Norton et Thévenin.</strong> On reprend les mêmes étapes, le port étant cette fois formé des nœuds \(A\) et \(B\).
 
-    <strong>b) 用诺顿与戴维南定理验证。</strong>求 \(R_L\) 所接端口（\(A\)、\(B\) 之间）的诺顿等效。
+    <strong>b) 用诺顿与戴维南定理验证。</strong>沿用同样的步骤，只是端口换成节点 \(A\) 与 \(B\)。
     {: .zh }
 
     <span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-13.svg" alt="（b3）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-13-dark.svg" alt="（b3）诺顿等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-14.svg" alt="（b4）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-14-dark.svg" alt="（b4）戴维南等效"></span>
 
     <p class="lecture-caption arithmatex"><span class="caption-fr arithmatex">(b3) Équivalent de Norton · (b4) Équivalent de Thévenin.</span><br>（b3）诺顿等效 · （b4）戴维南等效。</p>
 
-    <strong>Tension de Thévenin.</strong> On retire \(R_L\) (circuit ouvert). La source \(U_1\) fixe \(V_A=U_1\) ; au nœud \(B\), la loi des nœuds s'écrit \(V_B/R_2+I_2=0\), donc \(V_B=-R_2I_2\). Ainsi
+    <strong>Étape 1 — Tension de Thévenin.</strong> On retire \(R_L\). La source \(U_1\) fixe \(V_A=U_1\) ; \(R_1\), branchée en parallèle sur cette source idéale, ne change pas \(V_A\) (elle ne fait que prélever un courant supplémentaire). Au nœud \(B\), il ne reste que \(R_2\) vers la masse et la source \(I_2\) vers la masse ; la loi des nœuds s'écrit \(V_B/R_2+I_2=0\), donc \(V_B=-R_2I_2\). Ainsi
 
-    <strong>戴维南电压。</strong>移去 \(R_L\)（开路）。\(U_1\) 固定 \(V_A=U_1\)；对节点 \(B\) 有 \(V_B/R_2+I_2=0\)，故 \(V_B=-R_2I_2\)。于是
+    <strong>第 1 步——戴维南电压。</strong>取下 \(R_L\)。电压源 \(U_1\) 固定 \(V_A=U_1\)；\(R_1\) 并联在这个理想电压源两端，不改变 \(V_A\)（只是多取一点电流）。节点 \(B\) 只剩 \(R_2\) 到地和电流源 \(I_2\) 到地；节点方程 \(V_B/R_2+I_2=0\)，故 \(V_B=-R_2I_2\)。于是
     {: .zh }
 
     \[
     E_{\mathrm{Th}}=V_A-V_B=U_1+R_2I_2.
     \]
 
-    <strong>Résistance de Thévenin.</strong> On neutralise \(U_1\) (fil) et \(I_2\) (circuit ouvert). Le nœud \(A\) est alors à la masse ; \(R_1\), court-circuitée, n'intervient pas. Entre \(A\) et \(B\) il ne reste que \(R_2\) :
+    <strong>Remarque :</strong> \(R_1\) n'apparaît pas, car une résistance en parallèle sur une source de tension idéale est invisible pour le reste du circuit : la tension à ses bornes est imposée.
 
-    <strong>戴维南电阻。</strong>将 \(U_1\)（短路）与 \(I_2\)（开路）置零。此时 \(A\) 接地，\(R_1\) 被短路而不起作用；\(A\)、\(B\) 之间只剩 \(R_2\)：
+    <strong>注意：</strong>\(R_1\) 不出现，因为与理想电压源并联的电阻对电路其余部分不可见：它两端的电压已被电源固定。
+    {: .zh }
+
+    <strong>Étape 2 — Résistance de Thévenin.</strong> On éteint \(U_1\) (fil) : le nœud \(A\) se retrouve relié à la masse. \(R_1\), branchée entre \(A\) et la masse, a alors ses deux extrémités au même potentiel : elle est court-circuitée et ne compte pas. On éteint \(I_2\) (circuit ouvert) : la branche de droite de \(B\) est en l'air. Entre \(A\) et \(B\), il ne reste que \(R_2\) (de \(B\) à la masse, c'est-à-dire à \(A\)) :
+
+    <strong>第 2 步——戴维南电阻。</strong>将 \(U_1\) 置零（导线）：节点 \(A\) 接地。接在 \(A\) 与地之间的 \(R_1\) 两端同电位，被短路，不计入。将 \(I_2\) 置零（开路）：\(B\) 右侧支路悬空。\(A\)、\(B\) 之间只剩 \(R_2\)（从 \(B\) 到地，也就是到 \(A\)）：
     {: .zh }
 
     \[
     R_{\mathrm{Th}}=R_2.
     \]
 
-    L'équivalent de Norton a donc pour paramètres
+    <strong>Étape 3 — Retour à la charge.</strong> Le courant dans \(R_L\) s'obtient par la loi des mailles dans la maille série \(E_{\mathrm{Th}}\)–\(R_{\mathrm{Th}}\)–\(R_L\) :
 
-    诺顿等效的参数为
+    <strong>第 3 步——接回负载。</strong>在 \(E_{\mathrm{Th}}\)–\(R_{\mathrm{Th}}\)–\(R_L\) 的串联回路中，由回路定律得
+    {: .zh }
+
+    \[
+    I_L=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}+R_L}
+    =\frac{U_1+R_2I_2}{R_2+R_L}.
+    \]
+
+    <strong>Étape 4 — Équivalent de Norton.</strong> Les paramètres de Norton sont
+
+    <strong>第 4 步——诺顿等效。</strong>诺顿参数为
     {: .zh }
 
     \[
     I_N=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=\frac{U_1}{R_2}+I_2,
     \qquad
-    R_N=R_{\mathrm{Th}}=R_2.
+    R_N=R_{\mathrm{Th}}=R_2,
     \]
 
-    Le courant dans \(R_L\) s'écrit alors
+    et le diviseur de courant redonne
 
-    流过 \(R_L\) 的电流为
+    再由分流公式得到
     {: .zh }
 
     \[
     I_L=I_N\,\frac{R_N}{R_N+R_L}
-    =\frac{U_1+R_2I_2}{R_2+R_L},
+    =\frac{U_1+R_2I_2}{R_2+R_L}.
     \]
 
-    ce qui redonne bien l'expression obtenue par superposition, indépendante de \(R_1\).
+    Cette expression, obtenue par superposition puis par Norton, ne contient pas \(R_1\) : le courant \(I_L\) est donc indépendant de \(R_1\text{.}\)
 
-    与叠加定理所得结果一致，且与 \(R_1\) 无关。\(\qquad\square\)
+    该式（无论由叠加法还是诺顿等效得到）不含 \(R_1\)：因此电流 \(I_L\) 与 \(R_1\) 无关。∎
+    {: .zh }
+
+    <strong>Bilan des deux montages.</strong> Le tableau ci-dessous rassemble les grandeurs utiles et l'élément qui n'intervient pas.
+
+    <strong>两个电路的小结。</strong>下表汇总有用的量和不起作用的元件。
+    {: .zh }
+
+    | | <strong>Circuit en T</strong> | <strong>Circuit en Π</strong> |
+    |---|---|---|
+    | Port | \(M\)–masse | \(A\)–\(B\) |
+    | \(E_{\mathrm{Th}}\) | \(U_1-R_1I_2\) | \(U_1+R_2I_2\) |
+    | \(R_{\mathrm{Th}}=R_N\) | \(R_1\) | \(R_2\) |
+    | Élément sans influence | \(R_2\) | \(R_1\) |
+
+    表中各行依次为：端口；戴维南电压；戴维南电阻（等于诺顿电阻）；不起作用的元件。
+    {: .zh }
+
+    Ainsi, dans chaque montage, l'élément qui n'apparaît ni dans \(E_{\mathrm{Th}}\) ni dans \(R_{\mathrm{Th}}\) ne peut pas influencer la grandeur de sortie.
+
+    因此，在每个电路中，既不出现在 \(E_{\mathrm{Th}}\) 中、也不出现在 \(R_{\mathrm{Th}}\) 中的元件，不可能影响输出量。
+    {: .zh }
+
+    !!! tip "À retenir : pourquoi un élément disparaît<br><span class='zh-title'>记住：元件为什么会消失</span>"
+
+        - <strong>Résistance en série avec une source de courant idéale.</strong> Le courant de la branche est imposé par la source ; la résistance ne modifie que la tension aux bornes de la source. Elle est donc invisible pour le reste du circuit. C'est le cas de \(R_2\) dans le montage en T.
+
+            与理想电流源串联的电阻：支路电流被电流源钉死，电阻只改变电流源两端的电压，对电路其余部分不可见。T 形电路中的 \(R_2\) 即属此列。
+            {: .zh }
+
+        - <strong>Résistance en parallèle avec une source de tension idéale.</strong> La tension de la branche est imposée ; la résistance ne fait que prélever un courant supplémentaire. Elle est invisible pour le reste du circuit. C'est le cas de \(R_1\) dans le montage en Π.
+
+            与理想电压源并联的电阻：支路电压被电压源钉死，电阻只是多取一点电流，对电路其余部分不可见。Π 形电路中的 \(R_1\) 即属此列。
+            {: .zh }
+
+    <strong>Vérification par le courant de court-circuit.</strong> La méthode rappelle que \(I_N\) peut aussi se calculer en court-circuitant le port. Vérifions-le sur les deux montages : c'est une autre façon de retrouver \(I_N\), sans passer par \(E_{\mathrm{Th}}\) et \(R_{\mathrm{Th}}\).
+
+    <strong>用短路电流验证。</strong>方法中指出，\(I_N\) 也可以把端口短路来求。下面在两个电路上验证：这是不经过 \(E_{\mathrm{Th}}\)、\(R_{\mathrm{Th}}\) 而直接得到 \(I_N\) 的另一条路。
+    {: .zh }
+
+    <strong>Montage en T.</strong> On relie \(M\) à la masse. Alors \(V_M=0\) ; au nœud \(B\), \((V_B-0)/R_2+I_2=0\) donne \(V_B=-R_2I_2\), donc le courant de \(R_2\) de \(M\) vers \(B\) vaut \((0-V_B)/R_2=I_2\). La loi des nœuds en \(M\) s'écrit \((0-U_1)/R_1+I_2+I_{\mathrm{cc}}=0\), d'où
+
+    <strong>T 形电路。</strong>将 \(M\) 与地短路。此时 \(V_M=0\)；对节点 \(B\)，\((V_B-0)/R_2+I_2=0\) 给出 \(V_B=-R_2I_2\)，故 \(R_2\) 中从 \(M\) 到 \(B\) 的电流为 \((0-V_B)/R_2=I_2\)。对 \(M\) 列节点方程：\((0-U_1)/R_1+I_2+I_{\mathrm{cc}}=0\)，于是
+    {: .zh }
+
+    \[
+    I_{\mathrm{cc}}=\frac{U_1}{R_1}-I_2=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=I_N.
+    \]
+
+    <strong>Montage en Π.</strong> On relie \(A\) à \(B\). La source \(U_1\) impose \(V_A=V_B=U_1\) ; \(R_2\) est alors parcourue par \(U_1/R_2\) et la source \(I_2\) par \(I_2\), tous deux de \(B\) vers la masse. La loi des nœuds en \(B\) donne
+
+    <strong>Π 形电路。</strong>将 \(A\) 与 \(B\) 短路。电压源 \(U_1\) 迫使 \(V_A=V_B=U_1\)；此时 \(R_2\) 中流过 \(U_1/R_2\)，电流源中流过 \(I_2\)，方向均由 \(B\) 到地。对 \(B\) 列节点方程得
+    {: .zh }
+
+    \[
+    I_{\mathrm{cc}}=\frac{U_1}{R_2}+I_2=\frac{E_{\mathrm{Th}}}{R_{\mathrm{Th}}}=I_N.
+    \]
+
+    Cette vérification montre que \(I_N\) n'est pas une grandeur nouvelle : c'est le courant de court-circuit du port, relié à \(E_{\mathrm{Th}}\) et \(R_{\mathrm{Th}}\) par la loi d'Ohm.
+
+    这一验证说明 \(I_N\) 不是新的量：它就是端口的短路电流，并由欧姆定律与 \(E_{\mathrm{Th}}\)、\(R_{\mathrm{Th}}\) 相联系。
+    {: .zh }
+
+    !!! warning "Pièges à éviter<br><span class='zh-title'>易错点</span>"
+
+        - Retirer \(R_L\) avant de calculer \(E_{\mathrm{Th}}\) ; sinon on calcule \(U_L\), et non la tension à vide.
+
+            求 \(E_{\mathrm{Th}}\) 前先取下 \(R_L\)；否则算的是 \(U_L\)，不是开路电压。
+            {: .zh }
+
+        - Ne pas inverser l'extinction des sources : source de tension \(\to\) fil, source de courant \(\to\) circuit ouvert.
+
+            置零不要搞反：电压源→导线，电流源→开路。
+            {: .zh }
+
+        - Ne pas compter dans \(R_{\mathrm{Th}}\) une branche laissée en l'air (cas de \(R_2\) en T) ni une résistance court-circuitée (cas de \(R_1\) en Π).
+
+            \(R_{\mathrm{Th}}\) 中不要计入悬空支路（T 中的 \(R_2\)）或被短路的电阻（Π 中的 \(R_1\)）。
+            {: .zh }
+
+        - Attention au signe de \(E_{\mathrm{Th}}\) : il dépend de la convention de port et peut être négatif.
+
+            注意 \(E_{\mathrm{Th}}\) 的符号：它取决于端口正方向的选取，可以为负。
+            {: .zh }
+
+        - Ne pas calculer Thévenin et Norton séparément : une fois \(E_{\mathrm{Th}}\) et \(R_{\mathrm{Th}}\) connus, \(I_N=E_{\mathrm{Th}}/R_{\mathrm{Th}}\).
+
+            戴维南与诺顿不必分别计算：求出 \(E_{\mathrm{Th}}\)、\(R_{\mathrm{Th}}\) 后，直接 \(I_N=E_{\mathrm{Th}}/R_{\mathrm{Th}}\) 换算。
+            {: .zh }
+
+    <strong>En résumé.</strong> Thévenin et Norton compressent tout le circuit, sauf la charge, en une source et une résistance : on retire la charge pour lire la tension à vide, on éteint les sources pour lire la résistance du port, puis on rebranche la charge et on divise.
+
+    <strong>一句话总结。</strong>戴维南/诺顿把负载以外的电路压缩成一个电源加一个电阻：取下负载读开路电压，电源置零读端口电阻，接回负载做分压或分流。
     {: .zh }
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 4 核心术语</span>"
@@ -501,9 +659,13 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
     - <strong>théorème de superposition</strong>：叠加定理
     - <strong>neutraliser une source</strong>：将电源置零
     - <strong>circuit ouvert / court-circuit</strong>：开路 / 短路
+    - <strong>port (bornes du dipôle)</strong>：端口（二端网络的接线端）
+    - <strong>tension à vide</strong>：开路电压（空载电压）
     - <strong>théorème de Thévenin / de Norton</strong>：戴维南定理 / 诺顿定理
     - <strong>tension de Thévenin / courant de Norton</strong>：戴维南电压 / 诺顿电流
-    - <strong>dipôle équivalent</strong>：等效二端网络
+    - <strong>courant de court-circuit</strong>：短路电流
+    - <strong>conversion Thévenin–Norton</strong>：戴维南–诺顿变换
+    - <strong>dipôle équivalent (boîte noire)</strong>：等效二端网络（黑箱）
     - <strong>source de courant idéale</strong>：理想电流源
 
 ## Exercice 5 : Le pont de Wheatstone <span class="heading-zh">练习 5：惠斯通电桥</span>
