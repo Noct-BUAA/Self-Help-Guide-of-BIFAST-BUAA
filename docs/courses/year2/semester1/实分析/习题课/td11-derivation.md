@@ -29,263 +29,330 @@ comments: true
 研究下列函数在 \(0\) 处的可导性：
 {: .zh }
 
-<strong>(a)</strong> \(f:x\mapsto\sqrt{x^{n+1}+x^n}\) où on discutera en fonction de \(n\in\mathbb N^*\)
+<strong>(a)</strong> \(f:x\mapsto\sqrt{x^{n+1}+x^n}\) où on discutera en fonction de \(n\in\mathbb{N}^*\)
 {: .fr-exo }
 
-<strong>(a)</strong> \(f:x\mapsto\sqrt{x^{n+1}+x^n}\)，其中按 \(n\in\mathbb N^*\) 的取值分类讨论。
+<strong>(a)</strong> \(f:x\mapsto\sqrt{x^{n+1}+x^n}\)，其中按 \(n\in\mathbb{N}^*\) 的取值分类讨论
 {: .zh }
-
-<strong>(b)</strong> \(f:x\mapsto\)
-{: .fr-exo }
-
-<strong>(b)</strong> 由下式分段定义的函数 \(f:x\mapsto\)（\(x\neq0\) 时取分式，\(x=0\) 时取 \(1\)）。
-{: .zh }
-
-\[
-f(x)=
-\begin{cases}
-\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x} & \text{si } x\neq0,\\[2ex]
-1 & \text{si } x=0.
-\end{cases}
-\]
-
-<strong>(c\)</strong> \(f:x\mapsto\)
-{: .fr-exo }
-
-<strong>(c\)</strong> 由下式分段定义的函数 \(f:x\mapsto\)（\(x\neq0\) 时取第一式，\(x=0\) 时取 \(0\)）。
-{: .zh }
-
-\[
-f(x)=
-\begin{cases}
-\dfrac{x}{\ln|x|}\cos\dfrac1x & \text{si } x\neq0,\\[2ex]
-0 & \text{si } x=0.
-\end{cases}
-\]
 
 !!! sol ""
 
-    <strong>Solution.</strong> (a) Pour que \(f\) soit définie au voisinage de \(0\), il faut \(x^n(x+1)\geqslant0\). Si \(n\) est pair, \(x^n\geqslant0\) et \(f\) est définie sur \([-1,+\infty[\) ; si \(n\) est impair, \(x^n\) a le signe de \(x\) et \(f\) n'est définie, au voisinage de \(0\), que sur \([0,+\infty[\).
+    <strong>Solution.</strong> Le domaine de définition de \(f\) au voisinage de \(0\) dépend de la parité de \(n\). On écrit
     {: .fr-exo }
 
-    <strong>解.</strong> (a) 为使 \(f\) 在 \(0\) 的邻域内有定义，需要 \(x^n(x+1)\geqslant0\)。若 \(n\) 为偶数，\(x^n\geqslant0\)，\(f\) 定义在 \([-1,+\infty[\) 上；若 \(n\) 为奇数，\(x^n\) 与 \(x\) 同号，\(f\) 在 \(0\) 的邻域内只在 \([0,+\infty[\) 上有定义。
-    {: .zh }
-
-    Pour \(n\in\mathbb N^*\) et \(x\neq0\), le taux d'accroissement s'écrit
-    {: .fr-exo }
-
-    对 \(n\in\mathbb N^*\) 与 \(x\neq0\)，差商（taux d'accroissement）可写成
+    <strong>解.</strong> \(f\) 在 \(0\) 附近的定义域取决于 \(n\) 的奇偶性。写成
     {: .zh }
 
     \[
-    \frac{f(x)-f(0)}{x}=\frac{\sqrt{x^{n+1}+x^n}}{x}
-    =\frac{\sqrt{x^n(x+1)}}{x}.
+    f(x)=\sqrt{x^n(x+1)}.
     \]
 
-    <strong>Cas \(n=1\).</strong> \(f(x)=\sqrt{x(x+1)}\) n'est définie, au voisinage de \(0\), que sur \([0,+\infty[\), et
+    <strong>Si \(n\) est impair.</strong> Alors \(x^n\) a le signe de \(x\). Pour \(x<0\) assez proche de \(0\), \(x^n(x+1)<0\), donc \(f\) n'est pas définie à gauche de \(0\). On étudie la dérivabilité en prenant la limite à droite seulement.
     {: .fr-exo }
 
-    <strong>情形 \(n=1\)。</strong>\(f(x)=\sqrt{x(x+1)}\) 在 \(0\) 的邻域内只在 \([0,+\infty[\) 上有定义，且
+    <strong>若 \(n\) 为奇数。</strong> 则 \(x^n\) 与 \(x\) 同号。当 \(x<0\) 且充分接近 \(0\) 时，\(x^n(x+1)<0\)，故 \(f\) 在 \(0\) 的左侧无定义。此时只取右极限来研究可导性。
+    {: .zh }
+
+    Pour \(x>0\),
+    {: .fr-exo }
+
+    对 \(x>0\)，
     {: .zh }
 
     \[
-    \frac{f(x)-f(0)}{x}=\frac{\sqrt{x(x+1)}}{x}
-    =\frac{\sqrt{x+1}}{\sqrt{x}}
-    \xrightarrow[x\to0^+]{} +\infty.
+    \frac{f(x)-f(0)}{x}=\frac{\sqrt{x^n(x+1)}}{x}=x^{\frac n2-1}\sqrt{x+1}.
     \]
 
-    Le taux d'accroissement n'admet pas de limite finie : \(f\) n'est pas dérivable en \(0\) (la dérivée à droite est infinie).
+    — Si \(n=1\), cette quantité tend vers \(+\infty\) quand \(x\to0^+\). La fonction n'est pas dérivable en \(0\).
     {: .fr-exo }
 
-    差商没有有限极限：\(f\) 在 \(0\) 处不可导（右导数为无穷大）。
+    — 若 \(n=1\)，当 \(x\to0^+\) 时此量趋于 \(+\infty\)。函数在 \(0\) 处不可导。
     {: .zh }
 
-    <strong>Cas \(n=2\).</strong> Au voisinage de \(0\), \(x+1>0\) et \(\sqrt{x^2(x+1)}=|x|\sqrt{x+1}\), donc
+    — Si \(n\geqslant3\), alors \(\frac n2-1>0\), donc
     {: .fr-exo }
 
-    <strong>情形 \(n=2\)。</strong>在 \(0\) 的邻域内 \(x+1>0\)，且 \(\sqrt{x^2(x+1)}=|x|\sqrt{x+1}\)，故
+    — 若 \(n\geqslant3\)，则 \(\frac n2-1>0\)，故
     {: .zh }
 
     \[
-    \begin{align*}
-    \frac{f(x)-f(0)}{x}&=\frac{|x|\sqrt{x+1}}{x}
-    =\operatorname{sgn}(x)\sqrt{x+1},\\
-    \lim_{x\to0^+}\frac{f(x)-f(0)}{x}&=1,
-    \qquad
-    \lim_{x\to0^-}\frac{f(x)-f(0)}{x}=-1 .
-    \end{align*}
+    \frac{f(x)-f(0)}{x}\longrightarrow0.
     \]
 
-    Les dérivées à droite et à gauche existent mais sont différentes : \(f\) n'est pas dérivable en \(0\) (elle y est seulement continue).
+    La fonction est dérivable en \(0\) et \(f'(0)=0\).
     {: .fr-exo }
 
-    左右导数都存在但不相等：\(f\) 在 \(0\) 处不可导（在 \(0\) 处仅连续）。
+    函数在 \(0\) 处可导，且 \(f'(0)=0\)。
     {: .zh }
 
-    <strong>Cas \(n\geqslant3\).</strong> Pour \(x>0\),
+    <strong>Si \(n\) est pair.</strong> Alors \(x^n\geqslant0\) et \(x+1>0\) au voisinage de \(0\), donc \(f\) est définie des deux côtés de \(0\).
     {: .fr-exo }
 
-    <strong>情形 \(n\geqslant3\)。</strong>对 \(x>0\)，
+    <strong>若 \(n\) 为偶数。</strong> 则 \(x^n\geqslant0\)，且在 \(0\) 附近 \(x+1>0\)，故 \(f\) 在 \(0\) 的两侧都有定义。
+    {: .zh }
+
+    Pour \(x>0\),
+    {: .fr-exo }
+
+    对 \(x>0\)，
     {: .zh }
 
     \[
-    \frac{f(x)-f(0)}{x}=\frac{\sqrt{x^n(x+1)}}{x}
-    =x^{\frac{n-2}{2}}\sqrt{x+1}\xrightarrow[x\to0^+]{}0 .
+    \frac{f(x)-f(0)}{x}=x^{\frac n2-1}\sqrt{x+1}.
     \]
 
-    Si \(n\) est pair (donc \(n\geqslant4\)), pour \(x<0\) le taux vaut \(-\lvert x\rvert^{\frac{n-2}{2}}\sqrt{x+1}\), qui tend encore vers \(0\) ; si \(n\) est impair, \(f\) n'est définie que pour \(x\geqslant0\) au voisinage de \(0\) et le calcul ci-dessus donne la dérivée à droite. Dans tous les cas le taux d'accroissement admet la limite finie \(0\).
+    Pour \(x<0\), en écrivant \(x=-|x|\),
     {: .fr-exo }
 
-    若 \(n\) 为偶数（从而 \(n\geqslant4\)），对 \(x<0\) 差商等于 \(-\lvert x\rvert^{\frac{n-2}{2}}\sqrt{x+1}\)，仍趋于 \(0\)；若 \(n\) 为奇数，\(f\) 在 \(0\) 的邻域内只在 \(x\geqslant0\) 上有定义，上面的计算给出右导数。总之差商有有限极限 \(0\)。
+    对 \(x<0\)，写 \(x=-|x|\)，
     {: .zh }
 
     \[
-    \boxed{\begin{array}{l}
-    f \text{ est dérivable en } 0 \text{ (à droite si } n \text{ est impair)}\\[2pt]
-    \iff n\geqslant 3,\ \text{et alors } f'(0)=0.
-    \end{array}}
+    \frac{f(x)-f(0)}{x}=-\frac{|x|^{\frac n2}\sqrt{x+1}}{|x|}=-|x|^{\frac n2-1}\sqrt{x+1}.
     \]
 
-    Pour \(n=2\), \(f\) n'est pas dérivable en \(0\) car \(f'(0^+)=1\neq-1=f'(0^-)\) ; pour \(n=1\), le taux d'accroissement diverge en \(0^+\).
+    — Si \(n=2\), les limites à droite et à gauche valent respectivement \(1\) et \(-1\). La fonction n'est pas dérivable en \(0\).
     {: .fr-exo }
 
-    对 \(n=2\)，因 \(f'(0^+)=1\neq-1=f'(0^-)\)，\(f\) 在 \(0\) 处不可导；对 \(n=1\)，差商在 \(0^+\) 处发散。
+    — 若 \(n=2\)，右极限与左极限分别为 \(1\) 和 \(-1\)。函数在 \(0\) 处不可导。
     {: .zh }
 
-    <strong>(b)</strong> Pour \(x\neq0\), le taux d'accroissement vaut
+    — Si \(n\geqslant4\), alors \(\frac n2-1>0\), donc les deux limites valent \(0\). La fonction est dérivable en \(0\), et \(f'(0)=0\).
     {: .fr-exo }
 
-    <strong>(b)</strong> 对 \(x\neq0\)，差商为
+    — 若 \(n\geqslant4\)，则 \(\frac n2-1>0\)，故两个极限均为 \(0\)。函数在 \(0\) 处可导，且 \(f'(0)=0\)。
     {: .zh }
 
-    \[
-    \tau(x)=\frac{f(x)-f(0)}{x}
-    =\frac{1}{x}\left(\frac{\sqrt{1+x}-\sqrt{1-x}}{x}-1\right)
-    =\frac{\sqrt{1+x}-\sqrt{1-x}-x}{x^2}.
-    \]
-
-    Le développement limité à l'ordre \(2\) en \(0\) donne
+    En résumé :
     {: .fr-exo }
 
-    在 \(0\) 处作二阶局部展开（développement limité）得到
+    综上：
     {: .zh }
 
     \[
-    \sqrt{1+x}=1+\frac{x}{2}-\frac{x^2}{8}+o(x^2),
-    \qquad
-    \sqrt{1-x}=1-\frac{x}{2}-\frac{x^2}{8}+o(x^2),
+    \boxed{\begin{cases}
+    n\leqslant2, & f\ \text{n'est pas dérivable en }0;\\[2pt]
+    n\geqslant3, & f\ \text{est dérivable en }0,\ f'(0)=0.
+    \end{cases}}
     \]
 
-    d'où, en soustrayant,
+<strong>(b)</strong> \(f:x\mapsto\begin{cases}\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x} & \text{si } x\neq0\\[6pt] 1 & \text{si } x=0\end{cases}\)
+{: .fr-exo }
+
+<strong>(b)</strong> \(f:x\mapsto\begin{cases}\dfrac{\sqrt{1+x}-\sqrt{1-x}}{x} & \text{若 } x\neq0\\[6pt] 1 & \text{若 } x=0\end{cases}\)
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Pour \(x\neq0\), on rationalise :
     {: .fr-exo }
 
-    两式相减得
+    <strong>解.</strong> 对 \(x\neq0\)，有理化：
     {: .zh }
 
     \[
-    \sqrt{1+x}-\sqrt{1-x}=x+o(x^2).
+    \begin{aligned}
+    f(x)&=\frac{(\sqrt{1+x}-\sqrt{1-x})(\sqrt{1+x}+\sqrt{1-x})}{x(\sqrt{1+x}+\sqrt{1-x})}\\
+    &=\frac{2x}{x(\sqrt{1+x}+\sqrt{1-x})}
+    =\frac{2}{\sqrt{1+x}+\sqrt{1-x}}.
+    \end{aligned}
     \]
 
-    Par suite \(\tau(x)=\dfrac{o(x^2)}{x^2}=o(1)\longrightarrow0\). Donc
+    Donc
     {: .fr-exo }
 
-    于是 \(\tau(x)=\dfrac{o(x^2)}{x^2}=o(1)\longrightarrow0\)。因此
+    故
     {: .zh }
 
     \[
-    \boxed{\ f \text{ est dérivable en } 0\ \text{et}\ f'(0)=0.\ }
+    \lim_{x\to0}f(x)=\frac{2}{1+1}=1=f(0).
     \]
 
-    <strong>(c\)</strong> Pour \(x\neq0\), le taux d'accroissement vaut
+    La fonction est continue en \(0\).
     {: .fr-exo }
 
-    <strong>(c\)</strong> 对 \(x\neq0\)，差商为
+    函数在 \(0\) 处连续。
+    {: .zh }
+
+    Pour la dérivabilité, on utilise le développement limité
+    {: .fr-exo }
+
+    为研究可导性，利用渐近展开
     {: .zh }
 
     \[
-    \tau(x)=\frac{f(x)-f(0)}{x}=\frac{\cos(1/x)}{\ln|x|}.
+    \sqrt{1+x}=1+\frac x2+o(x),\qquad\sqrt{1-x}=1-\frac x2+o(x).
     \]
 
-    Comme \(\left|\cos(1/x)\right|\leqslant1\) et \(\ln|x|\longrightarrow-\infty\) lorsque \(x\to0\), on a \(\tau(x)\to0\). Donc
+    Donc
     {: .fr-exo }
 
-    由于 \(\left|\cos(1/x)\right|\leqslant1\)，且当 \(x\to0\) 时 \(\ln|x|\longrightarrow-\infty\)，故 \(\tau(x)\to0\)。因此
+    故
     {: .zh }
 
     \[
-    \boxed{\ f \text{ est dérivable en } 0\ \text{et}\ f'(0)=0.\ }
+    \sqrt{1+x}+\sqrt{1-x}=2+o(x).
     \]
 
-    <p class="cqfd">∎</p>
+    Ainsi,
+    {: .fr-exo }
+
+    于是，
+    {: .zh }
+
+    \[
+    f(x)=\frac{2}{2+o(x)}=\frac{1}{1+o(x)}=1+o(x).
+    \]
+
+    Par conséquent,
+    {: .fr-exo }
+
+    因此，
+    {: .zh }
+
+    \[
+    \frac{f(x)-f(0)}{x}=o(1)\longrightarrow0.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est dérivable en }0,\qquad f'(0)=0.}
+    \]
+
+<strong>(c\)</strong> \(f:x\mapsto\begin{cases}\dfrac{x}{\ln|x|}\cos\dfrac1x & \text{si } x\neq0\\[6pt] 0 & \text{si } x=0\end{cases}\)
+{: .fr-exo }
+
+<strong>(c\)</strong> \(f:x\mapsto\begin{cases}\dfrac{x}{\ln|x|}\cos\dfrac1x & \text{若 } x\neq0\\[6pt] 0 & \text{若 } x=0\end{cases}\)
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Pour \(x\neq0\),
+    {: .fr-exo }
+
+    <strong>解.</strong> 对 \(x\neq0\)，
+    {: .zh }
+
+    \[
+    \frac{f(x)-f(0)}{x}=\frac{1}{\ln|x|}\cos\frac1x.
+    \]
+
+    Or, quand \(x\to0\), \(|\ln|x||\to+\infty\), donc, comme \(x\mapsto\cos\frac1x\) est bornée,
+    {: .fr-exo }
+
+    而当 \(x\to0\) 时 \(|\ln|x||\to+\infty\)，又 \(x\mapsto\cos\frac1x\) 有界，故
+    {: .zh }
+
+    \[
+    0\leqslant\left|\frac{1}{\ln|x|}\cos\frac1x\right|\leqslant\frac{1}{|\ln|x||}\longrightarrow0.
+    \]
+
+    Ainsi, d'après le théorème de limite par encadrement
+    {: .fr-exo }
+
+    于是由夹逼极限定理，
+    {: .zh }
+
+    \[
+    \frac{f(x)-f(0)}{x}\longrightarrow0.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est dérivable en }0,\qquad f'(0)=0.}
+    \]
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
 
 <p class="exo-type">Limite de dérivée　导数的极限</p>
 
-Soit \(f:\mathbb R\to\mathbb R\) définie par \(\forall x\neq0\), \(f(x)=x^2\cos\frac1x\) et \(f(0)=0\).
+Soit \(f:\mathbb{R}\to\mathbb{R}\) définie par \(\forall x\neq0\), \(f(x)=x^2\cos\dfrac1x\) et \(f(0)=0\).
 {: .fr-exo }
 
-设 \(f:\mathbb R\to\mathbb R\) 定义为：\(\forall x\neq0\)，\(f(x)=x^2\cos\frac1x\)，且 \(f(0)=0\)。
+设 \(f:\mathbb{R}\to\mathbb{R}\) 定义为：\(\forall x\neq0, f(x)=x^2\cos\dfrac1x\)，且 \(f(0)=0\)。
 {: .zh }
 
 <strong>1.</strong> Montrer que \(f\) est dérivable en \(0\).
 {: .fr-exo }
 
-<strong>1.</strong> 证明 \(f\) 在 \(0\) 处可导。
-{: .zh }
-
-<strong>2.</strong> Montrer que \(f\) est dérivable sur \(\mathbb R\), mais que \(f'\) n'admet pas de limite en \(0\).
-{: .fr-exo }
-
-<strong>2.</strong> 证明 \(f\) 在 \(\mathbb R\) 上可导，但 \(f'\) 在 \(0\) 处没有极限。
+证明 \(f\) 在 \(0\) 处可导。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Pour \(x\neq0\), le taux d'accroissement vaut
+    <strong>Solution.</strong> Pour \(x\neq0\),
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 对 \(x\neq0\)，差商为
+    <strong>解.</strong> 对 \(x\neq0\)，
     {: .zh }
 
     \[
-    \frac{f(x)-f(0)}{x}=\frac{x^2\cos(1/x)}{x}=x\cos\frac1x .
+    \frac{f(x)-f(0)}{x}=\frac{x^2\cos(1/x)}{x}=x\cos\frac1x.
     \]
 
-    Comme \(\left|\cos(1/x)\right|\leqslant1\), on a \(\left|x\cos\frac1x\right|\leqslant|x|\longrightarrow0\) quand \(x\to0\). Par conséquent
+    Comme \(\cos(1/x)\) est bornée, on a
     {: .fr-exo }
 
-    由于 \(\left|\cos(1/x)\right|\leqslant1\)，当 \(x\to0\) 时 \(\left|x\cos\frac1x\right|\leqslant|x|\longrightarrow0\)。因此
+    由于 \(\cos(1/x)\) 有界，有
     {: .zh }
 
     \[
-    \boxed{\ f \text{ est dérivable en } 0\ \text{et}\ f'(0)=0.\ }
+    \left|x\cos\frac1x\right|\leqslant|x|\longrightarrow0.
     \]
 
-    <strong>2.</strong> Sur \(\mathbb R^*\), \(f\) est dérivable comme produit et composée de fonctions dérivables, et, en utilisant \(\left(\cos\frac1x\right)'=\frac{1}{x^2}\sin\frac1x\),
+    Donc
     {: .fr-exo }
 
-    <strong>2.</strong> 在 \(\mathbb R^*\) 上，\(f\) 作为可导函数的乘积与复合是可导的；利用 \(\left(\cos\frac1x\right)'=\frac{1}{x^2}\sin\frac1x\) 得
+    故
     {: .zh }
 
     \[
-    f'(x)=2x\cos\frac1x+x^2\cdot\frac{1}{x^2}\sin\frac1x
-    =2x\cos\frac1x+\sin\frac1x .
+    \boxed{f\ \text{est dérivable en }0,\qquad f'(0)=0.}
     \]
 
-    Or \(2x\cos\frac1x\longrightarrow0\) tandis que \(\sin\frac1x\) n'a pas de limite en \(0\) : en effet, pour \(x_n=\frac{1}{n\pi}\to0\) on a \(\sin\frac1{x_n}=0\), et pour \(y_n=\frac{1}{\pi/2+2n\pi}\to0\) on a \(\sin\frac1{y_n}=1\). Ainsi \(f'\) n'admet pas de limite en \(0\).
+<strong>2.</strong> Montrer que \(f\) est dérivable sur \(\mathbb{R}\), mais que \(f'\) n'admet pas de limite en \(0\).
+{: .fr-exo }
+
+证明 \(f\) 在 \(\mathbb{R}\) 上可导，但 \(f'\) 在 \(0\) 处没有极限。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Sur \(\mathbb{R}^*\), la fonction \(f\) est dérivable comme produit et composée de fonctions dérivables. Pour \(x\neq0\),
     {: .fr-exo }
 
-    而 \(2x\cos\frac1x\longrightarrow0\)，但 \(\sin\frac1x\) 在 \(0\) 处没有极限：事实上，取 \(x_n=\frac{1}{n\pi}\to0\) 有 \(\sin\frac1{x_n}=0\)，取 \(y_n=\frac{1}{\pi/2+2n\pi}\to0\) 有 \(\sin\frac1{y_n}=1\)。因此 \(f'\) 在 \(0\) 处没有极限。
+    <strong>解.</strong> 在 \(\mathbb{R}^*\) 上，\(f\) 作为可导函数的乘积与复合而可导。对 \(x\neq0\)，
     {: .zh }
 
-    Conclusion : \(f\) est dérivable sur \(\mathbb R\), mais \(f'\) n'a pas de limite en \(0\).
+    \[
+    f'(x)=2x\cos\frac1x+x^2\cdot\frac{\sin(1/x)}{x^2}=2x\cos\frac1x+\sin\frac1x.
+    \]
+
+    On a bien \(f'(0)=0\) d'après la question précédente. Donc \(f\) est dérivable sur \(\mathbb{R}\).
     {: .fr-exo }
 
-    结论：\(f\) 在 \(\mathbb R\) 上可导，但 \(f'\) 在 \(0\) 处没有极限。
+    由上一问确有 \(f'(0)=0\)。因此 \(f\) 在 \(\mathbb{R}\) 上可导。
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    Cependant, quand \(x\to0\), \(2x\cos(1/x)\to0\), mais \(\sin(1/x)\) n'a pas de limite. Par conséquent, \(f'(x)\) n'admet pas de limite en \(0\). Autrement dit, \(f'\) n'est pas continue en \(0\).
+    {: .fr-exo }
+
+    然而当 \(x\to0\) 时，\(2x\cos(1/x)\to0\)，而 \(\sin(1/x)\) 没有极限。因此 \(f'(x)\) 在 \(0\) 处无极限。换言之，\(f'\) 在 \(0\) 处不连续。
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est dérivable sur}\ \mathbb{R},\ \text{mais } f'\ \text{n'a pas de limite en }0.}
+    \]
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
@@ -294,14 +361,56 @@ Soit \(f:\mathbb R\to\mathbb R\) définie par \(\forall x\neq0\), \(f(x)=x^2\cos
 <strong>1.</strong> Dans cette question, on souhaite étudier l'erreur de l'approximation \(\sqrt{10001}\approx100\).
 {: .fr-exo }
 
-<strong>1.</strong> 本题研究近似 \(\sqrt{10001}\approx100\) 的误差。
+本问研究近似 \(\sqrt{10001}\approx100\) 的误差。
 {: .zh }
 
-<strong>(a)</strong> À l'aide d'un développement limité à l'ordre \(1\), donner une valeur approchée de l'erreur \(\sqrt{10001}-100\).
+<strong>(a)</strong> À l'aide d'un développement limité à l'ordre 1, donner une valeur approchée de l'erreur \(\sqrt{10001}-100\).
 {: .fr-exo }
 
-<strong>(a)</strong> 利用一阶局部展开，给出误差 \(\sqrt{10001}-100\) 的近似值。
+<strong>(a)</strong> 利用一阶渐近展开，给出误差 \(\sqrt{10001}-100\) 的近似值。
 {: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On écrit
+    {: .fr-exo }
+
+    <strong>解.</strong> 写成
+    {: .zh }
+
+    \[
+    \sqrt{10001}=100\sqrt{1+\frac{1}{10000}}.
+    \]
+
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    \sqrt{1+u}=1+\frac u2+o(u).
+    \]
+
+    Avec \(u=\frac{1}{10000}\),
+    {: .fr-exo }
+
+    取 \(u=\frac{1}{10000}\)，
+    {: .zh }
+
+    \[
+    \sqrt{10001}=100\left(1+\frac{1}{20000}+\varepsilon\right)=100+\frac{1}{200}+\varepsilon
+    \]
+
+    avec \(\varepsilon\) très petit devant \(\frac{1}{100}\). Donc
+    {: .fr-exo }
+
+    其中 \(\varepsilon\) 远小于 \(\frac{1}{100}\)。故
+    {: .zh }
+
+    \[
+    \boxed{\sqrt{10001}-100\approx\frac{1}{200}=0.005.}
+    \]
 
 <strong>(b)</strong> En utilisant l'inégalité des accroissements finis, déterminer une majoration de l'erreur \(\sqrt{10001}-100\).
 {: .fr-exo }
@@ -309,167 +418,200 @@ Soit \(f:\mathbb R\to\mathbb R\) définie par \(\forall x\neq0\), \(f(x)=x^2\cos
 <strong>(b)</strong> 利用有限增量不等式，给出误差 \(\sqrt{10001}-100\) 的一个上界。
 {: .zh }
 
-<strong>2.</strong> Répondre aux mêmes questions pour les approximations \(\dfrac{1}{0{,}999^2}\approx1\) et \(\cos1\approx\dfrac12\).
+!!! sol ""
+
+    <strong>Solution.</strong> Soit \(g:x\mapsto\sqrt x\). La fonction \(g\) est continue sur \(\mathbb{R}_+\), dérivable sur \(\mathbb{R}^*\) et pour tout \(x>0\),
+    {: .fr-exo }
+
+    <strong>解.</strong> 令 \(g:x\mapsto\sqrt x\)。函数 \(g\) 在 \(\mathbb{R}_+\) 上连续，在 \(\mathbb{R}^*\) 上可导，且对任意 \(x>0\)，
+    {: .zh }
+
+    \[
+    g'(x)=\frac{1}{2\sqrt x},
+    \]
+
+    fonction décroissante. Donc pour tout \(x\in]10000,10001[\),
+    {: .fr-exo }
+
+    它是递减函数。因此对任意 \(x\in]10000,10001[\)，
+    {: .zh }
+
+    \[
+    |g'(x)|\leqslant\frac{1}{2\sqrt{10000}}=\frac{1}{200}.
+    \]
+
+    On applique l'inégalité des accroissements finis à \(g\) continue sur \([10000,10001]\) et dérivable sur \(]10000,10001[\)
+    {: .fr-exo }
+
+    对在 \([10000,10001]\) 上连续、在 \(]10000,10001[\) 上可导的 \(g\) 应用有限增量不等式：
+    {: .zh }
+
+    \[
+    |\sqrt{10001}-100|\leqslant\frac{1}{200}\times1=\frac{1}{200}.
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    因此，
+    {: .zh }
+
+    \[
+    \boxed{0\leqslant\sqrt{10001}-100\leqslant\frac{1}{200}=0.005.}
+    \]
+
+<strong>2.</strong> Répondre aux mêmes questions pour les approximations \(\dfrac{1}{0.999^2}\approx1\) et \(\cos1\approx\dfrac12\).
 {: .fr-exo }
 
-<strong>2.</strong> 对近似 \(\dfrac{1}{0{,}999^2}\approx1\) 与 \(\cos1\approx\dfrac12\) 回答同样的问题。
+对近似 \(\dfrac{1}{0.999^2}\approx1\) 与 \(\cos1\approx\dfrac12\) 回答同样的问题。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> (a) Posons \(f(x)=\sqrt x\) et \(a=10^4\), \(h=1\). Pour \(x>0\), \(f'(x)=\dfrac{1}{2\sqrt x}\), et le développement limité à l'ordre \(1\) en \(a\) s'écrit
+    <strong>Solution.</strong>
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> (a) 令 \(f(x)=\sqrt x\)，\(a=10^4\)，\(h=1\)。对 \(x>0\) 有 \(f'(x)=\dfrac{1}{2\sqrt x}\)，在 \(a\) 处的一阶局部展开为
+    <strong>解.</strong>
+    {: .zh }
+
+    <strong>Approximation \(\dfrac{1}{0.999^2}\approx1\).</strong> On pose \(g:x\mapsto x^{-2}\). Au voisinage de \(1\),
+    {: .fr-exo }
+
+    <strong>近似 \(\dfrac{1}{0.999^2}\approx1\)。</strong> 令 \(g:x\mapsto x^{-2}\)。在 \(1\) 附近，
     {: .zh }
 
     \[
-    f(a+h)=f(a)+f'(a)h+o(h).
+    g(1+h)=g(1)+g'(1)h+o(h)=1-2h+o(h).
     \]
 
-    Donc, avec \(a+h=10001\) et \(h=1\),
+    Donc avec \(h=-0,001\)
     {: .fr-exo }
 
-    故取 \(a+h=10001\)、\(h=1\) 得
+    故取 \(h=-0,001\)，
     {: .zh }
 
     \[
-    \sqrt{10001}=100+\frac{1}{2\sqrt{10000}}+o(1)
-    =100+\frac{1}{200}+o(1).
+    \boxed{\frac{1}{0.999^2}-1\approx0.002.}
     \]
 
-    L'erreur vaut donc approximativement
+    Pour la majoration, on applique l'inégalité des accroissements finis sur \([0,999,1]\). On a
     {: .fr-exo }
 
-    于是误差的近似值为
+    对上界，在 \([0,999,1]\) 上应用有限增量不等式。有
     {: .zh }
 
     \[
-    \boxed{\ \sqrt{10001}-100\approx\frac{1}{200}=5\cdot10^{-3}=0{,}005.\ }
+    g'(x)=-\frac{2}{x^3},\qquad|g'(x)|\leqslant\frac{2}{0.999^3}.
     \]
 
-    <strong>(b)</strong> La fonction \(f\) est continue sur \([10000,10001]\) et dérivable sur \(]10000,10001[\). De plus \(f''(x)=-\dfrac{1}{4x^{3/2}}<0\), donc \(f'\) est décroissante. L'inégalité des accroissements finis donne
+    Donc
     {: .fr-exo }
 
-    <strong>(b)</strong> \(f\) 在 \([10000,10001]\) 上连续、在 \(]10000,10001[\) 上可导。又 \(f''(x)=-\dfrac{1}{4x^{3/2}}<0\)，故 \(f'\) 递减。由有限增量不等式（inégalité des accroissements finis）得
+    故
     {: .zh }
 
     \[
-    \left|\sqrt{10001}-100\right|
-    =\left|f(10001)-f(10000)\right|
-    \leqslant\sup_{[10000,10001]}|f'|\cdot1
-    =f'(10000)=\frac{1}{200}.
+    \left|\frac{1}{0.999^2}-1\right|\leqslant\frac{2}{0.999^3}\times0.001.
     \]
 
-    Ainsi l'erreur est majorée par \(0{,}005\).
+    \[
+    \boxed{\left|\frac{1}{0.999^2}-1\right|\leqslant\frac{2}{0.999^3}\times10^{-3}.}
+    \]
+
+    <strong>Approximation \(\cos1\approx\dfrac12\).</strong> On se place autour de \(\frac{\pi}{3}\), car \(\cos\frac{\pi}{3}=\frac12\). Posons
     {: .fr-exo }
 
-    因此误差不超过 \(0{,}005\)。
-    {: .zh }
-
-    <strong>2.</strong> <em>Pour \(\dfrac{1}{0{,}999^2}\approx1\).</em> Posons \(f(x)=x^{-2}\), \(a=1\), \(h=-10^{-3}\). Alors \(f'(x)=-2x^{-3}\) et \(f'(1)=-2\).
-    {: .fr-exo }
-
-    <strong>2.</strong> <em>对 \(\dfrac{1}{0{,}999^2}\approx1\)。</em> 令 \(f(x)=x^{-2}\)，\(a=1\)，\(h=-10^{-3}\)，则 \(f'(x)=-2x^{-3}\)，\(f'(1)=-2\)。
-    {: .zh }
-
-    (a) Le développement limité à l'ordre \(1\) donne
-    {: .fr-exo }
-
-    (a) 一阶局部展开给出
+    <strong>近似 \(\cos1\approx\dfrac12\)。</strong> 在 \(\frac{\pi}{3}\) 附近展开，因为 \(\cos\frac{\pi}{3}=\frac12\)。令
     {: .zh }
 
     \[
-    f(1+h)=f(1)+f'(1)h+o(h)=1+2\cdot10^{-3}+o(10^{-3}),
+    h=1-\frac{\pi}{3}\approx5\cdot10^{-2}.
     \]
 
-    d'où l'erreur approchée
+    Alors
     {: .fr-exo }
 
-    由此得到误差近似值
+    则
     {: .zh }
 
     \[
-    \boxed{\ \frac{1}{0{,}999^2}-1\approx2\cdot10^{-3}=0{,}002.\ }
+    \cos1=\cos\left(\frac{\pi}{3}+h\right)=\cos\frac{\pi}{3}-\sin\frac{\pi}{3}\,h+o(h)
+    =\frac12-\frac{\sqrt3}{2}\left(1-\frac{\pi}{3}\right)+o\left(1-\frac{\pi}{3}\right).
     \]
 
-    <strong>(b)</strong> Sur \([0{,}999,1]\), on a \(|f'(x)|=\dfrac{2}{x^3}\leqslant\dfrac{2}{0{,}999^3}\). L'inégalité des accroissements finis donne donc
+    Donc
     {: .fr-exo }
 
-    <strong>(b)</strong> 在 \([0{,}999,1]\) 上，\(|f'(x)|=\dfrac{2}{x^3}\leqslant\dfrac{2}{0{,}999^3}\)。由有限增量不等式得
+    故
     {: .zh }
 
     \[
-    \left|\frac{1}{0{,}999^2}-1\right|
-    \leqslant\frac{2}{0{,}999^3}\cdot10^{-3}
-    \approx2{,}01\cdot10^{-3}.
+    \boxed{\cos1-\frac12\approx-\frac{\sqrt3}{2}\left(1-\frac{\pi}{3}\right)=\frac{\sqrt3}{2}\left(\frac{\pi}{3}-1\right)\approx4\cdot10^{-2}.}
     \]
 
-    <em>Pour \(\cos1\approx\dfrac12\).</em> Posons \(f(x)=\cos x\) et \(a=\dfrac{\pi}{3}\) (car \(\cos\dfrac{\pi}{3}=\dfrac12\)), de sorte que \(1=a+h\) avec \(h=1-\dfrac{\pi}{3}\).
+    Pour la majoration, l'inégalité des accroissements finis sur l'intervalle \(\left[1,\frac{\pi}{3}\right]\) donne
     {: .fr-exo }
 
-    <em>对 \(\cos1\approx\dfrac12\)。</em> 令 \(f(x)=\cos x\)，\(a=\dfrac{\pi}{3}\)（因 \(\cos\dfrac{\pi}{3}=\dfrac12\)），于是 \(1=a+h\)，其中 \(h=1-\dfrac{\pi}{3}\)。
-    {: .zh }
-
-    (a) Le développement limité à l'ordre \(1\) en \(\dfrac{\pi}{3}\) donne
-    {: .fr-exo }
-
-    (a) 在 \(\dfrac{\pi}{3}\) 处的一阶局部展开给出
+    对上界，在区间 \(\left[1,\frac{\pi}{3}\right]\) 上应用有限增量不等式得
     {: .zh }
 
     \[
-    \cos\left(\frac{\pi}{3}+h\right)
-    =\frac12-\sin\frac{\pi}{3}\,h+o(h),
+    \left|\cos1-\cos\frac{\pi}{3}\right|\leqslant\sup_{[1,\pi/3]}|\sin x|\times\left|1-\frac{\pi}{3}\right|.
     \]
 
-    d'où l'erreur approchée
+    Sur \(\left[1,\frac{\pi}{3}\right]\), \(\sin\) est croissante et positive, donc son maximum vaut \(\sin\frac{\pi}{3}=\frac{\sqrt3}{2}\). Ainsi,
     {: .fr-exo }
 
-    由此得到误差近似值
+    在 \(\left[1,\frac{\pi}{3}\right]\) 上，\(\sin\) 递增且为正，故其最大值为 \(\sin\frac{\pi}{3}=\frac{\sqrt3}{2}\)。因此，
     {: .zh }
 
     \[
-    \boxed{\ \cos1-\frac12\approx
-    -\frac{\sqrt3}{2}\left(1-\frac{\pi}{3}\right)
-    =\frac{\sqrt3}{2}\left(\frac{\pi}{3}-1\right)
-    \approx4{,}09\cdot10^{-2}.\ }
+    \boxed{\left|\cos1-\frac12\right|\leqslant\frac{\sqrt3}{2}\left(\frac{\pi}{3}-1\right).}
     \]
-
-    <strong>(b)</strong> L'intervalle d'extrémités \(1\) et \(\dfrac{\pi}{3}\) est contenu dans \([0,\dfrac{\pi}{2}]\), où \(|\sin x|\leqslant\sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}\) (la fonction sinus est croissante sur cet intervalle). L'inégalité des accroissements finis donne donc
-    {: .fr-exo }
-
-    <strong>(b)</strong> 以 \(1\) 与 \(\dfrac{\pi}{3}\) 为端点的区间包含于 \([0,\dfrac{\pi}{2}]\)，在其上 \(|\sin x|\leqslant\sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}\)（\(\sin\) 在此区间上递增）。由有限增量不等式得
-    {: .zh }
-
-    \[
-    \left|\cos1-\frac12\right|
-    \leqslant\frac{\sqrt3}{2}\left(\frac{\pi}{3}-1\right)
-    \approx4{,}09\cdot10^{-2}.
-    \]
-
-    <p class="cqfd">∎</p>
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
 <p class="exo-type">Accroissements finis　有限增量</p>
 
-Soit \(a<b\) et \(f:[a,b]\to\mathbb R\) continue sur \([a,b]\) et deux fois dérivable sur \(]a,b[\) telle que \(\forall x\in\,]a,b[\), \(f''(x)>0\).
+Soit \(a<b\) et \(f:[a,b]\to\mathbb{R}\) continue sur \([a,b]\) et deux fois dérivable sur \(]a,b[\) telle que \(\forall x\in]a,b[\), \(f''(x)>0\).
 {: .fr-exo }
 
-设 \(a<b\)，\(f:[a,b]\to\mathbb R\) 在 \([a,b]\) 上连续、在 \(]a,b[\) 上二阶可导，且 \(\forall x\in\,]a,b[\)，\(f''(x)>0\)。
+设 \(a<b\)，\(f:[a,b]\to\mathbb{R}\) 在 \([a,b]\) 上连续、在 \(]a,b[\) 上二阶可导，且 \(\forall x\in]a,b[\)，\(f''(x)>0\)。
 {: .zh }
 
 <strong>1.</strong> Soit \(c=\dfrac{a+b}{2}\).
 {: .fr-exo }
 
-<strong>1.</strong> 设 \(c=\dfrac{a+b}{2}\)。
+令 \(c=\dfrac{a+b}{2}\)。
 {: .zh }
 
-<strong>(a)</strong> Montrer qu'il existe \(\alpha\in\,]a,c[\) tel que \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\), et \(\beta\in\,]c,b[\) tel que \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\).
+<strong>(a)</strong> Montrer qu'il existe \(\alpha\in]a,c[\) tel que \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\), et \(\beta\in]c,b[\) tel que \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\).
 {: .fr-exo }
 
-<strong>(a)</strong> 证明存在 \(\alpha\in\,]a,c[\) 使 \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\)，并存在 \(\beta\in\,]c,b[\) 使 \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\)。
+<strong>(a)</strong> 证明存在 \(\alpha\in]a,c[\) 使 \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\)，以及 \(\beta\in]c,b[\) 使 \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\)。
 {: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> La fonction \(f\) est continue sur \([a,c]\) et dérivable sur \(]a,c[\). Par le théorème des accroissements finis, il existe \(\alpha\in]a,c[\) tel que
+    {: .fr-exo }
+
+    <strong>解.</strong> 函数 \(f\) 在 \([a,c]\) 上连续、在 \(]a,c[\) 上可导。由有限增量定理（拉格朗日中值定理），存在 \(\alpha\in]a,c[\) 使
+    {: .zh }
+
+    \[
+    f'(\alpha)=\frac{f(c)-f(a)}{c-a}.
+    \]
+
+    De même, sur \([c,b]\), il existe \(\beta\in]c,b[\) tel que
+    {: .fr-exo }
+
+    同理，在 \([c,b]\) 上存在 \(\beta\in]c,b[\) 使
+    {: .zh }
+
+    \[
+    f'(\beta)=\frac{f(b)-f(c)}{b-c}.
+    \]
 
 <strong>(b)</strong> En déduire que \(f\left(\dfrac{a+b}{2}\right)<\dfrac{f(a)+f(b)}{2}\).
 {: .fr-exo }
@@ -477,10 +619,62 @@ Soit \(a<b\) et \(f:[a,b]\to\mathbb R\) continue sur \([a,b]\) et deux fois dér
 <strong>(b)</strong> 由此推出 \(f\left(\dfrac{a+b}{2}\right)<\dfrac{f(a)+f(b)}{2}\)。
 {: .zh }
 
-<strong>2.</strong> Soit \(\lambda\in\,]0,1[\). En raisonnant comme à la question \(1\), montrer que
+!!! sol ""
+
+    <strong>Solution.</strong> Comme \(f''>0\), la fonction \(f'\) est strictement croissante sur \(]a,b[\). Or \(\alpha<c<\beta\), donc
+    {: .fr-exo }
+
+    <strong>解.</strong> 由于 \(f''>0\)，函数 \(f'\) 在 \(]a,b[\) 上严格递增。又 \(\alpha<c<\beta\)，故
+    {: .zh }
+
+    \[
+    f'(\alpha)<f'(\beta).
+    \]
+
+    En utilisant les expressions de la question précédente,
+    {: .fr-exo }
+
+    利用上一问的表达式，
+    {: .zh }
+
+    \[
+    \frac{f(c)-f(a)}{c-a}<\frac{f(b)-f(c)}{b-c}.
+    \]
+
+    Or \(c-a=b-c=\frac{b-a}{2}\). Donc
+    {: .fr-exo }
+
+    而 \(c-a=b-c=\frac{b-a}{2}\)。故
+    {: .zh }
+
+    \[
+    f(c)-f(a)<f(b)-f(c),
+    \]
+
+    c'est-à-dire
+    {: .fr-exo }
+
+    即
+    {: .zh }
+
+    \[
+    2f(c)<f(a)+f(b).
+    \]
+
+    Comme \(c=\frac{a+b}{2}\), on obtient
+    {: .fr-exo }
+
+    由于 \(c=\frac{a+b}{2}\)，得
+    {: .zh }
+
+    \[
+    \boxed{f\left(\frac{a+b}{2}\right)<\frac{f(a)+f(b)}{2}.}
+    \]
+
+<strong>2.</strong> Soit \(\lambda\in]0,1[\). En raisonnant comme à la question 1, montrer que
 {: .fr-exo }
 
-<strong>2.</strong> 设 \(\lambda\in\,]0,1[\)。仿照第 1 问的推理，证明
+设 \(\lambda\in]0,1[\)。仿照第 1 问，证明
 {: .zh }
 
 \[
@@ -489,161 +683,230 @@ f(\lambda a+(1-\lambda)b)<\lambda f(a)+(1-\lambda)f(b).
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> (a) La fonction \(f\) est continue sur \([a,c]\) et dérivable sur \(]a,c[\). D'après l'égalité des accroissements finis (théorème des accroissements finis sous forme d'égalité), il existe \(\alpha\in\,]a,c[\) tel que \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\).
+    <strong>Solution.</strong> Posons
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> (a) \(f\) 在 \([a,c]\) 上连续、在 \(]a,c[\) 上可导。由有限增量等式（égalité des accroissements finis，即拉格朗日中值定理），存在 \(\alpha\in\,]a,c[\) 使 \(f'(\alpha)=\dfrac{f(c)-f(a)}{c-a}\)。
-    {: .zh }
-
-    De même, \(f\) est continue sur \([c,b]\) et dérivable sur \(]c,b[\) : il existe \(\beta\in\,]c,b[\) tel que \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\).
-    {: .fr-exo }
-
-    同样，\(f\) 在 \([c,b]\) 上连续、在 \(]c,b[\) 上可导：存在 \(\beta\in\,]c,b[\) 使 \(f'(\beta)=\dfrac{f(b)-f(c)}{b-c}\)。
-    {: .zh }
-
-    <strong>(b)</strong> Comme \(f''>0\) sur \(]a,b[\), la fonction \(f'\) est <strong>strictement croissante</strong> sur \(]a,b[\). Or \(\alpha<c<\beta\), donc \(\alpha<\beta\) et
-    {: .fr-exo }
-
-    <strong>(b)</strong> 由于在 \(]a,b[\) 上 \(f''>0\)，函数 \(f'\) 在 \(]a,b[\) 上<strong>严格递增</strong>。而 \(\alpha<c<\beta\)，故 \(\alpha<\beta\)，从而
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    f'(\alpha)<f'(\beta),
-    \qquad\text{c'est-à-dire}\qquad
+    c=\lambda a+(1-\lambda)b.
+    \]
+
+    Alors \(a<c<b\). Par le théorème des accroissements finis, il existe \(\alpha\in]a,c[\) et \(\beta\in]c,b[\) tels que
+    {: .fr-exo }
+
+    则 \(a<c<b\)。由有限增量定理，存在 \(\alpha\in]a,c[\) 与 \(\beta\in]c,b[\) 使
+    {: .zh }
+
+    \[
+    f'(\alpha)=\frac{f(c)-f(a)}{c-a},\qquad f'(\beta)=\frac{f(b)-f(c)}{b-c}.
+    \]
+
+    Comme \(f'\) est strictement croissante et \(\alpha<c<\beta\), on a \(f'(\alpha)<f'(\beta)\). Donc
+    {: .fr-exo }
+
+    由于 \(f'\) 严格递增且 \(\alpha<c<\beta\)，有 \(f'(\alpha)<f'(\beta)\)。故
+    {: .zh }
+
+    \[
     \frac{f(c)-f(a)}{c-a}<\frac{f(b)-f(c)}{b-c}.
     \]
 
-    Comme \(c-a=b-c=\dfrac{b-a}{2}>0\), on en déduit \(f(c)-f(a)<f(b)-f(c)\), puis \(2f(c)<f(a)+f(b)\), c'est-à-dire
+    Or
     {: .fr-exo }
 
-    因 \(c-a=b-c=\dfrac{b-a}{2}>0\)，由此推出 \(f(c)-f(a)<f(b)-f(c)\)，进而 \(2f(c)<f(a)+f(b)\)，即
+    而
     {: .zh }
 
     \[
-    \boxed{\ f\left(\frac{a+b}{2}\right)<\frac{f(a)+f(b)}{2}.\ }
+    c-a=(1-\lambda)(b-a),\qquad b-c=\lambda(b-a).
     \]
 
-    <strong>2.</strong> Soit \(\lambda\in\,]0,1[\) et \(c=\lambda a+(1-\lambda)b\). Alors \(c-a=(1-\lambda)(b-a)>0\) et \(b-c=\lambda(b-a)>0\). L'égalité des accroissements finis sur \([a,c]\) et sur \([c,b]\) fournit \(\alpha\in\,]a,c[\) et \(\beta\in\,]c,b[\) tels que
+    En multipliant par les dénominateurs positifs, on obtient
     {: .fr-exo }
 
-    <strong>2.</strong> 设 \(\lambda\in\,]0,1[\)，\(c=\lambda a+(1-\lambda)b\)。则 \(c-a=(1-\lambda)(b-a)>0\)，\(b-c=\lambda(b-a)>0\)。在 \([a,c]\) 与 \([c,b]\) 上分别使用有限增量等式，得到 \(\alpha\in\,]a,c[\) 与 \(\beta\in\,]c,b[\) 使
+    乘以正的分母，得
     {: .zh }
 
     \[
-    f'(\alpha)=\frac{f(c)-f(a)}{c-a},
-    \qquad
-    f'(\beta)=\frac{f(b)-f(c)}{b-c}.
+    \lambda(f(c)-f(a))<(1-\lambda)(f(b)-f(c)).
     \]
 
-    Comme \(f'\) est strictement croissante et \(\alpha<\beta\), on a \(f'(\alpha)<f'(\beta)\), soit
+    En développant,
     {: .fr-exo }
 
-    由于 \(f'\) 严格递增且 \(\alpha<\beta\)，有 \(f'(\alpha)<f'(\beta)\)，即
+    展开得
     {: .zh }
 
     \[
-    \frac{f(c)-f(a)}{(1-\lambda)(b-a)}
-    <\frac{f(b)-f(c)}{\lambda(b-a)}.
+    \lambda f(c)-\lambda f(a)<(1-\lambda)f(b)-(1-\lambda)f(c).
     \]
 
-    En multipliant par \(\lambda(1-\lambda)(b-a)>0\), il vient \(\lambda\bigl(f(c)-f(a)\bigr)<(1-\lambda)\bigl(f(b)-f(c)\bigr)\). En développant et en regroupant les termes en \(f(c)\), on obtient \([\lambda+(1-\lambda)]f(c)<\lambda f(a)+(1-\lambda)f(b)\), c'est-à-dire
+    En regroupant les termes en \(f(c)\),
     {: .fr-exo }
 
-    两边乘以 \(\lambda(1-\lambda)(b-a)>0\)，得 \(\lambda\bigl(f(c)-f(a)\bigr)<(1-\lambda)\bigl(f(b)-f(c)\bigr)\)。展开并合并含 \(f(c)\) 的项，得 \([\lambda+(1-\lambda)]f(c)<\lambda f(a)+(1-\lambda)f(b)\)，即
+    合并含 \(f(c)\) 的项，
+    {: .zh }
+
+    \[
+    (\lambda+(1-\lambda))f(c)<\lambda f(a)+(1-\lambda)f(b).
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    因此，
     {: .zh }
 
     \[
     \boxed{f(\lambda a+(1-\lambda)b)<\lambda f(a)+(1-\lambda)f(b).}
     \]
 
-    On a ainsi démontré que \(f\) est <strong>strictement convexe</strong> sur \([a,b]\).
-    {: .fr-exo }
-
-    这样便证明了 \(f\) 在 \([a,b]\) 上<strong>严格凸</strong>。
-    {: .zh }
-
-    <p class="cqfd">∎</p>
-
 ### Exercice 5 <span class="heading-zh">练习 5</span>
 
 <p class="exo-type">Racines de dérivée de polynôme　多项式导数的根</p>
 
-Soit \(n\in\mathbb N^*\). Soit \(P\in\mathbb R_n[X]\) avec \(n\) racines réelles distinctes deux à deux.
+Soit \(n\in\mathbb{N}^*\). Soit \(P\in\mathbb{R}_n[X]\) avec \(n\) racines réelles distinctes deux à deux.
 {: .fr-exo }
 
-设 \(n\in\mathbb N^*\)。设 \(P\in\mathbb R_n[X]\) 有 \(n\) 个两两互异的实根。
+设 \(n\in\mathbb{N}^*\)，\(P\in\mathbb{R}_n[X]\) 有 \(n\) 个两两互异的实根。
 {: .zh }
 
 <strong>1.</strong> Montrer que \(P'\) possède \((n-1)\) racines réelles distinctes.
 {: .fr-exo }
 
-<strong>1.</strong> 证明 \(P'\) 有 \((n-1)\) 个互异实根。
-{: .zh }
-
-<strong>2.</strong> En déduire que \(P^2+1\) n'a que des racines simples dans \(\mathbb C\).
-{: .fr-exo }
-
-<strong>2.</strong> 由此推出 \(P^2+1\) 在 \(\mathbb C\) 中只有单根。
+证明 \(P'\) 有 \((n-1)\) 个互异的实根。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Notons \(r_1<r_2<\cdots<r_n\) les \(n\) racines réelles distinctes de \(P\). Pour chaque \(i\in\{1,\dots,n-1\}\), \(P\) est continue sur \([r_i,r_{i+1}]\), dérivable sur \(]r_i,r_{i+1}[\) et \(P(r_i)=P(r_{i+1})=0\). D'après le <strong>théorème de Rolle</strong>, il existe \(c_i\in\,]r_i,r_{i+1}[\) tel que \(P'(c_i)=0\).
+    <strong>Solution.</strong> Notons
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 记 \(r_1<r_2<\cdots<r_n\) 为 \(P\) 的 \(n\) 个互异实根。对每个 \(i\in\{1,\dots,n-1\}\)，\(P\) 在 \([r_i,r_{i+1}]\) 上连续、在 \(]r_i,r_{i+1}[\) 上可导，且 \(P(r_i)=P(r_{i+1})=0\)。由<strong>罗尔定理</strong>（théorème de Rolle），存在 \(c_i\in\,]r_i,r_{i+1}[\) 使 \(P'(c_i)=0\)。
-    {: .zh }
-
-    Les intervalles \(]r_i,r_{i+1}[\) sont deux à deux disjoints, donc \(c_1<c_2<\cdots<c_{n-1}\) sont distincts. Ainsi \(P'\) possède au moins \(n-1\) racines réelles distinctes. Comme \(\deg P'=n-1\), ce sont exactement ses racines, et elles sont simples.
-    {: .fr-exo }
-
-    区间 \(]r_i,r_{i+1}[\) 两两不交，故 \(c_1<c_2<\cdots<c_{n-1}\) 互不相同。于是 \(P'\) 至少有 \(n-1\) 个互异实根。由于 \(\deg P'=n-1\)，这些恰好是 \(P'\) 的全部根，且都是单根。
-    {: .zh }
-
-    <strong>2.</strong> Soit \(z\in\mathbb C\) une racine multiple de \(P^2+1\). Alors
-    {: .fr-exo }
-
-    <strong>2.</strong> 设 \(z\in\mathbb C\) 是 \(P^2+1\) 的一个重根。则
+    <strong>解.</strong> 记
     {: .zh }
 
     \[
-    (P^2+1)(z)=0
-    \qquad\text{et}\qquad
-    (P^2+1)'(z)=2P(z)P'(z)=0.
+    x_1<x_2<\dots<x_n
     \]
 
-    La première égalité donne \(P(z)^2=-1\), donc \(P(z)\neq0\) ; par suite \(P'(z)=0\). D'après la question \(1\), les racines de \(P'\) sont exactement les \(n-1\) réels \(c_i\) ; donc \(z\in\mathbb R\). Mais alors \(P(z)\in\mathbb R\) et \(P(z)^2=-1\), ce qui est impossible.
+    les \(n\) racines réelles distinctes de \(P\). Sur chaque intervalle \([x_k,x_{k+1}]\), la fonction \(P\) est continue, dérivable sur \(]x_k,x_{k+1}[\), et vérifie
     {: .fr-exo }
 
-    第一式给出 \(P(z)^2=-1\)，故 \(P(z)\neq0\)；从而 \(P'(z)=0\)。由第 1 问，\(P'\) 的根恰好是 \(n-1\) 个实数 \(c_i\)，所以 \(z\in\mathbb R\)。但此时 \(P(z)\in\mathbb R\)，而 \(P(z)^2=-1\)，矛盾。
+    为 \(P\) 的 \(n\) 个互异实根。在每个区间 \([x_k,x_{k+1}]\) 上，函数 \(P\) 连续、在 \(]x_k,x_{k+1}[\) 上可导，且满足
     {: .zh }
 
-    Ainsi \(P^2+1\) n'a aucune racine multiple : toutes ses racines sont simples dans \(\mathbb C\) (il y en a \(2n\), comptées avec multiplicité, d'après le théorème de d'Alembert-Gauss).
+    \[
+    P(x_k)=P(x_{k+1})=0.
+    \]
+
+    D'après le théorème de Rolle, il existe \(c_k\in]x_k,x_{k+1}[\) tel que
     {: .fr-exo }
 
-    于是 \(P^2+1\) 没有重根：它在 \(\mathbb C\) 中的所有根都是单根（由达朗贝尔–高斯定理，计重数共有 \(2n\) 个根）。
+    由罗尔定理，存在 \(c_k\in]x_k,x_{k+1}[\) 使
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    P'(c_k)=0.
+    \]
+
+    Les intervalles \(]x_k,x_{k+1}[\) sont disjoints, donc les \(c_k\) sont deux à deux distincts. On obtient ainsi \(n-1\) racines réelles distinctes de \(P'\).
+    {: .fr-exo }
+
+    区间 \(]x_k,x_{k+1}[\) 互不相交，故各 \(c_k\) 两两互异。于是得到 \(P'\) 的 \(n-1\) 个互异实根。
+    {: .zh }
+
+    Comme \(\deg P=n\), on a \(\deg P'=n-1\). Le polynôme \(P'\) possède donc exactement \(n-1\) racines réelles distinctes, et toutes ses racines sont réelles.
+    {: .fr-exo }
+
+    由于 \(\deg P=n\)，有 \(\deg P'=n-1\)。因此多项式 \(P'\) 恰有 \(n-1\) 个互异实根，且它的全部根都是实数。
+    {: .zh }
+
+    \[
+    \boxed{P'\ \text{possède } n-1\ \text{racines réelles distinctes.}}
+    \]
+
+<strong>2.</strong> En déduire que \(P^2+1\) n'a que des racines simples dans \(\mathbb{C}\).
+{: .fr-exo }
+
+由此推出 \(P^2+1\) 在 \(\mathbb{C}\) 中只有单根。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Supposons que \(z\in\mathbb{C}\) soit une racine multiple de \(P^2+1\). Alors
+    {: .fr-exo }
+
+    <strong>解.</strong> 假设 \(z\in\mathbb{C}\) 是 \(P^2+1\) 的重根。则
+    {: .zh }
+
+    \[
+    (P^2+1)(z)=0\qquad\text{et}\qquad(P^2+1)'(z)=0.
+    \]
+
+    La première égalité donne
+    {: .fr-exo }
+
+    第一个等式给出
+    {: .zh }
+
+    \[
+    P(z)^2+1=0,
+    \]
+
+    donc \(P(z)=\pm i\), et en particulier \(P(z)\neq0\). La seconde égalité donne
+    {: .fr-exo }
+
+    故 \(P(z)=\pm i\)，特别地 \(P(z)\neq0\)。第二个等式给出
+    {: .zh }
+
+    \[
+    2P(z)P'(z)=0.
+    \]
+
+    Comme \(P(z)\neq0\), on en déduit \(P'(z)=0\).
+    {: .fr-exo }
+
+    由于 \(P(z)\neq0\)，推出 \(P'(z)=0\)。
+    {: .zh }
+
+    Or, d'après la question précédente, \(P'\) est de degré \(n-1\) et possède \(n-1\) racines réelles distinctes. Toutes ses racines sont donc réelles. Ainsi \(z\in\mathbb{R}\).
+    {: .fr-exo }
+
+    而由上一问，\(P'\) 的次数为 \(n-1\) 且有 \(n-1\) 个互异实根，故它的全部根都是实数。于是 \(z\in\mathbb{R}\)。
+    {: .zh }
+
+    Mais si \(z\in\mathbb{R}\), alors \(P(z)\in\mathbb{R}\), ce qui contredit \(P(z)=\pm i\). Il n'existe donc pas de racine multiple. Toutes les racines de \(P^2+1\) dans \(\mathbb{C}\) sont simples.
+    {: .fr-exo }
+
+    但若 \(z\in\mathbb{R}\)，则 \(P(z)\in\mathbb{R}\)，这与 \(P(z)=\pm i\) 矛盾。因此不存在重根，\(P^2+1\) 在 \(\mathbb{C}\) 中的所有根都是单根。
+    {: .zh }
+
+    \[
+    \boxed{P^2+1\ \text{n'a que des racines simples dans}\ \mathbb{C}.}
+    \]
 
 !!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span>"
 
-    - <strong>dérivabilité en un point</strong>：在某点可导
+    - <strong>dérivabilité en \(0\)</strong>：在 \(0\) 处的可导性
     - <strong>taux d'accroissement</strong>：差商（增量比）
-    - <strong>dérivée à droite / à gauche</strong>：右导数 / 左导数
-    - <strong>développement limité (DL)</strong>：局部展开式（泰勒展开）
+    - <strong>limite à droite / à gauche</strong>：右极限 / 左极限
+    - <strong>développement limité (DL)</strong>：渐近展开
+    - <strong>rationaliser</strong>：有理化
+    - <strong>parité de \(n\)</strong>：\(n\) 的奇偶性
+    - <strong>fonction bornée</strong>：有界函数
+    - <strong>théorème de limite par encadrement</strong>：夹逼极限定理
     - <strong>inégalité des accroissements finis (IAF)</strong>：有限增量不等式
-    - <strong>égalité des accroissements finis (EAF)</strong>：有限增量等式（拉格朗日中值定理）
-    - <strong>théorème de Rolle</strong>：罗尔定理
-    - <strong>fonction deux fois dérivable</strong>：二阶可导函数
-    - <strong>racine simple / racine multiple</strong>：单根 / 重根
-    - <strong>racines réelles distinctes deux à deux</strong>：两两互异的实根
-    - <strong>majoration de l'erreur</strong>：误差上界
+    - <strong>majoration</strong>：上界估计
     - <strong>valeur approchée</strong>：近似值
+    - <strong>théorème des accroissements finis (TAF)</strong>：有限增量定理（拉格朗日中值定理）
     - <strong>strictement croissante</strong>：严格递增
-    - <strong>strictement convexe</strong>：严格凸
-    - <strong>en déduire</strong>：由此推出
-    - <strong>conclure</strong>：得出结论
+    - <strong>deux fois dérivable</strong>：二阶可导
+    - <strong>théorème de Rolle</strong>：罗尔定理
+    - <strong>racine multiple / racine simple</strong>：重根 / 单根
+    - <strong>degré d'un polynôme</strong>：多项式的次数
+    - <strong>on en déduit</strong>：由此推出
 
 ## Exercices supplémentaires <span class="heading-zh">补充练习</span>
 
@@ -651,235 +914,462 @@ Soit \(n\in\mathbb N^*\). Soit \(P\in\mathbb R_n[X]\) avec \(n\) racines réelle
 
 <p class="exo-type">Convergence de suite　数列的收敛</p>
 
-On considère la suite \((u_n)\) définie par \(u_0=0\) et la relation de récurrence \(\forall n\in\mathbb N\), \(u_{n+1}=\cos(u_n)\).
+On considère la suite \((u_n)\) définie par \(u_0=0\) et la relation de récurrence \(\forall n\in\mathbb{N}\), \(u_{n+1}=\cos(u_n)\).
 {: .fr-exo }
 
-考虑由 \(u_0=0\) 及递推关系 \(\forall n\in\mathbb N\)，\(u_{n+1}=\cos(u_n)\) 定义的数列 \((u_n)\)。
+考虑由 \(u_0=0\) 及递推关系 \(\forall n\in\mathbb{N}, u_{n+1}=\cos(u_n)\) 定义的数列 \((u_n)\)。
 {: .zh }
 
-<strong>1.</strong> Montrer que \(\forall n\in\mathbb N\), \(u_n\in[0,1]\).
+<strong>1.</strong> Montrer que \(\forall n\in\mathbb{N}\), \(u_n\in[0,1]\).
 {: .fr-exo }
 
-<strong>1.</strong> 证明 \(\forall n\in\mathbb N\)，\(u_n\in[0,1]\)。
-{: .zh }
-
-<strong>2.</strong> Montrer que l'équation \(\cos x=x\) d'inconnue \(x\in\mathbb R\) admet une unique solution notée \(\alpha\) et que \(\alpha\in[0,1]\).
-{: .fr-exo }
-
-<strong>2.</strong> 证明方程 \(\cos x=x\)（未知量 \(x\in\mathbb R\)）有唯一解，记为 \(\alpha\)，且 \(\alpha\in[0,1]\)。
-{: .zh }
-
-<strong>3.</strong> Montrer que \(\forall n\in\mathbb N\), \(|u_{n+1}-\alpha|\leqslant\sin(1)|u_n-\alpha|\).
-{: .fr-exo }
-
-<strong>3.</strong> 证明 \(\forall n\in\mathbb N\)，\(|u_{n+1}-\alpha|\leqslant\sin(1)|u_n-\alpha|\)。
-{: .zh }
-
-<strong>4.</strong> En déduire que \((u_n)\) converge exponentiellement vers \(\alpha\).
-{: .fr-exo }
-
-<strong>4.</strong> 由此推出 \((u_n)\) 指数收敛于 \(\alpha\)。
+证明 \(\forall n\in\mathbb{N}, u_n\in[0,1]\)。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Montrons par récurrence que \(u_n\in[0,1]\). <em>Initialisation :</em> \(u_0=0\in[0,1]\). <em>Hérédité :</em> supposons \(u_n\in[0,1]\). La fonction \(\cos\) est décroissante sur \([0,1]\) (car \(1<\frac{\pi}{2}\)), donc
+    <strong>Solution.</strong> On procède par récurrence.
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 用归纳法证明 \(u_n\in[0,1]\)。<em>初始：</em>\(u_0=0\in[0,1]\)。<em>递推：</em>设 \(u_n\in[0,1]\)。函数 \(\cos\) 在 \([0,1]\) 上递减（因 \(1<\frac{\pi}{2}\)），故
+    <strong>解.</strong> 用数学归纳法。
+    {: .zh }
+
+    <strong>Initialisation :</strong> On a \(u_0=0\in[0,1]\).
+    {: .fr-exo }
+
+    <strong>初始：</strong> \(u_0=0\in[0,1]\)。
+    {: .zh }
+
+    <strong>Hérédité :</strong> Supposons \(u_n\in[0,1]\). La fonction \(\cos\) est décroissante sur \([0,1]\). Donc
+    {: .fr-exo }
+
+    <strong>归纳：</strong> 设 \(u_n\in[0,1]\)。函数 \(\cos\) 在 \([0,1]\) 上递减。故
     {: .zh }
 
     \[
-    \cos(1)\leqslant\cos(u_n)\leqslant\cos(0)=1 .
+    \cos(1)\leqslant\cos(u_n)\leqslant\cos(0)=1.
     \]
 
-    Comme \(\cos(1)>0\), on a \(u_{n+1}=\cos(u_n)\in[\cos1,1]\subset[0,1]\). La propriété est donc vraie pour tout \(n\in\mathbb N\).
+    Comme \(\cos(1)>0\), on a bien
     {: .fr-exo }
 
-    由于 \(\cos(1)>0\)，有 \(u_{n+1}=\cos(u_n)\in[\cos1,1]\subset[0,1]\)。故该性质对一切 \(n\in\mathbb N\) 成立。
-    {: .zh }
-
-    <strong>2.</strong> Posons \(g(x)=\cos x-x\), continue sur \(\mathbb R\). On a \(g(0)=1>0\) et \(g(1)=\cos1-1<0\). Par le <strong>théorème des valeurs intermédiaires</strong>, il existe \(\alpha\in\,]0,1[\) tel que \(g(\alpha)=0\).
-    {: .fr-exo }
-
-    <strong>2.</strong> 令 \(g(x)=\cos x-x\)，它在 \(\mathbb R\) 上连续。有 \(g(0)=1>0\)，\(g(1)=\cos1-1<0\)。由<strong>介值定理</strong>（théorème des valeurs intermédiaires），存在 \(\alpha\in\,]0,1[\) 使 \(g(\alpha)=0\)。
-    {: .zh }
-
-    <em>Unicité.</em> Pour tout \(x\in\mathbb R\), \(g'(x)=-\sin x-1\leqslant0\), et \(g'\) ne s'annule qu'en des points isolés \(x=-\frac{\pi}{2}+2k\pi\) (\(k\in\mathbb Z\)). La fonction \(g\) est donc strictement décroissante sur \(\mathbb R\) : elle s'annule au plus une fois. La solution \(\alpha\) est donc unique, et \(\alpha\in\,]0,1[\).
-    {: .fr-exo }
-
-    <em>唯一性。</em> 对一切 \(x\in\mathbb R\)，\(g'(x)=-\sin x-1\leqslant0\)，且 \(g'\) 只在孤立点 \(x=-\frac{\pi}{2}+2k\pi\)（\(k\in\mathbb Z\)）处为零。因此 \(g\) 在 \(\mathbb R\) 上严格递减：至多有一个零点。故解 \(\alpha\) 唯一，且 \(\alpha\in\,]0,1[\)。
-    {: .zh }
-
-    <strong>3.</strong> Soit \(n\in\mathbb N\). Les nombres \(u_n\) et \(\alpha\) appartiennent à \([0,1]\). Par l'inégalité des accroissements finis appliquée à \(\cos\) sur l'intervalle d'extrémités \(u_n\) et \(\alpha\), il existe \(\xi\) entre \(u_n\) et \(\alpha\) tel que
-    {: .fr-exo }
-
-    <strong>3.</strong> 设 \(n\in\mathbb N\)。数 \(u_n\) 与 \(\alpha\) 都属于 \([0,1]\)。在以 \(u_n\) 与 \(\alpha\) 为端点的区间上对 \(\cos\) 应用有限增量不等式，存在介于 \(u_n\) 与 \(\alpha\) 之间的 \(\xi\) 使得
+    由于 \(\cos(1)>0\)，确有
     {: .zh }
 
     \[
-    |u_{n+1}-\alpha|
-    =|\cos(u_n)-\cos\alpha|
-    =|\sin\xi|\,|u_n-\alpha| .
+    u_{n+1}=\cos(u_n)\in[0,1].
     \]
 
-    Or \(\xi\in[0,1]\) et \(\sin\) est croissante sur \([0,1]\subset[0,\frac{\pi}{2}]\), donc \(|\sin\xi|\leqslant\sin(1)\). D'où
+    <strong>Conclusion :</strong> Ainsi,
     {: .fr-exo }
 
-    而 \(\xi\in[0,1]\)，且 \(\sin\) 在 \([0,1]\subset[0,\frac{\pi}{2}]\) 上递增，故 \(|\sin\xi|\leqslant\sin(1)\)。于是
+    <strong>结论：</strong> 因此，
     {: .zh }
 
     \[
-    \boxed{\ |u_{n+1}-\alpha|\leqslant\sin(1)\,|u_n-\alpha|.\ }
+    \boxed{\forall n\in\mathbb{N},\qquad u_n\in[0,1].}
     \]
 
-    <strong>4.</strong> Par récurrence, on en déduit
+<strong>2.</strong> Montrer que l'équation \(\cos x=x\) d'inconnue \(x\in\mathbb{R}\) admet une unique solution notée \(\alpha\) et que \(\alpha\in[0,1]\).
+{: .fr-exo }
+
+证明方程 \(\cos x=x\)（未知量 \(x\in\mathbb{R}\)）有唯一解，记为 \(\alpha\)，且 \(\alpha\in[0,1]\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Posons
     {: .fr-exo }
 
-    <strong>4.</strong> 由归纳法可得
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    |u_n-\alpha|\leqslant\sin(1)^n\,|u_0-\alpha|
-    =\alpha\,\sin(1)^n .
+    g(x)=\cos x-x.
     \]
 
-    Comme \(0<\sin(1)<1\) (car \(1<\frac{\pi}{2}\)), on a \(\sin(1)^n\longrightarrow0\), donc \(u_n\longrightarrow\alpha\). La convergence est <strong>exponentielle</strong> (géométrique de raison \(\sin1<1\)) :
+    La fonction \(g\) est continue sur \(\mathbb{R}\), et
     {: .fr-exo }
 
-    由于 \(0<\sin(1)<1\)（因 \(1<\frac{\pi}{2}\)），有 \(\sin(1)^n\longrightarrow0\)，故 \(u_n\longrightarrow\alpha\)。收敛是<strong>指数式</strong>的（公比为 \(\sin1<1\) 的几何收敛）：
+    函数 \(g\) 在 \(\mathbb{R}\) 上连续，且
     {: .zh }
 
     \[
-    \boxed{\ |u_n-\alpha|\leqslant\alpha\,(\sin1)^n
-    \xrightarrow[n\to+\infty]{}0.\ }
+    g(0)=1>0,\qquad g(1)=\cos1-1<0.
     \]
 
-    <p class="cqfd">∎</p>
+    Par le théorème des valeurs intermédiaires, il existe \(\alpha\in]0,1[\) tel que \(g(\alpha)=0\), c'est-à-dire \(\cos\alpha=\alpha\).
+    {: .fr-exo }
+
+    由介值定理，存在 \(\alpha\in]0,1[\) 使 \(g(\alpha)=0\)，即 \(\cos\alpha=\alpha\)。
+    {: .zh }
+
+    De plus, pour tout \(x\in\mathbb{R}\setminus\left\{-\frac\pi2+2k\pi,\,k\in\mathbb{Z}\right\}\),
+    {: .fr-exo }
+
+    此外，对任意 \(x\in\mathbb{R}\setminus\left\{-\frac\pi2+2k\pi,\,k\in\mathbb{Z}\right\}\)，
+    {: .zh }
+
+    \[
+    g'(x)=-\sin x-1<0.
+    \]
+
+    La fonction \(g\) est donc strictement décroissante sur \(\mathbb{R}\). L'équation \(g(x)=0\) admet donc au plus une solution sur \([0,1]\). Comme elle en admet une, celle-ci est unique.
+    {: .fr-exo }
+
+    故函数 \(g\) 在 \(\mathbb{R}\) 上严格递减。方程 \(g(x)=0\) 在 \([0,1]\) 上至多有一个解；又已知它有一个解，故解唯一。
+    {: .zh }
+
+    \[
+    \boxed{\text{L'équation }\cos x=x\text{ admet une unique solution }\alpha\in]0,1[.}
+    \]
+
+<strong>3.</strong> Montrer que \(\forall n\in\mathbb{N}\), \(|u_{n+1}-\alpha|\leqslant\sin(1)|u_n-\alpha|\).
+{: .fr-exo }
+
+证明 \(\forall n\in\mathbb{N}, |u_{n+1}-\alpha|\leqslant\sin(1)|u_n-\alpha|\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Soit \(n\in\mathbb{N}\). On a
+    {: .fr-exo }
+
+    <strong>解.</strong> 设 \(n\in\mathbb{N}\)。有
+    {: .zh }
+
+    \[
+    u_{n+1}-\alpha=\cos(u_n)-\cos(\alpha).
+    \]
+
+    Si \(u_n=\alpha\) alors \(u_{n+1}-\alpha=0=\sin(1)|u_n-\alpha|\).
+    {: .fr-exo }
+
+    若 \(u_n=\alpha\)，则 \(u_{n+1}-\alpha=0=\sin(1)|u_n-\alpha|\)。
+    {: .zh }
+
+    Sinon on applique l'inégalité des accroissements finis à \(\cos\) sur l'intervalle \([u_n,\alpha]\) si \(u_n<\alpha\), ou l'intervalle \([\alpha,u_n]\) si \(u_n>\alpha\), tous deux contenus dans \([0,1]\),
+    {: .fr-exo }
+
+    否则，当 \(u_n<\alpha\) 时对区间 \([u_n,\alpha]\)、当 \(u_n>\alpha\) 时对区间 \([\alpha,u_n]\)（两者都包含于 \([0,1]\)）上的 \(\cos\) 应用有限增量不等式：
+    {: .zh }
+
+    \[
+    |\cos(u_n)-\cos(\alpha)|\leqslant\sup_{x\in[0,1]}|\sin x|\,|u_n-\alpha|.
+    \]
+
+    Or \(\sin\) est croissante sur \([0,1]\), donc
+    {: .fr-exo }
+
+    又 \(\sin\) 在 \([0,1]\) 上递增，故
+    {: .zh }
+
+    \[
+    \sup_{x\in[0,1]}|\sin x|=\sin(1).
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    因此，
+    {: .zh }
+
+    \[
+    \boxed{\forall n\in\mathbb{N},\qquad |u_{n+1}-\alpha|\leqslant\sin(1)|u_n-\alpha|.}
+    \]
+
+<strong>4.</strong> En déduire que \((u_n)\) converge au moins exponentiellement vers \(\alpha\).
+{: .fr-exo }
+
+由此推出 \((u_n)\) 至少以指数速度收敛于 \(\alpha\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Par récurrence, la question précédente donne
+    {: .fr-exo }
+
+    <strong>解.</strong> 由归纳法，上一问给出
+    {: .zh }
+
+    \[
+    |u_n-\alpha|\leqslant(\sin1)^n|u_0-\alpha|=\alpha(\sin1)^n.
+    \]
+
+    Comme \(0<\sin1<1\), on a \((\sin1)^n\to0\). Donc
+    {: .fr-exo }
+
+    由于 \(0<\sin1<1\)，有 \((\sin1)^n\to0\)。故
+    {: .zh }
+
+    \[
+    |u_n-\alpha|\longrightarrow0,
+    \]
+
+    c'est-à-dire
+    {: .fr-exo }
+
+    即
+    {: .zh }
+
+    \[
+    \boxed{u_n\longrightarrow\alpha.}
+    \]
+
+    La convergence est au moins exponentielle avec un facteur inférieur à \(\sin1<1\).
+    {: .fr-exo }
+
+    收敛至少是指数级的，公比小于 \(\sin1<1\)。
+    {: .zh }
 
 ### Exercice 7 <span class="heading-zh">练习 7</span>
 
 <p class="exo-type">Étude de fonction　函数研究</p>
 
-Soit \(f:\mathbb R_+^*\to\mathbb R\) définie par \(\forall x>0\), \(f(x)=x^{1+\frac1x}\).
+Soit \(f:\mathbb{R}_+^*\to\mathbb{R}\) définie par \(\forall x>0\), \(f(x)=x^{1+\frac1x}\).
 {: .fr-exo }
 
-设 \(f:\mathbb R_+^*\to\mathbb R\) 定义为 \(\forall x>0\)，\(f(x)=x^{1+\frac1x}\)。
+设 \(f:\mathbb{R}_+^*\to\mathbb{R}\) 定义为 \(\forall x>0, f(x)=x^{1+\frac1x}\)。
 {: .zh }
 
-<strong>1.</strong> Montrer que \(f\) se prolonge par continuité en \(0\). On note encore \(f:\mathbb R_+\to\mathbb R\) ce prolongement. Étudier la dérivabilité de \(f\) en \(0\).
+<strong>1.</strong> Montrer que \(f\) se prolonge par continuité en \(0\). On note encore \(f:\mathbb{R}_+\to\mathbb{R}\) ce prolongement. Étudier la dérivabilité de \(f\) en \(0\).
 {: .fr-exo }
 
-<strong>1.</strong> 证明 \(f\) 可连续延拓到 \(0\)。仍记这一延拓为 \(f:\mathbb R_+\to\mathbb R\)。研究 \(f\) 在 \(0\) 处的可导性。
-{: .zh }
-
-<strong>2.</strong> Calculer la dérivée de \(f\) sur \(\mathbb R_+^*\).
-{: .fr-exo }
-
-<strong>2.</strong> 计算 \(f\) 在 \(\mathbb R_+^*\) 上的导数。
-{: .zh }
-
-<strong>3.</strong> (a) Montrer que \(\forall x\in\mathbb R_+^*\), \(\ln x\leqslant x-1\). (b) En déduire le tableau de variation de \(f\).
-{: .fr-exo }
-
-<strong>3.</strong> (a) 证明 \(\forall x\in\mathbb R_+^*\)，\(\ln x\leqslant x-1\)。(b) 由此推出 \(f\) 的变化表。
-{: .zh }
-
-<strong>4.</strong> Calculer les limites \(\lim\limits_{x\to+\infty}f(x)\), \(\lim\limits_{x\to+\infty}\dfrac{f(x)}{x}\) puis \(\lim\limits_{x\to+\infty}f(x)-x\).
-{: .fr-exo }
-
-<strong>4.</strong> 计算极限 \(\lim\limits_{x\to+\infty}f(x)\)、\(\lim\limits_{x\to+\infty}\dfrac{f(x)}{x}\) 以及 \(\lim\limits_{x\to+\infty}f(x)-x\)。
+证明 \(f\) 可连续延拓到 \(0\)。仍用 \(f:\mathbb{R}_+\to\mathbb{R}\) 记此延拓。研究 \(f\) 在 \(0\) 处的可导性。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Pour \(x>0\), on écrit
+    <strong>Solution.</strong> Pour \(x>0\),
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 对 \(x>0\)，可写
+    <strong>解.</strong> 对 \(x>0\)，
     {: .zh }
 
     \[
-    f(x)=x^{1+\frac1x}
-    =\exp\left[\left(1+\frac1x\right)\ln x\right],
-    \qquad
-    \left(1+\frac1x\right)\ln x=\ln x+\frac{\ln x}{x}.
+    f(x)=x^{1+1/x}=\exp\left(\left(1+\frac1x\right)\ln x\right).
     \]
 
-    Or \(\dfrac{\ln x}{x}\longrightarrow-\infty\) quand \(x\to0^+\), donc \(\left(1+\frac1x\right)\ln x\longrightarrow-\infty\) et, par continuité de l'exponentielle, \(f(x)\longrightarrow0\). Ainsi \(f\) se prolonge par continuité en \(0\) en posant \(f(0)=0\).
+    Or quand \(x\to0^+\)
     {: .fr-exo }
 
-    而当 \(x\to0^+\) 时 \(\dfrac{\ln x}{x}\longrightarrow-\infty\)，故 \(\left(1+\frac1x\right)\ln x\longrightarrow-\infty\)；由指数函数的连续性，\(f(x)\longrightarrow0\)。因此令 \(f(0)=0\) 即得 \(f\) 在 \(0\) 处的连续延拓。
-    {: .zh }
-
-    Dérivabilité en \(0\) : le taux d'accroissement vaut
-    {: .fr-exo }
-
-    在 \(0\) 处的可导性：差商为
+    而当 \(x\to0^+\) 时
     {: .zh }
 
     \[
-    \frac{f(x)-f(0)}{x}=\frac{f(x)}{x}
-    =\exp\left(\frac{\ln x}{x}\right)
-    \xrightarrow[x\to0^+]{}0,
+    \left(1+\frac1x\right)\ln x=\ln x+\frac{\ln x}{x}\longrightarrow-\infty.
     \]
 
-    car \(\dfrac{\ln x}{x}\longrightarrow-\infty\). Donc \(f\) est dérivable à droite en \(0\), avec \(f'(0)=0\).
+    Donc
     {: .fr-exo }
 
-    因为 \(\dfrac{\ln x}{x}\longrightarrow-\infty\)。因此 \(f\) 在 \(0\) 处右可导，且 \(f'(0)=0\)。
-    {: .zh }
-
-    <strong>2.</strong> Sur \(\mathbb R_+^*\), \(\ln f(x)=\left(1+\dfrac1x\right)\ln x\) est dérivable et
-    {: .fr-exo }
-
-    <strong>2.</strong> 在 \(\mathbb R_+^*\) 上，\(\ln f(x)=\left(1+\dfrac1x\right)\ln x\) 可导，且
+    故
     {: .zh }
 
     \[
-    \frac{f'(x)}{f(x)}
-    =\left(-\frac{1}{x^2}\right)\ln x+\left(1+\frac1x\right)\frac1x
-    =\frac{x+1-\ln x}{x^2},
+    f(x)\longrightarrow0.
     \]
 
-    d'où
+    On prolonge \(f\) en \(0\) en posant \(f(0)=0\). La fonction prolongée est continue en \(0\).
     {: .fr-exo }
 
-    于是
+    令 \(f(0)=0\) 将 \(f\) 延拓到 \(0\)。延拓后的函数在 \(0\) 处连续。
+    {: .zh }
+
+    Pour la dérivabilité en \(0\), on étudie
+    {: .fr-exo }
+
+    为研究在 \(0\) 处的可导性，考察
     {: .zh }
 
     \[
-    \boxed{\ f'(x)=x^{1+\frac1x}\,\frac{x+1-\ln x}{x^2}.\ }
+    \frac{f(x)-f(0)}{x}=\frac{x^{1+1/x}}{x}=x^{1/x}=\exp\left(\frac{\ln x}{x}\right).
     \]
 
-    <strong>3.</strong> (a) Posons \(\varphi(x)=x-1-\ln x\) sur \(\mathbb R_+^*\). Alors \(\varphi'(x)=1-\dfrac1x\), donc \(\varphi\) est décroissante sur \(]0,1]\) et croissante sur \([1,+\infty[\). Son minimum est \(\varphi(1)=0\). Ainsi \(\varphi(x)\geqslant0\), c'est-à-dire \(\ln x\leqslant x-1\), avec égalité si et seulement si \(x=1\).
+    Quand \(x\to0^+\), \(\frac{\ln x}{x}\to-\infty\), donc
     {: .fr-exo }
 
-    <strong>3.</strong> (a) 令 \(\varphi(x)=x-1-\ln x\)（\(x\in\mathbb R_+^*\)）。则 \(\varphi'(x)=1-\dfrac1x\)，故 \(\varphi\) 在 \(]0,1]\) 上递减、在 \([1,+\infty[\) 上递增。其最小值为 \(\varphi(1)=0\)。因此 \(\varphi(x)\geqslant0\)，即 \(\ln x\leqslant x-1\)，且等号当且仅当 \(x=1\) 时成立。
-    {: .zh }
-
-    (b) Pour \(x>0\), \(x+1-\ln x\geqslant x+1-(x-1)=2>0\). Comme \(f(x)>0\), il en résulte \(f'(x)>0\) sur \(\mathbb R_+^*\) : la fonction \(f\) est <strong>strictement croissante</strong>. Son tableau de variation est
-    {: .fr-exo }
-
-    (b) 对 \(x>0\)，\(x+1-\ln x\geqslant x+1-(x-1)=2>0\)。又 \(f(x)>0\)，故 \(f'(x)>0\) 在 \(\mathbb R_+^*\) 上成立：函数 \(f\) <strong>严格递增</strong>。其变化表为
+    当 \(x\to0^+\) 时，\(\frac{\ln x}{x}\to-\infty\)，故
     {: .zh }
 
     \[
-    \begin{array}{c|ccccc}
-    x & 0 & & & & +\infty\\ \hline
-    f'(x) & & & + & & \\ \hline
-    f(x) & 0 & & \nearrow & & +\infty
+    \exp\left(\frac{\ln x}{x}\right)\longrightarrow0.
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    于是，
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est dérivable en }0,\ \text{et } f'(0)=0.}
+    \]
+
+<strong>2.</strong> Calculer la dérivée de \(f\) sur \(\mathbb{R}_+^*\).
+{: .fr-exo }
+
+计算 \(f\) 在 \(\mathbb{R}_+^*\) 上的导数。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On écrit quand \(x>0\)
+    {: .fr-exo }
+
+    <strong>解.</strong> 当 \(x>0\) 时写成
+    {: .zh }
+
+    \[
+    \ln f(x)=\left(1+\frac1x\right)\ln x.
+    \]
+
+    En dérivant,
+    {: .fr-exo }
+
+    求导得
+    {: .zh }
+
+    \[
+    \frac{f'(x)}{f(x)}=\frac1x+\frac{1-\ln x}{x^2}=\frac{x+1-\ln x}{x^2}.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    \boxed{f'(x)=x^{1+1/x}\frac{x+1-\ln x}{x^2}.}
+    \]
+
+<strong>3.</strong> (a) Montrer que \(\forall x\in\mathbb{R}_+^*\), \(\ln x\leqslant x-1\).
+{: .fr-exo }
+
+(a) 证明 \(\forall x\in\mathbb{R}_+^*, \ln x\leqslant x-1\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Soit
+    {: .fr-exo }
+
+    <strong>解.</strong> 令
+    {: .zh }
+
+    \[
+    h(x)=x-1-\ln x.
+    \]
+
+    Alors
+    {: .fr-exo }
+
+    则
+    {: .zh }
+
+    \[
+    h'(x)=1-\frac1x=\frac{x-1}{x}.
+    \]
+
+    Sur \(]0,1[\), \(h'\) est strictement négative ; sur \(]1,+\infty[\), \(h'(x)>0\). La fonction \(h\) admet donc un minimum en \(1\), et
+    {: .fr-exo }
+
+    在 \(]0,1[\) 上 \(h'\) 严格为负；在 \(]1,+\infty[\) 上 \(h'(x)>0\)。故函数 \(h\) 在 \(1\) 处取得最小值，且
+    {: .zh }
+
+    \[
+    h(1)=0.
+    \]
+
+    Ainsi, pour tout \(x>0\), \(h(x)\geqslant0\), c'est-à-dire
+    {: .fr-exo }
+
+    因此对任意 \(x>0\)，\(h(x)\geqslant0\)，即
+    {: .zh }
+
+    \[
+    \boxed{\ln x\leqslant x-1.}
+    \]
+
+<strong>(b)</strong> En déduire le tableau de variation de \(f\).
+{: .fr-exo }
+
+<strong>(b)</strong> 由此推出 \(f\) 的变化表。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> D'après la question précédente,
+    {: .fr-exo }
+
+    <strong>解.</strong> 由上一问，
+    {: .zh }
+
+    \[
+    x+1-\ln x=x+1-\ln x\geqslant x+1-(x-1)=2>0.
+    \]
+
+    Donc, pour tout \(x>0\), \(f'(x)>0\). La fonction \(f\) est strictement croissante sur \(]0,+\infty[\).
+    {: .fr-exo }
+
+    故对任意 \(x>0\)，\(f'(x)>0\)。函数 \(f\) 在 \(]0,+\infty[\) 上严格递增。
+    {: .zh }
+
+    \[
+    \begin{array}{c|cc}
+    x & 0 & \hspace{2em}+\infty \\ \hline
+    f'(x) & & \hspace{1em}+ \\ \hline
+    f(x) & 0 & \quad\nearrow\ \ +\infty
     \end{array}
     \]
 
-    <strong>4.</strong> En \(+\infty\), \(\left(1+\dfrac1x\right)\ln x=\ln x+\dfrac{\ln x}{x}\longrightarrow+\infty\), donc
+<strong>4.</strong> Calculer les limites \(\displaystyle\lim_{x\to+\infty}f(x)\), \(\displaystyle\lim_{x\to+\infty}\frac{f(x)}{x}\) puis \(\displaystyle\lim_{x\to+\infty}f(x)-x\).
+{: .fr-exo }
+
+计算极限 \(\displaystyle\lim_{x\to+\infty}f(x)\)、\(\displaystyle\lim_{x\to+\infty}\frac{f(x)}{x}\)，以及 \(\displaystyle\lim_{x\to+\infty}f(x)-x\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On a
     {: .fr-exo }
 
-    <strong>4.</strong> 当 \(x\to+\infty\) 时，\(\left(1+\dfrac1x\right)\ln x=\ln x+\dfrac{\ln x}{x}\longrightarrow+\infty\)，因此
+    <strong>解.</strong> 有
     {: .zh }
 
     \[
-    \lim_{x\to+\infty}f(x)=+\infty .
+    f(x)=x^{1+1/x}=x\,x^{1/x}.
+    \]
+
+    Or, d'après le théorème des croissances comparées,
+    {: .fr-exo }
+
+    而由增长比较定理，
+    {: .zh }
+
+    \[
+    x^{1/x}=e^{\ln x/x}\longrightarrow e^0=1.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    f(x)\sim x\longrightarrow+\infty.
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    因此，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{x\to+\infty}f(x)=+\infty.}
     \]
 
     De plus,
@@ -889,46 +1379,74 @@ Soit \(f:\mathbb R_+^*\to\mathbb R\) définie par \(\forall x>0\), \(f(x)=x^{1+\
     {: .zh }
 
     \[
-    \frac{f(x)}{x}=x^{\frac1x}
-    =\exp\left(\frac{\ln x}{x}\right)
-    \xrightarrow[x\to+\infty]{}e^0=1 .
+    \frac{f(x)}{x}=x^{1/x}\longrightarrow1.
     \]
 
-    Enfin, en posant \(v=\dfrac{\ln x}{x}\longrightarrow0^+\),
+    Donc
     {: .fr-exo }
 
-    最后，令 \(v=\dfrac{\ln x}{x}\longrightarrow0^+\)，则
+    故
     {: .zh }
 
     \[
-    f(x)-x=x\left(e^{\frac{\ln x}{x}}-1\right)
-    \sim x\cdot\frac{\ln x}{x}=\ln x
-    \xrightarrow[x\to+\infty]{}+\infty .
+    \boxed{\lim_{x\to+\infty}\frac{f(x)}{x}=1.}
     \]
 
-    Comme \(\dfrac{f(x)}{x}\longrightarrow1\) et \(f(x)-x\longrightarrow+\infty\), la courbe présente une <strong>branche parabolique</strong> de direction la droite \(y=x\).
+    Enfin,
     {: .fr-exo }
 
-    由于 \(\dfrac{f(x)}{x}\longrightarrow1\) 且 \(f(x)-x\longrightarrow+\infty\)，曲线有以直线 \(y=x\) 为渐近方向的<strong>抛物分支</strong>（branche parabolique）。
+    最后，
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    f(x)-x=x\left(x^{1/x}-1\right).
+    \]
+
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    x^{1/x}=e^{\ln x/x}=1+\frac{\ln x}{x}+o\left(\frac{\ln x}{x}\right).
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    f(x)-x=x\left(\frac{\ln x}{x}+o\left(\frac{\ln x}{x}\right)\right)=\ln x+o(\ln x)\longrightarrow+\infty.
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    因此，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{x\to+\infty}(f(x)-x)=+\infty.}
+    \]
 
 !!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第二部分（Exercices supplémentaires）核心术语</span>"
 
-    - <strong>suite récurrente</strong>：递推数列
-    - <strong>convergence exponentielle</strong>：指数收敛
-    - <strong>point fixe</strong>：不动点
-    - <strong>théorème des valeurs intermédiaires (TVI)</strong>：介值定理
-    - <strong>unicité de la solution</strong>：解的唯一性
-    - <strong>fonction strictement décroissante</strong>：严格递减函数
+    - <strong>par récurrence : initialisation / hérédité</strong>：数学归纳法：初始 / 归纳
+    - <strong>solution unique</strong>：唯一解
+    - <strong>croissante / décroissante</strong>：递增 / 递减
+    - <strong>au moins exponentiellement</strong>：至少以指数速度
     - <strong>prolongement par continuité</strong>：连续延拓
-    - <strong>dérivabilité à droite</strong>：右可导
-    - <strong>branche parabolique</strong>：抛物分支
-    - <strong>direction asymptotique</strong>：渐近方向
     - <strong>tableau de variation</strong>：变化表
-    - <strong>équivalent</strong>：等价量
-    - <strong>limite en \(+\infty\)</strong>：无穷远处极限
-    - <strong>encadrement</strong>：夹逼（区间估计）
-    - <strong>par récurrence</strong>：用归纳法
+    - <strong>croissances comparées</strong>：增长比较
+    - <strong>logarithme népérien</strong>：自然对数
+    - <strong>on pose</strong>：令；设
+    - <strong>c'est-à-dire</strong>：即
+    - <strong>on conclut que</strong>：可得（结论）
+    - <strong>étudier la dérivabilité</strong>：研究可导性
+    - <strong>d'après la question précédente</strong>：由上一问
     - <strong>en déduire</strong>：由此推出
+    - <strong>au voisinage de</strong>：在……附近
+    - <strong>quand \(x\to+\infty\)</strong>：当 \(x\to+\infty\) 时

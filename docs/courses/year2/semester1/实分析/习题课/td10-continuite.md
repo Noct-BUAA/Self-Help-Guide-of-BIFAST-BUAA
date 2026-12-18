@@ -23,69 +23,85 @@ comments: true
 
 <p class="exo-type">Prolongement par continuité　连续延拓</p>
 
-On considère la fonction \(f:x\mapsto(1+x)^{-1/x}\) définie sur \(]-1,0[\,\cup\,]0,+\infty[\).
+On considère la fonction \(f:x\mapsto(1+x)^{-1/x}\) définie sur \(]-1,0[\cup]0,+\infty[\).<br> Montrer que \(f\) admet des prolongements par continuité en \(0\) et en \(-1\).
 {: .fr-exo }
 
-考虑定义在 \(]-1,0[\,\cup\,]0,+\infty[\) 上的函数 \(f:x\mapsto(1+x)^{-1/x}\)。
-{: .zh }
-
-Montrer que \(f\) admet des prolongements par continuité en \(0\) et en \(-1\).
-{: .fr-exo }
-
-证明 \(f\) 在 \(0\) 与 \(-1\) 处均可作连续延拓。
+考虑定义在 \(]-1,0[\cup]0,+\infty[\) 上的函数 \(f:x\mapsto(1+x)^{-1/x}\)。<br> 证明 \(f\) 在 \(0\) 与 \(-1\) 处有连续延拓。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> La fonction \(f\) est continue sur son domaine (composée de fonctions continues). Pour \(x\neq0\) et \(x>-1\), on écrit
+    <strong>Solution.</strong> Pour \(x>0\) ou \(x\in ]-1,0[\), on a
     {: .fr-exo }
 
-    <strong>解.</strong> 函数 \(f\) 在其定义域上连续（连续函数的复合）。对 \(x\neq0\) 且 \(x>-1\)，可写
+    <strong>解.</strong> 对 \(x>0\) 或 \(x\in ]-1,0[\)，有
     {: .zh }
 
     \[
-    f(x)=\exp\Bigl(-\frac{\ln(1+x)}{x}\Bigr).
+    \ln f(x)=-\frac{1}{x}\ln(1+x).
     \]
 
-    <strong>En \(0\) :</strong> au voisinage de \(0\), \(\ln(1+x)\sim x\), donc \(-\frac{\ln(1+x)}{x}\longrightarrow-1\). Par continuité de l'exponentielle,
+    Quand \(x\to0\), \(\ln(1+x)\sim x\), donc
     {: .fr-exo }
 
-    <strong>在 \(0\) 处：</strong>\(0\) 的邻域内 \(\ln(1+x)\sim x\)，故 \(-\frac{\ln(1+x)}{x}\longrightarrow-1\)。由指数函数的连续性，
+    当 \(x\to0\) 时，\(\ln(1+x)\sim x\)，故
     {: .zh }
 
     \[
-    \lim_{x\to0}f(x)=e^{-1}=\frac1e .
+    \ln f(x)\longrightarrow-1.
     \]
 
-    Le prolongement par continuité en \(0\) est donc \(\tilde f(0)=\frac1e\).
+    Ainsi, par continuité de \(\exp\),
     {: .fr-exo }
 
-    因此 \(0\) 处的连续延拓为 \(\tilde f(0)=\frac1e\)。
-    {: .zh }
-
-    <strong>En \(-1\) :</strong> posons \(u=1+x\longrightarrow0^+\), de sorte que \(x=u-1\) et \(-\frac1x=\frac1{1-u}\longrightarrow1\). Comme \(\ln(1+x)=\ln u\longrightarrow-\infty\),
-    {: .fr-exo }
-
-    <strong>在 \(-1\) 处：</strong>令 \(u=1+x\longrightarrow0^+\)，则 \(x=u-1\)，\(-\frac1x=\frac1{1-u}\longrightarrow1\)。由于 \(\ln(1+x)=\ln u\longrightarrow-\infty\)，
+    因此，由 \(\exp\) 的连续性，
     {: .zh }
 
     \[
-    -\frac{\ln(1+x)}{x}=\frac{\ln u}{1-u}\longrightarrow-\infty,
-    \qquad\text{donc}\qquad
-    f(x)=e^{\frac{\ln u}{1-u}}\longrightarrow0 .
+    \boxed{\lim_{x\to0}f(x)=e^{-1}.}
     \]
 
-    Ainsi \(f\) admet un prolongement par continuité en \(-1\), donné par \(\tilde f(-1)=0\).
+    On peut donc prolonger \(f\) en \(0\) en posant \(f(0)=e^{-1}\).
     {: .fr-exo }
 
-    于是 \(f\) 在 \(-1\) 处有连续延拓，且 \(\tilde f(-1)=0\)。
+    于是可令 \(f(0)=e^{-1}\)，把 \(f\) 连续延拓到 \(0\)。
+    {: .zh }
+
+    Quand \(x\to-1^+\), posons \(u=1+x>0\). Alors \(x=-1+u\) et
+    {: .fr-exo }
+
+    当 \(x\to-1^+\) 时，令 \(u=1+x>0\)。则 \(x=-1+u\)，且
     {: .zh }
 
     \[
-    \boxed{\ \tilde f(0)=\frac1e,\qquad \tilde f(-1)=0.\ }
+    f(x)=u^{1/(1-u)}=\exp\left(\frac{\ln u}{1-u}\right).
     \]
 
-    <p class="cqfd">∎</p>
+    Comme \(\ln u\to-\infty\) et \(1-u\to1\), on obtient
+    {: .fr-exo }
+
+    由于 \(\ln u\to-\infty\) 且 \(1-u\to1\)，得
+    {: .zh }
+
+    \[
+    f(x)\longrightarrow0.
+    \]
+
+    On peut donc prolonger \(f\) en \(-1\) en posant
+    {: .fr-exo }
+
+    于是可令
+    {: .zh }
+
+    \[
+    \boxed{f(-1)=0.}
+    \]
+
+    Ainsi \(f\) admet des prolongements par continuité en \(0\) et en \(-1\).
+    {: .fr-exo }
+
+    因此 \(f\) 在 \(0\) 与 \(-1\) 处有连续延拓。
+    {: .zh }
 
 ### Exercice 2 <span class="heading-zh">练习 2</span>
 
@@ -94,119 +110,190 @@ Montrer que \(f\) admet des prolongements par continuité en \(0\) et en \(-1\).
 <strong>1.</strong> Montrer que l'équation \((1-x)\cos x=\sin x\) admet au moins une solution dans \(]0,1[\). Montrer que cette solution est unique.
 {: .fr-exo }
 
-<strong>1.</strong> 证明方程 \((1-x)\cos x=\sin x\) 在 \(]0,1[\) 内至少有一个解，并证明该解唯一。
-{: .zh }
-
-<strong>2.</strong> Donner un algorithme de dichotomie permettant de déterminer une approximation numérique de cette solution. Combien faut-il d'itérations pour que cette approximation soit précise à \(10^{-6}\) près ?
-{: .fr-exo }
-
-<strong>2.</strong> 给出求该解数值近似的二分法算法。要使近似精确到 \(10^{-6}\)，需要多少次迭代？
-{: .zh }
-
-<strong>3.</strong> Soit \(P\) un polynôme non nul. Montrer que l'équation \(|P(x)|=e^x\) admet au moins une solution dans \(\mathbb R\).
-{: .fr-exo }
-
-<strong>3.</strong> 设 \(P\) 为非零多项式。证明方程 \(|P(x)|=e^x\) 在 \(\mathbb R\) 内至少有一个解。
+证明方程 \((1-x)\cos x=\sin x\) 在 \(]0,1[\) 中至少有一个解。证明该解唯一。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Posons \(\varphi(x)=(1-x)\cos x-\sin x\), continue sur \([0,1]\). On a
+    <strong>Solution.</strong> Posons
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 令 \(\varphi(x)=(1-x)\cos x-\sin x\)，它在 \([0,1]\) 上连续。有
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    \varphi(0)=1>0,\qquad \varphi(1)=-\sin1<0 .
+    h:x\mapsto(1-x)\cos x-\sin x.
     \]
 
-    Par le <strong>théorème des valeurs intermédiaires</strong>, il existe \(c\in\,]0,1[\) tel que \(\varphi(c)=0\), c'est-à-dire \((1-c)\cos c=\sin c\).
+    La fonction \(h\) est continue sur \([0,1]\), et
     {: .fr-exo }
 
-    由<strong>介值定理</strong>，存在 \(c\in\,]0,1[\) 使 \(\varphi(c)=0\)，即 \((1-c)\cos c=\sin c\)。
-    {: .zh }
-
-    <strong>Unicité.</strong> Pour \(x\in[0,1]\),
-    {: .fr-exo }
-
-    <strong>唯一性。</strong>对 \(x\in[0,1]\)，
+    函数 \(h\) 在 \([0,1]\) 上连续，且
     {: .zh }
 
     \[
-    \varphi'(x)=-\cos x-(1-x)\sin x-\cos x=-2\cos x-(1-x)\sin x<0,
+    h(0)=1>0,\qquad h(1)=-\sin1<0.
     \]
 
-    car \(\cos x\geqslant\cos1>0\) (on a \(1<\frac\pi2\)) et \((1-x)\sin x\geqslant0\). La fonction \(\varphi\) est donc <strong>strictement décroissante</strong> sur \([0,1]\) : elle s'annule <strong>au plus une fois</strong>. La solution est donc unique.
+    D'après le théorème des valeurs intermédiaires, il existe \(c\in ]0,1[\) tel que \(h(c)=0\).
     {: .fr-exo }
 
-    因为 \(\cos x\geqslant\cos1>0\)（因 \(1<\frac\pi2\)）且 \((1-x)\sin x\geqslant0\)。故 \(\varphi\) 在 \([0,1]\) 上<strong>严格递减</strong>：它<strong>至多</strong>有一个零点。因此解唯一。
+    由介值定理，存在 \(c\in ]0,1[\) 使 \(h(c)=0\)。
     {: .zh }
 
-    <strong>2.</strong> On applique la <strong>méthode de dichotomie</strong> au segment \([0,1]\), sur lequel \(\varphi(0)>0>\varphi(1)\).
+    De plus, \(h\) est dérivable et \(\forall x\in[0,1]\),
     {: .fr-exo }
 
-    <strong>2.</strong> 在区间 \([0,1]\) 上使用<strong>二分法</strong>，此时 \(\varphi(0)>0>\varphi(1)\)。
+    此外，\(h\) 可导，且 \(\forall x\in[0,1]\)，
     {: .zh }
 
     \[
-    \begin{array}{l}
-    \textbf{Entrée : } n\in\mathbb N^*\\[2pt]
-    a\leftarrow0;\quad b\leftarrow1\\[2pt]
-    \textbf{pour } k=1,\dots,n \textbf{ faire}\\
-    \qquad m\leftarrow\dfrac{a+b}{2}\\
-    \qquad \textbf{si } \varphi(m)>0 \textbf{ alors } a\leftarrow m
-           \textbf{ sinon } b\leftarrow m\\[2pt]
-    \textbf{retourner } \dfrac{a+b}{2}
-    \end{array}
+    h'(x)=-\cos x-(1-x)\sin x-\cos x=-2\cos x-(1-x)\sin x.
     \]
 
-    À chaque itération l'intervalle est divisé par \(2\) : après \(n\) itérations, \([a,b]\) contient la solution et \(b-a=2^{-n}\). Le milieu est donc une approximation à \(2^{-n-1}\) près, et toute valeur de \([a,b]\) est à \(2^{-n}\) près de la solution. Pour une précision de \(10^{-6}\), il suffit que
+    Sur \(]0,1[\), on a \(\cos x>0\), \(\sin x>0\) et \(1-x>0\), donc \(h'(x)<0\). La fonction \(h\) est strictement décroissante sur \([0,1]\) et s'y annule donc une seule fois.
     {: .fr-exo }
 
-    每次迭代把区间长度除以 \(2\)：\(n\) 次迭代后，\([a,b]\) 仍包含解且 \(b-a=2^{-n}\)。故中点近似误差不超过 \(2^{-n-1}\)，而 \([a,b]\) 中任一点与解的误差不超过 \(2^{-n}\)。要精确到 \(10^{-6}\)，只需
+    在 \(]0,1[\) 上，\(\cos x>0\)、\(\sin x>0\) 且 \(1-x>0\)，故 \(h'(x)<0\)。函数 \(h\) 在 \([0,1]\) 上严格递减，因而在其中只取零值一次。
     {: .zh }
 
     \[
-    2^{-n}\leqslant10^{-6}
-    \iff n\geqslant\frac{6\ln10}{\ln2}\approx19{,}93 .
+    \boxed{\text{L'équation admet une unique solution dans }]0,1[.}
     \]
 
-    Ainsi \(n=20\) itérations suffisent (\(2^{-20}\approx9{,}54\cdot10^{-7}<10^{-6}\)). Si l'on retourne le milieu de l'intervalle final, \(19\) itérations suffisent déjà, car l'erreur vaut alors \(2^{-20}\).
+<strong>2.</strong> Donner un algorithme de dichotomie permettant de déterminer une approximation numérique de cette solution. Combien faut-il d'itérations pour que cette approximation soit précise à \(10^{-6}\) près.
+{: .fr-exo }
+
+给出一个二分法算法，用以确定该解的数值近似。要使这一近似精确到 \(10^{-6}\)，需要多少次迭代？
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On pose \(a_0=0\), \(b_0=1\). À chaque étape, on calcule
     {: .fr-exo }
 
-    因此 \(n=20\) 次迭代足够（\(2^{-20}\approx9{,}54\cdot10^{-7}<10^{-6}\)）。若返回最终区间的中点，则 \(19\) 次迭代已足够，因为此时误差为 \(2^{-20}\)。
-    {: .zh }
-
-    <strong>3.</strong> Posons \(\psi(x)=|P(x)|-e^x\), continue sur \(\mathbb R\). Comme l'exponentielle l'emporte sur tout polynôme en \(+\infty\),
-    {: .fr-exo }
-
-    <strong>3.</strong> 令 \(\psi(x)=|P(x)|-e^x\)，它在 \(\mathbb R\) 上连续。由于在 \(+\infty\) 处指数函数增长快于任何多项式，
+    <strong>解.</strong> 令 \(a_0=0\)，\(b_0=1\)。每一步计算
     {: .zh }
 
     \[
-    \frac{|P(x)|}{e^x}\longrightarrow0\quad(x\to+\infty),
-    \qquad\text{donc}\qquad
-    \psi(x)\sim-e^x\longrightarrow-\infty .
+    m_n=\frac{a_n+b_n}{2}.
     \]
 
-    En \(-\infty\), \(e^x\to0\) et \(|P(x)|\to+\infty\) si \(P\) n'est pas constant (si \(P\equiv c\neq0\), alors \(|P(x)|=|c|>0\)) ; donc
+    Si \(h(m_n)>0\), on pose \(a_{n+1}=m_n\) et \(b_{n+1}=b_n\) ; sinon, on pose \(a_{n+1}=a_n\) et \(b_{n+1}=m_n\).
     {: .fr-exo }
 
-    当 \(x\to-\infty\) 时 \(e^x\to0\)，且若 \(P\) 非常数则 \(|P(x)|\to+\infty\)（若 \(P\equiv c\neq0\)，则 \(|P(x)|=|c|>0\)）；因此
+    若 \(h(m_n)>0\)，令 \(a_{n+1}=m_n\) 且 \(b_{n+1}=b_n\)；否则令 \(a_{n+1}=a_n\) 且 \(b_{n+1}=m_n\)。
+    {: .zh }
+
+    La solution est encadrée par \(a_n\) et \(b_n\), et l'erreur est majorée par
+    {: .fr-exo }
+
+    解被 \(a_n\) 与 \(b_n\) 夹在中间，误差不超过
     {: .zh }
 
     \[
-    \psi(x)\longrightarrow+\infty\quad(x\to-\infty).
+    b_n-a_n=\frac{1}{2^n}.
     \]
 
-    Il existe donc \(a<b\) avec \(\psi(a)>0\) et \(\psi(b)<0\) ; par le théorème des valeurs intermédiaires, \(\psi\) s'annule sur \(]a,b[\), c'est-à-dire \(|P(x)|=e^x\) pour un certain \(x\in\mathbb R\).
+    Pour avoir une précision de \(10^{-6}\), il suffit que
     {: .fr-exo }
 
-    故存在 \(a<b\) 使 \(\psi(a)>0\)、\(\psi(b)<0\)；由介值定理，\(\psi\) 在 \(]a,b[\) 内取零值，即存在 \(x\in\mathbb R\) 使 \(|P(x)|=e^x\)。
+    要精确到 \(10^{-6}\)，只需
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    \frac{1}{2^n}\leqslant10^{-6},
+    \]
+
+    c'est-à-dire
+    {: .fr-exo }
+
+    即
+    {: .zh }
+
+    \[
+    2^n\geqslant10^6.
+    \]
+
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    n\geqslant\frac{\ln(10^6)}{\ln2}\approx19,93.
+    \]
+
+    Il faut donc
+    {: .fr-exo }
+
+    因此需要
+    {: .zh }
+
+    \[
+    \boxed{\text{20 itérations.}}
+    \]
+
+<strong>3.</strong> Soit \(P\) un polynôme non nul. Montrer que l'équation \(|P(x)|=e^x\) admet au moins une solution dans \(\mathbb{R}\).
+{: .fr-exo }
+
+设 \(P\) 为非零多项式。证明方程 \(|P(x)|=e^x\) 在 \(\mathbb{R}\) 中至少有一个解。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Posons
+    {: .fr-exo }
+
+    <strong>解.</strong> 令
+    {: .zh }
+
+    \[
+    \varphi(x)=|P(x)|-e^x.
+    \]
+
+    La fonction \(\varphi\) est continue sur \(\mathbb{R}\).
+    {: .fr-exo }
+
+    函数 \(\varphi\) 在 \(\mathbb{R}\) 上连续。
+    {: .zh }
+
+    Quand \(x\to-\infty\), \(e^x\to0\). Si \(P\) est constant non nul, \(|P(x)|\) est constant strictement positif ; sinon \(|P(x)|\to+\infty\). Dans les deux cas,
+    {: .fr-exo }
+
+    当 \(x\to-\infty\) 时，\(e^x\to0\)。若 \(P\) 为非零常数，则 \(|P(x)|\) 是正常数；否则 \(|P(x)|\to+\infty\)。两种情形下都有
+    {: .zh }
+
+    \[
+    \exists A<0,\quad\forall x\leqslant A,\quad\varphi(x)>0.
+    \]
+
+    Quand \(x\to+\infty\), la croissance exponentielle domine celle d'un polynôme par le théorème des croissances comparées, donc
+    {: .fr-exo }
+
+    当 \(x\to+\infty\) 时，由增长比较定理，指数增长支配多项式增长，故
+    {: .zh }
+
+    \[
+    \varphi(x)\longrightarrow-\infty.
+    \]
+
+    Il existe donc \(B>A\) tel que \(\varphi(B)<0\). Par le théorème des valeurs intermédiaires, il existe \(c\in ]A,B[\) tel que \(\varphi(c)=0\), c'est-à-dire
+    {: .fr-exo }
+
+    因此存在 \(B>A\) 使 \(\varphi(B)<0\)。由介值定理，存在 \(c\in ]A,B[\) 使 \(\varphi(c)=0\)，即
+    {: .zh }
+
+    \[
+    \boxed{|P(c)|=e^c.}
+    \]
+
+    L'équation admet donc au moins une solution réelle.
+    {: .fr-exo }
+
+    故该方程至少有一个实解。
+    {: .zh }
 
 ### Exercice 3 <span class="heading-zh">练习 3</span>
 
@@ -215,636 +302,915 @@ Montrer que \(f\) admet des prolongements par continuité en \(0\) et en \(-1\).
 On veut étudier la continuité des fonctions suivantes :
 {: .fr-exo }
 
-研究下列函数的连续性：
+我们研究下列函数的连续性：
 {: .zh }
 
-<strong>1.</strong> \(f:x\mapsto x-\lfloor x\rfloor-\bigl(x-\lfloor x\rfloor\bigr)^2\)
+<strong>1.</strong> \(f:x\mapsto x-\lfloor x\rfloor-(x-\lfloor x\rfloor)^2\)
 {: .fr-exo }
 
-<strong>1.</strong> \(f:x\mapsto x-\lfloor x\rfloor-\bigl(x-\lfloor x\rfloor\bigr)^2\)
+函数 \(f:x\mapsto x-\lfloor x\rfloor-(x-\lfloor x\rfloor)^2\)
 {: .zh }
 
 <strong>(a)</strong> Montrer que \(f\) est une fonction périodique. Déterminer sa période.
 {: .fr-exo }
 
-<strong>(a)</strong> 证明 \(f\) 是周期函数，并求出其周期。
+<strong>(a)</strong> 证明 \(f\) 是周期函数，并确定其周期。
 {: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On note pour \(x\in\mathbb{R}\), \(\{x\}=x-\lfloor x\rfloor\). Alors
+    {: .fr-exo }
+
+    <strong>解.</strong> 对 \(x\in\mathbb{R}\)，记 \(\{x\}=x-\lfloor x\rfloor\)。则
+    {: .zh }
+
+    \[
+    f(x)=\{x\}-\{x\}^2.
+    \]
+
+    Comme \(\{x+1\}=\{x\}\), on a
+    {: .fr-exo }
+
+    由于 \(\{x+1\}=\{x\}\)，有
+    {: .zh }
+
+    \[
+    f(x+1)=f(x).
+    \]
+
+    La fonction \(f\) est donc 1-périodique. La période est 1.
+    {: .fr-exo }
+
+    因此函数 \(f\) 是 1-周期的，周期为 1。
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est 1-périodique.}}
+    \]
 
 <strong>(b)</strong> Étudier \(f\) sur \([0,1[\) et montrer qu'elle est paire et continue. La tracer sur \([-1,1]\).
 {: .fr-exo }
 
-<strong>(b)</strong> 研究 \(f\) 在 \([0,1[\) 上的性质，证明它是偶函数且连续，并画出它在 \([-1,1]\) 上的图像。
+<strong>(b)</strong> 研究 \(f\) 在 \([0,1[\) 上的性质，证明它是偶函数且连续。作出其在 \([-1,1]\) 上的图像。
 {: .zh }
 
-<strong>2.</strong> \(g:x\mapsto(-1)^{\lfloor x\rfloor}\bigl(x-\lfloor x\rfloor-\frac12\bigr)\)
+!!! sol ""
+
+    <strong>Solution.</strong> Sur \([0,1[\), on a \(\lfloor x\rfloor=0\) et
+    {: .fr-exo }
+
+    <strong>解.</strong> 在 \([0,1[\) 上，\(\lfloor x\rfloor=0\)，且
+    {: .zh }
+
+    \[
+    f(x)=x-x^2.
+    \]
+
+    La fonction \(x\mapsto x-x^2\) est croissante sur \([0,1/2]\) et décroissante sur \([1/2,1[\). Elle vérifie
+    {: .fr-exo }
+
+    函数 \(x\mapsto x-x^2\) 在 \([0,1/2]\) 上递增，在 \([1/2,1[\) 上递减。它满足
+    {: .zh }
+
+    \[
+    f(0)=0,\qquad f\left(\frac{1}{2}\right)=\frac{1}{4},\qquad\lim_{x\to1^-}f(x)=0.
+    \]
+
+    Montrons que \(f\) est paire. Pour \(x\in]0,1[\), on a
+    {: .fr-exo }
+
+    下面证明 \(f\) 是偶函数。对 \(x\in]0,1[\)，有
+    {: .zh }
+
+    \[
+    f(-x)=\{-x\}-\{-x\}^2=(1-x)-(1-x)^2=x-x^2=f(x).
+    \]
+
+    Le résultat s'étend par périodicité et aux entiers où \(\forall k\in\mathbb{Z}\), \(f(k)=0\). Donc \(f\) est paire.
+    {: .fr-exo }
+
+    由周期性以及整数点处 \(\forall k\in\mathbb{Z}, f(k)=0\)，结论可推广到整个 \(\mathbb{R}\)。故 \(f\) 是偶函数。
+    {: .zh }
+
+    Enfin, \(f\) est continue sur chaque intervalle \([k,k+1[\). Aux entiers \(k\), on a
+    {: .fr-exo }
+
+    最后，\(f\) 在每个区间 \([k,k+1[\) 上连续。在整数 \(k\) 处，有
+    {: .zh }
+
+    \[
+    \lim_{x\to k^-}f(x)=0=f(k),\qquad\lim_{x\to k^+}f(x)=0=f(k).
+    \]
+
+    Donc \(f\) est continue sur \(\mathbb{R}\).
+    {: .fr-exo }
+
+    因此 \(f\) 在 \(\mathbb{R}\) 上连续。
+    {: .zh }
+
+    <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-01.svg" alt="讲义插图 1"><img class="fig-dark" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-01-dark.svg" alt="讲义插图 1"></span>
+
+<strong>2.</strong> \(g:x\mapsto(-1)^{\lfloor x\rfloor}\left(x-\lfloor x\rfloor-\dfrac12\right)\)
 {: .fr-exo }
 
-<strong>2.</strong> \(g:x\mapsto(-1)^{\lfloor x\rfloor}\bigl(x-\lfloor x\rfloor-\frac12\bigr)\)
+函数 \(g:x\mapsto(-1)^{\lfloor x\rfloor}\left(x-\lfloor x\rfloor-\dfrac12\right)\)
 {: .zh }
 
 <strong>(a)</strong> Montrer que \(g\) est une fonction périodique. Déterminer sa période.
 {: .fr-exo }
 
-<strong>(a)</strong> 证明 \(g\) 是周期函数，并求出其周期。
-{: .zh }
-
-<strong>(b)</strong> Étudier \(g\) sur \([0,1[\) puis sur \([1,2[\) et montrer qu'elle est continue. Montrer que \(g\) est paire puis la tracer sur \([-2,2]\).
-{: .fr-exo }
-
-<strong>(b)</strong> 分别研究 \(g\) 在 \([0,1[\) 与 \([1,2[\) 上的性质并证明它连续；证明 \(g\) 是偶函数，并画出它在 \([-2,2]\) 上的图像。
+<strong>(a)</strong> 证明 \(g\) 是周期函数，并确定其周期。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1. (a)</strong> Pour tout \(x\in\mathbb R\), \(\lfloor x+1\rfloor=\lfloor x\rfloor+1\), donc
+    <strong>Solution.</strong> On a, si \(x\in\mathbb{R}\),
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1. (a)</strong> 对一切 \(x\in\mathbb R\)，有 \(\lfloor x+1\rfloor=\lfloor x\rfloor+1\)，故
+    <strong>解.</strong> 若 \(x\in\mathbb{R}\)，有
     {: .zh }
 
     \[
-    x+1-\lfloor x+1\rfloor=\bigl(x-\lfloor x\rfloor\bigr)+1-1=x-\lfloor x\rfloor .
+    \lfloor x+2\rfloor=\lfloor x\rfloor+2,\qquad(-1)^{\lfloor x+2\rfloor}=(-1)^{\lfloor x\rfloor},
     \]
 
-    Ainsi \(f(x+1)=f(x)\) : la fonction \(f\) est <strong>périodique de période \(1\)</strong>.
+    et
     {: .fr-exo }
 
-    于是 \(f(x+1)=f(x)\)：函数 \(f\) <strong>以 \(1\) 为周期</strong>。
-    {: .zh }
-
-    <strong>Période fondamentale.</strong> Posons \(t=x-\lfloor x\rfloor\in[0,1[\) ; alors
-    {: .fr-exo }
-
-    <strong>基本周期。</strong>令 \(t=x-\lfloor x\rfloor\in[0,1[\)，则
+    且
     {: .zh }
 
     \[
-    f(x)=t-t^2=t(1-t),
-    \qquad\text{donc}\qquad
-    f(x)=0\iff t=0\iff x\in\mathbb Z .
+    x+2-\lfloor x+2\rfloor=x-\lfloor x\rfloor.
     \]
 
-    Les zéros de \(f\) sont donc exactement les entiers. Si \(T>0\) est une période de \(f\), alors \(f(T)=f(0)=0\), donc \(T\in\mathbb N^*\), et par suite \(T\geqslant1\). Comme \(1\) est une période, la période fondamentale est \(1\).
+    Donc
     {: .fr-exo }
 
-    因此 \(f\) 的零点恰为全体整数。若 \(T>0\) 是 \(f\) 的周期，则 \(f(T)=f(0)=0\)，故 \(T\in\mathbb N^*\)，从而 \(T\geqslant1\)。既然 \(1\) 是周期，基本周期就是 \(1\)。
-    {: .zh }
-
-    <strong>(b) Sur \([0,1[\) :</strong> on a \(\lfloor x\rfloor=0\), donc
-    {: .fr-exo }
-
-    <strong>(b) 在 \([0,1[\) 上：</strong>\(\lfloor x\rfloor=0\)，故
+    因此
     {: .zh }
 
     \[
-    f(x)=x-x^2=x(1-x)=\frac14-\Bigl(x-\frac12\Bigr)^2 .
+    g(x+2)=g(x).
     \]
 
-    \(f\) croît sur \(\bigl[0,\frac12\bigr]\) de \(0\) à \(f\bigl(\frac12\bigr)=\frac14\), puis décroît sur \(\bigl[\frac12,1\bigr[\) de \(\frac14\) vers \(0\) (valeur non atteinte).
+    La fonction \(g\) est 2-périodique. On vérifie que 1 n'est pas une période : par exemple \(g(0)=-1/2\) et \(g(1)=1/2\).
     {: .fr-exo }
 
-    \(f\) 在 \(\bigl[0,\frac12\bigr]\) 上从 \(0\) 递增到 \(f\bigl(\frac12\bigr)=\frac14\)，再在 \(\bigl[\frac12,1\bigr[\) 上从 \(\frac14\) 递减趋于 \(0\)（\(0\) 不取到）。
-    {: .zh }
-
-    <strong>Parité.</strong> Pour \(x\notin\mathbb Z\), on a \(\{-x\}=1-\{x\}\), donc
-    {: .fr-exo }
-
-    <strong>奇偶性。</strong>对 \(x\notin\mathbb Z\)，有 \(\{-x\}=1-\{x\}\)，故
+    函数 \(g\) 是 2-周期的。可验证 1 不是周期：例如 \(g(0)=-1/2\) 而 \(g(1)=1/2\)。
     {: .zh }
 
     \[
-    f(-x)=\{-x\}\bigl(1-\{-x\}\bigr)=(1-\{x\})\{x\}=f(x),
+    \boxed{g\ \text{est 2-périodique.}}
     \]
 
-    et pour \(x\in\mathbb Z\), \(f(-x)=f(x)=0\). La fonction \(f\) est donc <strong>paire</strong>.
+<strong>(b)</strong> Étudier \(g\) sur \([0,1[\) puis sur \([1,2[\) et montrer qu'elle est continue. Montrer que \(g\) est paire puis la tracer sur \([-2,2]\).
+{: .fr-exo }
+
+<strong>(b)</strong> 研究 \(g\) 在 \([0,1[\) 上以及在 \([1,2[\) 上的表达式，证明它连续。证明 \(g\) 是偶函数，并作出其在 \([-2,2]\) 上的图像。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Sur \([0,1[\), on a \(\lfloor x\rfloor=0\), donc
     {: .fr-exo }
 
-    而对 \(x\in\mathbb Z\)，\(f(-x)=f(x)=0\)。故 \(f\) 是<strong>偶函数</strong>。
-    {: .zh }
-
-    <strong>Continuité.</strong> Sur chaque intervalle \([n,n+1[\), \(f\) coïncide avec le polynôme \(x\mapsto(x-n)-(x-n)^2\), donc est continue ; en un entier \(n\), \(f(n)=0\) et, lorsque \(x\to n^{\pm}\), \(\{x\}\to0\) ou \(1\), donc \(f(x)=\{x\}(1-\{x\})\to0\). Ainsi \(f\) est continue en tout point de \(\mathbb R\).
-    {: .fr-exo }
-
-    <strong>连续性。</strong>在每个区间 \([n,n+1[\) 上，\(f\) 与多项式 \(x\mapsto(x-n)-(x-n)^2\) 重合，故连续；在整数 \(n\) 处，\(f(n)=0\)，且当 \(x\to n^{\pm}\) 时 \(\{x\}\to0\) 或 \(1\)，故 \(f(x)=\{x\}(1-\{x\})\to0\)。因此 \(f\) 在 \(\mathbb R\) 上处处连续。
-    {: .zh }
-
-    <strong>Tracé sur \([-1,1]\) :</strong> la parité et la \(1\)-périodicité donnent deux arcs de parabole symétriques :
-    {: .fr-exo }
-
-    <strong>\([-1,1]\) 上的图像：</strong>由偶性与 \(1\)-周期性，得到两段对称的抛物线弧：
-    {: .zh }
-
-    <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-01.svg" alt="讲义插图 1"><img class="fig-dark" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-01-dark.svg" alt="讲义插图 1"></span>
-
-    <strong>2. (a)</strong> Pour tout \(x\in\mathbb R\), \(\lfloor x+1\rfloor=\lfloor x\rfloor+1\), donc
-    {: .fr-exo }
-
-    <strong>2. (a)</strong> 对一切 \(x\in\mathbb R\)，\(\lfloor x+1\rfloor=\lfloor x\rfloor+1\)，故
+    <strong>解.</strong> 在 \([0,1[\) 上，\(\lfloor x\rfloor=0\)，故
     {: .zh }
 
     \[
-    g(x+1)=(-1)^{\lfloor x\rfloor+1}\Bigl(x+1-(\lfloor x\rfloor+1)-\frac12\Bigr)
-    =-(-1)^{\lfloor x\rfloor}\Bigl(x-\lfloor x\rfloor-\frac12\Bigr)=-g(x).
+    g(x)=x-\frac12.
     \]
 
-    On en déduit \(g(x+2)=-g(x+1)=g(x)\) : \(g\) est <strong>périodique de période \(2\)</strong>.
+    Sur \([1,2[\), on a \(\lfloor x\rfloor=1\), donc
     {: .fr-exo }
 
-    由此 \(g(x+2)=-g(x+1)=g(x)\)：\(g\) <strong>以 \(2\) 为周期</strong>。
-    {: .zh }
-
-    <strong>Période fondamentale.</strong> Sur \([0,1[\), \(g(x)=x-\frac12\), dont le zéro est \(x=\frac12\) ; sur \([1,2[\), \(g(x)=-(x-\frac32)\), dont le zéro est \(x=\frac32\). Par \(2\)-périodicité, les zéros de \(g\) sont exactement les \(k+\frac12\), \(k\in\mathbb Z\). Si \(T>0\) est une période, alors \(\frac12+T\) est un zéro, donc \(T\in\mathbb Z\). Or \(g(0)=-\frac12\) et \(g(1)=\frac12\), donc \(1\) n'est pas une période ; la plus petite période entière strictement positive est donc \(2\). La période fondamentale est \(2\).
-    {: .fr-exo }
-
-    <strong>基本周期。</strong>在 \([0,1[\) 上 \(g(x)=x-\frac12\)，零点为 \(x=\frac12\)；在 \([1,2[\) 上 \(g(x)=-(x-\frac32)\)，零点为 \(x=\frac32\)。由 \(2\)-周期性，\(g\) 的零点恰为 \(k+\frac12\)（\(k\in\mathbb Z\)）。若 \(T>0\) 是周期，则 \(\frac12+T\) 也是零点，故 \(T\in\mathbb Z\)。又 \(g(0)=-\frac12\)、\(g(1)=\frac12\)，故 \(1\) 不是周期；最小正周期只能是 \(2\)。因此基本周期为 \(2\)。
-    {: .zh }
-
-    <strong>(b) Sur \([0,1[\) :</strong> \(g(x)=x-\frac12\), fonction affine croissante de \(-\frac12\) à \(\frac12\) (valeur en \(1\) non atteinte sur \([0,1[\)).
-    {: .fr-exo }
-
-    <strong>(b) 在 \([0,1[\) 上：</strong>\(g(x)=x-\frac12\)，是从 \(-\frac12\) 递增到 \(\frac12\) 的仿射函数（\([0,1[\) 上不取到 \(x=1\) 的值）。
-    {: .zh }
-
-    <strong>Sur \([1,2[\) :</strong> \(g(x)=-(x-\frac32)=\frac32-x\), fonction affine décroissante de \(\frac12\) à \(-\frac12\).
-    {: .fr-exo }
-
-    <strong>在 \([1,2[\) 上：</strong>\(g(x)=-(x-\frac32)=\frac32-x\)，是从 \(\frac12\) 递减到 \(-\frac12\) 的仿射函数。
-    {: .zh }
-
-    <strong>Continuité.</strong> Sur \(]n,n+1[\), \(g\) est affine donc continue. En un entier \(n\), on calcule
-    {: .fr-exo }
-
-    <strong>连续性。</strong>在 \(]n,n+1[\) 上 \(g\) 为仿射函数，故连续。在整数 \(n\) 处计算：
+    在 \([1,2[\) 上，\(\lfloor x\rfloor=1\)，故
     {: .zh }
 
     \[
-    g(n)=(-1)^n\Bigl(-\frac12\Bigr)=\frac{(-1)^{n+1}}2,
+    g(x)=-\left(x-1-\frac12\right)=\frac32-x.
     \]
 
-    \[
-    \lim_{x\to n^-}g(x)=(-1)^{n-1}\Bigl(1-\frac12\Bigr)=\frac{(-1)^{n-1}}2
-    =\frac{(-1)^{n+1}}2,
-    \]
-
-    \[
-    \lim_{x\to n^+}g(x)=(-1)^{n}\Bigl(-\frac12\Bigr)=\frac{(-1)^{n+1}}2 .
-    \]
-
-    Les trois quantités coïncident : \(g\) est <strong>continue</strong> en \(n\), donc sur \(\mathbb R\).
+    En \(x=1\), on a \(g(1)=1/2\), valeur que donnent aussi les limites à gauche et à droite des deux formules. En \(x=2\), on a \(\lim_{x\to2^-}g(x)=-1/2=g(0)\), ce qui est encore la limite à gauche et à droite. Par périodicité, \(g\) est continue sur \(\mathbb{R}\).
     {: .fr-exo }
 
-    三者相等：\(g\) 在 \(n\) 处<strong>连续</strong>，从而在 \(\mathbb R\) 上连续。
+    在 \(x=1\) 处，\(g(1)=1/2\)，而两个公式的左极限与右极限也都给出此值。在 \(x=2\) 处，\(\lim_{x\to2^-}g(x)=-1/2=g(0)\)，这同样是左极限与右极限。由周期性，\(g\) 在 \(\mathbb{R}\) 上连续。
     {: .zh }
 
-    <strong>Parité.</strong> Pour \(x\in\,]0,1[\), on a \(\lfloor-x\rfloor=-1\) et
+    Montrons que \(g\) est paire. Pour \(x\in]0,1[\), on a
     {: .fr-exo }
 
-    <strong>奇偶性。</strong>对 \(x\in\,]0,1[\)，有 \(\lfloor-x\rfloor=-1\)，且
+    下面证明 \(g\) 是偶函数。对 \(x\in]0,1[\)，有
     {: .zh }
 
     \[
-    g(-x)=(-1)^{-1}\Bigl(-x+1-\frac12\Bigr)=-\Bigl(\frac12-x\Bigr)=x-\frac12=g(x).
+    g(-x)=-\left(1-x-\frac12\right)=x-\frac12=g(x).
     \]
 
-    Pour \(x\in\,]1,2[\), on a \(\lfloor-x\rfloor=-2\) et
+    Pour \(x\in]1,2[\), on a
     {: .fr-exo }
 
-    对 \(x\in\,]1,2[\)，有 \(\lfloor-x\rfloor=-2\)，且
+    对 \(x\in]1,2[\)，有
     {: .zh }
 
     \[
-    g(-x)=(-1)^{-2}\Bigl(-x+2-\frac12\Bigr)=\frac32-x=g(x).
+    g(-x)=(-x+2)-\frac12=\frac32-x=g(x).
     \]
 
-    En \(x=0\) et \(x=1\), l'égalité se vérifie directement ; comme \(g\) est \(2\)-périodique, ces cas couvrent tout \(\mathbb R\) : \(g\) est <strong>paire</strong>.
+    Par continuité et périodicité, \(g\) est paire sur \(\mathbb{R}\).
     {: .fr-exo }
 
-    在 \(x=0\) 与 \(x=1\) 处可直接验证等式；由于 \(g\) 是 \(2\)-周期的，这些情形覆盖整个 \(\mathbb R\)：\(g\) 是<strong>偶函数</strong>。
-    {: .zh }
-
-    <strong>Tracé sur \([-2,2]\) :</strong> on obtient une <strong>onde triangulaire</strong> de période \(2\) et d'amplitude \(\frac12\) :
-    {: .fr-exo }
-
-    <strong>\([-2,2]\) 上的图像：</strong>得到周期为 \(2\)、振幅为 \(\frac12\) 的<strong>三角波</strong>：
+    由连续性与周期性，\(g\) 在 \(\mathbb{R}\) 上是偶函数。
     {: .zh }
 
     <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-02.svg" alt="讲义插图 2"><img class="fig-dark" src="../../../../../../assets/images/lectures/analyse-reelle/td10-continuite/fig-02-dark.svg" alt="讲义插图 2"></span>
-
-    <p class="cqfd">∎</p>
 
 ### Exercice 4 <span class="heading-zh">练习 4</span>
 
 <p class="exo-type">Continuité　连续性</p>
 
-On veut étudier la continuité de la fonction
+On veut étudier la continuité de la fonction \(f:x\mapsto\begin{cases}x & \text{si } x\in\mathbb{Q}\\ 0 & \text{si } x\in\mathbb{R}\setminus\mathbb{Q}\end{cases}\)
 {: .fr-exo }
 
-研究函数
-{: .zh }
-
-\[
-f:x\mapsto
-\begin{cases}
-x & \text{si } x\in\mathbb Q,\\[2pt]
-0 & \text{si } x\in\mathbb R\setminus\mathbb Q
-\end{cases}
-\]
-
-sur \(\mathbb R\).
-{: .fr-exo }
-
-在 \(\mathbb R\) 上的连续性。
+我们研究函数 \(f:x\mapsto\begin{cases}x & \text{若 } x\in\mathbb{Q}\\ 0 & \text{若 } x\in\mathbb{R}\setminus\mathbb{Q}\end{cases}\) 的连续性。
 {: .zh }
 
 <strong>1.</strong> Montrer que \(f\) est continue en \(0\).
 {: .fr-exo }
 
-<strong>1.</strong> 证明 \(f\) 在 \(0\) 处连续。
-{: .zh }
-
-<strong>2.</strong> Soit \(x\neq0\). Justifier l'existence de deux suites, \((r_n)\) de \(\mathbb Q\), et \((u_n)\) de \(\mathbb R\setminus\mathbb Q\), qui convergent vers \(x\). En déduire que \(f\) n'est pas continue en \(x\).
-{: .fr-exo }
-
-<strong>2.</strong> 设 \(x\neq0\)。论证存在有理数列 \((r_n)\) 与无理数列 \((u_n)\) 均收敛于 \(x\)；由此推出 \(f\) 在 \(x\) 处不连续。
+证明 \(f\) 在 \(0\) 处连续。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1.</strong> Pour tout \(x\in\mathbb R\), on a \(|f(x)|\leqslant|x|\) : en effet, si \(x\in\mathbb Q\), \(f(x)=x\), sinon \(f(x)=0\). Donc
+    <strong>Solution.</strong> Pour tout \(x\in\mathbb{R}\),
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1.</strong> 对一切 \(x\in\mathbb R\)，有 \(|f(x)|\leqslant|x|\)：事实上，若 \(x\in\mathbb Q\) 则 \(f(x)=x\)，否则 \(f(x)=0\)。因此
+    <strong>解.</strong> 对任意 \(x\in\mathbb{R}\)，
     {: .zh }
 
     \[
-    0\leqslant|f(x)-f(0)|\leqslant|x|\longrightarrow0\quad(x\to0),
+    |f(x)-f(0)|=|f(x)|\leqslant|x|,
     \]
 
-    ce qui prouve que \(f\) est continue en \(0\).
+    car si \(x\in\mathbb{Q}\), \(|f(x)|=|x|\), et si \(x\notin\mathbb{Q}\), \(f(x)=0\). Donc, pour tout \(\varepsilon>0\), en choisissant \(\delta=\varepsilon\), on a
     {: .fr-exo }
 
-    这证明 \(f\) 在 \(0\) 处连续。
-    {: .zh }
-
-    <strong>2.</strong> Soit \(x\neq0\). Pour \(n\in\mathbb N^*\), posons
-    {: .fr-exo }
-
-    <strong>2.</strong> 设 \(x\neq0\)。对 \(n\in\mathbb N^*\)，令
+    因为若 \(x\in\mathbb{Q}\)，\(|f(x)|=|x|\)；若 \(x\notin\mathbb{Q}\)，\(f(x)=0\)。因此对任意 \(\varepsilon>0\)，取 \(\delta=\varepsilon\)，有
     {: .zh }
 
     \[
-    r_n=\frac{\lfloor nx\rfloor}{n}\in\mathbb Q,
-    \qquad
-    u_n=r_n+\frac{\sqrt2}{n}\in\mathbb R\setminus\mathbb Q .
+    |x|<\delta\implies|f(x)-f(0)|<\varepsilon.
     \]
 
-    On a \(0\leqslant nx-\lfloor nx\rfloor<1\), donc
+    Ainsi,
     {: .fr-exo }
 
-    由于 \(0\leqslant nx-\lfloor nx\rfloor<1\)，有
+    于是，
     {: .zh }
 
     \[
-    |r_n-x|=\frac{nx-\lfloor nx\rfloor}{n}<\frac1n\longrightarrow0,
+    \boxed{f\ \text{est continue en }0.}
     \]
 
-    et de même \(|u_n-x|\leqslant\frac{1+\sqrt2}{n}\to0\) : les deux suites convergent vers \(x\). Or
+<strong>2.</strong> Soit \(x\neq0\). Justifier l'existence de deux suites, \((r_n)\) de \(\mathbb{Q}\), et \((u_n)\) de \(\mathbb{R}\setminus\mathbb{Q}\) qui convergent vers \(x\). En déduire que \(f\) n'est pas continue en \(x\).
+{: .fr-exo }
+
+设 \(x\neq0\)。说明存在 \(\mathbb{Q}\) 中的数列 \((r_n)\) 与 \(\mathbb{R}\setminus\mathbb{Q}\) 中的数列 \((u_n)\) 都收敛于 \(x\)。由此推出 \(f\) 在 \(x\) 处不连续。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Par densité de \(\mathbb{Q}\) et de \(\mathbb{R}\setminus\mathbb{Q}\) dans \(\mathbb{R}\), il existe une suite \((r_n)\) de rationnels et une suite \((u_n)\) d'irrationnels telles que
     {: .fr-exo }
 
-    同理 \(|u_n-x|\leqslant\frac{1+\sqrt2}{n}\to0\)：两数列都收敛于 \(x\)。而
+    <strong>解.</strong> 由 \(\mathbb{Q}\) 与 \(\mathbb{R}\setminus\mathbb{Q}\) 在 \(\mathbb{R}\) 中的稠密性，存在有理数列 \((r_n)\) 与无理数列 \((u_n)\) 使
     {: .zh }
 
     \[
-    f(r_n)=r_n\longrightarrow x
-    \qquad\text{et}\qquad
-    f(u_n)=0\longrightarrow0 .
+    r_n\longrightarrow x,\qquad u_n\longrightarrow x.
     \]
 
-    Si \(f\) était continue en \(x\), toute suite \((t_n)\) convergeant vers \(x\) vérifierait \(f(t_n)\to f(x)\) ; on aurait donc à la fois \(f(x)=x\) et \(f(x)=0\), d'où \(x=0\), ce qui est absurde. Ainsi \(f\) n'est continue en aucun point \(x\neq0\).
+    Alors
     {: .fr-exo }
 
-    若 \(f\) 在 \(x\) 处连续，则任何收敛于 \(x\) 的数列 \((t_n)\) 都应满足 \(f(t_n)\to f(x)\)；于是同时有 \(f(x)=x\) 与 \(f(x)=0\)，从而 \(x=0\)，矛盾。因此 \(f\) 在任何 \(x\neq0\) 处都不连续。
+    则
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    f(r_n)=r_n\longrightarrow x,\qquad f(u_n)=0\longrightarrow0.
+    \]
+
+    Comme \(x\neq0\), les deux limites sont différentes. La fonction \(f\) n'admet donc pas de limite en \(x\), et n'est pas continue en \(x\).
+    {: .fr-exo }
+
+    由于 \(x\neq0\)，两个极限不同。故函数 \(f\) 在 \(x\) 处没有极限，因而在 \(x\) 处不连续。
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{n'est continue qu'en }0.}
+    \]
 
 ### Exercice 5 <span class="heading-zh">练习 5</span>
 
-<p class="exo-type">Convergence　收敛性</p>
+<p class="exo-type">Convergence　收敛</p>
 
-Soit \(f:\mathbb R_+\to\mathbb R\) continue admettant une limite finie en \(+\infty\). Montrer que \(f\) est bornée et qu'elle atteint au moins l'une de ses bornes.
+Soit \(f:\mathbb{R}_+\to\mathbb{R}\) continue admettant une limite finie en \(+\infty\). Montrer que \(f\) est bornée et qu'elle atteint au moins l'une de ses bornes.
 {: .fr-exo }
 
-设 \(f:\mathbb R_+\to\mathbb R\) 连续且在 \(+\infty\) 处有有限极限。证明 \(f\) 有界，并且至少取到它的一个上下确界。
+设 \(f:\mathbb{R}_+\to\mathbb{R}\) 连续，且在 \(+\infty\) 处有有限极限。证明 \(f\) 有界，并且它至少达到其一个界。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> Notons \(\ell=\lim_{x\to+\infty}f(x)\in\mathbb R\).
+    <strong>Solution.</strong> Notons
     {: .fr-exo }
 
-    <strong>解.</strong> 记 \(\ell=\lim_{x\to+\infty}f(x)\in\mathbb R\)。
+    <strong>解.</strong> 记
     {: .zh }
 
-    <strong>Bornitude.</strong> Il existe \(A>0\) tel que \(x\geqslant A\) implique \(|f(x)-\ell|\leqslant1\), donc \(|f(x)|\leqslant|\ell|+1\) pour \(x\geqslant A\). Sur le segment \([0,A]\), \(f\) est continue donc bornée (et atteint ses bornes). Ainsi \(f\) est bornée sur \(\mathbb R_+\).
+    \[
+    L=\lim_{x\to+\infty}f(x).
+    \]
+
+    Comme \(f\) admet une limite finie en \(+\infty\), il existe \(A>0\) tel que
     {: .fr-exo }
 
-    <strong>有界性。</strong>存在 \(A>0\)，使 \(x\geqslant A\) 时 \(|f(x)-\ell|\leqslant1\)，故 \(x\geqslant A\) 时 \(|f(x)|\leqslant|\ell|+1\)。在闭区间 \([0,A]\) 上 \(f\) 连续，故有界（且取到上下确界）。因此 \(f\) 在 \(\mathbb R_+\) 上有界。
+    由于 \(f\) 在 \(+\infty\) 处有有限极限，存在 \(A>0\) 使
     {: .zh }
 
-    Soient \(M=\sup_{\mathbb R_+}f\) et \(m=\inf_{\mathbb R_+}f\), qui sont finis. Montrons que \(M\) ou \(m\) est atteint.
+    \[
+    |f(x)-L|\leqslant1\qquad\text{pour tout }x\geqslant A.
+    \]
+
+    Sur le segment \([0,A]\), la fonction \(f\) est continue, donc bornée. La fonction \(f\) est donc bornée sur \(\mathbb{R}_+\).
     {: .fr-exo }
 
-    令 \(M=\sup_{\mathbb R_+}f\)、\(m=\inf_{\mathbb R_+}f\)，二者均有限。下面证明 \(M\) 或 \(m\) 至少有一个被取到。
+    在闭区间段 \([0,A]\) 上，函数 \(f\) 连续，故有界。因此 \(f\) 在 \(\mathbb{R}_+\) 上有界。
     {: .zh }
 
-    <strong>Premier cas : \(M>\ell\).</strong> Soit \((x_n)\) une suite telle que \(f(x_n)\to M\) (une telle suite existe par définition du sup). Pour \(n\) assez grand, \(f(x_n)>\frac{M+\ell}2>\ell\) ; comme \(f\to\ell\) en \(+\infty\), la suite \((x_n)\) est <strong>bornée</strong> (sinon une sous-suite tendrait vers \(+\infty\) et \(f\) y tendrait vers \(\ell\)). On peut donc en extraire une sous-suite convergente \(x_{n_k}\to a\in[0,+\infty[\) ; par continuité, \(f(a)=\lim f(x_{n_k})=M\). Donc \(M\) est atteint.
+    Posons
     {: .fr-exo }
 
-    <strong>情形一：\(M>\ell\)。</strong>取数列 \((x_n)\) 使 \(f(x_n)\to M\)（由上确界的定义这样的数列存在）。当 \(n\) 充分大时 \(f(x_n)>\frac{M+\ell}2>\ell\)；由于 \(f\) 在 \(+\infty\) 处趋于 \(\ell\)，数列 \((x_n)\) <strong>有界</strong>（否则存在子列趋于 \(+\infty\)，\(f\) 沿该子列趋于 \(\ell\)）。于是可取出收敛子列 \(x_{n_k}\to a\in[0,+\infty[\)；由连续性 \(f(a)=\lim f(x_{n_k})=M\)。故 \(M\) 被取到。
+    令
     {: .zh }
 
-    <strong>Second cas : \(M=\ell\).</strong> Alors \(f\leqslant\ell\) partout. Si \(m=\ell\), \(f\equiv\ell\) est constante et atteint ses deux bornes. Si \(m<\ell\), une suite \((y_n)\) avec \(f(y_n)\to m\) est bornée (même argument : une sous-suite tendant vers \(+\infty\) donnerait \(f\to\ell>m\)) ; par extraction et continuité, \(m\) est atteint.
+    \[
+    M=\sup_{x\geqslant0}f(x),\qquad m=\inf_{x\geqslant0}f(x).
+    \]
+
+    Alors \(m\) et \(M\) sont finis et, pour tout \(x\geqslant0\),
     {: .fr-exo }
 
-    <strong>情形二：\(M=\ell\)。</strong>此时处处 \(f\leqslant\ell\)。若 \(m=\ell\)，则 \(f\equiv\ell\) 为常数，两个界都取到。若 \(m<\ell\)，取数列 \((y_n)\) 使 \(f(y_n)\to m\)，它必有界（同理：若有子列趋于 \(+\infty\)，则 \(f\to\ell>m\)）；由抽取子列与连续性，\(m\) 被取到。
+    则 \(m\) 与 \(M\) 有限，且对任意 \(x\geqslant0\)，
     {: .zh }
 
-    Dans tous les cas, \(f\) atteint au moins l'une de ses bornes.
+    \[
+    m\leqslant f(x)\leqslant M.
+    \]
+
+    Si \(f\) est constante, alors \(f\) atteint ses deux bornes en \(0\).
     {: .fr-exo }
 
-    总之，\(f\) 至少取到它的一个上下确界。
+    若 \(f\) 为常数，则 \(f\) 在 \(0\) 处同时达到它的两个界。
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    Si \(f\) n'est pas constante alors il existe \(x_0\in\mathbb{R}_+\) tel que \(f(x_0)\neq L\).
+    {: .fr-exo }
+
+    若 \(f\) 不是常数，则存在 \(x_0\in\mathbb{R}_+\) 使 \(f(x_0)\neq L\)。
+    {: .zh }
+
+    Si \(f(x_0)<L\), l'autre cas étant analogue, alors il existe \(B>x_0\) tel que pour tout \(x>B\), \(f(x)>f(x_0)\).
+    {: .fr-exo }
+
+    若 \(f(x_0)<L\)（另一种情形类似），则存在 \(B>x_0\) 使对任意 \(x>B\) 有 \(f(x)>f(x_0)\)。
+    {: .zh }
+
+    D'après le théorème des bornes atteintes, \(f\) atteint son minimum sur \([0,B]\). Soit \(c\in[0,B]\) tel que \(f\) atteigne son minimum sur \([0,B]\) en \(c\). On a alors en particulier \(f(x_0)\geqslant f(c)\). Donc \(\forall x>B\), \(f(x)>f(x_0)\geqslant f(c)\). D'où \(f\) atteint son minimum sur \(\mathbb{R}_+\) en \(c\).
+    {: .fr-exo }
+
+    由最值定理，\(f\) 在 \([0,B]\) 上达到其最小值。设 \(c\in[0,B]\) 使 \(f\) 在 \(c\) 处取得在 \([0,B]\) 上的最小值。则特别地有 \(f(x_0)\geqslant f(c)\)。因此 \(\forall x>B\)，\(f(x)>f(x_0)\geqslant f(c)\)。从而 \(f\) 在 \(c\) 处取得其在 \(\mathbb{R}_+\) 上的最小值。
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est bornée et atteint au moins l'une de ses bornes.}}
+    \]
 
 ### Exercice 6 <span class="heading-zh">练习 6</span>
 
 <p class="exo-type">Équation fonctionnelle de Cauchy　柯西函数方程</p>
 
-<strong>1.</strong> On considère la fonction \(f:\mathbb R\to\mathbb R\) vérifiant l'équation fonctionnelle de Cauchy :
+<strong>1.</strong> On considère la fonction \(f:\mathbb{R}\to\mathbb{R}\) vérifiant l'équation fonctionnelle de Cauchy :
 {: .fr-exo }
 
-<strong>1.</strong> 考虑满足柯西函数方程的 \(f:\mathbb R\to\mathbb R\)：
+考虑满足柯西函数方程的函数 \(f:\mathbb{R}\to\mathbb{R}\)：
 {: .zh }
 
 \[
-\forall x,y\in\mathbb R,\qquad f(x+y)=f(x)+f(y).
+\forall x,y\in\mathbb{R},\qquad f(x+y)=f(x)+f(y)
 \]
 
-<strong>(a)</strong> Calculer \(f(0)\). Montrer que \(f\) est impaire, c'est-à-dire \(\forall x\in\mathbb R\), \(f(-x)=-f(x)\).
+<strong>(a)</strong> Calculer \(f(0)\). Montrer que \(f\) est impaire, c'est-à-dire \(\forall x\in\mathbb{R}\), \(f(-x)=-f(x)\).
 {: .fr-exo }
 
-<strong>(a)</strong> 计算 \(f(0)\)；证明 \(f\) 是奇函数，即对一切 \(x\in\mathbb R\)，有 \(f(-x)=-f(x)\)。
-{: .zh }
-
-<strong>(b)</strong> Soient \(n\in\mathbb N\) et \(x\in\mathbb R\). Montrer que \(f(nx)=nf(x)\).
-{: .fr-exo }
-
-<strong>(b)</strong> 设 \(n\in\mathbb N\)、\(x\in\mathbb R\)。证明 \(f(nx)=nf(x)\)。
-{: .zh }
-
-<strong>(c\)</strong> Soient \(r\in\mathbb Q\) et \(x\in\mathbb R\). Montrer que \(f(rx)=rf(x)\).
-{: .fr-exo }
-
-<strong>(c\)</strong> 设 \(r\in\mathbb Q\)、\(x\in\mathbb R\)。证明 \(f(rx)=rf(x)\)。
-{: .zh }
-
-<strong>(d)</strong> Montrer que si \(f\) est une fonction continue alors \(\exists a\in\mathbb R\) tel que \(\forall x\in\mathbb R\), \(f(x)=ax\).
-{: .fr-exo }
-
-<strong>(d)</strong> 证明：若 \(f\) 连续，则存在 \(a\in\mathbb R\) 使对一切 \(x\in\mathbb R\) 有 \(f(x)=ax\)。
-{: .zh }
-
-<strong>(e)</strong> Soit \(x_0\in\mathbb R\). Montrer que si \(f\) est continue en \(x_0\) alors \(f\) est continue en \(0\). En déduire que \(f\) est continue sur \(\mathbb R\).
-{: .fr-exo }
-
-<strong>(e)</strong> 设 \(x_0\in\mathbb R\)。证明：若 \(f\) 在 \(x_0\) 处连续，则 \(f\) 在 \(0\) 处连续；由此推出 \(f\) 在 \(\mathbb R\) 上连续。
-{: .zh }
-
-<strong>(f)</strong> Montrer que si \(f\) est majorée sur un intervalle \([a,b]\), \(a<b\), alors il existe un intervalle non vide centré en \(0\) sur lequel \(f\) est bornée. En déduire qu'alors \(f\) est continue en \(0\).
-{: .fr-exo }
-
-<strong>(f)</strong> 证明：若 \(f\) 在区间 \([a,b]\)（\(a<b\)）上有上界，则存在以 \(0\) 为中心的区间使 \(f\) 在其上有界；由此推出此时 \(f\) 在 \(0\) 处连续。
-{: .zh }
-
-<strong>(g)</strong> Montrer que si \(f\) est monotone sur \(\mathbb R\) alors \(\exists a\in\mathbb R\) tel que \(\forall x\in\mathbb R\), \(f(x)=ax\).
-{: .fr-exo }
-
-<strong>(g)</strong> 证明：若 \(f\) 在 \(\mathbb R\) 上单调，则存在 \(a\in\mathbb R\) 使对一切 \(x\in\mathbb R\) 有 \(f(x)=ax\)。
-{: .zh }
-
-<strong>2.</strong> Montrer que les seules solutions continues sur \(\mathbb R_+^*\) de l'équation fonctionnelle
-{: .fr-exo }
-
-<strong>2.</strong> 证明函数方程
-{: .zh }
-
-\[
-\forall x,y>0,\qquad f(xy)=f(x)+f(y)
-\]
-
-qui ne sont pas identiquement nulles sont les fonctions logarithmiques.
-{: .fr-exo }
-
-在 \(\mathbb R_+^*\) 上的连续解中，不恒为零的解恰为对数函数。
-{: .zh }
-
-<strong>3.</strong> On considère l'équation fonctionnelle de Jensen
-{: .fr-exo }
-
-<strong>3.</strong> 考虑詹森函数方程
-{: .zh }
-
-\[
-\forall x,y\in\mathbb R,\qquad
-f\Bigl(\frac{x+y}{2}\Bigr)=\frac{f(x)+f(y)}2 .
-\]
-
-Montrer que \(g:x\mapsto f(x)-f(0)\) vérifie l'équation fonctionnelle de Cauchy. En déduire les solutions continues de l'équation fonctionnelle de Jensen.
-{: .fr-exo }
-
-证明 \(g:x\mapsto f(x)-f(0)\) 满足柯西函数方程；由此求出詹森函数方程的连续解。
+<strong>(a)</strong> 计算 \(f(0)\)。证明 \(f\) 是奇函数，即 \(\forall x\in\mathbb{R}, f(-x)=-f(x)\)。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> <strong>1. (a)</strong> En prenant \(x=y=0\) :
+    <strong>Solution.</strong> En prenant \(x=y=0\), on obtient
     {: .fr-exo }
 
-    <strong>解.</strong> <strong>1. (a)</strong> 取 \(x=y=0\)：
+    <strong>解.</strong> 取 \(x=y=0\)，得
     {: .zh }
 
     \[
-    f(0)=f(0)+f(0)\quad\Longrightarrow\quad f(0)=0 .
+    f(0)=f(0)+f(0),
     \]
 
-    Pour tout \(x\in\mathbb R\), \(f(x)+f(-x)=f(0)=0\), donc \(f(-x)=-f(x)\) : \(f\) est <strong>impaire</strong>.
+    donc
     {: .fr-exo }
 
-    对一切 \(x\in\mathbb R\)，\(f(x)+f(-x)=f(0)=0\)，故 \(f(-x)=-f(x)\)：\(f\) 是<strong>奇函数</strong>。
-    {: .zh }
-
-    <strong>(b)</strong> Par récurrence sur \(n\in\mathbb N\) : \(f(0\cdot x)=f(0)=0=0\cdot f(x)\), et si \(f(nx)=nf(x)\), alors
-    {: .fr-exo }
-
-    <strong>(b)</strong> 对 \(n\in\mathbb N\) 归纳：\(f(0\cdot x)=f(0)=0=0\cdot f(x)\)；若 \(f(nx)=nf(x)\)，则
+    故
     {: .zh }
 
     \[
-    f\bigl((n+1)x\bigr)=f(nx+x)=f(nx)+f(x)=(n+1)f(x).
+    \boxed{f(0)=0.}
     \]
 
-    Donc \(f(nx)=nf(x)\) pour tout \(n\in\mathbb N\).
+    Ensuite, pour tout \(x\in\mathbb{R}\),
     {: .fr-exo }
 
-    故对一切 \(n\in\mathbb N\) 有 \(f(nx)=nf(x)\)。
-    {: .zh }
-
-    <strong>(c\)</strong> Soit \(r=\frac pq\) avec \(p\in\mathbb Z\), \(q\in\mathbb N^*\). D'après (b) et (a), pour \(p\in\mathbb Z\) quelconque, \(f(px)=pf(x)\). Alors
-    {: .fr-exo }
-
-    <strong>(c\)</strong> 设 \(r=\frac pq\)，其中 \(p\in\mathbb Z\)、\(q\in\mathbb N^*\)。由 (b) 与 (a)，对任意 \(p\in\mathbb Z\) 有 \(f(px)=pf(x)\)。于是
+    其次，对任意 \(x\in\mathbb{R}\)，
     {: .zh }
 
     \[
-    q\,f(rx)=f(qrx)=f(px)=pf(x),
-    \qquad\text{donc}\qquad
-    f(rx)=\frac pq\,f(x)=r\,f(x).
+    0=f(0)=f(x+(-x))=f(x)+f(-x),
     \]
 
-    <strong>(d)</strong> Supposons \(f\) continue. Posons \(a=f(1)\). Pour \(r\in\mathbb Q\), \(f(r)=f(r\cdot1)=rf(1)=ar\). Pour \(x\in\mathbb R\), soit \((r_n)\) une suite de rationnels avec \(r_n\to x\) ; par continuité,
+    donc
     {: .fr-exo }
 
-    <strong>(d)</strong> 设 \(f\) 连续。令 \(a=f(1)\)。对 \(r\in\mathbb Q\)，\(f(r)=f(r\cdot1)=rf(1)=ar\)。对 \(x\in\mathbb R\)，取有理数列 \((r_n)\) 使 \(r_n\to x\)；由连续性，
+    故
     {: .zh }
 
     \[
-    f(x)=\lim_{n\to\infty}f(r_n)=\lim_{n\to\infty}a\,r_n=ax .
+    \boxed{f(-x)=-f(x).}
     \]
 
-    Ainsi \(f(x)=ax\) pour tout \(x\in\mathbb R\).
+    La fonction \(f\) est impaire.
     {: .fr-exo }
 
-    因此对一切 \(x\in\mathbb R\) 有 \(f(x)=ax\)。
+    函数 \(f\) 是奇函数。
     {: .zh }
 
-    <strong>(e)</strong> Supposons \(f\) continue en \(x_0\). Pour \(h\to0\),
+<strong>(b)</strong> Soient \(n\in\mathbb{N}\) et \(x\in\mathbb{R}\). Montrer que \(f(nx)=nf(x)\).
+{: .fr-exo }
+
+<strong>(b)</strong> 设 \(n\in\mathbb{N}\)，\(x\in\mathbb{R}\)。证明 \(f(nx)=nf(x)\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Pour \(n=0\), \(f(0)=0=0\cdot f(x)\). Pour \(n\geqslant1\), on montre par récurrence que \(f(nx)=nf(x)\) :
     {: .fr-exo }
 
-    <strong>(e)</strong> 设 \(f\) 在 \(x_0\) 处连续。当 \(h\to0\) 时，
+    <strong>解.</strong> 当 \(n=0\) 时，\(f(0)=0=0\cdot f(x)\)。当 \(n\geqslant1\) 时，用数学归纳法证明 \(f(nx)=nf(x)\)：
+    {: .zh }
+
+    <strong>Initialisation :</strong> C'est vrai pour \(n=1\).
+    {: .fr-exo }
+
+    <strong>初始：</strong> \(n=1\) 时成立。
+    {: .zh }
+
+    <strong>Hérédité :</strong> Si \(f(nx)=nf(x)\), alors
+    {: .fr-exo }
+
+    <strong>归纳：</strong> 若 \(f(nx)=nf(x)\)，则
     {: .zh }
 
     \[
-    f(h)=f(x_0+h)-f(x_0)\longrightarrow f(x_0)-f(x_0)=0=f(0),
+    f((n+1)x)=f(nx+x)=f(nx)+f(x)=nf(x)+f(x)=(n+1)f(x).
     \]
 
-    donc \(f\) est continue en \(0\). Pour tout \(x\in\mathbb R\) et \(h\to0\), \(f(x+h)-f(x)=f(h)\to0\), donc \(f\) est continue en \(x\). Ainsi \(f\) est continue sur \(\mathbb R\).
+    Conclusion : Pour tout \(n\in\mathbb{N}\),
     {: .fr-exo }
 
-    故 \(f\) 在 \(0\) 处连续。对任意 \(x\in\mathbb R\)，当 \(h\to0\) 时 \(f(x+h)-f(x)=f(h)\to0\)，故 \(f\) 在 \(x\) 处连续。因此 \(f\) 在 \(\mathbb R\) 上连续。
-    {: .zh }
-
-    <strong>(f)</strong> Soit \(M\) tel que \(f(x)\leqslant M\) sur \([a,b]\), et posons \(c=b-a>0\). Pour \(x\in[0,c]\), on a \(a+x\in[a,b]\) et \(b-x\in[a,b]\), donc
-    {: .fr-exo }
-
-    <strong>(f)</strong> 设 \(f\) 在 \([a,b]\) 上有上界 \(M\)，并令 \(c=b-a>0\)。对 \(x\in[0,c]\)，有 \(a+x\in[a,b]\)、\(b-x\in[a,b]\)，故
+    <strong>结论：</strong> 对一切 \(n\in\mathbb{N}\)，
     {: .zh }
 
     \[
-    f(x)=f(a+x)-f(a)\leqslant M-f(a),
-    \qquad
-    f(x)=f(b)-f(b-x)\geqslant f(b)-M .
+    \boxed{f(nx)=nf(x).}
     \]
 
-    Ainsi \(f\) est bornée sur \([0,c]\), et par imparité sur \([-c,c]\) : il existe \(K\geqslant0\) avec \(|f|\leqslant K\) sur \([-c,c]\). Soit \(\varepsilon>0\) et \(n\in\mathbb N^*\) tel que \(\frac Kn<\varepsilon\). Si \(|x|<\frac cn\), alors \(nx\in\,]-c,c[\), donc \(|f(nx)|\leqslant K\), c'est-à-dire \(n|f(x)|\leqslant K\), d'où \(|f(x)|<\varepsilon\). Ainsi \(f\) est continue en \(0\).
+<strong>(c\)</strong> Soient \(r\in\mathbb{Q}\) et \(x\in\mathbb{R}\). Montrer que \(f(rx)=rf(x)\).
+{: .fr-exo }
+
+<strong>(c\)</strong> 设 \(r\in\mathbb{Q}\)，\(x\in\mathbb{R}\)。证明 \(f(rx)=rf(x)\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Écrivons \(r=p/q\) avec \(p\in\mathbb{Z}\) et \(q\in\mathbb{N}^*\). D'après la question précédente, on a
     {: .fr-exo }
 
-    于是 \(f\) 在 \([0,c]\) 上有界；由奇性，在 \([-c,c]\) 上也有界：存在 \(K\geqslant0\) 使 \([-c,c]\) 上 \(|f|\leqslant K\)。设 \(\varepsilon>0\)，取 \(n\in\mathbb N^*\) 使 \(\frac Kn<\varepsilon\)。若 \(|x|<\frac cn\)，则 \(nx\in\,]-c,c[\)，故 \(|f(nx)|\leqslant K\)，即 \(n|f(x)|\leqslant K\)，从而 \(|f(x)|<\varepsilon\)。因此 \(f\) 在 \(0\) 处连续。
-    {: .zh }
-
-    <strong>(g)</strong> Si \(f\) est monotone sur \(\mathbb R\), alors sur tout segment \([a,b]\) (\(a<b\)) elle est majorée (par \(f(b)\) si elle est croissante, par \(f(a)\) si elle est décroissante). D'après (f), \(f\) est continue en \(0\) ; d'après (e), \(f\) est continue sur \(\mathbb R\) ; d'après (d), il existe \(a\in\mathbb R\) tel que \(f(x)=ax\) pour tout \(x\).
-    {: .fr-exo }
-
-    <strong>(g)</strong> 若 \(f\) 在 \(\mathbb R\) 上单调，则在任何区间 \([a,b]\)（\(a<b\)）上有上界（递增时以上界 \(f(b)\)，递减时以 \(f(a)\)）。由 (f)，\(f\) 在 \(0\) 处连续；由 (e)，\(f\) 在 \(\mathbb R\) 上连续；由 (d)，存在 \(a\in\mathbb R\) 使对一切 \(x\) 有 \(f(x)=ax\)。
-    {: .zh }
-
-    <strong>2.</strong> Soit \(f\) continue sur \(\mathbb R_+^*\) vérifiant \(f(xy)=f(x)+f(y)\). Posons \(g(t)=f(e^t)\) pour \(t\in\mathbb R\). La fonction \(g\) est continue (composée de fonctions continues) et, pour \(s,t\in\mathbb R\),
-    {: .fr-exo }
-
-    <strong>2.</strong> 设 \(f\) 在 \(\mathbb R_+^*\) 上连续且满足 \(f(xy)=f(x)+f(y)\)。令 \(g(t)=f(e^t)\)（\(t\in\mathbb R\)）。函数 \(g\) 连续（连续函数的复合），且对 \(s,t\in\mathbb R\)，
+    <strong>解.</strong> 写 \(r=p/q\)，其中 \(p\in\mathbb{Z}\)，\(q\in\mathbb{N}^*\)。由上一问，有
     {: .zh }
 
     \[
-    g(s+t)=f(e^{s+t})=f(e^s e^t)=f(e^s)+f(e^t)=g(s)+g(t).
+    qf\left(\frac{x}{q}\right)=f(x),
     \]
 
-    Ainsi \(g\) vérifie l'équation de Cauchy et est continue : d'après 1(d), il existe \(c\in\mathbb R\) tel que \(g(t)=ct\) pour tout \(t\). Pour \(x>0\), \(x=e^{\ln x}\), donc
+    donc
     {: .fr-exo }
 
-    于是 \(g\) 满足柯西方程且连续：由 1(d)，存在 \(c\in\mathbb R\) 使对一切 \(t\) 有 \(g(t)=ct\)。对 \(x>0\)，\(x=e^{\ln x}\)，故
+    故
     {: .zh }
 
     \[
-    f(x)=g(\ln x)=c\ln x .
+    f\left(\frac{x}{q}\right)=\frac1qf(x).
     \]
 
-    Si \(f\) n'est pas identiquement nulle, alors \(c\neq0\). Réciproquement, pour tout \(c\in\mathbb R\), \(x\mapsto c\ln x\) est continue sur \(\mathbb R_+^*\) et vérifie \(c\ln(xy)=c\ln x+c\ln y\). Les solutions cherchées sont donc les <strong>fonctions logarithmiques</strong> \(x\mapsto c\ln x\).
+    Puis si \(p\geqslant0\),
     {: .fr-exo }
 
-    若 \(f\) 不恒为零，则 \(c\neq0\)。反之，对任意 \(c\in\mathbb R\)，\(x\mapsto c\ln x\) 在 \(\mathbb R_+^*\) 上连续，且满足 \(c\ln(xy)=c\ln x+c\ln y\)。故所求的解正是<strong>对数函数</strong> \(x\mapsto c\ln x\)。
-    {: .zh }
-
-    <strong>3.</strong> Posons \(g(x)=f(x)-f(0)\). Alors, pour \(x,y\in\mathbb R\),
-    {: .fr-exo }
-
-    <strong>3.</strong> 令 \(g(x)=f(x)-f(0)\)。对 \(x,y\in\mathbb R\)，
+    又若 \(p\geqslant0\)，
     {: .zh }
 
     \[
-    g\Bigl(\frac{x+y}{2}\Bigr)
-    =f\Bigl(\frac{x+y}{2}\Bigr)-f(0)
-    =\frac{f(x)+f(y)}2-f(0)
-    =\frac{g(x)+g(y)}2 .
+    f\left(\frac{p}{q}x\right)=pf\left(\frac xq\right)=\frac pqf(x).
     \]
 
-    En particulier, avec \(y=0\) (et \(g(0)=0\)) : \(g\bigl(\frac x2\bigr)=\frac{g(x)}2\). Pour \(u,v\in\mathbb R\), en prenant \(x=2u\), \(y=2v\), on obtient
+    Pour \(p<0\), on utilise l'imparité de \(f\). Ainsi,
     {: .fr-exo }
 
-    特别地，取 \(y=0\)（且 \(g(0)=0\)）：\(g\bigl(\frac x2\bigr)=\frac{g(x)}2\)。对 \(u,v\in\mathbb R\)，取 \(x=2u\)、\(y=2v\)，得
+    当 \(p<0\) 时，利用 \(f\) 的奇性。于是，
     {: .zh }
 
     \[
-    g(u+v)=\frac{g(2u)+g(2v)}2=g(u)+g(v).
+    \boxed{\forall r\in\mathbb{Q},\quad f(rx)=rf(x).}
     \]
 
-    Ainsi \(g\) vérifie l'équation fonctionnelle de Cauchy. Si \(f\) est continue, \(g\) l'est aussi ; d'après 1(d), il existe \(a\in\mathbb R\) tel que \(g(x)=ax\), donc \(f(x)=ax+b\) avec \(b=f(0)\). Réciproquement, toute fonction affine \(f(x)=ax+b\) vérifie l'équation de Jensen. Les solutions continues sont donc les <strong>fonctions affines</strong>.
+<strong>(d)</strong> Montrer que si \(f\) est une fonction continue alors \(\exists a\in\mathbb{R}\) tel que \(\forall x\in\mathbb{R}\), \(f(x)=ax\).
+{: .fr-exo }
+
+<strong>(d)</strong> 证明：若 \(f\) 连续，则 \(\exists a\in\mathbb{R}\) 使 \(\forall x\in\mathbb{R}, f(x)=ax\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Posons \(a=f(1)\). Pour tout \(r\in\mathbb{Q}\), la question précédente donne
     {: .fr-exo }
 
-    因此 \(g\) 满足柯西函数方程。若 \(f\) 连续，则 \(g\) 也连续；由 1(d)，存在 \(a\in\mathbb R\) 使 \(g(x)=ax\)，即 \(f(x)=ax+b\)，其中 \(b=f(0)\)。反之，任何仿射函数 \(f(x)=ax+b\) 都满足詹森方程。故连续解恰为<strong>仿射函数</strong>。
+    <strong>解.</strong> 令 \(a=f(1)\)。对任意 \(r\in\mathbb{Q}\)，上一问给出
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    f(r)=rf(1)=ar.
+    \]
+
+    Soit \(x\in\mathbb{R}\). Par densité de \(\mathbb{Q}\) dans \(\mathbb{R}\), il existe une suite \((r_n)\) de rationnels telle que \(r_n\to x\). Par continuité de \(f\),
+    {: .fr-exo }
+
+    设 \(x\in\mathbb{R}\)。由 \(\mathbb{Q}\) 在 \(\mathbb{R}\) 中的稠密性，存在有理数列 \((r_n)\) 使 \(r_n\to x\)。由 \(f\) 的连续性，
+    {: .zh }
+
+    \[
+    f(x)=\lim_{n\to+\infty}f(r_n)=\lim_{n\to+\infty}ar_n=ax.
+    \]
+
+    Donc
+    {: .fr-exo }
+
+    故
+    {: .zh }
+
+    \[
+    \boxed{f(x)=ax.}
+    \]
+
+<strong>(e)</strong> Soit \(x_0\in\mathbb{R}\). Montrer que si \(f\) est continue en \(x_0\) alors \(f\) est continue en \(0\). En déduire que \(f\) est continue sur \(\mathbb{R}\).
+{: .fr-exo }
+
+<strong>(e)</strong> 设 \(x_0\in\mathbb{R}\)。证明：若 \(f\) 在 \(x_0\) 处连续，则 \(f\) 在 \(0\) 处连续。由此推出 \(f\) 在 \(\mathbb{R}\) 上连续。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On a, pour tout \(h\in\mathbb{R}\),
+    {: .fr-exo }
+
+    <strong>解.</strong> 对任意 \(h\in\mathbb{R}\)，有
+    {: .zh }
+
+    \[
+    f(x_0+h)-f(x_0)=f(h).
+    \]
+
+    Si \(f\) est continue en \(x_0\), alors \(f(x_0+h)\to f(x_0)\) quand \(h\to0\), donc \(f(h)\to0=f(0)\). Ainsi \(f\) est continue en \(0\).
+    {: .fr-exo }
+
+    若 \(f\) 在 \(x_0\) 处连续，则当 \(h\to0\) 时 \(f(x_0+h)\to f(x_0)\)，故 \(f(h)\to0=f(0)\)。因此 \(f\) 在 \(0\) 处连续。
+    {: .zh }
+
+    Si \(f\) est continue en \(0\), alors pour tout \(x\in\mathbb{R}\),
+    {: .fr-exo }
+
+    若 \(f\) 在 \(0\) 处连续，则对任意 \(x\in\mathbb{R}\)，
+    {: .zh }
+
+    \[
+    f(x+h)-f(x)=f(h)\longrightarrow0
+    \]
+
+    quand \(h\to0\). Donc \(f\) est continue en \(x\). Ainsi,
+    {: .fr-exo }
+
+    当 \(h\to0\) 时成立。故 \(f\) 在 \(x\) 处连续。因此，
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{continue en un point}\implies f\ \text{continue sur}\ \mathbb{R}.}
+    \]
+
+<strong>(f)</strong> Montrer que si \(f\) est majorée sur un intervalle \([a,b]\), \(a<b\), alors il existe un intervalle non vide centré en \(0\) sur lequel \(f\) est bornée. En déduire qu'alors \(f\) est continue en \(0\).
+{: .fr-exo }
+
+<strong>(f)</strong> 证明：若 \(f\) 在区间 \([a,b]\)（\(a<b\)）上有上界，则存在一个以 \(0\) 为中心的非空区间，使 \(f\) 在其上有界。由此推出此时 \(f\) 在 \(0\) 处连续。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Supposons \(f\) majorée sur \([a,b]\) par \(M\). Posons \(\delta=b-a>0\).
+    {: .fr-exo }
+
+    <strong>解.</strong> 设 \(f\) 在 \([a,b]\) 上以 \(M\) 为上界。令 \(\delta=b-a>0\)。
+    {: .zh }
+
+    Pour \(x\in[0,\delta]\), on a \(a+x\in[a,b]\), donc
+    {: .fr-exo }
+
+    对 \(x\in[0,\delta]\)，有 \(a+x\in[a,b]\)，故
+    {: .zh }
+
+    \[
+    f(a+x)=f(a)+f(x)\leqslant M,
+    \]
+
+    d'où
+    {: .fr-exo }
+
+    由此
+    {: .zh }
+
+    \[
+    f(x)\leqslant M-f(a).
+    \]
+
+    Pour \(x\in[-\delta,0]\), on a \(b+x\in[a,b]\), donc
+    {: .fr-exo }
+
+    对 \(x\in[-\delta,0]\)，有 \(b+x\in[a,b]\)，故
+    {: .zh }
+
+    \[
+    f(b+x)=f(b)+f(x)\leqslant M,
+    \]
+
+    d'où
+    {: .fr-exo }
+
+    由此
+    {: .zh }
+
+    \[
+    f(x)\leqslant M-f(b).
+    \]
+
+    De plus, en utilisant \(f(-x)=-f(x)\), on obtient des minorations : pour \(x\in[0,\delta]\),
+    {: .fr-exo }
+
+    此外，利用 \(f(-x)=-f(x)\) 可得下界估计：对 \(x\in[0,\delta]\)，
+    {: .zh }
+
+    \[
+    f(x)\geqslant f(b)-M,
+    \]
+
+    et pour \(x\in[-\delta,0]\),
+    {: .fr-exo }
+
+    且对 \(x\in[-\delta,0]\)，
+    {: .zh }
+
+    \[
+    f(x)\geqslant f(a)-M.
+    \]
+
+    Ainsi \(f\) est bornée sur \([-\delta,\delta]\). Il existe donc \(K>0\) tel que
+    {: .fr-exo }
+
+    因此 \(f\) 在 \([-\delta,\delta]\) 上有界。于是存在 \(K>0\) 使
+    {: .zh }
+
+    \[
+    |f(x)|\leqslant K\quad\text{pour }|x|\leqslant\delta.
+    \]
+
+    Soit \(\varepsilon>0\). Choisissons \(n\in\mathbb{N}^*\) tel que \(K/n<\varepsilon\). Pour \(|x|<\delta/n\), on a \(nx\in[-\delta,\delta]\), donc
+    {: .fr-exo }
+
+    设 \(\varepsilon>0\)。取 \(n\in\mathbb{N}^*\) 使 \(K/n<\varepsilon\)。当 \(|x|<\delta/n\) 时，有 \(nx\in[-\delta,\delta]\)，故
+    {: .zh }
+
+    \[
+    |f(nx)|\leqslant K.
+    \]
+
+    Or \(f(nx)=nf(x)\), donc
+    {: .fr-exo }
+
+    而 \(f(nx)=nf(x)\)，故
+    {: .zh }
+
+    \[
+    |f(x)|=\frac{|f(nx)|}{n}\leqslant\frac Kn<\varepsilon.
+    \]
+
+    Ainsi \(f\) est continue en \(0\).
+    {: .fr-exo }
+
+    因此 \(f\) 在 \(0\) 处连续。
+    {: .zh }
+
+    \[
+    \boxed{f\ \text{est continue en }0.}
+    \]
+
+<strong>(g)</strong> Montrer que si \(f\) est monotone sur \(\mathbb{R}\) alors \(\exists a\in\mathbb{R}\) tel que \(\forall x\in\mathbb{R}\), \(f(x)=ax\).
+{: .fr-exo }
+
+<strong>(g)</strong> 证明：若 \(f\) 在 \(\mathbb{R}\) 上单调，则 \(\exists a\in\mathbb{R}\) 使 \(\forall x\in\mathbb{R}, f(x)=ax\)。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Si \(f\) est monotone sur \(\mathbb{R}\), elle est bornée sur tout segment \([a,b]\). D'après la question précédente, \(f\) est continue en \(0\). D'après la question 1e, \(f\) est alors continue sur \(\mathbb{R}\). Enfin, d'après la question 1d, il existe \(a\in\mathbb{R}\) tel que
+    {: .fr-exo }
+
+    <strong>解.</strong> 若 \(f\) 在 \(\mathbb{R}\) 上单调，则它在任意闭区间段 \([a,b]\) 上有界。由上一问，\(f\) 在 \(0\) 处连续。再由第 1e 问，\(f\) 在 \(\mathbb{R}\) 上连续。最后由第 1d 问，存在 \(a\in\mathbb{R}\) 使
+    {: .zh }
+
+    \[
+    \boxed{f(x)=ax\quad\text{pour tout }x\in\mathbb{R}.}
+    \]
+
+<strong>2.</strong> Montrer que les seules solutions continues sur \(\mathbb{R}_+^*\) de l'équation fonctionnelle \(\forall x,y>0\), \(f(xy)=f(x)+f(y)\) qui ne sont pas identiquement nulles sont les fonctions logarithmiques.
+{: .fr-exo }
+
+证明：函数方程 \(\forall x,y>0, f(xy)=f(x)+f(y)\) 在 \(\mathbb{R}_+^*\) 上连续且不恒为零的解只有对数函数。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> On a
+    {: .fr-exo }
+
+    <strong>解.</strong> 有
+    {: .zh }
+
+    \[
+    f(1)=f(1\cdot1)=f(1)+f(1),
+    \]
+
+    donc \(f(1)=0\).
+    {: .fr-exo }
+
+    故 \(f(1)=0\)。
+    {: .zh }
+
+    Considérons la fonction \(h:t\mapsto f(e^t)\) définie sur \(\mathbb{R}\). Alors \(h\) est continue sur \(\mathbb{R}\), et pour tous \(s,t\in\mathbb{R}\),
+    {: .fr-exo }
+
+    考虑定义在 \(\mathbb{R}\) 上的函数 \(h:t\mapsto f(e^t)\)。则 \(h\) 在 \(\mathbb{R}\) 上连续，且对任意 \(s,t\in\mathbb{R}\)，
+    {: .zh }
+
+    \[
+    h(s+t)=f(e^{s+t})=f(e^se^t)=f(e^s)+f(e^t)=h(s)+h(t).
+    \]
+
+    La fonction \(h\) vérifie donc l'équation de Cauchy et est continue. D'après la question 1d, il existe \(a\in\mathbb{R}\) tel que \(h(t)=at\). Ainsi, pour \(x>0\),
+    {: .fr-exo }
+
+    因此函数 \(h\) 满足柯西方程且连续。由第 1d 问，存在 \(a\in\mathbb{R}\) 使 \(h(t)=at\)。于是对 \(x>0\)，
+    {: .zh }
+
+    \[
+    f(x)=h(\ln x)=a\ln x.
+    \]
+
+    Si \(f\) n'est pas identiquement nulle, alors \(a\neq0\). Donc
+    {: .fr-exo }
+
+    若 \(f\) 不恒为零，则 \(a\neq0\)。故
+    {: .zh }
+
+    \[
+    \boxed{f(x)=a\ln x,\qquad a\in\mathbb{R}^*.}
+    \]
+
+<strong>3.</strong> On considère l'équation fonctionnelle de Jensen \(\forall x,y\in\mathbb{R}\), \(f\left(\dfrac{x+y}{2}\right)=\dfrac{f(x)+f(y)}{2}\).<br> Montrer que \(g:x\mapsto f(x)-f(0)\) vérifie l'équation fonctionnelle de Cauchy. En déduire les solutions continues de l'équation fonctionnelle de Jensen.
+{: .fr-exo }
+
+考虑 Jensen 函数方程 \(\forall x,y\in\mathbb{R}, f\left(\dfrac{x+y}{2}\right)=\dfrac{f(x)+f(y)}{2}\)。<br> 证明 \(g:x\mapsto f(x)-f(0)\) 满足柯西函数方程。由此求出 Jensen 函数方程的连续解。
+{: .zh }
+
+!!! sol ""
+
+    <strong>Solution.</strong> Posons \(g(x)=f(x)-f(0)\). Alors \(g(0)=0\) et \(g\) vérifie encore l'équation de Jensen :
+    {: .fr-exo }
+
+    <strong>解.</strong> 令 \(g(x)=f(x)-f(0)\)。则 \(g(0)=0\)，且 \(g\) 仍满足 Jensen 方程：
+    {: .zh }
+
+    \[
+    g\left(\frac{x+y}{2}\right)=\frac{g(x)+g(y)}{2}.
+    \]
+
+    En prenant \(y=0\), on obtient
+    {: .fr-exo }
+
+    取 \(y=0\)，得
+    {: .zh }
+
+    \[
+    g\left(\frac x2\right)=\frac{g(x)}{2},
+    \]
+
+    donc \(g(x)=2g(x/2)\).
+    {: .fr-exo }
+
+    故 \(g(x)=2g(x/2)\)。
+    {: .zh }
+
+    Soit \(u,v\in\mathbb{R}\), en appliquant Jensen à \(g\) en \(x=2u\) et \(y=2v\),
+    {: .fr-exo }
+
+    设 \(u,v\in\mathbb{R}\)，对 \(g\) 在 \(x=2u\)、\(y=2v\) 处应用 Jensen 方程，
+    {: .zh }
+
+    \[
+    g(u+v)=\frac{g(2u)+g(2v)}{2}.
+    \]
+
+    Or \(g(2u)=2g(u)\) et \(g(2v)=2g(v)\), donc
+    {: .fr-exo }
+
+    而 \(g(2u)=2g(u)\)，\(g(2v)=2g(v)\)，故
+    {: .zh }
+
+    \[
+    g(u+v)=g(u)+g(v).
+    \]
+
+    La fonction \(g\) vérifie donc l'équation de Cauchy.
+    {: .fr-exo }
+
+    因此函数 \(g\) 满足柯西方程。
+    {: .zh }
+
+    Si \(f\) est continue, alors \(g\) est continue. D'après la question 1d, il existe \(a\in\mathbb{R}\) tel que \(g(x)=ax\). Finalement,
+    {: .fr-exo }
+
+    若 \(f\) 连续，则 \(g\) 连续。由第 1d 问，存在 \(a\in\mathbb{R}\) 使 \(g(x)=ax\)。最终，
+    {: .zh }
+
+    \[
+    \boxed{f(x)=ax+b,\qquad a,b\in\mathbb{R}.}
+    \]
 
 !!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第一部分（Exercices à préparer）核心术语</span>"
 
     - <strong>prolongement par continuité</strong>：连续延拓
+    - <strong>en posant \(f(0)=e^{-1}\)</strong>：令 \(f(0)=e^{-1}\)
     - <strong>théorème des valeurs intermédiaires</strong>：介值定理
     - <strong>dichotomie</strong>：二分法
-    - <strong>unicité</strong>：唯一性
-    - <strong>fonction partie entière \(\lfloor x\rfloor\)</strong>：取整函数（下取整）
-    - <strong>période fondamentale</strong>：基本周期
+    - <strong>itération</strong>：迭代
+    - <strong>s'annuler</strong>：取零值
+    - <strong>racine / solution</strong>：根 / 解
+    - <strong>théorème des croissances comparées</strong>：增长比较定理
+    - <strong>fonction périodique / période</strong>：周期函数 / 周期
+    - <strong>partie entière \(\lfloor x\rfloor\)</strong>：取整（向下取整）
     - <strong>fonction paire / impaire</strong>：偶函数 / 奇函数
-    - <strong>continuité en un point</strong>：在某点连续
-
-    - <strong>densité de \(\mathbb Q\) dans \(\mathbb R\)</strong>：有理数在实数中的稠密性
-    - <strong>suite bornée</strong>：有界数列
-    - <strong>sous-suite convergente</strong>：收敛子列
-    - <strong>atteindre ses bornes</strong>：取到上下确界
+    - <strong>densité de \(\mathbb{Q}\) dans \(\mathbb{R}\)</strong>：\(\mathbb{Q}\) 在 \(\mathbb{R}\) 中的稠密性
+    - <strong>théorème des bornes atteintes</strong>：最值定理（界可达定理）
     - <strong>équation fonctionnelle de Cauchy</strong>：柯西函数方程
-    - <strong>équation fonctionnelle de Jensen</strong>：詹森函数方程
-    - <strong>additivité</strong>：加性
-    - <strong>fonction logarithmique</strong>：对数函数
+    - <strong>par récurrence (initialisation, hérédité)</strong>：数学归纳法（初始、归纳）
+    - <strong>être majorée / minorée</strong>：有上界 / 有下界
 
 ## Exercices supplémentaires <span class="heading-zh">补充练习</span>
 
@@ -852,14 +1218,14 @@ Montrer que \(g:x\mapsto f(x)-f(0)\) vérifie l'équation fonctionnelle de Cauch
 
 <p class="exo-type">Intervalles croissants　递增区间</p>
 
-Soit \(f:\mathbb R_+^*\to\mathbb R\) une fonction continue vérifiant
+Soit \(f:\mathbb{R}_+^*\to\mathbb{R}\) une fonction continue vérifiant
 {: .fr-exo }
 
-设连续函数 \(f:\mathbb R_+^*\to\mathbb R\) 满足
+设 \(f:\mathbb{R}_+^*\to\mathbb{R}\) 是连续函数，且满足
 {: .zh }
 
 \[
-\forall x>0,\quad\forall n\in\mathbb N^*,\qquad f(x)\leqslant f(nx).
+\forall x>0,\quad\forall n\in\mathbb{N}^*,\quad f(x)\leqslant f(nx).
 \]
 
 Montrer que \(f\) a une limite (finie ou infinie) en \(+\infty\).
@@ -870,131 +1236,351 @@ Montrer que \(f\) a une limite (finie ou infinie) en \(+\infty\).
 
 !!! sol ""
 
-    <strong>Solution.</strong> Posons \(M=\sup_{x>0}f(x)\in\mathbb R\cup\{+\infty\}\). Nous montrons que \(f(x)\to M\) quand \(x\to+\infty\) : cela donnera une limite finie ou \(+\infty\).
+    <strong>Solution.</strong> Posons
     {: .fr-exo }
 
-    <strong>解.</strong> 令 \(M=\sup_{x>0}f(x)\in\mathbb R\cup\{+\infty\}\)。我们证明当 \(x\to+\infty\) 时 \(f(x)\to M\)：这就给出了有限或无穷极限。
-    {: .zh }
-
-    <strong>Idée.</strong> Supposons que \(f\geqslant A\) sur un intervalle \(I=(a(1-\eta),a(1+\eta))\) centré en \(a\). Pour \(t\in I\) et \(n\in\mathbb N^*\), l'hypothèse donne \(f(nt)\geqslant f(t)\geqslant A\) : donc \(f\geqslant A\) sur l'intervalle \(nI=(na(1-\eta),na(1+\eta))\). Or les intervalles \(nI\) finissent par se recouvrir : dès que
-    {: .fr-exo }
-
-    <strong>思路。</strong>设 \(f\) 在以 \(a\) 为中心的区间 \(I=(a(1-\eta),a(1+\eta))\) 上满足 \(f\geqslant A\)。对 \(t\in I\) 与 \(n\in\mathbb N^*\)，假设给出 \(f(nt)\geqslant f(t)\geqslant A\)：故 \(f\geqslant A\) 在区间 \(nI=(na(1-\eta),na(1+\eta))\) 上成立。而区间 \(nI\) 最终会互相重叠：只要
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    na(1+\eta)\geqslant(n+1)a(1-\eta)
-    \iff n\geqslant\frac{1-\eta}{2\eta},
+    L=\sup_{x>0}f(x)\in\mathbb{R}\cup\{+\infty\}.
     \]
 
-    les intervalles \(nI\) et \((n+1)I\) se chevauchent, et donc \(\bigcup_{n\geqslant N}nI\) contient le demi-axe \([Na(1-\eta),+\infty[\).
+    On veut montrer que
     {: .fr-exo }
 
-    区间 \(nI\) 与 \((n+1)I\) 重叠，于是 \(\bigcup_{n\geqslant N}nI\) 包含半轴 \([Na(1-\eta),+\infty[\)。
+    要证明
     {: .zh }
 
-    <strong>Si \(M=+\infty\) :</strong> soit \(A\in\mathbb R\). Il existe \(a>0\) avec \(f(a)>A+1\). Par continuité en \(a\), il existe \(\eta\in\,]0,1[\) tel que \(f(t)>A\) pour \(t\in I\). D'après ce qui précède, \(f(x)>A\) pour tout \(x\) assez grand. Donc \(f(x)\to+\infty\) en \(+\infty\).
+    \[
+    f(t)\longrightarrow L\qquad\text{quand }t\to+\infty.
+    \]
+
+    Comme \(L\) est la borne supérieure de \(f\), on a déjà
     {: .fr-exo }
 
-    <strong>若 \(M=+\infty\)：</strong>设 \(A\in\mathbb R\)。存在 \(a>0\) 使 \(f(a)>A+1\)。由 \(f\) 在 \(a\) 处连续，存在 \(\eta\in\,]0,1[\) 使 \(t\in I\) 时 \(f(t)>A\)。由上述讨论，当 \(x\) 充分大时 \(f(x)>A\)。故 \(x\to+\infty\) 时 \(f(x)\to+\infty\)。
+    由于 \(L\) 是 \(f\) 的上确界，已有
     {: .zh }
 
-    <strong>Si \(M<+\infty\) :</strong> soit \(\varepsilon>0\). Il existe \(a>0\) avec \(f(a)>M-\varepsilon\). Par continuité en \(a\), il existe \(\eta\in\,]0,1[\) tel que \(f(t)>M-2\varepsilon\) pour \(t\in I\). D'après ce qui précède, \(f(x)>M-2\varepsilon\) pour tout \(x\) assez grand. Donc \(\liminf_{x\to+\infty}f(x)\geqslant M-2\varepsilon\) pour tout \(\varepsilon>0\), soit \(\liminf_{+\infty}f\geqslant M\). Comme \(f\leqslant M\) partout par définition du sup, \(\limsup_{+\infty}f\leqslant M\) ; ainsi \(\lim_{+\infty}f=M\).
+    \[
+    f(t)\leqslant L\qquad\text{pour tout }t>0.
+    \]
+
+    Il reste à montrer que, pour tout \(A<L\), on a \(f(t)>A\) pour \(t\) assez grand.
     {: .fr-exo }
 
-    <strong>若 \(M<+\infty\)：</strong>设 \(\varepsilon>0\)。存在 \(a>0\) 使 \(f(a)>M-\varepsilon\)。由 \(f\) 在 \(a\) 处连续，存在 \(\eta\in\,]0,1[\) 使 \(t\in I\) 时 \(f(t)>M-2\varepsilon\)。由上述讨论，当 \(x\) 充分大时 \(f(x)>M-2\varepsilon\)。故对一切 \(\varepsilon>0\) 有 \(\liminf_{x\to+\infty}f(x)\geqslant M-2\varepsilon\)，即 \(\liminf_{+\infty}f\geqslant M\)。又由上确界的定义处处 \(f\leqslant M\)，故 \(\limsup_{+\infty}f\leqslant M\)；于是 \(\lim_{+\infty}f=M\)。
+    只需再证：对任意 \(A<L\)，当 \(t\) 充分大时 \(f(t)>A\)。
     {: .zh }
 
-    Dans les deux cas, \(f\) admet une limite en \(+\infty\) (finie, égale à \(\sup f\), ou \(+\infty\)).
+    Soit donc \(A<L\). Par définition de la borne supérieure, il existe \(x_0>0\) tel que
     {: .fr-exo }
 
-    两种情形下 \(f\) 在 \(+\infty\) 处都有极限（有限且等于 \(\sup f\)，或为 \(+\infty\)）。
+    设 \(A<L\)。由上确界的定义，存在 \(x_0>0\) 使
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    \[
+    f(x_0)>A.
+    \]
+
+    Par continuité de \(f\) en \(x_0\), il existe \(\delta>0\), que l'on peut choisir tel que \(0<\delta<x_0\), pour lequel
+    {: .fr-exo }
+
+    由 \(f\) 在 \(x_0\) 处的连续性，存在 \(\delta>0\)（可选 \(0<\delta<x_0\)）使
+    {: .zh }
+
+    \[
+    f(y)>A\qquad\text{pour tout }y\in]x_0-\delta,x_0+\delta[.
+    \]
+
+    Soit \(t>0\) grand. On cherche un entier \(n\geqslant1\) tel que
+    {: .fr-exo }
+
+    设 \(t>0\) 很大。寻找整数 \(n\geqslant1\) 使
+    {: .zh }
+
+    \[
+    \frac tn\in]x_0-\delta,x_0+\delta[.
+    \]
+
+    Cette condition équivaut à
+    {: .fr-exo }
+
+    此条件等价于
+    {: .zh }
+
+    \[
+    n\in\left]\frac{t}{x_0+\delta},\frac{t}{x_0-\delta}\right[.
+    \]
+
+    La longueur de cet intervalle vaut
+    {: .fr-exo }
+
+    该区间的长度为
+    {: .zh }
+
+    \[
+    \frac{t}{x_0-\delta}-\frac{t}{x_0+\delta}=t\frac{2\delta}{x_0^2-\delta^2}\longrightarrow+\infty\qquad\text{quand }t\to+\infty.
+    \]
+
+    Pour \(t\) assez grand, cet intervalle contient donc un entier \(n\geqslant1\). Pour un tel \(n\), en posant \(y=t/n\), on a \(y\in]x_0-\delta,x_0+\delta[\), donc \(f(y)>A\). Or, d'après l'hypothèse,
+    {: .fr-exo }
+
+    当 \(t\) 充分大时，该区间包含一个整数 \(n\geqslant1\)。对这样的 \(n\)，令 \(y=t/n\)，则 \(y\in]x_0-\delta,x_0+\delta[\)，故 \(f(y)>A\)。又由假设，
+    {: .zh }
+
+    \[
+    f(y)\leqslant f(ny)=f(t).
+    \]
+
+    Ainsi, soit \(T=\frac{x_0^2-\delta^2}{2\delta}\). Pour tout \(t>T\),
+    {: .fr-exo }
+
+    于是取 \(T=\frac{x_0^2-\delta^2}{2\delta}\)。对任意 \(t>T\)，
+    {: .zh }
+
+    \[
+    f(t)\geqslant f(y)>A.
+    \]
+
+    On a donc montré que, pour tout \(A<L\), il existe \(T>0\) tel que
+    {: .fr-exo }
+
+    这就证明了：对任意 \(A<L\)，存在 \(T>0\) 使
+    {: .zh }
+
+    \[
+    t\geqslant T\implies f(t)>A.
+    \]
+
+    Autrement dit,
+    {: .fr-exo }
+
+    换言之，
+    {: .zh }
+
+    \[
+    \boxed{\lim_{t\to+\infty}f(t)=L.}
+    \]
+
+    La limite est finie si \(L<+\infty\), et vaut \(+\infty\) si \(L=+\infty\).
+    {: .fr-exo }
+
+    当 \(L<+\infty\) 时极限有限；当 \(L=+\infty\) 时极限为 \(+\infty\)。
+    {: .zh }
 
 ### Exercice 8 <span class="heading-zh">练习 8</span>
 
 <p class="exo-type">Limites monotones　单调极限</p>
 
-Soit \(f:[0,1]\to\mathbb R\) une fonction telle que \(f(0)<0\) et \(f(1)>0\), et telle qu'il existe une fonction \(g:[0,1]\to\mathbb R\) continue pour laquelle \(f+g\) est décroissante.
+Soit \(f:[0,1]\to\mathbb{R}\) une fonction telle que \(f(0)<0\) et \(f(1)>0\), et telle qu'il existe une fonction \(g:[0,1]\to\mathbb{R}\) continue pour laquelle \(f+g\) est décroissante.<br> Montrer que l'équation \(f(x)=0\) admet une solution dans l'intervalle \(]0,1[\).
 {: .fr-exo }
 
-设 \(f:[0,1]\to\mathbb R\) 满足 \(f(0)<0\)、\(f(1)>0\)，并且存在连续函数 \(g:[0,1]\to\mathbb R\) 使 \(f+g\) 递减。
-{: .zh }
-
-Montrer que l'équation \(f(x)=0\) admet une solution dans l'intervalle \(]0,1[\).
-{: .fr-exo }
-
-证明方程 \(f(x)=0\) 在区间 \(]0,1[\) 内有解。
+设 \(f:[0,1]\to\mathbb{R}\) 满足 \(f(0)<0\)、\(f(1)>0\)，且存在连续函数 \(g:[0,1]\to\mathbb{R}\) 使 \(f+g\) 递减。<br> 证明方程 \(f(x)=0\) 在区间 \(]0,1[\) 中有解。
 {: .zh }
 
 !!! sol ""
 
-    <strong>Solution.</strong> Posons \(h=f+g\), de sorte que \(h\) est décroissante et \(f=h-g\). Soit
+    <strong>Solution.</strong> Posons
     {: .fr-exo }
 
-    <strong>解.</strong> 令 \(h=f+g\)，则 \(h\) 递减且 \(f=h-g\)。令
+    <strong>解.</strong> 令
     {: .zh }
 
     \[
-    A=\{x\in[0,1]:f(x)\geqslant0\},
+    h=f+g.
     \]
 
-    non vide car \(1\in A\) (en effet \(f(1)>0\)), et soit \(c=\inf A\).
+    La fonction \(h\) est décroissante et \(g\) est continue.
     {: .fr-exo }
 
-    它非空，因为 \(1\in A\)（事实上 \(f(1)>0\)）；令 \(c=\inf A\)。
+    函数 \(h\) 递减，\(g\) 连续。
     {: .zh }
 
-    <strong>Étape 1 : \(c\in\,]0,1[\).</strong> <em>Si \(c=0\) :</em> soit \((x_n)\) une suite de \(A\) avec \(x_n\to0\). Pour tout \(n\), \(f(x_n)\geqslant0\), donc \(g(x_n)\leqslant h(x_n)\) ; comme \(h\) est décroissante et \(x_n\geqslant0\), on a \(h(x_n)\leqslant h(0)\), d'où \(g(x_n)\leqslant h(0)\). En passant à la limite : \(g(0)\leqslant h(0)\), c'est-à-dire \(f(0)\geqslant0\), ce qui contredit \(f(0)<0\).
+    Soit
     {: .fr-exo }
 
-    <strong>第一步：\(c\in\,]0,1[\)。</strong><em>若 \(c=0\)：</em>取 \(A\) 中的数列 \((x_n)\) 使 \(x_n\to0\)。对每个 \(n\)，\(f(x_n)\geqslant0\)，故 \(g(x_n)\leqslant h(x_n)\)；又 \(h\) 递减且 \(x_n\geqslant0\)，故 \(h(x_n)\leqslant h(0)\)，从而 \(g(x_n)\leqslant h(0)\)。取极限得 \(g(0)\leqslant h(0)\)，即 \(f(0)\geqslant0\)，与 \(f(0)<0\) 矛盾。
+    令
     {: .zh }
 
-    <em>Si \(c=1\) :</em> alors pour tout \(x<1\), \(x\notin A\), donc \(f(x)<0\). Avec \(x_n=1-\frac1n\) : \(g(x_n)>h(x_n)\geqslant h(1)\) (car \(h\) décroissante), d'où à la limite \(g(1)\geqslant h(1)\), c'est-à-dire \(f(1)\leqslant0\), ce qui contredit \(f(1)>0\). Donc \(c\in\,]0,1[\).
+    \[
+    A=\{x\in[0,1]\mid f(x)<0\}.
+    \]
+
+    L'ensemble \(A\) est non vide, car \(f(0)<0\), et il est majoré par 1. Il admet donc une borne supérieure
     {: .fr-exo }
 
-    <em>若 \(c=1\)：</em>则对一切 \(x<1\) 有 \(x\notin A\)，故 \(f(x)<0\)。取 \(x_n=1-\frac1n\)：\(g(x_n)>h(x_n)\geqslant h(1)\)（因 \(h\) 递减），取极限得 \(g(1)\geqslant h(1)\)，即 \(f(1)\leqslant0\)，与 \(f(1)>0\) 矛盾。因此 \(c\in\,]0,1[\)。
+    集合 \(A\) 非空（因 \(f(0)<0\)），且以 1 为上界，故有上确界
     {: .zh }
 
-    <strong>Étape 2 : \(f(c)=0\).</strong> <em>Montrons \(f(c)\geqslant0\).</em> Sinon \(f(c)<0\), donc \(c\notin A\). Soit \((x_n)\) une suite de \(A\) avec \(c<x_n<c+\frac1n\). Alors \(g(x_n)\leqslant h(x_n)\leqslant h(c)\) (car \(x_n>c\) et \(h\) décroissante), d'où à la limite \(g(c)\leqslant h(c)\), c'est-à-dire \(f(c)\geqslant0\) : contradiction.
+    \[
+    c=\sup A.
+    \]
+
+    On vérifie que \(c\in]0,1[\).
     {: .fr-exo }
 
-    <strong>第二步：\(f(c)=0\)。</strong><em>先证 \(f(c)\geqslant0\)。</em>否则 \(f(c)<0\)，即 \(c\notin A\)。取 \(A\) 中的数列 \((x_n)\) 使 \(c<x_n<c+\frac1n\)。则 \(g(x_n)\leqslant h(x_n)\leqslant h(c)\)（因 \(x_n>c\) 且 \(h\) 递减），取极限得 \(g(c)\leqslant h(c)\)，即 \(f(c)\geqslant0\)，矛盾。
+    下面验证 \(c\in]0,1[\)。
     {: .zh }
 
-    <em>Montrons \(f(c)\leqslant0\).</em> Pour \(x<c\), \(x\notin A\), donc \(f(x)<0\) et \(g(x)>h(x)\). Soit \((x_n)\) une suite avec \(x_n\to c\) et \(x_n<c\) ; alors \(g(x_n)>h(x_n)\geqslant h(c)\) (car \(x_n<c\) et \(h\) décroissante), d'où à la limite \(g(c)\geqslant h(c)\), c'est-à-dire \(f(c)\leqslant0\).
+    La continuité de \(g\) en \(0\) donne que pour \(x>0\) assez petit, \(|g(x)-g(0)|<\frac{|f(0)|}{2}\). La décroissance de \(h\) donne \(h(x)\leqslant h(0)\). Donc
     {: .fr-exo }
 
-    <em>再证 \(f(c)\leqslant0\)。</em>对 \(x<c\) 有 \(x\notin A\)，故 \(f(x)<0\)，\(g(x)>h(x)\)。取数列 \((x_n)\) 使 \(x_n\to c\) 且 \(x_n<c\)；则 \(g(x_n)>h(x_n)\geqslant h(c)\)（因 \(x_n<c\) 且 \(h\) 递减），取极限得 \(g(c)\geqslant h(c)\)，即 \(f(c)\leqslant0\)。
+    由 \(g\) 在 \(0\) 处的连续性，当 \(x>0\) 足够小时 \(|g(x)-g(0)|<\frac{|f(0)|}{2}\)。由 \(h\) 的递减性有 \(h(x)\leqslant h(0)\)。故
     {: .zh }
 
-    Finalement \(f(c)=0\) avec \(c\in\,]0,1[\) : l'équation \(f(x)=0\) admet une solution dans \(]0,1[\).
+    \[
+    f(x)=h(x)-g(x)\leqslant h(0)-g(x)=f(0)+g(0)-g(x)\leqslant\frac{f(0)}{2}<0.
+    \]
+
+    Ainsi \(c>0\).
     {: .fr-exo }
 
-    最终 \(f(c)=0\) 且 \(c\in\,]0,1[\)：方程 \(f(x)=0\) 在 \(]0,1[\) 内有解。
+    因此 \(c>0\)。
     {: .zh }
 
-    <p class="cqfd">∎</p>
+    De même, pour \(x<1\) assez proche de \(1\), \(h(x)\geqslant h(1)\) et \(g(x)\to g(1)\), donc
+    {: .fr-exo }
+
+    同理，当 \(x<1\) 且充分接近 \(1\) 时，\(h(x)\geqslant h(1)\) 且 \(g(x)\to g(1)\)，故
+    {: .zh }
+
+    \[
+    f(x)\geqslant h(1)-g(x)=f(1)+g(1)-g(x)>0.
+    \]
+
+    Il existe \(\varepsilon>0\) tel que \(]1-\varepsilon,1]\cap A=\emptyset\), donc \(c<1\).
+    {: .fr-exo }
+
+    存在 \(\varepsilon>0\) 使 \(]1-\varepsilon,1]\cap A=\emptyset\)，故 \(c<1\)。
+    {: .zh }
+
+    La fonction \(h\) est monotone, donc elle admet des limites à gauche et à droite en \(c\). Comme \(g\) est continue, \(f=h-g\) admet aussi des limites à gauche et à droite en \(c\), notées \(\ell^-\) et \(\ell^+\). De plus, la décroissance de \(h\) donne
+    {: .fr-exo }
+
+    函数 \(h\) 单调，故在 \(c\) 处有左极限与右极限。由于 \(g\) 连续，\(f=h-g\) 在 \(c\) 处也有左、右极限，记为 \(\ell^-\) 与 \(\ell^+\)。此外，\(h\) 的递减性给出
+    {: .zh }
+
+    \[
+    \lim_{x\to c^-}h(x)\geqslant h(c)\geqslant\lim_{x\to c^+}h(x).
+    \]
+
+    En retranchant \(g(c)\), on obtient
+    {: .fr-exo }
+
+    减去 \(g(c)\)，得
+    {: .zh }
+
+    \[
+    \ell^-\geqslant\ell^+.
+    \]
+
+    Par définition de \(c=\sup A\), pour tout \(\varepsilon>0\) il existe \(y\in]c-\varepsilon,c]\) tel que \(f(y)<0\). Or en \(y\), la fonction \(f+g\) admet une limite à droite vérifiant \(\lim_{x\to y^+}f(x)+g(x)\leqslant f(y)+g(y)\).
+    {: .fr-exo }
+
+    由 \(c=\sup A\) 的定义，对任意 \(\varepsilon>0\)，存在 \(y\in]c-\varepsilon,c]\) 使 \(f(y)<0\)。而在 \(y\) 处，函数 \(f+g\) 有右极限且满足 \(\lim_{x\to y^+}f(x)+g(x)\leqslant f(y)+g(y)\)。
+    {: .zh }
+
+    Comme \(\lim_{x\to y^+}g(x)=g(y)\), on a existence de la limite à droite de \(f\) en \(y\), et celle-ci vérifie \(\lim_{x\to y^+}f(x)\leqslant f(y)<0\), ce qui exclut \(y=c\), car \(\forall x>c\), \(f(x)\geqslant0\).
+    {: .fr-exo }
+
+    由于 \(\lim_{x\to y^+}g(x)=g(y)\)，\(f\) 在 \(y\) 处的右极限存在，且满足 \(\lim_{x\to y^+}f(x)\leqslant f(y)<0\)；这排除了 \(y=c\)，因为 \(\forall x>c, f(x)\geqslant0\)。
+    {: .zh }
+
+    D'où l'existence d'une suite \((y_n)\) strictement inférieure à \(c\) et tendant vers \(c\) vérifiant pour tout \(n\in\mathbb{N}\), \(f(y_n)<0\). Donc
+    {: .fr-exo }
+
+    因此存在严格小于 \(c\) 且趋于 \(c\) 的数列 \((y_n)\)，满足对一切 \(n\in\mathbb{N}\)，\(f(y_n)<0\)。故
+    {: .zh }
+
+    \[
+    \ell^-\leqslant0.
+    \]
+
+    Par définition de \(c\), \(\forall x>c\), \(f(x)\geqslant0\), donc
+    {: .fr-exo }
+
+    由 \(c\) 的定义，\(\forall x>c, f(x)\geqslant0\)，故
+    {: .zh }
+
+    \[
+    \ell^+\geqslant0.
+    \]
+
+    Ainsi,
+    {: .fr-exo }
+
+    于是，
+    {: .zh }
+
+    \[
+    \ell^-\geqslant\ell^+\qquad\text{et}\qquad\ell^-\leqslant0\leqslant\ell^+.
+    \]
+
+    Par conséquent,
+    {: .fr-exo }
+
+    从而
+    {: .zh }
+
+    \[
+    \ell^-=\ell^+=0.
+    \]
+
+    Enfin, comme \(h\) est décroissante,
+    {: .fr-exo }
+
+    最后，由于 \(h\) 递减，
+    {: .zh }
+
+    \[
+    \lim_{x\to c^-}h(x)\geqslant h(c)\geqslant\lim_{x\to c^+}h(x).
+    \]
+
+    Or
+    {: .fr-exo }
+
+    而
+    {: .zh }
+
+    \[
+    \lim_{x\to c^-}h(x)=\ell^-+g(c)=g(c),\qquad\lim_{x\to c^+}h(x)=\ell^++g(c)=g(c).
+    \]
+
+    Donc par encadrement \(h(c)=g(c)\), c'est-à-dire
+    {: .fr-exo }
+
+    由夹逼得 \(h(c)=g(c)\)，即
+    {: .zh }
+
+    \[
+    f(c)=0.
+    \]
+
+    Comme \(c\in]0,1[\), on conclut que
+    {: .fr-exo }
+
+    由于 \(c\in]0,1[\)，可得
+    {: .zh }
+
+    \[
+    \boxed{\exists c\in]0,1[,\quad f(c)=0.}
+    \]
 
 !!! warning "Vocabulaire clé&nbsp;&nbsp;重点词汇<br><span class='zh-title'>第二部分（Exercices supplémentaires）核心术语</span>"
 
+    - <strong>borne supérieure</strong>：上确界
     - <strong>intervalle croissant</strong>：递增区间
-    - <strong>dilater un intervalle</strong>：伸缩（放大）区间
-    - <strong>recouvrement</strong>：覆盖
-    - <strong>borne supérieure (supremum)</strong>：上确界
-    - <strong>limite finie ou infinie</strong>：有限或无穷极限
-    - <strong>minorée sur un intervalle</strong>：在区间上有下界
-    - <strong>majorée</strong>：上有界
-    - <strong>fonction monotone</strong>：单调函数
-
-    - <strong>décroissante</strong>：递减的
-    - <strong>en passant à la limite</strong>：取极限
-    - <strong>contradiction</strong>：矛盾
-    - <strong>intervalle non vide centré en \(0\)</strong>：以 \(0\) 为非空中心的区间
-    - <strong>infimum (borne inférieure)</strong>：下确界
-    - <strong>en déduire</strong>：由此推出
-    - <strong>hypothèse</strong>：假设
-    - <strong>conclure</strong>：得出结论
+    - <strong>limite à gauche / à droite</strong>：左极限 / 右极限
+    - <strong>décroissante</strong>：递减
+    - <strong>ensemble non vide</strong>：非空集合
+    - <strong>suite strictement inférieure à \(c\)</strong>：严格小于 \(c\) 的数列
+    - <strong>par encadrement</strong>：夹逼
+    - <strong>on en déduit</strong>：由此推出
+    - <strong>on conclut que</strong>：可得……
+    - <strong>autrement dit</strong>：换言之
+    - <strong>d'où</strong>：由此
+    - <strong>vérifier</strong>：验证；满足
+    - <strong>être majoré par</strong>：以……为上界
+    - <strong>par définition de</strong>：由……的定义
+    - <strong>il reste à montrer que</strong>：只需再证……
+    - <strong>quand \(t\to+\infty\)</strong>：当 \(t\to+\infty\) 时
