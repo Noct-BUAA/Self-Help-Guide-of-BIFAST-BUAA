@@ -6955,81 +6955,196 @@
 </div>
 <h2 id="exercices-a-preparer">Exercices à préparer <span class="heading-zh">预备习题</span><a class="headerlink" href="#exercices-a-preparer" title="Permanent link">&para;</a></h2>
 <h3 id="exercice-1-1">Exercice 1 <span class="heading-zh">练习 1</span><a class="headerlink" href="#exercice-1-1" title="Permanent link">&para;</a></h3>
-<p class="exo-type">Inversion　求逆</p>
+<p class="exo-type">Inversion　求逆矩阵</p>
 
 <p class="fr-exo">Déterminer si chacune des matrices suivantes est inversible. Si oui, calculer son inverse.</p>
-<p class="zh">判断下列各矩阵是否可逆；若可逆，求出其逆矩阵。</p>
+<p class="zh">判断下列各矩阵是否可逆；若可逆，求其逆矩阵。</p>
 <div class="arithmatex">\[
-\text{(a)}\ \begin{pmatrix}-1&amp;0&amp;2\\0&amp;0&amp;1\\0&amp;-1&amp;1\end{pmatrix}
-\qquad
-\text{(b)}\ \begin{pmatrix}3&amp;2&amp;-1\\0&amp;1&amp;-2\\-1&amp;-1&amp;1\end{pmatrix}
-\qquad
-\text{(c)}\ \begin{pmatrix}1&amp;-1&amp;0\\1&amp;2&amp;1\\1&amp;1&amp;0\end{pmatrix}
+\begin{array}{ccc}
+\text{(a)}\ \begin{pmatrix}
+-1&amp;0&amp;2\\
+0&amp;0&amp;1\\
+0&amp;-1&amp;1
+\end{pmatrix}
+&amp;
+\text{(b)}\ \begin{pmatrix}
+3&amp;2&amp;-1\\
+0&amp;1&amp;-2\\
+-1&amp;-1&amp;1
+\end{pmatrix}
+&amp;
+\text{(c)}\ \begin{pmatrix}
+1&amp;-1&amp;0\\
+1&amp;2&amp;1\\
+1&amp;1&amp;0
+\end{pmatrix}
+\end{array}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> Une matrice carrée <span class="arithmatex">\(A\)</span> est inversible si et seulement si <span class="arithmatex">\(\det A\neq0\)</span>. On calcule le déterminant, puis, lorsqu'il est non nul, l'inverse par la formule
-<span class="arithmatex">\(A^{-1}=\dfrac{1}{\det A}\operatorname{Com}(A)^{\mathsf T}\)</span>, où <span class="arithmatex">\(\operatorname{Com}(A)\)</span> désigne la comatrice de <span class="arithmatex">\(A\)</span>.</p>
-<p class="zh"><strong>解答。</strong>方阵 <span class="arithmatex">\(A\)</span> 可逆当且仅当 <span class="arithmatex">\(\det A\neq0\)</span>。先计算行列式；当它非零时，再用公式
-<span class="arithmatex">\(A^{-1}=\dfrac{1}{\det A}\operatorname{Com}(A)^{\mathsf T}\)</span> 求逆，其中 <span class="arithmatex">\(\operatorname{Com}(A)\)</span> 表示 <span class="arithmatex">\(A\)</span> 的余子式矩阵（comatrice）。</p>
-<p class="fr-exo"><strong>(a)</strong> On développe le déterminant par rapport à la première colonne, qui ne contient qu'un coefficient non nul :</p>
-<p class="zh"><strong>(a)</strong> 按第一列展开行列式（该列只有一个非零元）：</p>
+<p class="fr-exo"><strong>Solution.</strong></p>
+<p class="zh"><strong>解答。</strong></p>
+<p class="fr-exo">(a) On écrit <span class="arithmatex">\([A\mid I_3]\)</span> et on échelonne :</p>
+<p class="zh">(a) 写出增广矩阵 <span class="arithmatex">\([A\mid I_3]\)</span> 并作阶梯化：</p>
 <div class="arithmatex">\[
-\det A=(-1)\begin{vmatrix}0&amp;1\\-1&amp;1\end{vmatrix}
-=(-1)\bigl(0\cdot1-1\cdot(-1)\bigr)=-1\neq0.
+\left(\begin{array}{ccc|ccc}
+-1&amp;0&amp;2&amp;1&amp;0&amp;0\\
+0&amp;0&amp;1&amp;0&amp;1&amp;0\\
+0&amp;-1&amp;1&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftarrow -L_1\end{array}
 \]</div>
-<p class="fr-exo">La matrice <span class="arithmatex">\(A\)</span> est donc inversible. Un calcul de cofacteurs donne</p>
-<p class="zh">故矩阵 <span class="arithmatex">\(A\)</span> 可逆。计算代数余子式得</p>
 <div class="arithmatex">\[
-\operatorname{Com}(A)=\begin{pmatrix}1&amp;0&amp;0\\-2&amp;-1&amp;-1\\0&amp;1&amp;0\end{pmatrix},
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;-2&amp;-1&amp;0&amp;0\\
+0&amp;0&amp;1&amp;0&amp;1&amp;0\\
+0&amp;-1&amp;1&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftrightarrow L_3\\ L_3\leftrightarrow L_2\end{array}
 \]</div>
-<p class="fr-exo">d'où, en transposant puis en divisant par <span class="arithmatex">\(\det A=-1\)</span> :</p>
-<p class="zh">转置后除以 <span class="arithmatex">\(\det A=-1\)</span>，得</p>
 <div class="arithmatex">\[
-\boxed{A^{-1}=\begin{pmatrix}-1&amp;2&amp;0\\0&amp;1&amp;-1\\0&amp;1&amp;0\end{pmatrix}.}
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;-2&amp;-1&amp;0&amp;0\\
+0&amp;-1&amp;1&amp;0&amp;0&amp;1\\
+0&amp;0&amp;1&amp;0&amp;1&amp;0
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow -L_2\\ \phantom{L}\end{array}
 \]</div>
-<p class="fr-exo">On vérifie que <span class="arithmatex">\(AA^{-1}=I_3\)</span>.</p>
-<p class="zh">可验证 <span class="arithmatex">\(AA^{-1}=I_3\)</span>。</p>
-<p class="fr-exo"><strong>(b)</strong> On développe par rapport à la première ligne :</p>
-<p class="zh"><strong>(b)</strong> 按第一行展开：</p>
 <div class="arithmatex">\[
-\begin{aligned}
-\det B&amp;=3\begin{vmatrix}1&amp;-2\\-1&amp;1\end{vmatrix}
-      -2\begin{vmatrix}0&amp;-2\\-1&amp;1\end{vmatrix}
-      +(-1)\begin{vmatrix}0&amp;1\\-1&amp;-1\end{vmatrix}\\
-      &amp;=3(1-2)-2(0-2)-(0+1)=-3+4-1=0.
-\end{aligned}
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;-2&amp;-1&amp;0&amp;0\\
+0&amp;\boxed{1}&amp;-1&amp;0&amp;0&amp;-1\\
+0&amp;0&amp;1&amp;0&amp;1&amp;0
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftarrow L_1+2L_3\\ L_2\leftarrow L_2+L_3\\ \phantom{L}\end{array}
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(\det B=0\)</span>, la matrice <span class="arithmatex">\(B\)</span> n'est pas inversible.</p>
-<p class="zh">由于 <span class="arithmatex">\(\det B=0\)</span>，矩阵 <span class="arithmatex">\(B\)</span> 不可逆。</p>
-<p class="fr-exo"><strong>Remarque.</strong> On pouvait aussi observer que les colonnes de <span class="arithmatex">\(B\)</span> sont liées par la relation <span class="arithmatex">\(-C_1+2C_2+C_3=0\)</span>, donc <span class="arithmatex">\(\operatorname{rg}(B)\leqslant2\text{.}\)</span></p>
-<p class="zh"><strong>注。</strong>也可以注意到 <span class="arithmatex">\(B\)</span> 的各列满足关系 <span class="arithmatex">\(-C_1+2C_2+C_3=0\)</span>，故 <span class="arithmatex">\(\operatorname{rg}(B)\leqslant2\)</span>。</p>
-<p class="fr-exo"><strong>(c)</strong> On développe par rapport à la première ligne :</p>
-<p class="zh"><strong>(c)</strong> 按第一行展开：</p>
 <div class="arithmatex">\[
-\det C=1\begin{vmatrix}2&amp;1\\1&amp;0\end{vmatrix}
-      -(-1)\begin{vmatrix}1&amp;1\\1&amp;0\end{vmatrix}
-=1\cdot(-1)-(-1)\cdot(-1)=-2\neq0.
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;0&amp;-1&amp;2&amp;0\\
+0&amp;\boxed{1}&amp;0&amp;0&amp;1&amp;-1\\
+0&amp;0&amp;\boxed{1}&amp;0&amp;1&amp;0
+\end{array}\right).
 \]</div>
-<p class="fr-exo">La matrice <span class="arithmatex">\(C\)</span> est donc inversible. Un calcul de cofacteurs donne</p>
-<p class="zh">故矩阵 <span class="arithmatex">\(C\)</span> 可逆。计算代数余子式得</p>
-<div class="arithmatex">\[
-\operatorname{Com}(C)=\begin{pmatrix}-1&amp;1&amp;-1\\0&amp;0&amp;-2\\-1&amp;-1&amp;3\end{pmatrix},
-\]</div>
-<p class="fr-exo">d'où, en transposant puis en divisant par <span class="arithmatex">\(\det C=-2\)</span> :</p>
-<p class="zh">转置后除以 <span class="arithmatex">\(\det C=-2\)</span>，得</p>
+<p class="fr-exo">La matrice de rang maximal est donc inversible et</p>
+<p class="zh">该矩阵满秩，因此可逆，且</p>
 <div class="arithmatex">\[
 \boxed{
-C^{-1}=-\frac12\begin{pmatrix}-1&amp;0&amp;-1\\1&amp;0&amp;-1\\-1&amp;-2&amp;3\end{pmatrix}
-=\begin{pmatrix}\frac12&amp;0&amp;\frac12\\-\frac12&amp;0&amp;\frac12\\\frac12&amp;1&amp;-\frac32\end{pmatrix}.}
+\begin{pmatrix}
+-1&amp;0&amp;2\\
+0&amp;0&amp;1\\
+0&amp;-1&amp;1
+\end{pmatrix}^{-1}
+=
+\begin{pmatrix}
+-1&amp;2&amp;0\\
+0&amp;1&amp;-1\\
+0&amp;1&amp;0
+\end{pmatrix}.}
 \]</div>
-<p class="fr-exo">On vérifie que <span class="arithmatex">\(C{}C^{-1}=I_3\)</span>.</p>
-<p class="zh">可验证 <span class="arithmatex">\(C{}C^{-1}=I_3\)</span>。</p>
+<p class="fr-exo">(b) On écrit</p>
+<p class="zh">(b) 写出</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+3&amp;2&amp;-1&amp;1&amp;0&amp;0\\
+0&amp;1&amp;-2&amp;0&amp;1&amp;0\\
+-1&amp;-1&amp;1&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftrightarrow L_3\\ \phantom{L}\\ L_3\leftrightarrow L_1\end{array}
+\]</div>
+<p class="fr-exo">puis</p>
+<p class="zh">然后</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;-1&amp;0&amp;0&amp;-1\\
+0&amp;1&amp;-2&amp;0&amp;1&amp;0\\
+3&amp;2&amp;-1&amp;1&amp;0&amp;0
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow L_3-3L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;-1&amp;0&amp;0&amp;-1\\
+0&amp;\boxed{1}&amp;-2&amp;0&amp;1&amp;0\\
+0&amp;-1&amp;2&amp;1&amp;0&amp;3
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow L_3+L_2\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;-1&amp;0&amp;0&amp;-1\\
+0&amp;\boxed{1}&amp;-2&amp;0&amp;1&amp;0\\
+0&amp;0&amp;0&amp;1&amp;1&amp;3
+\end{array}\right).
+\]</div>
+<p class="fr-exo">La dernière ligne de la partie gauche est nulle : la matrice n'est pas de rang 3, donc elle n'est pas inversible.</p>
+<p class="zh">左半部分最后一行全为零：该矩阵的秩不是 3，因此不可逆。</p>
+<div class="arithmatex">\[
+\boxed{\text{La matrice (b) n'est pas inversible.}}
+\]</div>
+<p class="zh">矩阵 (b) 不可逆。</p>
+<p class="fr-exo">(c) On écrit</p>
+<p class="zh">(c) 写出</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+1&amp;-1&amp;0&amp;1&amp;0&amp;0\\
+1&amp;2&amp;1&amp;0&amp;1&amp;0\\
+1&amp;1&amp;0&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-L_1\\ L_3\leftarrow L_3-L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;-1&amp;0&amp;1&amp;0&amp;0\\
+0&amp;3&amp;1&amp;-1&amp;1&amp;0\\
+0&amp;2&amp;0&amp;-1&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftrightarrow L_3\\ L_3\leftrightarrow L_2\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;-1&amp;0&amp;1&amp;0&amp;0\\
+0&amp;2&amp;0&amp;-1&amp;0&amp;1\\
+0&amp;3&amp;1&amp;-1&amp;1&amp;0
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow \frac12 L_2\\ \phantom{L}\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;-1&amp;0&amp;1&amp;0&amp;0\\
+0&amp;\boxed{1}&amp;0&amp;-\frac12&amp;0&amp;\frac12\\
+0&amp;3&amp;1&amp;-1&amp;1&amp;0
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftarrow L_1+L_2\\ \phantom{L}\\ L_3\leftarrow L_3-3L_2\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;0&amp;\frac12&amp;0&amp;\frac12\\
+0&amp;\boxed{1}&amp;0&amp;-\frac12&amp;0&amp;\frac12\\
+0&amp;0&amp;\boxed{1}&amp;\frac12&amp;1&amp;-\frac32
+\end{array}\right).
+\]</div>
+<p class="fr-exo">Donc la matrice, de rang maximal, est inversible et</p>
+<p class="zh">因此该矩阵满秩、可逆，且</p>
+<div class="arithmatex">\[
+\boxed{
+\begin{pmatrix}
+1&amp;-1&amp;0\\
+1&amp;2&amp;1\\
+1&amp;1&amp;0
+\end{pmatrix}^{-1}
+=
+\frac12
+\begin{pmatrix}
+1&amp;0&amp;1\\
+-1&amp;0&amp;1\\
+1&amp;2&amp;-3
+\end{pmatrix}.}
+\]</div>
 </div>
 <h3 id="exercice-2-2">Exercice 2 <span class="heading-zh">练习 2</span><a class="headerlink" href="#exercice-2-2" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Vandermonde et j　范德蒙德矩阵与 j</p>
 
 <p class="fr-exo">Soient <span class="arithmatex">\(a,b,c\in\mathbb{C}\)</span>. On veut résoudre le système d'équations</p>
-<p class="zh">设 <span class="arithmatex">\(a,b,c\in\mathbb{C}\)</span>。要求解方程组</p>
+<p class="zh">设 <span class="arithmatex">\(a,b,c\in\mathbb{C}\)</span>。求解方程组</p>
 <div class="arithmatex">\[
 \begin{cases}
 x+y+z=a\\
@@ -7042,117 +7157,231 @@ x+j^2y+jz=c
 <ol>
 <li>
 <p class="fr-exo">Écrire le système sous la forme matricielle <span class="arithmatex">\(VX=Y\)</span>.</p>
-<p class="zh">将方程组写成矩阵形式 <span class="arithmatex">\(VX=Y\)</span>。</p>
+<p class="zh">把方程组写成矩阵形式 <span class="arithmatex">\(VX=Y\)</span>。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> On pose</p>
+<p class="zh"><strong>解答。</strong>令</p>
+<div class="arithmatex">\[
+V=\begin{pmatrix}
+1&amp;1&amp;1\\
+1&amp;j&amp;j^2\\
+1&amp;j^2&amp;j
+\end{pmatrix},\qquad
+X=\begin{pmatrix}x\\y\\z\end{pmatrix},\qquad
+Y=\begin{pmatrix}a\\b\\c\end{pmatrix},
+\]</div>
+<p class="fr-exo">alors le système équivaut à</p>
+<p class="zh">则方程组等价于</p>
+<div class="arithmatex">\[
+\boxed{VX=Y.}
+\]</div>
+</div>
 </li>
 <li>
 <p class="fr-exo">Calculer <span class="arithmatex">\(V^2\)</span>.</p>
 <p class="zh">计算 <span class="arithmatex">\(V^2\)</span>。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> En utilisant <span class="arithmatex">\(1+j+j^2=0\)</span> et <span class="arithmatex">\(j^3=1\)</span>, on obtient</p>
+<p class="zh"><strong>解答。</strong>利用 <span class="arithmatex">\(1+j+j^2=0\)</span> 与 <span class="arithmatex">\(j^3=1\)</span>，得</p>
+<div class="arithmatex">\[
+V^2=\begin{pmatrix}
+3&amp;0&amp;0\\
+0&amp;0&amp;3\\
+0&amp;3&amp;0
+\end{pmatrix}=3P,\qquad
+P=\begin{pmatrix}
+1&amp;0&amp;0\\
+0&amp;0&amp;1\\
+0&amp;1&amp;0
+\end{pmatrix}.
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{V^2=\begin{pmatrix}
+3&amp;0&amp;0\\
+0&amp;0&amp;3\\
+0&amp;3&amp;0
+\end{pmatrix}.}
+\]</div>
+</div>
 </li>
 <li>
 <p class="fr-exo">En déduire que <span class="arithmatex">\(V\)</span> est inversible et déterminer <span class="arithmatex">\(V^{-1}\)</span>.</p>
-<p class="zh">由此推出 <span class="arithmatex">\(V\)</span> 可逆，并求出 <span class="arithmatex">\(V^{-1}\)</span>。</p>
+<p class="zh">由此推出 <span class="arithmatex">\(V\)</span> 可逆，并求 <span class="arithmatex">\(V^{-1}\)</span>。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> On a <span class="arithmatex">\(P^2=I_3\)</span> et <span class="arithmatex">\(V^2=3P\)</span>. Donc</p>
+<p class="zh"><strong>解答。</strong>有 <span class="arithmatex">\(P^2=I_3\)</span> 且 <span class="arithmatex">\(V^2=3P\)</span>。因此</p>
+<div class="arithmatex">\[
+V\left(\frac13VP\right)=I_3.
+\]</div>
+<p class="fr-exo">Ainsi <span class="arithmatex">\(V\)</span> est inversible et</p>
+<p class="zh">故 <span class="arithmatex">\(V\)</span> 可逆，且</p>
+<div class="arithmatex">\[
+V^{-1}=\frac13VP=\frac13\begin{pmatrix}
+1&amp;1&amp;1\\
+1&amp;j^2&amp;j\\
+1&amp;j&amp;j^2
+\end{pmatrix}.
+\]</div>
+<p class="fr-exo">Donc</p>
+<p class="zh">因此</p>
+<div class="arithmatex">\[
+\boxed{V^{-1}=\frac13\begin{pmatrix}
+1&amp;1&amp;1\\
+1&amp;j^2&amp;j\\
+1&amp;j&amp;j^2
+\end{pmatrix}.}
+\]</div>
+</div>
 </li>
 <li>
 <p class="fr-exo">Résoudre le système linéaire.</p>
-<p class="zh">求解该线性方程组。</p>
-</li>
-</ol>
+<p class="zh">解该线性方程组。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> En posant <span class="arithmatex">\(X=\begin{pmatrix}x\\y\\z\end{pmatrix}\)</span> et <span class="arithmatex">\(Y=\begin{pmatrix}a\\b\\c\end{pmatrix}\)</span>, le système s'écrit <span class="arithmatex">\(VX=Y\)</span> avec</p>
-<p class="zh"><strong>解答。</strong><strong>1.</strong> 令 <span class="arithmatex">\(X=\begin{pmatrix}x\\y\\z\end{pmatrix}\)</span>、<span class="arithmatex">\(Y=\begin{pmatrix}a\\b\\c\end{pmatrix}\)</span>，则方程组写成 <span class="arithmatex">\(VX=Y\)</span>，其中</p>
-<div class="arithmatex">\[
-V=\begin{pmatrix}1&amp;1&amp;1\\1&amp;j&amp;j^2\\1&amp;j^2&amp;j\end{pmatrix}.
-\]</div>
-<p class="fr-exo"><strong>2.</strong> On calcule les coefficients de <span class="arithmatex">\(V^2\)</span> en utilisant <span class="arithmatex">\(j^3=1\)</span> et <span class="arithmatex">\(1+j+j^2=0\)</span>. Par exemple,</p>
-<p class="zh"><strong>2.</strong> 利用 <span class="arithmatex">\(j^3=1\)</span> 与 <span class="arithmatex">\(1+j+j^2=0\)</span> 计算 <span class="arithmatex">\(V^2\)</span> 的各个系数。例如</p>
-<div class="arithmatex">\[
-(V^2)_{11}=1+1+1=3,\qquad
-(V^2)_{12}=1+j+j^2=0,\qquad
-(V^2)_{22}=1+j^2+j^4=1+j+j^2=0,
-\]</div>
-<p class="fr-exo">et <span class="arithmatex">\((V^2)_{23}=1+j^3+j^3=3\)</span>. Tous calculs faits :</p>
-<p class="zh">又 <span class="arithmatex">\((V^2)_{23}=1+j^3+j^3=3\)</span>。全部算完得</p>
-<div class="arithmatex">\[
-V^2=\begin{pmatrix}3&amp;0&amp;0\\0&amp;0&amp;3\\0&amp;3&amp;0\end{pmatrix}=3P,
-\qquad
-P=\begin{pmatrix}1&amp;0&amp;0\\0&amp;0&amp;1\\0&amp;1&amp;0\end{pmatrix}.
-\]</div>
-<p class="fr-exo">Attention : <span class="arithmatex">\(V^2\)</span> n'est pas <span class="arithmatex">\(3I_3\)</span>. La matrice <span class="arithmatex">\(P\)</span> échange les deuxième et troisième coordonnées et vérifie <span class="arithmatex">\(P^2=I_3\)</span>.</p>
-<p class="zh">注意：<span class="arithmatex">\(V^2\)</span> 并不是 <span class="arithmatex">\(3I_3\)</span>。矩阵 <span class="arithmatex">\(P\)</span> 交换第二、第三坐标，且满足 <span class="arithmatex">\(P^2=I_3\)</span>。</p>
-<p class="fr-exo"><strong>3.</strong> En multipliant <span class="arithmatex">\(V^2=3P\)</span> à droite par <span class="arithmatex">\(P\)</span>, on obtient <span class="arithmatex">\(V^2P=3P^2=3I_3\)</span>, c'est-à-dire <span class="arithmatex">\(V\left(\frac13VP\right)=I_3\)</span>. La matrice <span class="arithmatex">\(V\)</span> est donc inversible, d'inverse</p>
-<p class="zh"><strong>3.</strong> 将 <span class="arithmatex">\(V^2=3P\)</span> 右乘 <span class="arithmatex">\(P\)</span>，得 <span class="arithmatex">\(V^2P=3P^2=3I_3\)</span>，即 <span class="arithmatex">\(V\left(\frac13VP\right)=I_3\)</span>。故矩阵 <span class="arithmatex">\(V\)</span> 可逆，其逆为</p>
-<div class="arithmatex">\[
-\boxed{
-V^{-1}=\frac13VP=\frac13\begin{pmatrix}1&amp;1&amp;1\\1&amp;j^2&amp;j\\1&amp;j&amp;j^2\end{pmatrix}.}
-\]</div>
-<p class="fr-exo">En effet, multiplier <span class="arithmatex">\(V\)</span> à droite par <span class="arithmatex">\(P\)</span> échange ses colonnes <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(3\)</span>. On a bien <span class="arithmatex">\(\det(V^2)=\det(3P)=-27\neq0\)</span>, donc <span class="arithmatex">\(\det V\neq0\text{.}\)</span></p>
-<p class="zh">事实上，右乘 <span class="arithmatex">\(P\)</span> 将 <span class="arithmatex">\(V\)</span> 的第 <span class="arithmatex">\(2\)</span>、<span class="arithmatex">\(3\)</span> 列交换。又有 <span class="arithmatex">\(\det(V^2)=\det(3P)=-27\neq0\)</span>，故 <span class="arithmatex">\(\det V\neq0\)</span>。</p>
-<p class="fr-exo"><strong>4.</strong> Enfin <span class="arithmatex">\(X=V^{-1}Y=\frac13VP\,Y\)</span> ; comme <span class="arithmatex">\(PY=\begin{pmatrix}a\\c\\b\end{pmatrix}\)</span>, on obtient</p>
-<p class="zh"><strong>4.</strong> 最后 <span class="arithmatex">\(X=V^{-1}Y=\frac13VP\,Y\)</span>；由于 <span class="arithmatex">\(PY=\begin{pmatrix}a\\c\\b\end{pmatrix}\)</span>，得</p>
+<p class="fr-exo"><strong>Solution.</strong> On a <span class="arithmatex">\(X=V^{-1}Y\)</span>. Donc</p>
+<p class="zh"><strong>解答。</strong>有 <span class="arithmatex">\(X=V^{-1}Y\)</span>。因此</p>
 <div class="arithmatex">\[
 \boxed{
 x=\frac{a+b+c}{3},\qquad
 y=\frac{a+j^2b+jc}{3},\qquad
 z=\frac{a+jb+j^2c}{3}.}
 \]</div>
-<p class="fr-exo"><strong>Vérification.</strong> Pour <span class="arithmatex">\((a,b,c)=(3,0,0)\)</span>, on trouve <span class="arithmatex">\(x=y=z=1\)</span> : la première équation donne bien <span class="arithmatex">\(3\)</span>, et les deux autres <span class="arithmatex">\(1+j+j^2=0\)</span>.</p>
-<p class="zh"><strong>验证。</strong>当 <span class="arithmatex">\((a,b,c)=(3,0,0)\)</span> 时得 <span class="arithmatex">\(x=y=z=1\)</span>：第一个方程确实给出 <span class="arithmatex">\(3\)</span>，其余两个给出 <span class="arithmatex">\(1+j+j^2=0\)</span>。</p>
 </div>
+</li>
+</ol>
 <h3 id="exercice-3-3">Exercice 3 <span class="heading-zh">练习 3</span><a class="headerlink" href="#exercice-3-3" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Matrice complexe　复矩阵</p>
 
 <p class="fr-exo">Inverser la matrice complexe suivante :</p>
-<p class="zh">求下列复矩阵的逆矩阵：</p>
+<p class="zh">求下列复矩阵的逆：</p>
 <div class="arithmatex">\[
-A=\begin{pmatrix}1&amp;i&amp;-i\\-i&amp;1&amp;i\\i&amp;-i&amp;1\end{pmatrix}
+\begin{pmatrix}
+1&amp;i&amp;-i\\
+-i&amp;1&amp;i\\
+i&amp;-i&amp;1
+\end{pmatrix}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> On calcule d'abord le déterminant en développant par rapport à la première ligne :</p>
-<p class="zh"><strong>解答。</strong>先按第一行展开计算行列式：</p>
+<p class="fr-exo"><strong>Solution.</strong> On écrit <span class="arithmatex">\([A\mid I_3]\)</span> et on échelonne :</p>
+<p class="zh"><strong>解答。</strong>写出 <span class="arithmatex">\([A\mid I_3]\)</span> 并作阶梯化：</p>
 <div class="arithmatex">\[
-\begin{aligned}
-\det A&amp;=1\bigl(1-i\cdot(-i)\bigr)-i\bigl(-i-i^2\bigr)+(-i)\bigl(i^2-i\bigr)\\
-&amp;=0-i(1-i)+(-i)(-1-i)=-2\neq0.
-\end{aligned}
+\left(\begin{array}{ccc|ccc}
+1&amp;i&amp;-i&amp;1&amp;0&amp;0\\
+-i&amp;1&amp;i&amp;0&amp;1&amp;0\\
+i&amp;-i&amp;1&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2+iL_1\\ L_3\leftarrow L_3-iL_1\end{array}
 \]</div>
-<p class="fr-exo">La matrice <span class="arithmatex">\(A\)</span> est donc inversible. Un calcul de cofacteurs donne</p>
-<p class="zh">故矩阵 <span class="arithmatex">\(A\)</span> 可逆。计算代数余子式得</p>
 <div class="arithmatex">\[
-\operatorname{Com}(A)=
-\begin{pmatrix}
-0&amp;-1+i&amp;-1-i\\
--1-i&amp;0&amp;-1+i\\
--1+i&amp;-1-i&amp;0
-\end{pmatrix}.
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;i&amp;-i&amp;1&amp;0&amp;0\\
+0&amp;0&amp;1+i&amp;i&amp;1&amp;0\\
+0&amp;1-i&amp;0&amp;-i&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftrightarrow L_3\\ L_3\leftrightarrow L_2\end{array}
 \]</div>
-<p class="fr-exo">En transposant et en divisant par <span class="arithmatex">\(\det A=-2\)</span>, on obtient</p>
-<p class="zh">转置后除以 <span class="arithmatex">\(\det A=-2\)</span>，得</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;i&amp;-i&amp;1&amp;0&amp;0\\
+0&amp;1-i&amp;0&amp;-i&amp;0&amp;1\\
+0&amp;0&amp;1+i&amp;i&amp;1&amp;0
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow \frac{1+i}{2}L_2\\ L_3\leftarrow \frac{1-i}{2}L_3\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;i&amp;-i&amp;1&amp;0&amp;0\\
+0&amp;\boxed{1}&amp;0&amp;\frac{1-i}{2}&amp;0&amp;\frac{1+i}{2}\\
+0&amp;0&amp;\boxed{1}&amp;\frac{1+i}{2}&amp;\frac{1-i}{2}&amp;0
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftarrow L_1-iL_2+iL_3\\ \phantom{L}\\ \phantom{L}\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;0&amp;0&amp;0&amp;\frac{1+i}{2}&amp;\frac{1-i}{2}\\
+0&amp;\boxed{1}&amp;0&amp;\frac{1-i}{2}&amp;0&amp;\frac{1+i}{2}\\
+0&amp;0&amp;\boxed{1}&amp;\frac{1+i}{2}&amp;\frac{1-i}{2}&amp;0
+\end{array}\right).
+\]</div>
+<p class="fr-exo">Donc <span class="arithmatex">\(A\)</span>, de rang maximal, est inversible et</p>
+<p class="zh">因此 <span class="arithmatex">\(A\)</span> 满秩、可逆，且</p>
 <div class="arithmatex">\[
 \boxed{
-A^{-1}=\frac12
-\begin{pmatrix}
+A^{-1}=\frac12\begin{pmatrix}
 0&amp;1+i&amp;1-i\\
 1-i&amp;0&amp;1+i\\
 1+i&amp;1-i&amp;0
 \end{pmatrix}.}
 \]</div>
-<p class="fr-exo">On vérifie que <span class="arithmatex">\(AA^{-1}=I_3\)</span>.</p>
-<p class="zh">可验证 <span class="arithmatex">\(AA^{-1}=I_3\)</span>。</p>
-<p class="fr-exo"><strong>Remarque.</strong> La matrice <span class="arithmatex">\(A\)</span> est hermitienne (<span class="arithmatex">\(A^*=A\)</span>) ; son inverse l'est aussi, ce que l'on vérifie sur le résultat : <span class="arithmatex">\(\overline{(A^{-1})_{21}}=(A^{-1})_{12}\)</span>.</p>
-<p class="zh"><strong>注。</strong><span class="arithmatex">\(A\)</span> 是埃尔米特矩阵（<span class="arithmatex">\(A^*=A\)</span>）；其逆矩阵也是埃尔米特矩阵，可在结果上验证：<span class="arithmatex">\(\overline{(A^{-1})_{21}}=(A^{-1})_{12}\)</span>。</p>
 </div>
 <h3 id="exercice-4-4">Exercice 4 <span class="heading-zh">练习 4</span><a class="headerlink" href="#exercice-4-4" title="Permanent link">&para;</a></h3>
-<p class="exo-type">Matrice à paramètres　含参数的矩阵</p>
+<p class="exo-type">Matrice à paramètres　含参数矩阵</p>
 
 <p class="fr-exo">Soit <span class="arithmatex">\((a,b,c)\in\mathbb{R}^3\)</span>, on considère la matrice</p>
 <p class="zh">设 <span class="arithmatex">\((a,b,c)\in\mathbb{R}^3\)</span>，考虑矩阵</p>
 <div class="arithmatex">\[
-M=\begin{pmatrix}1+a&amp;1&amp;1\\1&amp;1+b&amp;1\\1&amp;1&amp;1+c\end{pmatrix}
+M=\begin{pmatrix}
+1+a&amp;1&amp;1\\
+1&amp;1+b&amp;1\\
+1&amp;1&amp;1+c
+\end{pmatrix}
 \]</div>
 <ol>
 <li>
 <p class="fr-exo">Trouver une condition nécessaire et suffisante sous laquelle la matrice <span class="arithmatex">\(M\)</span> est inversible.</p>
-<p class="zh">求 <span class="arithmatex">\(M\)</span> 可逆的一个充分必要条件。</p>
+<p class="zh">求矩阵 <span class="arithmatex">\(M\)</span> 可逆的充分必要条件。</p>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> On écrit <span class="arithmatex">\([M\mid I_3]\)</span> et on échelonne :</p>
+<p class="zh"><strong>解答。</strong>写出 <span class="arithmatex">\([M\mid I_3]\)</span> 并作阶梯化：</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+1+a&amp;1&amp;1&amp;1&amp;0&amp;0\\
+1&amp;1+b&amp;1&amp;0&amp;1&amp;0\\
+1&amp;1&amp;1+c&amp;0&amp;0&amp;1
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftrightarrow L_3\\ \phantom{L}\\ L_3\leftrightarrow L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;1+c&amp;0&amp;0&amp;1\\
+1&amp;1+b&amp;1&amp;0&amp;1&amp;0\\
+1+a&amp;1&amp;1&amp;1&amp;0&amp;0
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-L_1\\ L_3\leftarrow L_3-(1+a)L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;1+c&amp;0&amp;0&amp;1\\
+0&amp;b&amp;-c&amp;0&amp;1&amp;-1\\
+0&amp;-a&amp;-(a+c+ac)&amp;1&amp;0&amp;-(1+a)
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow bL_3+aL_2\end{array}
+\]</div>
+<p class="fr-exo">Si <span class="arithmatex">\(b\neq0\)</span>,</p>
+<p class="zh">若 <span class="arithmatex">\(b\neq0\)</span>，</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|ccc}
+\boxed{1}&amp;1&amp;1+c&amp;0&amp;0&amp;1\\
+0&amp;\boxed{b}&amp;-c&amp;0&amp;1&amp;-1\\
+0&amp;0&amp;-\Delta&amp;b&amp;a&amp;-b(1+a)-a
+\end{array}\right).
+\]</div>
+<p class="fr-exo">avec</p>
+<p class="zh">其中</p>
+<div class="arithmatex">\[
+\Delta=abc+ab+ac+bc.
+\]</div>
+<p class="fr-exo">Si <span class="arithmatex">\(b\neq0\)</span>, les pivots sont <span class="arithmatex">\(1\)</span>, <span class="arithmatex">\(b\)</span>, <span class="arithmatex">\(-\Delta\)</span>. La matrice est inversible si et seulement si <span class="arithmatex">\(\Delta\neq0\)</span>.</p>
+<p class="zh">若 <span class="arithmatex">\(b\neq0\)</span>，主元为 <span class="arithmatex">\(1\)</span>、<span class="arithmatex">\(b\)</span>、<span class="arithmatex">\(-\Delta\)</span>。矩阵可逆当且仅当 <span class="arithmatex">\(\Delta\neq0\)</span>。</p>
+<p class="fr-exo">Si <span class="arithmatex">\(b=0\)</span>, le même échelonnage (en échangeant <span class="arithmatex">\(L_2\)</span> et <span class="arithmatex">\(L_3\)</span>) conduit aux pivots <span class="arithmatex">\(1\)</span>, <span class="arithmatex">\(-a\)</span>, <span class="arithmatex">\(-c\)</span>, et la condition est encore <span class="arithmatex">\(ac\neq0\)</span>, c'est-à-dire <span class="arithmatex">\(\Delta\neq0\)</span>.</p>
+<p class="zh">若 <span class="arithmatex">\(b=0\)</span>，同样的阶梯化（交换 <span class="arithmatex">\(L_2\)</span> 与 <span class="arithmatex">\(L_3\)</span>）给出主元 <span class="arithmatex">\(1\)</span>、<span class="arithmatex">\(-a\)</span>、<span class="arithmatex">\(-c\)</span>，条件仍为 <span class="arithmatex">\(ac\neq0\)</span>，即 <span class="arithmatex">\(\Delta\neq0\)</span>。</p>
+<p class="fr-exo">Finalement,</p>
+<p class="zh">综上，</p>
+<div class="arithmatex">\[
+\boxed{M\ \text{est inversible}\Longleftrightarrow \Delta=abc+ab+ac+bc\neq0.}
+\]</div>
+</div>
 </li>
 <li>
 <p class="fr-exo">On suppose que cette condition est vérifiée.</p>
@@ -7160,75 +7389,62 @@ M=\begin{pmatrix}1+a&amp;1&amp;1\\1&amp;1+b&amp;1\\1&amp;1&amp;1+c\end{pmatrix}
 <ol>
 <li>
 <p class="fr-exo">Résoudre le système linéaire</p>
-<p class="zh">求解线性方程组</p>
+<p class="zh">解线性方程组</p>
 <div class="arithmatex">\[
 M\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}1\\0\\0\end{pmatrix}
 \]</div>
+<div class="admonition sol">
+<p class="fr-exo"><strong>Solution.</strong> On échelonne le système avec membre de droite</p>
+<p class="zh"><strong>解答。</strong>对带右端项的方程组作阶梯化</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccc|c}
+1+a&amp;1&amp;1&amp;1\\
+1&amp;1+b&amp;1&amp;0\\
+1&amp;1&amp;1+c&amp;0
+\end{array}\right)
+\]</div>
+<p class="fr-exo">avec les mêmes opérations que ci-dessus. On obtient</p>
+<p class="zh">采用与上面相同的运算。得到</p>
+<div class="arithmatex">\[
+\boxed{x=\frac{b+c+bc}{\Delta},\qquad y=-\frac{c}{\Delta},\qquad z=-\frac{b}{\Delta}.}
+\]</div>
+</div>
 </li>
 <li>
 <p class="fr-exo">En déduire <span class="arithmatex">\(M^{-1}\)</span>.</p>
-<p class="zh">由此求出 <span class="arithmatex">\(M^{-1}\)</span>。</p>
-</li>
-</ol>
-</li>
-</ol>
+<p class="zh">由此求 <span class="arithmatex">\(M^{-1}\)</span>。</p>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> <strong>1.</strong> On développe le déterminant par rapport à la première ligne :</p>
-<p class="zh"><strong>解答。</strong><strong>1.</strong> 按第一行展开行列式：</p>
+<p class="fr-exo"><strong>Solution.</strong> La première colonne de <span class="arithmatex">\(M^{-1}\)</span> est la solution du système <span class="arithmatex">\(MX=e_1\)</span>, c'est-à-dire</p>
+<p class="zh"><strong>解答。</strong><span class="arithmatex">\(M^{-1}\)</span> 的第一列是方程组 <span class="arithmatex">\(MX=e_1\)</span> 的解，即</p>
 <div class="arithmatex">\[
-\begin{aligned}
-\det M&amp;=(1+a)\bigl((1+b)(1+c)-1\bigr)-\bigl((1+c)-1\bigr)+\bigl(1-(1+b)\bigr)\\
-&amp;=(1+a)(b+c+bc)-c-b\\
-&amp;=abc+ab+ac+bc.
-\end{aligned}
+\frac{1}{\Delta}
+\begin{pmatrix}
+b+c+bc\\
+-c\\
+-b
+\end{pmatrix}.
 \]</div>
-<p class="fr-exo">Comme <span class="arithmatex">\(M\)</span> est carrée d'ordre <span class="arithmatex">\(3\)</span>, elle est inversible si et seulement si <span class="arithmatex">\(\det M\neq0\)</span> :</p>
-<p class="zh">由于 <span class="arithmatex">\(M\)</span> 是 <span class="arithmatex">\(3\)</span> 阶方阵，它可逆当且仅当 <span class="arithmatex">\(\det M\neq0\)</span>：</p>
-<div class="arithmatex">\[
-\boxed{M\ \text{est inversible}\iff abc+ab+bc+ca\neq0.}
-\]</div>
-<p class="fr-exo"><strong>2.</strong> On suppose cette condition vérifiée et l'on pose <span class="arithmatex">\(\Delta=abc+ab+bc+ca=\det M\neq0\)</span>.</p>
-<p class="zh"><strong>2.</strong> 设该条件成立，并记 <span class="arithmatex">\(\Delta=abc+ab+bc+ca=\det M\neq0\)</span>。</p>
-<p class="fr-exo"><strong>(a)</strong> On résout <span class="arithmatex">\(MX=e_1\)</span> par la règle de Cramer, en remplaçant successivement chaque colonne par <span class="arithmatex">\(e_1=(1,0,0)^{\mathsf T}\)</span> :</p>
-<p class="zh"><strong>(a)</strong> 用克拉默法则求解 <span class="arithmatex">\(MX=e_1\)</span>，依次把每一列换成 <span class="arithmatex">\(e_1=(1,0,0)^{\mathsf T}\)</span>：</p>
-<div class="arithmatex">\[
-\Delta_x=\begin{vmatrix}1&amp;1&amp;1\\0&amp;1+b&amp;1\\0&amp;1&amp;1+c\end{vmatrix}=b+c+bc,
-\qquad
-\Delta_y=\begin{vmatrix}1+a&amp;1&amp;1\\1&amp;0&amp;1\\1&amp;0&amp;1+c\end{vmatrix}=-c,
-\]</div>
-<div class="arithmatex">\[
-\Delta_z=\begin{vmatrix}1+a&amp;1&amp;1\\1&amp;1+b&amp;0\\1&amp;1&amp;0\end{vmatrix}=-b.
-\]</div>
-<p class="fr-exo">d'où</p>
-<p class="zh">因此</p>
-<div class="arithmatex">\[
-x=\frac{b+c+bc}{\Delta},\qquad
-y=-\frac{c}{\Delta},\qquad
-z=-\frac{b}{\Delta}.
-\]</div>
-<p class="fr-exo"><strong>(b)</strong> La première colonne de <span class="arithmatex">\(M^{-1}\)</span> est la solution de <span class="arithmatex">\(MX=e_1\)</span> que l'on vient de calculer. Les deux autres colonnes s'obtiennent de la même façon en résolvant <span class="arithmatex">\(MX=e_2\)</span> puis <span class="arithmatex">\(MX=e_3\)</span>, c'est-à-dire en permutant les rôles de <span class="arithmatex">\(a\)</span>, <span class="arithmatex">\(b\)</span>, <span class="arithmatex">\(c\)</span> (et des variables). On obtient</p>
-<p class="zh"><strong>(b)</strong> <span class="arithmatex">\(M^{-1}\)</span> 的第一列就是上面求得的 <span class="arithmatex">\(MX=e_1\)</span> 的解。另外两列同样通过求解 <span class="arithmatex">\(MX=e_2\)</span> 与 <span class="arithmatex">\(MX=e_3\)</span> 得到，即交换 <span class="arithmatex">\(a\)</span>、<span class="arithmatex">\(b\)</span>、<span class="arithmatex">\(c\)</span>（以及相应变量）的角色。于是</p>
+<p class="fr-exo">Par symétrie de <span class="arithmatex">\(M\)</span> sous les permutations de <span class="arithmatex">\((a,b,c)\)</span>, on obtient les deuxième et troisième colonnes :</p>
+<p class="zh">由 <span class="arithmatex">\(M\)</span> 在 <span class="arithmatex">\((a,b,c)\)</span> 置换下的对称性，得到第二、第三列：</p>
 <div class="arithmatex">\[
 \boxed{
 M^{-1}=\frac{1}{\Delta}
 \begin{pmatrix}
-b+c+bc &amp; -c &amp; -b\\
--c &amp; a+c+ac &amp; -a\\
--b &amp; -a &amp; a+b+ab
-\end{pmatrix},
-\qquad
-\Delta=abc+ab+bc+ca.}
+b+c+bc&amp;-c&amp;-b\\
+-c&amp;a+c+ac&amp;-a\\
+-b&amp;-a&amp;a+b+ab
+\end{pmatrix}.}
 \]</div>
-<p class="fr-exo"><strong>Vérification.</strong> Par exemple, la première ligne de <span class="arithmatex">\(M\)</span> multipliée par la première colonne de <span class="arithmatex">\(M^{-1}\)</span> vaut
-<span class="arithmatex">\((1+a)(b+c+bc)-c-b=bc+a(b+c+bc)=\Delta\)</span>, et de même pour les autres coefficients.</p>
-<p class="zh"><strong>验证。</strong>例如 <span class="arithmatex">\(M\)</span> 的第一行与 <span class="arithmatex">\(M^{-1}\)</span> 的第一列相乘得
-<span class="arithmatex">\((1+a)(b+c+bc)-c-b=bc+a(b+c+bc)=\Delta\)</span>，其余系数同理。</p>
 </div>
+</li>
+</ol>
+</li>
+</ol>
 <h3 id="exercice-5-5">Exercice 5 <span class="heading-zh">练习 5</span><a class="headerlink" href="#exercice-5-5" title="Permanent link">&para;</a></h3>
 <p class="exo-type">Matrice 4×4　4×4 矩阵</p>
 
 <p class="fr-exo">Inverser la matrice suivante :</p>
-<p class="zh">求下列矩阵的逆矩阵：</p>
+<p class="zh">求下列矩阵的逆：</p>
 <div class="arithmatex">\[
 A=\begin{pmatrix}
 1&amp;1&amp;1&amp;1\\
@@ -7238,88 +7454,89 @@ A=\begin{pmatrix}
 \end{pmatrix}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> On applique la méthode du pivot de Gauss–Jordan : on transforme <span class="arithmatex">\(A\)</span> en <span class="arithmatex">\(I_4\)</span> par opérations élémentaires sur les lignes, en appliquant simultanément ces opérations à <span class="arithmatex">\(I_4\)</span> ; la matrice obtenue à droite est <span class="arithmatex">\(A^{-1}\)</span>.</p>
-<p class="zh"><strong>解答。</strong>采用高斯–约当消元法：通过初等行变换把 <span class="arithmatex">\(A\)</span> 化为 <span class="arithmatex">\(I_4\)</span>，同时把同样的变换施加于 <span class="arithmatex">\(I_4\)</span>；右侧所得的矩阵就是 <span class="arithmatex">\(A^{-1}\)</span>。</p>
-<p class="fr-exo">On élimine d'abord sous le premier pivot, puis sous les suivants :</p>
-<p class="zh">先在第一个主元下方消元，再依次在后续主元下方消元：</p>
+<p class="fr-exo"><strong>Solution.</strong> On écrit <span class="arithmatex">\([A\mid I_4]\)</span> et on échelonne :</p>
+<p class="zh"><strong>解答。</strong>写出 <span class="arithmatex">\([A\mid I_4]\)</span> 并作阶梯化：</p>
 <div class="arithmatex">\[
-\begin{aligned}
-&amp;\left(\begin{array}{cccc|cccc}
+\left(\begin{array}{cccc|cccc}
 1&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
 1&amp;2&amp;3&amp;4&amp;0&amp;1&amp;0&amp;0\\
 1&amp;3&amp;6&amp;10&amp;0&amp;0&amp;1&amp;0\\
 1&amp;4&amp;10&amp;20&amp;0&amp;0&amp;0&amp;1
-\end{array}\right)\\
-&amp;\xrightarrow{\textstyle\begin{array}{l}L_2\leftarrow L_2-L_1\\ L_3\leftarrow L_3-L_1\\ L_4\leftarrow L_4-L_1\end{array}}
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-L_1\\ L_3\leftarrow L_3-L_1\\ L_4\leftarrow L_4-L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
 \left(\begin{array}{cccc|cccc}
-1&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
+\boxed{1}&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
 0&amp;1&amp;2&amp;3&amp;-1&amp;1&amp;0&amp;0\\
 0&amp;2&amp;5&amp;9&amp;-1&amp;0&amp;1&amp;0\\
 0&amp;3&amp;9&amp;19&amp;-1&amp;0&amp;0&amp;1
-\end{array}\right)\\
-&amp;\xrightarrow{\textstyle\begin{array}{l}L_3\leftarrow L_3-2L_2\\ L_4\leftarrow L_4-3L_2\end{array}}
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow L_3-2L_2\\ L_4\leftarrow L_4-3L_2\end{array}
+\]</div>
+<div class="arithmatex">\[
 \left(\begin{array}{cccc|cccc}
-1&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
-0&amp;1&amp;2&amp;3&amp;-1&amp;1&amp;0&amp;0\\
+\boxed{1}&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
+0&amp;\boxed{1}&amp;2&amp;3&amp;-1&amp;1&amp;0&amp;0\\
 0&amp;0&amp;1&amp;3&amp;1&amp;-2&amp;1&amp;0\\
 0&amp;0&amp;3&amp;10&amp;2&amp;-3&amp;0&amp;1
-\end{array}\right)\\
-&amp;\xrightarrow{\textstyle L_4\leftarrow L_4-3L_3}
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ \phantom{L}\\ L_4\leftarrow L_4-3L_3\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{cccc|cccc}
+\boxed{1}&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
+0&amp;\boxed{1}&amp;2&amp;3&amp;-1&amp;1&amp;0&amp;0\\
+0&amp;0&amp;\boxed{1}&amp;3&amp;1&amp;-2&amp;1&amp;0\\
+0&amp;0&amp;0&amp;\boxed{1}&amp;-1&amp;3&amp;-3&amp;1
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow L_3-3L_4\\ \phantom{L}\end{array}
+\]</div>
+<p class="fr-exo">On remonte ensuite pour éliminer les coefficients au-dessus de la diagonale :</p>
+<p class="zh">然后回代，消去对角线以上的元素：</p>
+<div class="arithmatex">\[
 \left(\begin{array}{cccc|cccc}
 1&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
 0&amp;1&amp;2&amp;3&amp;-1&amp;1&amp;0&amp;0\\
-0&amp;0&amp;1&amp;3&amp;1&amp;-2&amp;1&amp;0\\
+0&amp;0&amp;1&amp;0&amp;4&amp;-11&amp;10&amp;-3\\
 0&amp;0&amp;0&amp;1&amp;-1&amp;3&amp;-3&amp;1
-\end{array}\right).
-\end{aligned}
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-2L_3-3L_4\\ \phantom{L}\\ \phantom{L}\end{array}
 \]</div>
-<p class="fr-exo">On remonte ensuite l'élimination pour faire apparaître <span class="arithmatex">\(I_4\)</span> à gauche :</p>
-<p class="zh">再自下而上回代，使左侧化为 <span class="arithmatex">\(I_4\)</span>：</p>
 <div class="arithmatex">\[
-\begin{aligned}
-&amp;\xrightarrow{\textstyle\begin{array}{l}L_3\leftarrow L_3-3L_4\\ L_2\leftarrow L_2-3L_4\\ L_1\leftarrow L_1-L_4\end{array}}
 \left(\begin{array}{cccc|cccc}
-1&amp;1&amp;1&amp;0&amp;2&amp;-3&amp;3&amp;-1\\
-0&amp;1&amp;2&amp;0&amp;2&amp;-8&amp;9&amp;-3\\
-0&amp;0&amp;1&amp;0&amp;4&amp;-11&amp;10&amp;-3\\
-0&amp;0&amp;0&amp;1&amp;-1&amp;3&amp;-3&amp;1
-\end{array}\right)\\
-&amp;\xrightarrow{\textstyle\begin{array}{l}L_2\leftarrow L_2-2L_3\\ L_1\leftarrow L_1-L_3\end{array}}
-\left(\begin{array}{cccc|cccc}
-1&amp;1&amp;0&amp;0&amp;-2&amp;8&amp;-7&amp;2\\
+1&amp;1&amp;1&amp;1&amp;1&amp;0&amp;0&amp;0\\
 0&amp;1&amp;0&amp;0&amp;-6&amp;14&amp;-11&amp;3\\
 0&amp;0&amp;1&amp;0&amp;4&amp;-11&amp;10&amp;-3\\
 0&amp;0&amp;0&amp;1&amp;-1&amp;3&amp;-3&amp;1
-\end{array}\right)\\
-&amp;\xrightarrow{\textstyle L_1\leftarrow L_1-L_2}
-\left(\begin{array}{cccc|cccc}
-1&amp;0&amp;0&amp;0&amp;4&amp;-6&amp;4&amp;-1\\
-0&amp;1&amp;0&amp;0&amp;-6&amp;14&amp;-11&amp;3\\
-0&amp;0&amp;1&amp;0&amp;4&amp;-11&amp;10&amp;-3\\
-0&amp;0&amp;0&amp;1&amp;-1&amp;3&amp;-3&amp;1
-\end{array}\right).
-\end{aligned}
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftarrow L_1-L_2-L_3-L_4\\ \phantom{L}\\ \phantom{L}\\ \phantom{L}\end{array}
 \]</div>
-<p class="fr-exo">On lit donc</p>
-<p class="zh">因此读出</p>
+<div class="arithmatex">\[
+\left(\begin{array}{cccc|cccc}
+\boxed{1}&amp;0&amp;0&amp;0&amp;4&amp;-6&amp;4&amp;-1\\
+0&amp;\boxed{1}&amp;0&amp;0&amp;-6&amp;14&amp;-11&amp;3\\
+0&amp;0&amp;\boxed{1}&amp;0&amp;4&amp;-11&amp;10&amp;-3\\
+0&amp;0&amp;0&amp;\boxed{1}&amp;-1&amp;3&amp;-3&amp;1
+\end{array}\right).
+\]</div>
+<p class="fr-exo">Donc <span class="arithmatex">\(A\)</span>, de rang maximal, est inversible et</p>
+<p class="zh">因此 <span class="arithmatex">\(A\)</span> 满秩、可逆，且</p>
 <div class="arithmatex">\[
 \boxed{
-A^{-1}=
-\begin{pmatrix}
+A^{-1}=\begin{pmatrix}
 4&amp;-6&amp;4&amp;-1\\
 -6&amp;14&amp;-11&amp;3\\
 4&amp;-11&amp;10&amp;-3\\
 -1&amp;3&amp;-3&amp;1
 \end{pmatrix}.}
 \]</div>
-<p class="fr-exo"><strong>Remarque.</strong> Les pivots successifs valent tous <span class="arithmatex">\(1\)</span>, donc <span class="arithmatex">\(\det A=1\)</span> : la matrice <span class="arithmatex">\(A\)</span> est unimodulaire et son inverse est à coefficients entiers.</p>
-<p class="zh"><strong>注。</strong>各主元都等于 <span class="arithmatex">\(1\)</span>，故 <span class="arithmatex">\(\det A=1\)</span>：矩阵 <span class="arithmatex">\(A\)</span> 是幺模矩阵，其逆矩阵的元素全为整数。</p>
 </div>
 <h3 id="exercice-6-6">Exercice 6 <span class="heading-zh">练习 6</span><a class="headerlink" href="#exercice-6-6" title="Permanent link">&para;</a></h3>
-<p class="exo-type">Système à paramètres　含参数的方程组</p>
+<p class="exo-type">Système à paramètres　含参数方程组</p>
 
 <p class="fr-exo">Résoudre en discutant selon les valeurs de <span class="arithmatex">\(a\)</span> et de <span class="arithmatex">\(b\)</span> :</p>
-<p class="zh">按 <span class="arithmatex">\(a\)</span> 与 <span class="arithmatex">\(b\)</span> 的取值讨论并求解：</p>
+<p class="zh">讨论 <span class="arithmatex">\(a\)</span> 与 <span class="arithmatex">\(b\)</span> 的取值并求解：</p>
 <div class="arithmatex">\[
 \begin{cases}
 ax+2z=2\\
@@ -7328,77 +7545,83 @@ x-2y+bz=3
 \end{cases}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> La matrice du système est</p>
-<p class="zh"><strong>解答。</strong>方程组的系数矩阵为</p>
+<p class="fr-exo"><strong>Solution.</strong> On écrit la matrice avec membre de droite du système et on échelonne :</p>
+<p class="zh"><strong>解答。</strong>写出方程组的增广矩阵并作阶梯化：</p>
 <div class="arithmatex">\[
-M(a,b)=\begin{pmatrix}a&amp;0&amp;2\\5&amp;2&amp;0\\1&amp;-2&amp;b\end{pmatrix},
-\qquad
-\det M(a,b)=2ab-24=2(ab-12).
+\left(\begin{array}{ccc|c}
+a&amp;0&amp;2&amp;2\\
+5&amp;2&amp;0&amp;1\\
+1&amp;-2&amp;b&amp;3
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftrightarrow L_3\\ \phantom{L}\\ L_3\leftrightarrow L_1\end{array}
 \]</div>
-<p class="fr-exo"><strong>Cas <span class="arithmatex">\(ab\neq12\)</span>.</strong> La matrice est inversible : le système admet une solution unique. De <span class="arithmatex">\(5x+2y=1\)</span> on tire <span class="arithmatex">\(y=\dfrac{1-5x}{2}\)</span> ; en reportant dans la troisième équation, on obtient</p>
-<p class="zh"><strong>情形 <span class="arithmatex">\(ab\neq12\)</span>。</strong>矩阵可逆：方程组有唯一解。由 <span class="arithmatex">\(5x+2y=1\)</span> 得 <span class="arithmatex">\(y=\dfrac{1-5x}{2}\)</span>；代入第三个方程得</p>
 <div class="arithmatex">\[
-x-2y+bz=3\iff 6x+bz=4.
+\left(\begin{array}{ccc|c}
+\boxed{1}&amp;-2&amp;b&amp;3\\
+5&amp;2&amp;0&amp;1\\
+a&amp;0&amp;2&amp;2
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-5L_1\\ L_3\leftarrow L_3-aL_1\end{array}
 \]</div>
-<p class="fr-exo">Avec <span class="arithmatex">\(z=\dfrac{2-ax}{2}\)</span> (première équation), il vient</p>
-<p class="zh">再由第一个方程得 <span class="arithmatex">\(z=\dfrac{2-ax}{2}\)</span>，于是</p>
 <div class="arithmatex">\[
-12x+2b-abx=8
-\iff
-x=\frac{8-2b}{12-ab}=\frac{2b-8}{ab-12}.
+\left(\begin{array}{ccc|c}
+\boxed{1}&amp;-2&amp;b&amp;3\\
+0&amp;12&amp;-5b&amp;-14\\
+0&amp;2a&amp;2-ab&amp;2-3a
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow 6L_3-aL_2\end{array}
 \]</div>
-<p class="fr-exo">puis</p>
-<p class="zh">进而</p>
 <div class="arithmatex">\[
-y=\frac{1-5x}{2}=\frac{ab-10b+28}{2(ab-12)},
-\qquad
-z=\frac{2-ax}{2}=\frac{4(a-3)}{ab-12}.
+\left(\begin{array}{ccc|c}
+\boxed{1}&amp;-2&amp;b&amp;3\\
+0&amp;\boxed{12}&amp;-5b&amp;-14\\
+0&amp;0&amp;12-ab&amp;12-4a
+\end{array}\right).
 \]</div>
-<p class="fr-exo">Ainsi, pour <span class="arithmatex">\(ab\neq12\)</span> :</p>
-<p class="zh">因此，当 <span class="arithmatex">\(ab\neq12\)</span> 时：</p>
-<div class="arithmatex">\[
-\boxed{
-ab\neq12:\quad
-S=\left\{\left(\frac{2b-8}{ab-12},\ \frac{ab-10b+28}{2(ab-12)},\ \frac{4(a-3)}{ab-12}\right)\right\}.}
-\]</div>
-<p class="fr-exo"><strong>Cas <span class="arithmatex">\(ab=12\)</span>.</strong> Alors <span class="arithmatex">\(\det M=0\)</span>. Comme <span class="arithmatex">\(ab=12\)</span> entraîne <span class="arithmatex">\(a\neq0\)</span>, la première équation multipliée par <span class="arithmatex">\(3\)</span> s'écrit <span class="arithmatex">\(3ax+6z=6\)</span>, tandis que <span class="arithmatex">\(6x+bz=4\)</span> multipliée par <span class="arithmatex">\(\dfrac{a}{2}\)</span> donne <span class="arithmatex">\(3ax+6z=2a\)</span>. Ces deux équations ne sont compatibles que si <span class="arithmatex">\(2a=6\)</span>, c'est-à-dire <span class="arithmatex">\(a=3\)</span>, puis <span class="arithmatex">\(b=4\)</span>.</p>
-<p class="zh"><strong>情形 <span class="arithmatex">\(ab=12\)</span>。</strong>此时 <span class="arithmatex">\(\det M=0\)</span>。由 <span class="arithmatex">\(ab=12\)</span> 知 <span class="arithmatex">\(a\neq0\)</span>。第一个方程乘以 <span class="arithmatex">\(3\)</span> 得 <span class="arithmatex">\(3ax+6z=6\)</span>；而 <span class="arithmatex">\(6x+bz=4\)</span> 乘以 <span class="arithmatex">\(\dfrac{a}{2}\)</span> 得 <span class="arithmatex">\(3ax+6z=2a\)</span>。两式相容当且仅当 <span class="arithmatex">\(2a=6\)</span>，即 <span class="arithmatex">\(a=3\)</span>，从而 <span class="arithmatex">\(b=4\)</span>。</p>
-<p class="fr-exo"><strong>Sous-cas <span class="arithmatex">\((a,b)=(3,4)\)</span>.</strong> Les équations se réduisent à <span class="arithmatex">\(3x+2z=2\)</span> et <span class="arithmatex">\(5x+2y=1\)</span> ; en posant <span class="arithmatex">\(x=t\)</span>,</p>
-<p class="zh"><strong>子情形 <span class="arithmatex">\((a,b)=(3,4)\)</span>。</strong>方程化为 <span class="arithmatex">\(3x+2z=2\)</span> 与 <span class="arithmatex">\(5x+2y=1\)</span>；令 <span class="arithmatex">\(x=t\)</span>，得</p>
+<p class="fr-exo"><strong>Si <span class="arithmatex">\(ab\neq12\)</span>.</strong> Le dernier pivot <span class="arithmatex">\(12-ab\)</span> est non nul. Le système admet une unique solution :</p>
+<p class="zh"><strong>若 <span class="arithmatex">\(ab\neq12\)</span>。</strong>最后一个主元 <span class="arithmatex">\(12-ab\)</span> 非零。方程组有唯一解：</p>
 <div class="arithmatex">\[
 \boxed{
-(a,b)=(3,4):\quad
-S=\left\{\left(t,\ \frac{1-5t}{2},\ \frac{2-3t}{2}\right),\ t\in\mathbb{R}\right\}.}
+x=\frac{2(4-b)}{12-ab},\qquad
+y=\frac{b(10-a)-28}{2(12-ab)},\qquad
+z=\frac{4(3-a)}{12-ab}.}
 \]</div>
-<p class="fr-exo"><strong>Sous-cas <span class="arithmatex">\(ab=12\)</span> et <span class="arithmatex">\((a,b)\neq(3,4)\)</span>.</strong> Les deux équations ci-dessus sont incompatibles :</p>
-<p class="zh"><strong>子情形 <span class="arithmatex">\(ab=12\)</span> 且 <span class="arithmatex">\((a,b)\neq(3,4)\)</span>。</strong>上面两式不相容：</p>
+<p class="fr-exo"><strong>Si <span class="arithmatex">\(ab=12\)</span>.</strong> La dernière ligne devient</p>
+<p class="zh"><strong>若 <span class="arithmatex">\(ab=12\)</span>。</strong>最后一行变为</p>
 <div class="arithmatex">\[
-\boxed{S=\varnothing.}
+0=12-4a.
 \]</div>
-<p class="fr-exo"><strong>Bilan.</strong> Le système admet une solution unique si et seulement si <span class="arithmatex">\(ab\neq12\)</span>, une infinité de solutions (une droite affine) si <span class="arithmatex">\((a,b)=(3,4)\)</span>, et aucune solution si <span class="arithmatex">\(ab=12\)</span> avec <span class="arithmatex">\((a,b)\neq(3,4)\)</span>.</p>
-<p class="zh"><strong>结论。</strong>方程组有唯一解当且仅当 <span class="arithmatex">\(ab\neq12\)</span>；当 <span class="arithmatex">\((a,b)=(3,4)\)</span> 时有无穷多解（一条仿射直线）；当 <span class="arithmatex">\(ab=12\)</span> 且 <span class="arithmatex">\((a,b)\neq(3,4)\)</span> 时无解。</p>
+<p class="fr-exo">Le système n'est compatible que si <span class="arithmatex">\(a=3\)</span>, ce qui impose <span class="arithmatex">\(b=4\)</span>. Pour <span class="arithmatex">\((a,b)=(3,4)\)</span>, le système admet une infinité de solutions :</p>
+<p class="zh">方程组仅当 <span class="arithmatex">\(a=3\)</span> 时相容，此时必有 <span class="arithmatex">\(b=4\)</span>。对 <span class="arithmatex">\((a,b)=(3,4)\)</span>，方程组有无穷多解：</p>
+<div class="arithmatex">\[
+\boxed{
+\mathcal{S}=\left\{\left(t,\frac{1-5t}{2},\frac{2-3t}{2}\right)\ \middle|\ t\in\mathbb{R}\right\}.}
+\]</div>
+<p class="fr-exo">Pour tous les autres couples <span class="arithmatex">\((a,b)\)</span> tels que <span class="arithmatex">\(ab=12\)</span>, le système n'a pas de solution :</p>
+<p class="zh">对其他一切满足 <span class="arithmatex">\(ab=12\)</span> 的 <span class="arithmatex">\((a,b)\)</span>，方程组无解：</p>
+<div class="arithmatex">\[
+\boxed{\mathcal{S}=\varnothing.}
+\]</div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>重点词汇</span></p>
 <ul>
-<li><strong>matrice inversible</strong>：可逆矩阵</li>
-<li><strong>matrice inverse</strong>：逆矩阵</li>
-<li><strong>déterminant</strong>：行列式</li>
-<li><strong>comatrice (matrice des cofacteurs)</strong>：余子式矩阵（代数余子式矩阵）</li>
-<li><strong>cofacteur</strong>：代数余子式</li>
-<li><strong>transposée</strong>：转置</li>
-<li><strong>règle de Cramer</strong>：克拉默法则</li>
-<li><strong>système de Cramer</strong>：克拉默方程组</li>
-<li><strong>pivot de Gauss–Jordan</strong>：高斯–约当主元消元</li>
-<li><strong>opérations élémentaires sur les lignes</strong>：初等行变换</li>
-<li><strong>matrice hermitienne</strong>：埃尔米特矩阵</li>
-<li><strong>matrice de Vandermonde</strong>：范德蒙德矩阵</li>
-<li><strong>matrice de permutation</strong>：置换矩阵</li>
+<li><strong>inversible</strong>：可逆的</li>
+<li><strong>rang maximal</strong>：满秩</li>
+<li><strong>inverse</strong>：逆矩阵</li>
+<li><strong>écrire <span class="arithmatex">\([A\mid I_3]\)</span></strong>：写出增广矩阵 <span class="arithmatex">\([A\mid I_3]\)</span></li>
+<li><strong>échelonner</strong>：把矩阵化为阶梯形</li>
+<li><strong>pivot</strong>：主元</li>
+<li><strong>opération élémentaire</strong>：初等变换</li>
+<li><strong>remonter</strong>：回代</li>
 <li><strong>condition nécessaire et suffisante</strong>：充分必要条件</li>
-<li><strong>discuter selon les valeurs de</strong>：按……的取值讨论</li>
-<li><strong>en déduire que</strong>：由此推出</li>
-<li><strong>vérifier que</strong>：验证</li>
+<li><strong>par symétrie</strong>：由对称性</li>
+<li><strong>permutation</strong>：置换</li>
+<li><strong>matrice complexe</strong>：复矩阵</li>
+<li><strong>compatible</strong>：相容</li>
 <li><strong>solution unique</strong>：唯一解</li>
+<li><strong>infinité de solutions</strong>：无穷多解</li>
+<li><strong>méthode du pivot de Gauss</strong>：高斯消元法</li>
 </ul>
 </div>
 <h2 id="exercices-supplementaires">Exercices supplémentaires <span class="heading-zh">补充习题</span><a class="headerlink" href="#exercices-supplementaires" title="Permanent link">&para;</a></h2>
@@ -7416,64 +7639,117 @@ S=\left\{\left(t,\ \frac{1-5t}{2},\ \frac{2-3t}{2}\right),\ t\in\mathbb{R}\right
 \end{cases}
 \]</div>
 <div class="admonition sol">
-<p class="fr-exo"><strong>Solution.</strong> La première équation est une combinaison des trois autres : <span class="arithmatex">\(4L_1=5L_2+L_3\)</span> (pour les coefficients comme pour les seconds membres). Elle est donc redondante ; on conserve les équations <span class="arithmatex">\((2)\)</span>, <span class="arithmatex">\((3)\)</span> et <span class="arithmatex">\((4)\)</span>. En posant <span class="arithmatex">\(w=2x+y\)</span>, le système se réécrit</p>
-<p class="zh"><strong>解答。</strong>第一个方程是其余三个方程的线性组合：<span class="arithmatex">\(4L_1=5L_2+L_3\)</span>（系数与右端项均成立），因而是多余的；只需保留方程 <span class="arithmatex">\((2)\)</span>、<span class="arithmatex">\((3)\)</span>、<span class="arithmatex">\((4)\)</span>。令 <span class="arithmatex">\(w=2x+y\)</span>，方程组化为</p>
+<p class="fr-exo"><strong>Solution.</strong> On écrit la matrice avec membre de droite du système et on applique la méthode du pivot de Gauss :</p>
+<p class="zh"><strong>解答。</strong>写出方程组的增广矩阵并应用高斯消元法：</p>
+<div class="arithmatex">\[
+\left(\begin{array}{ccccc|c}
+6&amp;3&amp;2&amp;3&amp;4&amp;5\\
+4&amp;2&amp;1&amp;2&amp;3&amp;4\\
+4&amp;2&amp;3&amp;2&amp;1&amp;0\\
+2&amp;1&amp;7&amp;3&amp;2&amp;1
+\end{array}\right)
+\quad\begin{array}{l}L_1\leftrightarrow L_4\\ \phantom{L}\\ \phantom{L}\\ L_4\leftrightarrow L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccccc|c}
+\boxed{2}&amp;1&amp;7&amp;3&amp;2&amp;1\\
+4&amp;2&amp;1&amp;2&amp;3&amp;4\\
+4&amp;2&amp;3&amp;2&amp;1&amp;0\\
+6&amp;3&amp;2&amp;3&amp;4&amp;5
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ L_2\leftarrow L_2-2L_1\\ L_3\leftarrow L_3-2L_1\\ L_4\leftarrow L_4-3L_1\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccccc|c}
+\boxed{2}&amp;1&amp;7&amp;3&amp;2&amp;1\\
+0&amp;0&amp;-13&amp;-4&amp;-1&amp;2\\
+0&amp;0&amp;-11&amp;-4&amp;-3&amp;-2\\
+0&amp;0&amp;-19&amp;-6&amp;-2&amp;2
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ L_3\leftarrow 13L_3-11L_2\\ L_4\leftarrow 13L_4-19L_2\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccccc|c}
+\boxed{2}&amp;1&amp;7&amp;3&amp;2&amp;1\\
+0&amp;0&amp;\boxed{-13}&amp;-4&amp;-1&amp;2\\
+0&amp;0&amp;0&amp;-8&amp;-28&amp;-48\\
+0&amp;0&amp;0&amp;-2&amp;-7&amp;-12
+\end{array}\right)
+\quad\begin{array}{l}\phantom{L}\\ \phantom{L}\\ \phantom{L}\\ L_4\leftarrow 4L_4-L_3\end{array}
+\]</div>
+<div class="arithmatex">\[
+\left(\begin{array}{ccccc|c}
+\boxed{2}&amp;1&amp;7&amp;3&amp;2&amp;1\\
+0&amp;0&amp;\boxed{-13}&amp;-4&amp;-1&amp;2\\
+0&amp;0&amp;0&amp;\boxed{-8}&amp;-28&amp;-48\\
+0&amp;0&amp;0&amp;0&amp;0&amp;0
+\end{array}\right).
+\]</div>
+<p class="fr-exo">On obtient donc le système échelonné équivalent :</p>
+<p class="zh">于是得到等价的阶梯形方程组：</p>
 <div class="arithmatex">\[
 \begin{cases}
-2w+z+2t+3u=4\\
-2w+3z+2t+u=0\\
-w+7z+3t+2u=1
+2x+y+7z+3t+2u=1,\\
+-13z-4t-u=2,\\
+-8t-28u=-48.
 \end{cases}
 \]</div>
-<p class="fr-exo">On élimine : <span class="arithmatex">\((3)-(2)\)</span> donne <span class="arithmatex">\(2z-2u=-4\)</span>, soit <span class="arithmatex">\(z=u-2\)</span>. En reportant dans <span class="arithmatex">\((2)\)</span> :</p>
-<p class="zh">消元：<span class="arithmatex">\((3)-(2)\)</span> 得 <span class="arithmatex">\(2z-2u=-4\)</span>，即 <span class="arithmatex">\(z=u-2\)</span>。代入 <span class="arithmatex">\((2)\)</span>：</p>
+<p class="fr-exo">La dernière équation se simplifie en</p>
+<p class="zh">最后一个方程化简为</p>
 <div class="arithmatex">\[
-2w+(u-2)+2t+3u=4\iff w+t+2u=3\iff w=3-t-2u.
+2t+7u=12.
 \]</div>
-<p class="fr-exo">En reportant dans <span class="arithmatex">\((4)\)</span> :</p>
-<p class="zh">再代入 <span class="arithmatex">\((4)\)</span>：</p>
+<p class="fr-exo">Comme <span class="arithmatex">\(t,u\in\mathbb{Z}\)</span>, l'entier <span class="arithmatex">\(u\)</span> est nécessairement pair. Posons</p>
+<p class="zh">由于 <span class="arithmatex">\(t,u\in\mathbb{Z}\)</span>，整数 <span class="arithmatex">\(u\)</span> 必为偶数。令</p>
 <div class="arithmatex">\[
-(3-t-2u)+7(u-2)+3t+2u=1\iff 2t+7u=12.
+u=2k,\qquad k\in\mathbb{Z}.
 \]</div>
-<p class="fr-exo">Les solutions réelles s'écrivent donc, avec deux paramètres <span class="arithmatex">\(\lambda,\mu\in\mathbb{R}\)</span> :</p>
-<p class="zh">因此实数解可写成（含两个参数 <span class="arithmatex">\(\lambda,\mu\in\mathbb{R}\)</span>）：</p>
+<p class="fr-exo">Alors</p>
+<p class="zh">则</p>
 <div class="arithmatex">\[
-\boxed{
-\text{Solutions réelles :}\quad
-(x,y,z,t,u)=\left(\mu,\ \frac{3\lambda-6}{2}-2\mu,\ \lambda-2,\ \frac{12-7\lambda}{2},\ \lambda\right).}
+2t=12-7u=12-14k,\qquad t=6-7k.
 \]</div>
-<p class="fr-exo"><strong>Recherche des solutions entières.</strong> On impose <span class="arithmatex">\(x,y,z,t,u\in\mathbb{Z}\)</span>. D'abord <span class="arithmatex">\(u=\lambda\in\mathbb{Z}\)</span> ; ensuite <span class="arithmatex">\(t=\dfrac{12-7u}{2}\in\mathbb{Z}\)</span> exige que <span class="arithmatex">\(u\)</span> soit pair : en effet, <span class="arithmatex">\(12-7u\)</span> doit être pair, donc <span class="arithmatex">\(7u\)</span> aussi, donc <span class="arithmatex">\(u\)</span> est pair. On pose <span class="arithmatex">\(u=2k\)</span>, <span class="arithmatex">\(k\in\mathbb{Z}\)</span> :</p>
-<p class="zh"><strong>求整数解。</strong>要求 <span class="arithmatex">\(x,y,z,t,u\in\mathbb{Z}\)</span>。首先 <span class="arithmatex">\(u=\lambda\in\mathbb{Z}\)</span>；其次 <span class="arithmatex">\(t=\dfrac{12-7u}{2}\in\mathbb{Z}\)</span> 要求 <span class="arithmatex">\(u\)</span> 为偶数：因为 <span class="arithmatex">\(12-7u\)</span> 必须为偶数，故 <span class="arithmatex">\(7u\)</span> 为偶数，从而 <span class="arithmatex">\(u\)</span> 为偶数。令 <span class="arithmatex">\(u=2k\)</span>，<span class="arithmatex">\(k\in\mathbb{Z}\)</span>，则</p>
+<p class="fr-exo">De la deuxième équation,</p>
+<p class="zh">由第二个方程，</p>
 <div class="arithmatex">\[
-t=6-7k,\qquad z=2k-2,\qquad w=3k-3.
+-13z=2+4t+u=2+4(6-7k)+2k=26-26k,
 \]</div>
-<p class="fr-exo">Enfin <span class="arithmatex">\(2x+y=w\)</span> avec <span class="arithmatex">\(x=m\in\mathbb{Z}\)</span> donne <span class="arithmatex">\(y=3k-3-2m\)</span>. Toutes les solutions entières sont donc :</p>
-<p class="zh">最后由 <span class="arithmatex">\(2x+y=w\)</span> 及 <span class="arithmatex">\(x=m\in\mathbb{Z}\)</span> 得 <span class="arithmatex">\(y=3k-3-2m\)</span>。故全部整数解为：</p>
+<p class="fr-exo">donc</p>
+<p class="zh">故</p>
 <div class="arithmatex">\[
-\boxed{
-(x,y,z,t,u)=\bigl(m,\ 3k-3-2m,\ 2k-2,\ 6-7k,\ 2k\bigr),
-\qquad (m,k)\in\mathbb{Z}^2.}
+z=2k-2.
 \]</div>
-<p class="fr-exo"><strong>Vérification.</strong> Pour <span class="arithmatex">\(k=m=0\)</span>, on obtient <span class="arithmatex">\((x,y,z,t,u)=(0,-3,-2,6,0)\)</span>, et les quatre équations donnent bien <span class="arithmatex">\(5\)</span>, <span class="arithmatex">\(4\)</span>, <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>.</p>
-<p class="zh"><strong>验证。</strong>当 <span class="arithmatex">\(k=m=0\)</span> 时得 <span class="arithmatex">\((x,y,z,t,u)=(0,-3,-2,6,0)\)</span>，四个方程确实分别给出 <span class="arithmatex">\(5\)</span>、<span class="arithmatex">\(4\)</span>、<span class="arithmatex">\(0\)</span>、<span class="arithmatex">\(1\)</span>。</p>
+<p class="fr-exo">Enfin, la première équation donne</p>
+<p class="zh">最后，第一个方程给出</p>
+<div class="arithmatex">\[
+2x+y=1-7z-3t-2u=1-7(2k-2)-3(6-7k)-2(2k)=-3+3k.
+\]</div>
+<p class="fr-exo">Ainsi,</p>
+<p class="zh">于是，</p>
+<div class="arithmatex">\[
+y=3k-3-2x.
+\]</div>
+<p class="fr-exo">Les solutions entières sont donc</p>
+<p class="zh">因此全部整数解为</p>
+<div class="arithmatex">\[
+\boxed{\{(x,3k-3-2x,2k-2,6-7k,2k)\mid x\in\mathbb{Z},\ k\in\mathbb{Z}\}.}
+\]</div>
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Vocabulaire clé<br><span class='zh-title'>重点词汇</span></p>
 <ul>
 <li><strong>solutions entières</strong>：整数解</li>
-<li><strong>équation redondante</strong>：多余方程</li>
-<li><strong>combinaison linéaire</strong>：线性组合</li>
-<li><strong>paramètre entier</strong>：整数参数</li>
-<li><strong>parité</strong>：奇偶性</li>
-<li><strong>inconnue libre</strong>：自由未知量</li>
-<li><strong>système sous-déterminé</strong>：欠定方程组</li>
-<li><strong>ensemble des solutions</strong>：解集</li>
-<li><strong>condition de compatibilité</strong>：相容条件</li>
-<li><strong>système incompatible</strong>：不相容方程组</li>
-<li><strong>poser</strong>：令</li>
-<li><strong>en reportant dans</strong>：代入……</li>
-<li><strong>pour tout entier</strong>：对任意整数</li>
-<li><strong>couple d'entiers</strong>：整数对</li>
+<li><strong>entier pair</strong>：偶数</li>
+<li><strong>se simplifier en</strong>：化简为</li>
+<li><strong>poser <span class="arithmatex">\(u=2k\)</span></strong>：令 <span class="arithmatex">\(u=2k\)</span></li>
+<li><strong>système échelonné</strong>：阶梯形方程组</li>
+<li><strong>équivalent</strong>：等价的</li>
+<li><strong>en appliquant la méthode du pivot de Gauss</strong>：应用高斯消元法</li>
+<li><strong>on obtient</strong>：得到</li>
+<li><strong>donc</strong>：故</li>
+<li><strong>enfin</strong>：最后</li>
+<li><strong>ainsi</strong>：于是</li>
+<li><strong>impose</strong>：迫使，推出</li>
 </ul>
 </div>
 
