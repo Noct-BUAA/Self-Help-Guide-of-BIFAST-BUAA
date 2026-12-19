@@ -1,88 +1,63 @@
 # 北航中法未来科技学院自助指南
 
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Built with MkDocs](https://img.shields.io/badge/MkDocs-Material-indigo)](https://squidfunk.github.io/mkdocs-material/)
+**[打开在线指南](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/)　·　[查看更新](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/announcements/)　·　[反馈问题](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA/issues)**
 
-北京航空航天大学中法未来科技学院（杭州）学习与生活自助指南。
-汇集课程学习资料、重难点解析以及杭州校园生活实用信息。
+这是一份写给北航中法未来科技学院（BIFAST）同学的学习与生活指南。这里有中法对照的理工科讲义、习题课（TD）参考解答、语言课复习资料，也有在杭州国际校园吃饭、住宿和出行的经验。
 
-学院全称：**北航中法未来科技学院**
-（Beihang INSA Institute for Applied Sustainable Sciences and Technology）
-— 北航与法国国立应用科学学院（INSA）合作创办的中外合作办学机构，
-坐落于 **浙江省杭州市余杭区瓶窑镇** 的北航杭州国际校园。
+## 从一道题开始
 
-## 内容概览
+如果你正在做实分析 TD10，题目要求证明函数的 *continuité*（连续性），可以把这两页放在一起看。
 
-- **课程学习资料**：覆盖大一、大二上学期。大二上学期已收录《实分析》（拓扑学、数列、数项级数 3 章）与《工程数学》（复数、三角学、多项式、矩阵 4 章及 Fiche 5）的中法对照讲义及配套 TD1–TD7、TD1–TD8 参考解答；《电路基础》（绪论 + 静电学 4 章 + 动电学与电路 4 章，含 TD1–TD3 静电学解答、TD1–TD2 量纲与动电学 TD1）中法对照讲义；《学术英语阅读与写作》Lecture 0–7 中英对照课件与 Unit 1 期中复习；《综合法语实训》六课中法对照讲义与写作备考手册。另收录入党积极分子培训班党校学习资料（党的基础知识、党章党规、新时代理论关键词及 201 道练习题）。
-- **校园生活指南**：住宿、餐饮、交通出行、校园服务、体育设施、图书馆、医疗等杭州国际校园实用信息，共 10 个主题页面。
-- **后记**：项目总结、贡献方式与未来计划。
+1. 翻到[函数的极限与连续性](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/实分析/课程讲义/04-limites-continuite/)，对照法语原文和中文解释，弄清楚定义里每个条件的含义。
+2. 自己写一遍证明，再打开 [TD10 连续性参考解答](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/实分析/习题课/td10-continuite/)，看看解答在哪一步用到了这些条件。
 
-本项目使用 **[MkDocs Material](https://squidfunk.github.io/mkdocs-material/)** 构建。
+第一次接触法语授课，也可以先读大一的[综合法语语法概要](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester1/综合法语（1）/课程讲义/10-precis-grammatical/)。公式、图示和分栏对照建议在网站上阅读。
 
-## 本地预览
+## 按学期找资料
+
+| 学期 | 课程与资料 |
+| :--- | :--- |
+| [大一上](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester1/) | [基础数学讲义](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester1/基础数学/) · [大学计算机基础作业](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester1/大学计算机基础/) · [综合法语口试与语法](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester1/综合法语（1）/) |
+| [大一下](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester2/) | [大学化学讲义](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year1/semester2/大学化学/) · 力学、数学分析、数理基础法语等课程目录 |
+| [大二上](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/) | [实分析](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/实分析/) · [工程数学](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/工程数学/) · [电路基础](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/电路基础/) · [学术英语阅读与写作](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/学术英语阅读与写作/) · [综合法语实训](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/综合法语实训/) |
+
+部分课程目前只有目录，大二下学期的资料尚待补充。课程安排和考试范围请以任课教师当学期的通知为准。
+
+### 复习与练习
+
+- **数学**　[实分析 · 求导](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/实分析/习题课/td11-derivation/) · [工程数学 · 矩阵求逆](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/工程数学/习题课/td11-inversion-matrices/)
+- **电路**　[电路的结构与分析](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/电路基础/习题课/td-electrocinetique-3-structure-analyse-circuits/) · [期中冲刺讲义](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/电路基础/期中冲刺讲义/)
+- **语言**　[学术英语 Unit 1 复习](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/学术英语阅读与写作/期中复习讲义/) · [法语 Échanger 写作备考手册](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/courses/year2/semester1/综合法语实训/写作备考手册/)
+- **专题**　[党校学习资料与自测](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/resources/party-school/)
+
+## 初到杭州国际校园
+
+报到前可以先查[交通路线](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/campus-life/transportation/)和[宿舍设施](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/campus-life/housing/)。到校后，打开[餐饮指南](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/campus-life/dining/)找吃饭的地方，或从[校园生活目录](https://noct-buaa.github.io/Self-Help-Guide-of-BIFAST-BUAA/campus-life/)查图书馆、体育设施和就医信息。
+
+## 一起完善指南
+
+发现公式有误、法语译得不准确，或校园信息已经过时，欢迎[提交 Issue](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA/issues/new)。附上**页面链接、具体位置和建议改法**，就能帮维护者快速定位。
+
+愿意直接修改的话，可以 Fork 仓库，编辑[课程资料](docs/courses/)、[校园生活](docs/campus-life/)或[专题资源](docs/resources/)中的 Markdown 文件，再发起 Pull Request。新增页面时，请在 [mkdocs.yml](mkdocs.yml) 的 `nav` 中补上入口。引用资料请注明来源，只提交有权公开分享的内容。
+
+<details>
+<summary>在本地预览和构建网站</summary>
+
+网站使用 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 构建。安装 Python 后，在仓库根目录运行以下命令。
 
 ```bash
-# 安装依赖
-pip install -r requirements.txt
-
-# 启动本地开发服务器
-mkdocs serve
+python -m pip install -r requirements.txt
+python -m mkdocs serve
 ```
 
-访问 **http://127.0.0.1:8000** 查看站点。
+打开 <http://127.0.0.1:8000/> 预览。保存 Markdown 文件后，浏览器会自动刷新。
 
-## 构建静态站点
+运行 `python -m mkdocs build --strict` 检查构建。生成的静态文件位于 `site/`，无需提交。
 
-```bash
-mkdocs build
-```
+</details>
 
-输出文件位于 `site/` 目录。
+## 许可
 
-## 部署到 GitHub Pages
+© 2026 Noct-BUAA · [知识共享 署名–非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)
 
-```bash
-mkdocs gh-deploy
-```
-
-## 项目结构
-
-```
-.
-├── mkdocs.yml              # MkDocs 配置文件
-├── requirements.txt        # Python 依赖（固定版本）
-├── overrides/              # 主题覆盖（评论组件等）
-├── docs/
-│   ├── index.md            # 首页（含前言）
-│   ├── courses/            # 课程学习资料
-│   ├── campus-life/        # 杭州校园生活指南
-│   ├── resources/          # 专题资料（党校学习资料等）
-│   ├── announcements/      # 公告归档
-│   ├── postscript/         # 后记
-│   ├── assets/             # 静态资源（CSS、JS、图片等）
-│   └── includes/           # 缩写表、首页公告栏等全局引用
-└── site/                   # 构建输出（不纳入版本控制）
-```
-
-## 贡献指南
-
-欢迎通过 Fork + Pull Request 的方式贡献内容！
-
-1. **Fork** 本仓库
-2. 创建你的特性分支 (`git checkout -b feature/add-content`)
-3. 提交你的修改 (`git commit -m 'Add: 增加某课程笔记'`)
-4. 推送到分支 (`git push origin feature/add-content`)
-5. 创建一个 **Pull Request**
-
-### 贡献原则
-
-- 内容应准确可靠，有据可查
-- 用语简洁明了，便于理解
-- 遵守 CC BY-NC 4.0 开源协议
-- 尊重知识产权，引用内容请注明出处
-
-## 许可证
-
-本项目采用 [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) 进行许可。
-
-**Copyright &copy; 2026 Noct-BUAA**
+转载或改编本项目原创内容时，请注明作者、附上项目与许可链接，并标明所做的修改。第三方材料的使用遵循各自的许可条件。
