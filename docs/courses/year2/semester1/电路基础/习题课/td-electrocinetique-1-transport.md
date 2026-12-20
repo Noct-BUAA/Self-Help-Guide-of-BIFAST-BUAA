@@ -13,7 +13,9 @@ comments: true
 
 !!! info "阅读说明"
 
-    本页是动电学部分 TD1 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
+    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 1–11 页）整理，保留补充推导与中法对照。
+
+    本页是动电学部分 TD1 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
 
 ## Exercice 1 : Questions de cours <span class="heading-zh">练习 1：课程思考题</span>
 
@@ -177,7 +179,7 @@ comments: true
         t=\frac{L}{v_d}
         =\frac{3}{2{,}25\times10^{-4}}
         \approx1{,}33\times10^{4}\ \mathrm{s}
-        \approx3\ \mathrm{h}\ 43\ \mathrm{min}.
+        \simeq1{,}3\times10^4\ \mathrm{s}\approx3{,}6\ \mathrm{h}.
         \]
 
         Un électron met donc plusieurs heures pour traverser le fil, ce qui confirme la réponse à la question 2 de l'exercice 1 : l'éclairage instantané d'une ampoule ne vient pas d'un transport rapide des électrons, mais de la propagation quasi instantanée du champ électrique.
@@ -203,7 +205,7 @@ comments: true
         \tau=\frac{\sigma m_e}{ne^2}
         =\frac{3{,}5\times10^{7}\times9{,}11\times10^{-31}}
                {1{,}81\times10^{29}\times(1{,}60\times10^{-19})^2}
-        \approx6{,}9\times10^{-15}\ \mathrm{s}.
+        \approx6{,}9\times10^{-15}\ \mathrm{s}=6{,}9\ \mathrm{fs}.
         \]
 
         On retrouve l'ordre de grandeur habituel des temps de relaxation dans les métaux (\(10^{-14}\) à \(10^{-15}\)&nbsp;s).
@@ -219,7 +221,7 @@ comments: true
         \[
         E=\frac{J}{\sigma}
         =\frac{6{,}50\times10^{6}}{3{,}5\times10^{7}}
-        \approx1{,}86\times10^{-1}\ \mathrm{V\,m^{-1}}.
+        \approx0{,}19\ \mathrm{V\,m^{-1}}.
         \]
 
         Comme \(\vec{J}=\sigma\vec{E}\) avec \(\sigma>0\), le champ électrique est orienté <strong>dans le même sens que la densité de courant</strong>, c'est-à-dire dans le sens conventionnel du courant (du potentiel le plus haut vers le potentiel le plus bas). Il est donc <strong>opposé au mouvement des électrons</strong>.
