@@ -13,7 +13,9 @@ comments: true
 
 !!! info "阅读说明"
 
-    本页是动电学部分 TD2 的完整参考解答：三道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
+    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 12–20 页）整理，保留补充推导与中法对照。
+
+    本页是动电学部分 TD2 的完整参考解答：三道练习、九道课程问答和一道变电流计算题逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
 
 ## Exercice 1 : Résistance d'un tube cylindrique <span class="heading-zh">练习 1：圆柱管的电阻</span>
 
@@ -95,7 +97,7 @@ Un tube cylindrique de longueur \(L\) a un rayon intérieur \(r_a\) et un rayon 
         R=\frac{3{,}5\times10^{-5}}{2\pi\times0{,}30}\,
         \ln\frac{3{,}0\times10^{-2}}{4{,}0\times10^{-3}}
         =1{,}86\times10^{-5}\ln 7{,}5
-        \approx3{,}7\times10^{-5}\ \Omega.
+        \approx37{,}4\ \mu\Omega.
         \]
 
         Soit environ \(37\)&nbsp;\(\mu\Omega\) : la résistance est très faible, car le courant traverse une grande surface latérale sur une faible épaisseur radiale.
@@ -354,9 +356,21 @@ On rappelle la valeur de la gravité terrestre \(g=9{,}81\)&nbsp;m\(^2\)&nbsp;s\
         即约 \(7\) 小时 \(12\) 分钟，对应行驶距离 \(d=vt\approx432\)&nbsp;km。
         {: .zh }
 
-        Vérification : le courant total débité vaut \(I=P/(\eta U)\approx278\)&nbsp;A, soit environ \(14\)&nbsp;A par batterie ; à ce régime, une batterie de \(100\)&nbsp;A&nbsp;h se vide bien en \(7{,}2\)&nbsp;h.
+        On peut aussi partir de la charge disponible par batterie. Les \(N\) branches se partagent le courant à parts égales.
 
-        验证：总放电电流 \(I=P/(\eta U)\approx278\)&nbsp;A，即每节电池约 \(14\)&nbsp;A；在此电流下，\(100\)&nbsp;A&nbsp;h 的电池恰好可用 \(7{,}2\)&nbsp;h。
+        也可以从单节电池的可用电荷量出发。并联的 \(N\) 条支路均分总电流。
+        {: .zh }
+
+        \[
+        P_{\mathrm{elec}}=\frac{Fv}{\eta}\approx3{,}33\times10^3\,\mathrm W,\quad
+        I_{\rm tot}=\frac{P_{\mathrm{elec}}}{U},\quad
+        I_{\rm bat}=\frac{Fv}{NU\eta},\quad
+        \Delta t=\frac{\Delta Q}{I_{\rm bat}}=\frac{NU\eta\Delta Q}{Fv}.
+        \]
+
+        Vérification : le courant total débité vaut \(I=P/(\eta U)\approx278\)&nbsp;A, soit environ \(13{,}9\)&nbsp;A par batterie ; à ce régime, une batterie de \(100\)&nbsp;A&nbsp;h se vide bien en \(7{,}2\)&nbsp;h.
+
+        验证：总放电电流 \(I=P/(\eta U)\approx278\)&nbsp;A，即每节电池约 \(13{,}9\)&nbsp;A；在此电流下，\(100\)&nbsp;A&nbsp;h 的电池恰好可用 \(7{,}2\)&nbsp;h。
         {: .zh }
 
     2. En montée, il faut vaincre en plus la composante du poids selon la pente, \(mg\sin10^\circ\) ; la force totale à vaincre devient
@@ -385,7 +399,7 @@ On rappelle la valeur de la gravité terrestre \(g=9{,}81\)&nbsp;m\(^2\)&nbsp;s\
         t'=\frac{W_{\text{méca}}}{P'}
         \approx\frac{7{,}78\times10^{7}}{2{,}0\times10^{4}}
         \approx3{,}9\times10^{3}\ \mathrm{s}
-        \approx65\ \mathrm{min}
+        \approx1{,}08\ \mathrm{h}\approx65\ \mathrm{min}
         \approx1\ \mathrm{h}\ 5\ \mathrm{min}.
         \]
 
@@ -406,3 +420,129 @@ On rappelle la valeur de la gravité terrestre \(g=9{,}81\)&nbsp;m\(^2\)&nbsp;s\
     - <strong>pente</strong>：坡度
     - <strong>travail mécanique</strong>：机械功
     - <strong>énergie stockée</strong>：储存的能量
+
+## Questions de cours <span class="heading-zh">课程问答</span>
+
+1. La loi d’Ohm est valable seulement pour les fils conducteurs. Vrai ou faux ?
+
+    欧姆定律只适用于导线吗？
+    {: .zh }
+
+2. Pourquoi utilise-t-on des câbles de plus grande section pour transporter des courants importants ?
+
+    为什么输送大电流时选用截面较大的电缆？
+    {: .zh }
+
+3. La tension aux bornes d’un conducteur idéal est toujours nulle. Vrai ou faux ?
+
+    理想导体两端的电压总为零吗？
+    {: .zh }
+
+4. Une pile de 1,5 V impose toujours une tension de 1,5 V à ses bornes, quelles que soient les conditions d’utilisation. Vrai ou faux ?
+
+    标称 1.5 V 的电池在任何使用条件下端电压都为 1.5 V 吗？
+    {: .zh }
+
+5. Quel est le signe de la puissance lorsqu’une batterie se recharge ?
+
+    电池充电时功率的符号是什么？
+    {: .zh }
+
+6. Un même dipôle peut, selon son fonctionnement, recevoir ou fournir de l’énergie électrique. Vrai ou faux ?
+
+    同一二端元件能否在不同工作状态下吸收或提供电能？
+    {: .zh }
+
+7. L’énergie électrique absorbée par un dipôle est toujours dissipée sous forme de chaleur. Vrai ou faux ?
+
+    二端元件吸收的电能总会全部转化为热吗？
+    {: .zh }
+
+8. Si un câble est traversé par un courant d’intensité trop importante, il peut s’échauffer dangereusement. Vrai ou faux ?
+
+    电流过大会使电缆过热并引发危险吗？
+    {: .zh }
+
+9. Deux dipôles dissipant la même puissance consomment nécessairement la même quantité d’énergie. Vrai ou faux ?
+
+    耗散功率相同的两个元件一定消耗相同的能量吗？
+    {: .zh }
+
+!!! sol ""
+
+    1. Faux. Elle est valable pour les conducteurs ohmiques, dont la tension et l’intensité du courant sont proportionnels, ce qui inclut les fils conducteurs.
+
+        错。电压与电流成正比的欧姆导体都适用，导线只是其中一例。
+        {: .zh }
+
+    2. Augmenter la section d’un câble permet de réduire sa résistance, réduisant ainsi les pertes par effet Joule et la chute de tension.
+
+        增大截面积可降低电阻，从而减少焦耳损耗和电压降。
+        {: .zh }
+
+    3. Vrai. Le potentiel est le même sur toute la longueur du fil.
+
+        对。理想导线各点等电势。
+        {: .zh }
+
+    4. Faux. Une pile est une source de tension réelle, et comporte une résistance interne créant une chute de tension en fonction du courant fourni par la pile.
+
+        错。实际电池有内阻，内阻上的电压降随输出电流而变。
+        {: .zh }
+
+    5. La puissance est négative. En effet, une batterie consomme de l’énergie électrique lorsqu’elle se recharge. En convention générateur, sa puissance est donc négative. De même, le courant fourni par la batterie est aussi négatif.
+
+        按发电机约定为负。电池吸收电能，向外输出的电流也为负。
+        {: .zh }
+
+    6. Vrai. Les condensateurs et les batteries sont des exemples de dipôles pouvant recevoir de l’énergie électrique pendant leur charge, et fournir de l’énergie électrique pendant leur décharge.
+
+        能。电容器和电池充电时吸收电能，放电时提供电能。
+        {: .zh }
+
+    7. Faux. Les dipôles résistifs dissipent l’énergie électrique sous forme de chaleur. Par exemple, les moteurs convertissent l’énergie électrique en énergie mécanique.
+
+        错。电阻把电能转化为热，电动机则能把电能转化为机械能。
+        {: .zh }
+
+    8. Vrai. La puissance dissipée par effet Joule dans un câble est proportionnelle au carré de l’intensité du courant qui le traverse (\(P=RI^2\)). Un courant d’intensité trop importante dans un câble inadapté (de section trop faible par exemple) peut faire chauffer le câble au point de prendre feu.
+
+        对。焦耳热功率与电流的平方成正比。截面过小的电缆甚至可能起火。
+        {: .zh }
+
+    9. Faux. L’énergie électrique est obtenue en multipliant la puissance électrique par un intervalle de temps. Deux dipôles dissipant la même puissance, pendant un intervalle de temps différent, consomment une énergie totale différente.
+
+        错。恒功率时能量等于功率乘以时间。工作时间不同，耗能也不同。
+        {: .zh }
+
+!!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇"
+
+    - <strong>chute de tension</strong>：电压降
+    - <strong>convention générateur</strong>：发电机符号约定
+    - <strong>effet Joule</strong>：焦耳效应
+
+## Courant électrique variable <span class="heading-zh">变电流</span>
+
+Dans un fil, \(I(t)=at^2+bt+c\), avec \(a=2\,\mathrm{A\,s^{-2}}\), \(b=-3\,\mathrm{A\,s^{-1}}\) et \(c=5\,\mathrm A\). Quelle charge traverse une section du fil entre \(2\) et \(5\) secondes ?
+
+导线中的电流为 \(I(t)=at^2+bt+c\)，其中 \(a=2\,\mathrm{A\,s^{-2}}\)、\(b=-3\,\mathrm{A\,s^{-1}}\)、\(c=5\,\mathrm A\)。从第 2 秒末到第 5 秒末，通过导线横截面的电荷量是多少？
+{: .zh }
+
+!!! sol ""
+
+    Puisque \(I=dQ/dt\), on intègre le courant sur l’intervalle considéré.
+
+    由 \(I=dQ/dt\)，对电流在指定时间段内积分。
+    {: .zh }
+
+    \[
+    \Delta Q=\int_2^5 I(t)\,dt
+    =\left[\frac{at^3}{3}+\frac{bt^2}{2}+ct\right]_2^5
+    =(78-31{,}5+15)\,\mathrm C
+    =\boxed{61{,}5\,\mathrm C}.
+    \]
+
+!!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇"
+
+    - <strong>section transversale</strong>：横截面
+    - <strong>charge totale</strong>：总电荷量

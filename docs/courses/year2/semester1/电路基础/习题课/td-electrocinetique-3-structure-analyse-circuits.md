@@ -13,7 +13,9 @@ comments: true
 
 !!! info "阅读说明"
 
-    本页是动电学部分 TD3 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语原文；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。电路图由 LaTeX 源文件中的 circuitikz 绘制。
+    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 21–32 页）整理，保留补充推导与中法对照。
+
+    本页是动电学部分 TD3 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。电路图由 LaTeX 源文件中的 circuitikz 绘制。
 
 ## Exercice 1 : Questions de cours <span class="heading-zh">练习 1：课程思考题</span>
 
@@ -243,28 +245,45 @@ La résistance équivalente à l'association représentée par la figure 3.1 est
 
 <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-04.svg" alt="T 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-04-dark.svg" alt="T 形电路"></span>
 
-<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.2 (a)</em> — Montage en T.</span><br>图 3.2（a）：T 形电路。</p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.3 (a)</em> — Montage en T.</span><br>图 3.3（a）：T 形电路。</p>
 
 <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-05.svg" alt="Π 形电路"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-05-dark.svg" alt="Π 形电路"></span>
 
-<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.2 (b)</em> — Montage en \(\Pi\).</span><br>图 3.2（b）：Π 形电路。</p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.3 (b)</em> — Montage en \(\Pi\).</span><br>图 3.3（b）：Π 形电路。</p>
 
-On considère les deux circuits de la figure 3.2. En utilisant le théorème de Thévenin ou de Norton :
+On considère les deux circuits de la figure 3.3. En utilisant le théorème de Thévenin ou de Norton :
 
-考虑图 3.2 中的两个电路。利用戴维南或诺顿定理：
+考虑图 3.3 中的两个电路。利用戴维南或诺顿定理：
 {: .zh }
 
-1. Démontrer que la tension \(U_L\) aux bornes de la résistance \(R_L\) du circuit en T de la figure 3.2a ne dépend pas de la résistance \(R_2\).
+1. Démontrer que la tension \(U_L\) aux bornes de la résistance \(R_L\) du circuit en T de la figure 3.3a ne dépend pas de la résistance \(R_2\).
 
-    证明图 3.2a 的 T 形电路中，电阻 \(R_L\) 两端的电压 \(U_L\) 与电阻 \(R_2\) 无关。
+    证明图 3.3a 的 T 形电路中，电阻 \(R_L\) 两端的电压 \(U_L\) 与电阻 \(R_2\) 无关。
     {: .zh }
 
-2. Démontrer que le courant \(I_L\) traversant la résistance \(R_L\) du circuit de la figure 3.2b ne dépend pas de la résistance \(R_1\).
+2. Démontrer que le courant \(I_L\) traversant la résistance \(R_L\) du circuit de la figure 3.3b ne dépend pas de la résistance \(R_1\).
 
-    证明图 3.2b 电路中流过电阻 \(R_L\) 的电流 \(I_L\) 与电阻 \(R_1\) 无关。
+    证明图 3.3b 电路中流过电阻 \(R_L\) 的电流 \(I_L\) 与电阻 \(R_1\) 无关。
     {: .zh }
 
 !!! sol ""
+
+    **Corrigé du TD.** Pour le T, on ouvre le port de charge. Par superposition, \(U_1\) seul donne \(U_1\), et \(I_2\) seul impose une chute \(R_1I_2\). Pour le Π, on court-circuite le port. Les deux courants de court-circuit s’ajoutent.
+
+    **课堂解法。** T 形电路取下负载求开路电压。电压源单独作用时端电压为 \(U_1\)，电流源单独作用时贡献为 \(-R_1 I_2\)。Π 形电路将负载端短接，两源各自产生的短路电流同向相加。
+    {: .zh }
+
+    \[
+    \begin{aligned}
+    \mathrm T:\quad &U_{\rm Th}=U_1-R_1I_2,\quad R_{\rm Th}=R_1,
+    &U_L&=(U_1-R_1I_2)\frac{R_L}{R_L+R_1},\\
+    \Pi:\quad &I_{\rm N}=\frac{U_1}{R_2}+I_2,\quad R_{\rm N}=R_2,
+    &I_L&=\left(\frac{U_1}{R_2}+I_2\right)\frac{R_2}{R_L+R_2}.
+    \end{aligned}
+    \]
+
+    **Complément · 补充推导**
+
 
     <strong>1. Circuit en T.</strong> Nous déterminons \(U_L\) de deux façons : d'abord par le <strong>théorème de superposition</strong>, puis par le <strong>théorème de Thévenin</strong> et son équivalent de <strong>Norton</strong>.
 
@@ -370,9 +389,9 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
         特别地，\(I_N\) 正是端口的短路电流。
         {: .zh }
 
-    <strong>b) Vérification par Thévenin et Norton.</strong> On applique cette méthode au circuit de la figure 3.2a, vu par \(R_L\) : le port est formé du nœud \(M\) et de la masse.
+    <strong>b) Vérification par Thévenin et Norton.</strong> On applique cette méthode au circuit de la figure 3.3a, vu par \(R_L\) : le port est formé du nœud \(M\) et de la masse.
 
-    <strong>b) 用戴维南与诺顿定理验证。</strong>对图 3.2a 的电路，从 \(R_L\) 看进去：端口为节点 \(M\) 与地。
+    <strong>b) 用戴维南与诺顿定理验证。</strong>对图 3.3a 的电路，从 \(R_L\) 看进去：端口为节点 \(M\) 与地。
     {: .zh }
 
     <span class="lecture-figure lecture-figure--row"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09.svg" alt="（a3）戴维南等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-09-dark.svg" alt="（a3）戴维南等效"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10.svg" alt="（a4）诺顿等效"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-10-dark.svg" alt="（a4）诺顿等效"></span>
@@ -670,14 +689,14 @@ On considère les deux circuits de la figure 3.2. En utilisant le théorème de 
 
 ## Exercice 5 : Le pont de Wheatstone <span class="heading-zh">练习 5：惠斯通电桥</span>
 
-On considère le circuit de la figure 3.3, appelé pont de Wheatstone. Il est composé d'une source de tension idéale \(U_E\), de trois résistances connues \(R_1\), \(R_2\) et \(R_3\), et d'une résistance \(R_x\) qu'on souhaite mesurer. On note \(U_S\) la tension entre les points \(A\) et \(B\).
+On considère le circuit de la figure 3.4, appelé pont de Wheatstone. Il est composé d'une source de tension idéale \(U_E\), de trois résistances connues \(R_1\), \(R_2\) et \(R_3\), et d'une résistance \(R_x\) qu'on souhaite mesurer. On note \(U_S\) la tension entre les points \(A\) et \(B\).
 
-考虑图 3.3 所示的电路，称为惠斯通电桥。它由理想电压源 \(U_E\)、三个已知电阻 \(R_1\)、\(R_2\)、\(R_3\) 以及待测电阻 \(R_x\) 组成。记 \(A\)、\(B\) 两点之间的电压为 \(U_S\)。
+考虑图 3.4 所示的电路，称为惠斯通电桥。它由理想电压源 \(U_E\)、三个已知电阻 \(R_1\)、\(R_2\)、\(R_3\) 以及待测电阻 \(R_x\) 组成。记 \(A\)、\(B\) 两点之间的电压为 \(U_S\)。
 {: .zh }
 
 <span class="lecture-figure"><img class="fig-light" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-06.svg" alt="惠斯通电桥"><img class="fig-dark" src="../../../../../../assets/images/lectures/electrocinetique/td3_elec_corrige/fig-06-dark.svg" alt="惠斯通电桥"></span>
 
-<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.3</em> — Pont de Wheatstone.</span><br>图 3.3：惠斯通电桥。</p>
+<p class="lecture-caption arithmatex"><span class="caption-fr arithmatex"><em>Figure 3.4</em> — Pont de Wheatstone.</span><br>图 3.4：惠斯通电桥。</p>
 
 **1.** Déterminer l'expression de \(U_S\) en fonction de \(R_1\), \(R_2\), \(R_3\), \(R_x\) et \(U_E\).
 
@@ -814,15 +833,14 @@ On utilise un appareil de mesure avec une résistance interne \(R_L\) pour mesur
     =\frac{U_E\,R_3}{(R_3+R_0)^2}.
     \]
 
-    Cette expression ne dépend que de \(R_3\) (à \(U_E\) et \(R_0\) fixés), et non de \(R_1\) ou \(R_2\) ; la condition d'équilibre \(R_1R_0=R_2R_3\) permet ensuite de choisir \(R_1\) et \(R_2\) pour toute valeur de \(R_3\). Dérivons par rapport à \(R_3\) :
+    Posons \(k=R_3/R_0>0\). La sensibilité à l’équilibre est indépendante de \(R_1\) et \(R_2\).
 
-    该式（在 \(U_E\)、\(R_0\) 固定时）只依赖于 \(R_3\)，与 \(R_1\)、\(R_2\) 无关；而平衡条件 \(R_1R_0=R_2R_3\) 允许对任意 \(R_3\) 选取相应的 \(R_1\)、\(R_2\)。对 \(R_3\) 求导：
+    令 \(k=R_3/R_0>0\)。平衡点灵敏度与 \(R_1\)、\(R_2\) 无关。
     {: .zh }
 
     \[
-    \frac{dS}{dR_3}
-    =U_E\,\frac{(R_3+R_0)^2-2R_3(R_3+R_0)}{(R_3+R_0)^4}
-    =U_E\,\frac{R_0-R_3}{(R_3+R_0)^3}.
+    S_0=\frac{U_E}{R_0}\frac{k}{(1+k)^2},\qquad
+    \frac{dS_0}{dk}=\frac{U_E}{R_0}\frac{1-k}{(1+k)^3}.
     \]
 
     Cette dérivée s'annule pour \(R_3=R_0\), en changeant de signe (positive pour \(R_3<R_0\), négative pour \(R_3>R_0\)) : la sensibilité est donc <strong>maximale pour \(R_3=R_0\)</strong>. La condition d'équilibre donne alors \(R_1=R_2\), et la sensibilité maximale vaut
@@ -961,14 +979,14 @@ On utilise un appareil de mesure avec une résistance interne \(R_L\) pour mesur
     {: .zh }
 
     \[
-    \varepsilon=\frac{U_S^{(\text{mes})}-E_{\mathrm{Th}}}{E_{\mathrm{Th}}}
-    =-\frac{R_{\mathrm{Th}}}{R_{\mathrm{Th}}+R_L}
-    =-\frac{R_0}{R_0+R_L}.
+    \varepsilon=\frac{E_{\mathrm{Th}}-U_S^{(\text{mes})}}{E_{\mathrm{Th}}}
+    =\frac{R_{\mathrm{Th}}}{R_{\mathrm{Th}}+R_L}
+    \approx\frac{R_0}{R_0+R_L}.
     \]
 
-    Le signe « moins » traduit une sous-estimation de la tension : le voltmètre « tire » du courant et fait chuter la tension à ses bornes.
+    Pour une tension à vide non nulle, cette erreur mesure la diminution relative de la valeur absolue de la tension.
 
-    负号表示电压被低估：电压表会汲取电流，使其两端电压下降。
+    开路电压非零时，该误差表示接入仪表后电压幅值相对减小的比例。
     {: .zh }
 
     <strong>8.</strong> On veut \(|\varepsilon|<1\)&nbsp;% :
