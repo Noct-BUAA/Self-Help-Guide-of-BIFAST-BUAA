@@ -7,15 +7,13 @@ comments: true
 
 <div class="lecture-hero">
 <p class="lecture-hero__fr">TD 2 — Fondements des circuits électriques · Corrigé</p>
-<p class="lecture-badge">CORRIGÉ · 参考解答</p>
+<p class="lecture-badge">CORRIGÉ · 教师解答</p>
 <p class="lecture-hero__meta">中法对照讲义 · 动电学与电路</p>
 </div>
 
 !!! info "阅读说明"
 
-    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 12–20 页）整理，保留补充推导与中法对照。
-
-    本页是动电学部分 TD2 的完整参考解答：三道练习、九道课程问答和一道变电流计算题逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
+    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 12–20 页）逐题整理。法语解答采用教师原文，中文译文紧随其后，公式按原稿顺序排版。
 
 ## Exercice 1 : Résistance d'un tube cylindrique <span class="heading-zh">练习 1：圆柱管的电阻</span>
 
@@ -44,66 +42,80 @@ Un tube cylindrique de longueur \(L\) a un rayon intérieur \(r_a\) et un rayon 
 
 !!! sol ""
 
-    1. Le courant est radial : à travers toute surface cylindrique de rayon \(r\) (\(r_a\leqslant r\leqslant r_b\)) et de hauteur \(L\), l'intensité \(I\) est la même (conservation du courant). La densité de courant en un point de rayon \(r\) vaut donc
+    <strong>1.</strong> Correction. Le courant circule radialement, donc la surface qui est traversée augmente avec le rayon r par rapport au centre du tube. On a :
 
-        电流沿径向流动：穿过任意半径为 \(r\)（\(r_a\leqslant r\leqslant r_b\)）、高为 \(L\) 的圆柱面，电流强度 \(I\) 都相同（电流守恒）。因此半径 \(r\) 处的电流密度为
-        {: .zh }
+    电流沿径向流动，因此电流穿过的面积随距管中心的半径 \(r\) 增大而增大。由此有
+    {: .zh }
 
-        \[
-        J(r)=\frac{I}{S(r)}=\frac{I}{2\pi rL}.
-        \]
+    \[
+    \begin{aligned}
+    -dV&=\vec E\cdot\vec{dl} \\
+    &=E(r)\vec e_r\cdot dr\vec e_r \\
+    &=E(r)dr \\
+    E(r)&=-\frac{dV}{dr}
+    \end{aligned}
+    \]
 
-        La loi d'Ohm locale, \(\vec{J}=\sigma\vec{E}=\vec{E}/\rho\), donne le champ électrique, lui aussi radial :
+    La densité de courant \(\vec J\) est uniforme sur une même surface cylindrique latérale de surface S (surface latérale du cylindre). On a donc :
 
-        局部欧姆定律 \(\vec{J}=\sigma\vec{E}=\vec{E}/\rho\) 给出同样沿径向的电场：
-        {: .zh }
+    电流密度 \(\vec J\) 在同一面积为 \(S\) 的圆柱侧面上均匀分布。因此
+    {: .zh }
 
-        \[
-        E(r)=\rho J(r)=\frac{\rho I}{2\pi L}\,\frac{1}{r}.
-        \]
+    \[
+    \begin{aligned}
+    I&=\iint\vec J\cdot\vec{dS} \\
+    &=\iint J(r)\vec e_r\cdot dS\vec e_r \\
+    &=\iint J(r)dS \\
+    &=J(r)S(r) \\
+    J(r)&=\frac I{2\pi rL}
+    \end{aligned}
+    \]
 
-        La différence de potentiel entre les deux surfaces est l'intégrale du champ le long d'un rayon :
+    D’après la loi d’Ohm microscopique, on obtient donc :
 
-        两表面之间的电势差等于电场沿一条半径的积分：
-        {: .zh }
+    由微观欧姆定律得
+    {: .zh }
 
-        \[
-        U=\int_{r_a}^{r_b}E(r)\,\mathrm{d}r
-        =\frac{\rho I}{2\pi L}\int_{r_a}^{r_b}\frac{\mathrm{d}r}{r}
-        =\frac{\rho I}{2\pi L}\ln\frac{r_b}{r_a}.
-        \]
+    \[
+    \begin{aligned}
+    \vec E&=\rho\vec J \\
+    E(r)&=\rho J(r) \\
+    -\frac{dV}{dr}&=\frac I{2\pi rL}
+    \end{aligned}
+    \]
 
-        La résistance est le rapport \(U/I\) :
+    Pour retrouver R à partir de la loi d’Ohm, on pose :
 
-        电阻即比值 \(U/I\)：
-        {: .zh }
+    为由欧姆定律求出 \(R\)，写成
+    {: .zh }
 
-        \[
-        R=\frac{U}{I}=\frac{\rho}{2\pi L}\ln\frac{r_b}{r_a}.
-        \qquad\square
-        \]
+    \[
+    \begin{aligned}
+    -\frac{dV}I&=\rho\frac{dr}{2\pi rL} \\
+    \int_{r_a}^{r_b}-\frac{dV}I&=\int_{r_a}^{r_b}\rho\frac{dr}{2\pi rL} \\
+    \int_{r_b}^{r_a}\frac{dV}I&=\frac{\rho}{2\pi L}\int_{r_a}^{r_b}\frac{dr}r \\
+    \frac{\Delta V}I&=\frac{\rho}{2\pi L}[\ln r]_{r_a}^{r_b} \\
+    R&=\frac{\rho}{2\pi L}\ln\frac{r_b}{r_a}
+    \end{aligned}
+    \]
 
-        On peut aussi voir le tube comme la mise en série de coquilles cylindriques d'épaisseur \(\mathrm{d}r\), de section \(2\pi rL\) et de résistance \(\mathrm{d}R=\rho\,\mathrm{d}r/(2\pi rL)\) : la somme de ces résistances élémentaires redonne le même résultat.
+    CQFD.
 
-        也可将管视为一系列厚度为 \(\mathrm{d}r\)、截面积为 \(2\pi rL\)、电阻为 \(\mathrm{d}R=\rho\,\mathrm{d}r/(2\pi rL)\) 的圆柱薄壳串联：各元电阻之和给出相同结果。
-        {: .zh }
+    证毕。
+    {: .zh }
 
-    2. Avec \(r_a=4{,}0\times10^{-3}\)&nbsp;m, \(r_b=3{,}0\times10^{-2}\)&nbsp;m, \(L=0{,}30\)&nbsp;m et \(\rho=3{,}5\times10^{-5}\)&nbsp;\(\Omega\)&nbsp;m :
+    <strong>2.</strong> Correction.
 
-        代入 \(r_a=4{,}0\times10^{-3}\)&nbsp;m、\(r_b=3{,}0\times10^{-2}\)&nbsp;m、\(L=0{,}30\)&nbsp;m、\(\rho=3{,}5\times10^{-5}\)&nbsp;\(\Omega\)&nbsp;m：
-        {: .zh }
+    代入数值得
+    {: .zh }
 
-        \[
-        R=\frac{3{,}5\times10^{-5}}{2\pi\times0{,}30}\,
-        \ln\frac{3{,}0\times10^{-2}}{4{,}0\times10^{-3}}
-        =1{,}86\times10^{-5}\ln 7{,}5
-        \approx37{,}4\ \mu\Omega.
-        \]
-
-        Soit environ \(37\)&nbsp;\(\mu\Omega\) : la résistance est très faible, car le courant traverse une grande surface latérale sur une faible épaisseur radiale.
-
-        约为 \(37\)&nbsp;\(\mu\Omega\)：电阻极小，因为电流是在很小的径向厚度内穿过很大的侧面积。
-        {: .zh }
+    \[
+    \begin{aligned}
+    R&=\frac{\rho}{2\pi L}\ln\frac{r_b}{r_a} \\
+    &=\frac{(3{,}5\times10^{-5}\,\Omega\,\mathrm m)}{2\pi(0{,}30\,\mathrm m)}\ln\frac{(3\times10^{-2}\,\mathrm m)}{(0{,}4\times10^{-2}\,\mathrm m)} \\
+    &\approx37{,}4\,\mu\Omega
+    \end{aligned}
+    \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 1 核心术语</span>"
 
@@ -141,119 +153,122 @@ On place le long d'un axe des \(x\) (coordonnées cartésiennes) un fil métalli
 
 !!! sol ""
 
-    Le rayon du fil varie linéairement :
+    <strong>1.</strong> Correction. Le rayon r augmente de façon linéaire pour x allant de 0 à L : — pour x = 0, on a \(r(0)=r_1\) ; — pour x = L, on a \(r(L)=r_2\). Donc on en déduit une équation de droite donnant r en fonction de x :
 
-    导线半径线性变化：
+    当 \(x\) 从 \(0\) 增至 \(L\) 时，半径 \(r\) 线性增大。\(x=0\) 时 \(r(0)=r_1\)，\(x=L\) 时 \(r(L)=r_2\)。由此得出表示 \(r\) 随 \(x\) 变化的直线方程。
     {: .zh }
 
     \[
-    r(x)=r_1+(r_2-r_1)\frac{x}{L}.
+    r(x)=r_1+\left(\frac{r_2-r_1}L x\right)
     \]
 
-    1. Entre \(x\) et \(x+\mathrm{d}x\), le fil est assimilable à un cylindre de section \(S(x)=\pi r(x)^2\) et de longueur \(\mathrm{d}x\), de résistance
+    On note dR la résistance d’une portion du fil infiniment fine suivant x. La résistance totale R correspond à la somme des résistances élémentaires obtenues à chaque section S(x) sur toute la longueur L du fil :
 
-        在 \(x\) 与 \(x+\mathrm{d}x\) 之间，导线可视为截面积为 \(S(x)=\pi r(x)^2\)、长度为 \(\mathrm{d}x\) 的圆柱，其电阻为
-        {: .zh }
+    用 \(dR\) 表示沿 \(x\) 方向厚度无穷小的一段导线的电阻。总电阻 \(R\) 等于沿导线全长 \(L\) 各截面 \(S(x)\) 处微元电阻之和。
+    {: .zh }
 
-        \[
-        \mathrm{d}R=\frac{\rho\,\mathrm{d}x}{\pi r(x)^2}.
-        \]
+    \[
+    \begin{aligned}
+    dR&=\rho\frac{dx}{S(x)} \\
+    &=\int_0^L\frac{\rho dx}S
+    \end{aligned}
+    \]
 
-        Ces tranches élémentaires sont en série ; la résistance totale est
+    Chaque section du fil est un cercle. On a donc \(S=\pi r^2\). Aussi, à partir de l’expression r(x), on en déduit :
 
-        这些元段彼此串联，总电阻为
-        {: .zh }
+    导线的每个截面都是圆，故 \(S=\pi r^2\)。又由 \(r(x)\) 的表达式可得
+    {: .zh }
 
-        \[
-        R=\frac{\rho}{\pi}\int_0^L
-        \frac{\mathrm{d}x}{\left[r_1+(r_2-r_1)\dfrac{x}{L}\right]^2}.
-        \]
+    \[
+    \begin{aligned}
+    dr&=\left(\frac{r_2-r_1}L\right)dx \\
+    dx&=\left(\frac L{r_2-r_1}\right)dr
+    \end{aligned}
+    \]
 
-        Avec le changement de variable \(u=r(x)\), \(\mathrm{d}u=\dfrac{r_2-r_1}{L}\,\mathrm{d}x\) :
+    Donc :
 
-        作变量代换 \(u=r(x)\)，\(\mathrm{d}u=\dfrac{r_2-r_1}{L}\,\mathrm{d}x\)：
-        {: .zh }
+    因此
+    {: .zh }
 
-        \[
-        R=\frac{\rho L}{\pi(r_2-r_1)}\int_{r_1}^{r_2}\frac{\mathrm{d}u}{u^2}
-        =\frac{\rho L}{\pi(r_2-r_1)}
-        \left(\frac{1}{r_1}-\frac{1}{r_2}\right)
-        =\frac{\rho L}{\pi r_1r_2}.
-        \]
+    \[
+    \begin{aligned}
+    R&=\int_{r_1}^{r_2}\frac{\rho}{\pi r^2}\left(\frac L{r_2-r_1}\right)dr \\
+    &=\frac{\rho L}{\pi(r_2-r_1)}\int_{r_1}^{r_2}\frac1{r^2}dr \\
+    &=\frac{\rho L}{\pi(r_2-r_1)}\left[-\frac1r\right]_{r_1}^{r_2} \\
+    &=\frac{\rho L}{\pi(r_2-r_1)}\left(-\frac1{r_2}+\frac1{r_1}\right) \\
+    &=\frac{\rho L}{\pi(r_2-r_1)}\left(\frac{r_2-r_1}{r_1r_2}\right) \\
+    &=\frac{\rho L}{\pi r_1r_2}
+    \end{aligned}
+    \]
 
-        On vérifie que pour un fil cylindrique (\(r_1=r_2=r\)), on retrouve bien \(R=\rho L/(\pi r^2)\).
+    <strong>2.</strong> Correction. L’intensité du courant I possède une valeur unique sur toute la longueur du fil (il n’y a pas d’accumulation de charges dans le conducteur). Donc d’après la loi d’Ohm :
 
-        验证：对圆柱形导线（\(r_1=r_2=r\)），确实回到 \(R=\rho L/(\pi r^2)\)。
-        {: .zh }
+    整根导线中的电流强度 \(I\) 处处相同，因为导体内没有电荷积累。根据欧姆定律，
+    {: .zh }
 
-    2. L'intensité est la même dans toute section (conservation du courant) et vaut
+    \[
+    \begin{aligned}
+    I&=\frac UR \\
+    &=\frac{\pi U r_1r_2}{\rho L}
+    \end{aligned}
+    \]
 
-        各截面的电流强度相同（电流守恒），其值为
-        {: .zh }
+    La densité de courant \(\vec J\) est une grandeur microscopique, et dépend de la position dans le fil. On en déduit donc \(\vec J=J(x)\vec e_x\) pour chaque section S du fil :
 
-        \[
-        I=\frac{U}{R}=\frac{\pi r_1r_2}{\rho L}\,U.
-        \]
+    电流密度 \(\vec J\) 是微观量，随导线中的位置而变。对每个截面 \(S\)，有 \(\vec J=J(x)\vec e_x\)。
+    {: .zh }
 
-        La densité de courant, purement longitudinale, s'écrit
+    \[
+    \begin{aligned}
+    J(x)&=\frac IS \\
+    &=\frac I{\pi r^2} \\
+    &=\frac{Ur_1r_2}{\rho Lr^2}
+    \end{aligned}
+    \]
 
-        电流密度只有纵向分量：
-        {: .zh }
+    Finalement, d’après la loi d’Ohm microscopique, on a :
 
-        \[
-        J(x)=\frac{I}{S(x)}=\frac{I}{\pi r(x)^2}
-        =\frac{Ur_1r_2}{\rho L\,r(x)^2}.
-        \]
+    最后，根据微观欧姆定律，有
+    {: .zh }
 
-        La loi d'Ohm locale \(\vec{J}=\sigma\vec{E}\) (soit \(\vec{E}=\rho\vec{J}\)) donne le champ électrique :
+    \[
+    \begin{aligned}
+    E(x)&=\rho J(x) \\
+    &=\frac{Ur_1r_2}{Lr^2}
+    \end{aligned}
+    \]
 
-        局部欧姆定律 \(\vec{J}=\sigma\vec{E}\)（即 \(\vec{E}=\rho\vec{J}\)）给出电场：
-        {: .zh }
+    On rappelle que :
 
-        \[
-        E(x)=\rho J(x)=\frac{Ur_1r_2}{L\,r(x)^2}
-        =\frac{Ur_1r_2}{L\left[r_1+(r_2-r_1)\dfrac{x}{L}\right]^2}.
-        \]
+    回顾半径的表达式。
+    {: .zh }
 
-        Le champ est orienté dans le sens du courant, c'est-à-dire de \(x=0\) vers \(x=L\) (du potentiel le plus élevé vers le plus faible). Il est d'autant plus intense que le fil est fin. On vérifie que
+    \[
+    r=r_1+\left(\frac{r_2-r_1}L x\right)
+    \]
 
-        电场沿电流方向，即由 \(x=0\) 指向 \(x=L\)（从高电势指向低电势）。导线越细，电场越强。可以验证
-        {: .zh }
+    <strong>3.</strong> Correction. Nous réutilisons l’expression du module de la densité de courant J pour déterminer le module de la vitesse de dérive \(v_{d}\) :
 
-        \[
-        \int_0^L E(x)\,\mathrm{d}x
-        =\frac{Ur_1r_2}{L}\int_0^L\frac{\mathrm{d}x}{r(x)^2}=U,
-        \]
+    再次利用电流密度大小 \(J\) 的表达式求漂移速度的大小 \(v_d\)。
+    {: .zh }
 
-        en cohérence avec la différence de potentiel appliquée.
+    \[
+    \begin{aligned}
+    J(x)&=nqv_d(x) \\
+    v_d(x)&=\frac{J(x)}{nq} \\
+    &=\frac{Ur_1r_2}{\rho Lnqr^2}
+    \end{aligned}
+    \]
 
-        与所加电势差一致。
-        {: .zh }
+    On rappelle de nouveau que :
 
-    3. La densité de courant est reliée à la vitesse de dérive par \(\vec{J}=nq\vec{v}_d\), où \(n\) est la densité volumique de porteurs et \(q\) leur charge. Pour les électrons libres d'un métal, \(q=-e\) : la vitesse de dérive est opposée à \(\vec{J}\) et à \(\vec{E}\). En norme,
+    再次写出半径的表达式。
+    {: .zh }
 
-        电流密度与漂移速度由 \(\vec{J}=nq\vec{v}_d\) 相联系，其中 \(n\) 为载流子体密度，\(q\) 为其电荷。对金属中的自由电子 \(q=-e\)：漂移速度与 \(\vec{J}\)、\(\vec{E}\) 方向相反。其大小为
-        {: .zh }
-
-        \[
-        v_d(x)=\frac{J(x)}{ne}
-        =\frac{Ur_1r_2}{\rho\,neL\,r(x)^2}.
-        \]
-
-        Avec le modèle de Drude (\(\sigma=ne^2\tau/m_e\)), on peut aussi écrire \(v_d=\mu E\) avec \(\mu=e\tau/m_e\) la mobilité :
-
-        利用 Drude 模型（\(\sigma=ne^2\tau/m_e\)），也可写成 \(v_d=\mu E\)，其中 \(\mu=e\tau/m_e\) 为迁移率：
-        {: .zh }
-
-        \[
-        v_d(x)=\frac{e\tau}{m_e}\,E(x)
-        =\frac{e\tau\,Ur_1r_2}{m_eL\,r(x)^2}.
-        \]
-
-        La vitesse de dérive est maximale là où le fil est le plus fin (en \(x=0\) si \(r_2>r_1\)) et décroît comme \(1/r(x)^2\) vers l'extrémité la plus épaisse.
-
-        导线最细处漂移速度最大（若 \(r_2>r_1\)，则在 \(x=0\) 处），并向较粗的一端按 \(1/r(x)^2\) 减小。
-        {: .zh }
+    \[
+    r=r_1+\left(\frac{r_2-r_1}L x\right)
+    \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 2 核心术语</span>"
 
@@ -291,122 +306,136 @@ On rappelle la valeur de la gravité terrestre \(g=9{,}81\)&nbsp;m\(^2\)&nbsp;s\
 
 !!! sol ""
 
-    Les \(20\) batteries sont en parallèle : la tension aux bornes reste \(12\)&nbsp;V et les charges disponibles s'ajoutent. La charge totale est donc
+    <strong>1.</strong> Correction. Pour compenser les forces de friction F = 180 N, à une vitesse \(v=60\,\mathrm{km\,h^{-1}}=16{,}7\,\mathrm{m\,s^{-1}}\), le moteur doit fournir une force \(\vec F_{\rm mot}\), dont le module est égal à F, dans le sens du mouvement, opposée aux forces résistantes. Le travail élémentaire de cette force est :
 
-    \(20\) 节电池并联：端电压保持 \(12\)&nbsp;V，可用电荷相加。总电荷为
+    车速为 \(60\,\mathrm{km\,h^{-1}}=16{,}7\,\mathrm{m\,s^{-1}}\) 时，为抵消 \(180\,\mathrm N\) 的摩擦力，电动机必须沿运动方向提供大小为 \(F\)、与阻力反向的力 \(\vec F_{\rm mot}\)。该力所做的元功为
     {: .zh }
 
     \[
-    Q=20\times100\ \mathrm{A\,h}
-    =2{,}0\times10^{3}\ \mathrm{A\,h}
-    =2{,}0\times10^{3}\times3600\ \mathrm{C}
-    =7{,}2\times10^{6}\ \mathrm{C}.
+    dW=Fdl
     \]
 
-    L'énergie électrique totale stockée vaut
+    On en déduit donc la puissance mécanique nécessaire :
 
-    储存的总电能为
+    由此得到所需的机械功率。
     {: .zh }
 
     \[
-    E_{el}=UQ=12\times7{,}2\times10^{6}\ \mathrm{J}
-    =8{,}64\times10^{7}\ \mathrm{J}
-    =24\ \mathrm{kW\,h}.
+    \begin{aligned}
+    P_{\text{méca}}&=\frac{dW}{dt} \\
+    &=F\frac{dl}{dt} \\
+    &=Fv \\
+    &=3000\,\mathrm W
+    \end{aligned}
     \]
 
-    Le rendement \(\eta=0{,}90\) du groupe motopropulseur limite le travail mécanique récupérable à
+    La puissance mécanique aux roues constitue la puissance utile du groupe motopropulseur. On en déduit donc la puissance P délivrée par le groupe de batteries au groupe motopropulseur, en fonction du rendement \(\eta=0{,}9\) fournie par les batteries :
 
-    动力总成的效率 \(\eta=0{,}90\) 使可获得的机械功至多为
+    车轮处的机械功率是动力总成的有效功率。根据效率 \(\eta=0{,}9\)，可求出电池组向动力总成提供的功率 \(P\)。
     {: .zh }
 
     \[
-    W_{\text{méca}}=\eta\,E_{el}
-    =0{,}90\times8{,}64\times10^{7}
-    \approx7{,}78\times10^{7}\ \mathrm{J}.
+    \begin{aligned}
+    \eta&=\frac{P_{\text{méca}}}P \\
+    P&=\frac{P_{\text{méca}}}\eta \\
+    &=\frac{Fv}\eta \\
+    &\approx3{,}33\times10^3\,\mathrm W
+    \end{aligned}
     \]
 
-    À la vitesse \(v=60\)&nbsp;km&nbsp;h\(^{-1}=60/3{,}6\simeq16{,}7\)&nbsp;m&nbsp;s\(^{-1}\), la puissance mécanique nécessaire pour vaincre une force résistante \(F\) est \(P=Fv\).
+    L’intensité du courant total \(I_{tot}\) que doit fournir le bloque de batteries de tension U = 12 V est :
 
-    以速度 \(v=60\)&nbsp;km&nbsp;h\(^{-1}=60/3{,}6\simeq16{,}7\)&nbsp;m&nbsp;s\(^{-1}\) 行驶时，克服阻力 \(F\) 所需的机械功率为 \(P=Fv\)。
+    电压为 \(U=12\,\mathrm V\) 的电池组需要提供的总电流为
     {: .zh }
 
-    1. Sur sol horizontal, la seule force à vaincre est la force résistante \(F=180\)&nbsp;N :
+    \[
+    \begin{aligned}
+    P&=UI_{\rm tot} \\
+    I_{\rm tot}&=\frac PU \\
+    &=\frac{Fv}{U\eta} \\
+    &\approx278\,\mathrm A
+    \end{aligned}
+    \]
 
-        在水平路面上，只需克服阻力 \(F=180\)&nbsp;N：
-        {: .zh }
+    Les N = 20 batteries sont branchées en parallèle. L’intensité du courant I que doit fournir chaque batterie est donc :
 
-        \[
-        P=Fv=180\times16{,}7\simeq3{,}0\times10^{3}\ \mathrm{W}.
-        \]
+    \(N=20\) 节电池并联，每节电池需要提供的电流为
+    {: .zh }
 
-        L'autonomie (durée de fonctionnement) est alors
+    \[
+    \begin{aligned}
+    I&=\frac{I_{\rm tot}}N \\
+    &=\frac{Fv}{NU\eta} \\
+    &\approx13{,}9\,\mathrm A
+    \end{aligned}
+    \]
 
-        续航时间（持续工作时间）为
-        {: .zh }
+    On en déduit donc l’autonomie \(\Delta t\) du groupe de batteries, chaque batterie ayant une charge \(\Delta Q=100\,\mathrm{A\,h}\) :
 
-        \[
-        t=\frac{W_{\text{méca}}}{P}
-        =\frac{7{,}78\times10^{7}}{3{,}0\times10^{3}}
-        \approx2{,}59\times10^{4}\ \mathrm{s}
-        \approx7{,}2\ \mathrm{h}.
-        \]
+    每节电池的电荷量为 \(\Delta Q=100\,\mathrm{A\,h}\)，于是得到电池组的续航时间 \(\Delta t\)。
+    {: .zh }
 
-        Soit environ \(7\)&nbsp;h&nbsp;\(12\)&nbsp;min, ce qui correspond à une distance \(d=vt\approx432\)&nbsp;km.
+    \[
+    \begin{aligned}
+    I&=\frac{\Delta Q}{\Delta t} \\
+    \Delta t&=\frac{\Delta Q}I \\
+    &=\frac{NU\eta\Delta Q}{Fv} \\
+    &=7{,}2\,\mathrm h
+    \end{aligned}
+    \]
 
-        即约 \(7\) 小时 \(12\) 分钟，对应行驶距离 \(d=vt\approx432\)&nbsp;km。
-        {: .zh }
+    <strong>2.</strong> Correction. On note \(\vec P\) le poids de la voiture, vertical et orienté vers le bas :
 
-        On peut aussi partir de la charge disponible par batterie. Les \(N\) branches se partagent le courant à parts égales.
+    用 \(\vec P\) 表示汽车受到的重力，其方向竖直向下。
+    {: .zh }
 
-        也可以从单节电池的可用电荷量出发。并联的 \(N\) 条支路均分总电流。
-        {: .zh }
+    \[
+    \vec P=m\vec g
+    \]
 
-        \[
-        P_{\mathrm{elec}}=\frac{Fv}{\eta}\approx3{,}33\times10^3\,\mathrm W,\quad
-        I_{\rm tot}=\frac{P_{\mathrm{elec}}}{U},\quad
-        I_{\rm bat}=\frac{Fv}{NU\eta},\quad
-        \Delta t=\frac{\Delta Q}{I_{\rm bat}}=\frac{NU\eta\Delta Q}{Fv}.
-        \]
+    On choisit un repère cartésien avec : — un axe \(\vec e_x\) le long de la pente, orienté vers le haut ; — un axe \(\vec e_y\) perpendiculaire à la pente, orienté vers l’extérieur. En projetant \(\vec P\) sur les axes \(\vec e_x\) et \(\vec e_y\), on obtient :
 
-        Vérification : le courant total débité vaut \(I=P/(\eta U)\approx278\)&nbsp;A, soit environ \(13{,}9\)&nbsp;A par batterie ; à ce régime, une batterie de \(100\)&nbsp;A&nbsp;h se vide bien en \(7{,}2\)&nbsp;h.
+    选取直角坐标系，\(\vec e_x\) 沿斜面向上，\(\vec e_y\) 垂直斜面向外。将 \(\vec P\) 投影到两轴上，得
+    {: .zh }
 
-        验证：总放电电流 \(I=P/(\eta U)\approx278\)&nbsp;A，即每节电池约 \(13{,}9\)&nbsp;A；在此电流下，\(100\)&nbsp;A&nbsp;h 的电池恰好可用 \(7{,}2\)&nbsp;h。
-        {: .zh }
+    \[
+    \vec P=(-mg\sin\alpha\,\vec e_x)+(-mg\cos\alpha\,\vec e_y)
+    \]
 
-    2. En montée, il faut vaincre en plus la composante du poids selon la pente, \(mg\sin10^\circ\) ; la force totale à vaincre devient
+    On note \(\vec N\) la réaction normale de la pente, orientée suivant \(\vec e_y\). L’accélération de la voiture est nulle suivant \(\vec e_y\), la somme des forces suivant \(\vec e_y\) est donc nulle. On en déduit que la réaction normale \(\vec N\) de la pente compense la composante en \(\vec e_y\) du poids. La force \(F_{pente}\) s’opposant à l’avancement, due au poids de la voiture est donc :
 
-        上坡时还需额外克服重力沿坡面的分量 \(mg\sin10^\circ\)，总阻力变为
-        {: .zh }
+    记斜面沿 \(\vec e_y\) 方向的支持力为 \(\vec N\)。汽车在该方向的加速度为零，故该方向合力为零。支持力抵消了重力在 \(\vec e_y\) 方向的分量。因此重力产生的行驶阻力为
+    {: .zh }
 
-        \[
-        F'=F+mg\sin10^\circ
-        =180+600\times9{,}81\times\sin10^\circ
-        \approx180+1{,}02\times10^{3}
-        \approx1{,}20\times10^{3}\ \mathrm{N}.
-        \]
+    \[
+    F_{\rm pente}=mg\sin\alpha
+    \]
 
-        La puissance nécessaire et l'autonomie valent alors
+    Ainsi, on note F la force totale s’opposant à l’avancement de la voiture (on rappelle la force de friction \(F_{friction}\) = 180 N) :
 
-        所需功率与续航时间相应为
-        {: .zh }
+    用 \(F\) 表示汽车行驶时受到的总阻力，已知摩擦力为 \(180\,\mathrm N\)。
+    {: .zh }
 
-        \[
-        P'=F'v\approx1{,}20\times10^{3}\times16{,}7
-        \approx2{,}0\times10^{4}\ \mathrm{W},
-        \]
+    \[
+    \begin{aligned}
+    F&=F_{\rm friction}+F_{\rm pente} \\
+    &=F_{\rm friction}+mg\sin\alpha \\
+    &\approx1{,}20\times10^3\,\mathrm N
+    \end{aligned}
+    \]
 
-        \[
-        t'=\frac{W_{\text{méca}}}{P'}
-        \approx\frac{7{,}78\times10^{7}}{2{,}0\times10^{4}}
-        \approx3{,}9\times10^{3}\ \mathrm{s}
-        \approx1{,}08\ \mathrm{h}\approx65\ \mathrm{min}
-        \approx1\ \mathrm{h}\ 5\ \mathrm{min}.
-        \]
+    Finalement, on en déduit donc l’autonomie \(\Delta t\) du groupe de batteries :
 
-        L'autonomie est divisée par plus de \(6\) : la pente, quoique modérée, ajoute une force de l'ordre de \(1\)&nbsp;kN, très supérieure à la force de roulement de \(180\)&nbsp;N.
+    最终得到电池组的续航时间。
+    {: .zh }
 
-        续航时间缩短为原来的六分之一以下：坡度虽不大，却额外带来约 \(1\)&nbsp;kN 的力，远大于 \(180\)&nbsp;N 的滚动阻力。
-        {: .zh }
+    \[
+    \begin{aligned}
+    \Delta t&=\frac{NU\eta\Delta Q}{Fv} \\
+    \Delta t&=\frac{NU\eta\Delta Q}{(F_{\rm friction}+mg\sin\alpha)v} \\
+    &\approx1{,}08\,\mathrm h
+    \end{aligned}
+    \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 3 核心术语</span>"
 
@@ -470,50 +499,50 @@ On rappelle la valeur de la gravité terrestre \(g=9{,}81\)&nbsp;m\(^2\)&nbsp;s\
 
 !!! sol ""
 
-    1. Faux. Elle est valable pour les conducteurs ohmiques, dont la tension et l’intensité du courant sont proportionnels, ce qui inclut les fils conducteurs.
+    <strong>1.</strong> Correction. Faux. Elle est valable pour les conducteurs ohmiques, dont la tension et l’intensité du courant sont proportionnels, ce qui inclut les fils conducteurs.
 
-        错。电压与电流成正比的欧姆导体都适用，导线只是其中一例。
-        {: .zh }
+    错。欧姆定律适用于电压与电流强度成正比的欧姆导体，导线也包括在内。
+    {: .zh }
 
-    2. Augmenter la section d’un câble permet de réduire sa résistance, réduisant ainsi les pertes par effet Joule et la chute de tension.
+    <strong>2.</strong> Correction. Augmenter la section d’un câble permet de réduire sa résistance, réduisant ainsi les pertes par effet Joule et la chute de tension.
 
-        增大截面积可降低电阻，从而减少焦耳损耗和电压降。
-        {: .zh }
+    增大电缆截面积可以减小电阻，从而降低焦耳损耗和电压降。
+    {: .zh }
 
-    3. Vrai. Le potentiel est le même sur toute la longueur du fil.
+    <strong>3.</strong> Correction. Vrai. Le potentiel est le même sur toute la longueur du fil.
 
-        对。理想导线各点等电势。
-        {: .zh }
+    对。整根导线上的电势处处相同。
+    {: .zh }
 
-    4. Faux. Une pile est une source de tension réelle, et comporte une résistance interne créant une chute de tension en fonction du courant fourni par la pile.
+    <strong>4.</strong> Correction. Faux. Une pile est une source de tension réelle, et comporte une résistance interne créant une chute de tension en fonction du courant fourni par la pile.
 
-        错。实际电池有内阻，内阻上的电压降随输出电流而变。
-        {: .zh }
+    错。电池是实际电压源，具有内阻，内阻产生的电压降随电池提供的电流而变化。
+    {: .zh }
 
-    5. La puissance est négative. En effet, une batterie consomme de l’énergie électrique lorsqu’elle se recharge. En convention générateur, sa puissance est donc négative. De même, le courant fourni par la batterie est aussi négatif.
+    <strong>5.</strong> Correction. La puissance est négative. En effet, une batterie consomme de l’énergie électrique lorsqu’elle se recharge. En convention générateur, sa puissance est donc négative. De même, le courant fourni par la batterie est aussi négatif.
 
-        按发电机约定为负。电池吸收电能，向外输出的电流也为负。
-        {: .zh }
+    功率为负。电池充电时消耗电能，因此按发电机约定，其功率为负。同样，电池提供的电流也为负。
+    {: .zh }
 
-    6. Vrai. Les condensateurs et les batteries sont des exemples de dipôles pouvant recevoir de l’énergie électrique pendant leur charge, et fournir de l’énergie électrique pendant leur décharge.
+    <strong>6.</strong> Correction. Vrai. Les condensateurs et les batteries sont des exemples de dipôles pouvant recevoir de l’énergie électrique pendant leur charge, et fournir de l’énergie électrique pendant leur décharge.
 
-        能。电容器和电池充电时吸收电能，放电时提供电能。
-        {: .zh }
+    对。电容器和电池都是充电时能吸收电能、放电时能提供电能的二端元件。
+    {: .zh }
 
-    7. Faux. Les dipôles résistifs dissipent l’énergie électrique sous forme de chaleur. Par exemple, les moteurs convertissent l’énergie électrique en énergie mécanique.
+    <strong>7.</strong> Correction. Faux. Les dipôles résistifs dissipent l’énergie électrique sous forme de chaleur. Par exemple, les moteurs convertissent l’énergie électrique en énergie mécanique.
 
-        错。电阻把电能转化为热，电动机则能把电能转化为机械能。
-        {: .zh }
+    错。电阻性二端元件以热的形式耗散电能。例如，电动机则把电能转化为机械能。
+    {: .zh }
 
-    8. Vrai. La puissance dissipée par effet Joule dans un câble est proportionnelle au carré de l’intensité du courant qui le traverse (\(P=RI^2\)). Un courant d’intensité trop importante dans un câble inadapté (de section trop faible par exemple) peut faire chauffer le câble au point de prendre feu.
+    <strong>8.</strong> Correction. Vrai. La puissance dissipée par effet Joule dans un câble est proportionnelle au carré de l’intensité du courant qui le traverse (\(P=RI^2\)). Un courant d’intensité trop importante dans un câble inadapté (de section trop faible par exemple) peut faire chauffer le câble au point de prendre feu.
 
-        对。焦耳热功率与电流的平方成正比。截面过小的电缆甚至可能起火。
-        {: .zh }
+    对。电缆中因焦耳效应耗散的功率与流过它的电流强度的平方成正比（\(P=RI^2\)）。过大的电流流过不合适的电缆（例如截面过小）时，可能使电缆发热直至起火。
+    {: .zh }
 
-    9. Faux. L’énergie électrique est obtenue en multipliant la puissance électrique par un intervalle de temps. Deux dipôles dissipant la même puissance, pendant un intervalle de temps différent, consomment une énergie totale différente.
+    <strong>9.</strong> Correction. Faux. L’énergie électrique est obtenue en multipliant la puissance électrique par un intervalle de temps. Deux dipôles dissipant la même puissance, pendant un intervalle de temps différent, consomment une énergie totale différente.
 
-        错。恒功率时能量等于功率乘以时间。工作时间不同，耗能也不同。
-        {: .zh }
+    错。电能等于电功率乘以时间间隔。两个元件耗散的功率相同，若持续时间不同，消耗的总能量也不同。
+    {: .zh }
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇"
 
@@ -530,16 +559,20 @@ Dans un fil, \(I(t)=at^2+bt+c\), avec \(a=2\,\mathrm{A\,s^{-2}}\), \(b=-3\,\math
 
 !!! sol ""
 
-    Puisque \(I=dQ/dt\), on intègre le courant sur l’intervalle considéré.
+    Correction. On calcule la charge qui traverse une section du fil durant un intervalle de temps dt :
 
-    由 \(I=dQ/dt\)，对电流在指定时间段内积分。
+    计算时间间隔 \(dt\) 内通过导线某一截面的电荷量。
     {: .zh }
 
     \[
-    \Delta Q=\int_2^5 I(t)\,dt
-    =\left[\frac{at^3}{3}+\frac{bt^2}{2}+ct\right]_2^5
-    =(78-31{,}5+15)\,\mathrm C
-    =\boxed{61{,}5\,\mathrm C}.
+    \begin{aligned}
+    I&=\frac{dQ}{dt} \\
+    dQ&=Idt \\
+    \Delta Q&=\int_2^5(at^2+bt+c)dt \\
+    &=\left[\frac{at^3}3+\frac{bt^2}2+ct\right]_2^5 \\
+    &=\left(\frac{2\times5^3}3-\frac{3\times5^2}2+5\times5\right)-\left(\frac{2\times2^3}3-\frac{3\times2^2}2+5\times2\right) \\
+    &=61{,}5\,\mathrm C
+    \end{aligned}
     \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇"

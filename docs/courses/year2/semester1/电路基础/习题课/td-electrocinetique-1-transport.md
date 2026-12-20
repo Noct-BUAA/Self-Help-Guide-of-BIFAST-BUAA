@@ -7,15 +7,13 @@ comments: true
 
 <div class="lecture-hero">
 <p class="lecture-hero__fr">TD 1 — Transport de charges · Corrigé</p>
-<p class="lecture-badge">CORRIGÉ · 参考解答</p>
+<p class="lecture-badge">CORRIGÉ · 教师解答</p>
 <p class="lecture-hero__meta">中法对照讲义 · 动电学与电路</p>
 </div>
 
 !!! info "阅读说明"
 
-    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 1–11 页）整理，保留补充推导与中法对照。
-
-    本页是动电学部分 TD1 的完整参考解答：五道练习逐题给出推理步骤、公式与结论，每道练习末尾附重点词汇。每段先列法语；其下缩进、带深蓝竖条的小字号段落为中文翻译。各题解答集中在带边框的「参考解答」框中，建议先自行作答再核对。
+    本页依据 Maël BALLUET 老师的《Électrocinétique et circuits électriques》习题课订正版（第 1–11 页）逐题整理。法语解答采用教师原文，中文译文紧随其后，公式按原稿顺序排版。
 
 ## Exercice 1 : Questions de cours <span class="heading-zh">练习 1：课程思考题</span>
 
@@ -51,35 +49,35 @@ comments: true
 
 !!! sol ""
 
-    1. Les porteurs de charges mobiles sont les <strong>électrons libres</strong> (ou électrons de conduction). Les ions positifs du réseau cristallin sont fixes et ne participent pas au transport du courant.
+    <strong>1.</strong> Correction. Les électrons libres sont les porteurs de charges mobiles dans un métal. Tous les électrons ne sont pas mobiles.
 
-        可移动的电荷载流子是<strong>自由电子</strong>（électrons libres，或称传导电子）。晶格中的正离子固定不动，不参与电流的输运。
-        {: .zh }
+    自由电子是金属中可移动的载流子。并非所有电子都能移动。
+    {: .zh }
 
-    2. <strong>Faux.</strong> La vitesse de dérive des électrons est très faible (de l'ordre de \(10^{-4}\)&nbsp;m&nbsp;s\(^{-1}\)). Ce qui se propage presque instantanément le long du fil, c'est le <strong>champ électrique</strong> (le signal électromagnétique) : les électrons se mettent alors tous en mouvement quasi simultanément, mais chacun très lentement. Un électron donné ne parcourt donc pas la distance entre l'interrupteur et l'ampoule en un temps infime.
+    <strong>2.</strong> Correction. Faux. Leur vitesse de dérive est de l’ordre de quelques dixièmes de millimètres par secondes. Ils mettent plusieurs heures à parcourir un fil de 1 m. En revanche, le champ électrique se propage dans le conducteur à une fraction de la vitesse de la lumière dans le vide, mettant ainsi en mouvement les électrons déjà présent dans l’ampoule permettant ainsi de l’allumer quasiment instantanément.
 
-        <strong>错。</strong>电子的漂移速度极小（约 \(10^{-4}\)&nbsp;m&nbsp;s\(^{-1}\)）。几乎瞬间沿导线传播的是<strong>电场</strong>（电磁信号）：导线各处的电子几乎同时开始漂移，但每个电子本身运动极慢。因此，某个电子并不会在极短时间内走完开关到灯泡的距离。
-        {: .zh }
+    错。电子的漂移速度约为每秒零点几毫米，走完一米导线需要数小时。电场在导体中的传播速度可达真空光速的几分之一，能使灯泡内原有的电子运动起来，因此灯泡几乎瞬间就亮了。
+    {: .zh }
 
-    3. <strong>Faux.</strong> La densité de courant s'écrit \(\vec{J}=nq\vec{v}_d\). Pour des électrons (\(q=-e<0\)), la vitesse de dérive est <strong>opposée</strong> à \(\vec{J}\) ; elle n'est dans le sens de \(\vec{J}\) que pour des porteurs de charge positifs.
+    <strong>3.</strong> Correction. Faux. Lorsque les porteurs de charge sont négatifs, la densité de courant est dans le sens opposée à la vitesse de dérive : \(\vec J=-ne\vec v_d\).
 
-        <strong>错。</strong>电流密度写作 \(\vec{J}=nq\vec{v}_d\)。对电子（\(q=-e<0\)）而言，漂移速度与 \(\vec{J}\) <strong>方向相反</strong>；只有对正电荷载流子，漂移速度才与 \(\vec{J}\) 同向。
-        {: .zh }
+    错。载流子带负电时，电流密度的方向与漂移速度相反，即 \(\vec J=-ne\vec v_d\)。
+    {: .zh }
 
-    4. <strong>Vrai</strong> (dans un conducteur ohmique isotrope). La loi d'Ohm microscopique s'écrit \(\vec{J}=\sigma\vec{E}\) avec \(\sigma>0\) : le champ électrique et la densité de courant ont donc le même sens. C'est le sens conventionnel du courant, opposé au mouvement réel des électrons.
+    <strong>4.</strong> Correction. Vrai. La conductivité et la résistivité sont des grandeurs positives. Donc d’après la loi d’Ohm microscopique \(\vec J=\sigma\vec E\), le champ électrique est orienté dans le sens de la densité de courant, peu importe si les charges mobiles sont positives ou négatives.
 
-        <strong>对</strong>（在各向同性欧姆导体中）。微观欧姆定律为 \(\vec{J}=\sigma\vec{E}\)，且 \(\sigma>0\)：电场与电流密度同向。这就是电流的约定方向，与电子的实际运动方向相反。
-        {: .zh }
+    对。电导率与电阻率都是正量。根据微观欧姆定律 \(\vec J=\sigma\vec E\)，无论移动电荷带正电还是负电，电场都与电流密度同向。
+    {: .zh }
 
-    5. <strong>Faux.</strong> Si un courant circule, alors \(\vec{J}\neq\vec{0}\) et, d'après la loi d'Ohm locale, \(\vec{E}=\vec{J}/\sigma\neq\vec{0}\) à l'intérieur du conducteur. Le champ n'est nul qu'à l'<strong>équilibre électrostatique</strong>, lorsqu'aucun courant ne circule.
+    <strong>5.</strong> Correction. Faux. Le champ électrique n’est nul que dans un conducteur à l’équilibre. Si un courant circule dans un conducteur réel, d’après la loi d’Ohm microscopique \(\vec E=\rho\vec J\), un champ électrique est présent. On peut en revanche noter que le champ électrique est nulle dans un conducteur idéal, même si un courant circule, car sa résistivité est nulle.
 
-        <strong>错。</strong>若有电流流过，则 \(\vec{J}\neq\vec{0}\)，由局部欧姆定律，导体内部的 \(\vec{E}=\vec{J}/\sigma\neq\vec{0}\)。电场只在<strong>静电平衡</strong>、没有电流时才为零。
-        {: .zh }
+    错。只有处于平衡状态的导体内部电场才为零。实际导体中有电流时，根据微观欧姆定律 \(\vec E=\rho\vec J\)，内部存在电场。理想导体的电阻率为零，所以即使有电流通过，内部电场仍为零。
+    {: .zh }
 
-    6. Les deux fils ont la même section et sont parcourus par le même courant : la densité de courant \(J=I/S\) est la même. Or \(E=J/\sigma\). Comme la conductivité de l'aluminium est plus faible que celle du cuivre (\(\sigma_{\mathrm{Al}}=3{,}5\times10^{7}\)&nbsp;S&nbsp;m\(^{-1}\) contre \(\sigma_{\mathrm{Cu}}\simeq6{,}0\times10^{7}\)&nbsp;S&nbsp;m\(^{-1}\)), c'est dans le <strong>fil d'aluminium</strong> que l'intensité du champ électrique est la plus grande.
+    <strong>6.</strong> Correction. La résistivité de l’aluminium est supérieure à celle du cuivre. Donc d’après la loi d’Ohm microscopique \(\vec E=\rho\vec J\), le champ électrique est plus important dans l’aluminium que dans le cuivre pour une même densité de courant.
 
-        两根导线截面积相同、电流相同，故电流密度 \(J=I/S\) 相同。而 \(E=J/\sigma\)。由于铝的电导率小于铜（\(\sigma_{\mathrm{Al}}=3{,}5\times10^{7}\)&nbsp;S&nbsp;m\(^{-1}\)，而 \(\sigma_{\mathrm{Cu}}\simeq6{,}0\times10^{7}\)&nbsp;S&nbsp;m\(^{-1}\)），所以<strong>铝导线</strong>中的电场强度更大。
-        {: .zh }
+    铝的电阻率比铜大。因此由微观欧姆定律 \(\vec E=\rho\vec J\) 可知，电流密度相同时，铝中的电场比铜中的强。
+    {: .zh }
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 1 核心术语</span>"
 
@@ -122,117 +120,99 @@ comments: true
 
 !!! sol ""
 
-    1. Chaque atome d'aluminium fournit trois électrons libres. Le nombre d'atomes par unité de volume vaut \(\rho_m N_A/M\) ; on en déduit
+    <strong>1.</strong> Correction. Le nombre d’électrons libres est proportionnelle au nombre d’atomes d’aluminium, donc on calcul d’abord le nombre \(n_{a}\) d’atomes par unité de volume :
 
-        每个铝原子提供三个自由电子。单位体积内的原子数为 \(\rho_m N_A/M\)，由此得
-        {: .zh }
+    自由电子数与铝原子数成正比，先算单位体积内的原子数 \(n_a\)。
+    {: .zh }
 
-        \[
-        n=3\,\frac{\rho_m N_A}{M}
-        =3\times\frac{2{,}70\times10^{3}\times6{,}02\times10^{23}}{26{,}98\times10^{-3}}
-        \approx1{,}81\times10^{29}\ \mathrm{m^{-3}}.
-        \]
+    \[
+    \begin{aligned}
+    n_a&=\left(\frac{\text{nombre d’atomes}}{\text{masse}}\right)\left(\frac{\text{masse}}{\text{volume}}\right) \\
+    &=\left(\frac{\text{nombre d’atomes}}{\text{nombre de moles}}\right)\left(\frac{\text{nombre de moles}}{\text{masse}}\right)\left(\frac{\text{masse}}{\text{volume}}\right) \\
+    &=N_A\frac1M\rho_m
+    \end{aligned}
+    \]
 
-        Le nombre volumique d'électrons libres dans l'aluminium est donc de l'ordre de \(1{,}8\times10^{29}\)&nbsp;m\(^{-3}\).
+    L’aluminium a trois électrons libres par atome, donc :
 
-        因此铝中自由电子的体密度约为 \(1{,}8\times10^{29}\)&nbsp;m\(^{-3}\)。
-        {: .zh }
+    每个铝原子提供三个自由电子，故
+    {: .zh }
 
-    2. La section du fil vaut
+    \[
+    \begin{aligned}
+    n&=3n_a \\
+    &=\frac{3N_A\rho_m}{M} \\
+    &=\frac{3\times(6{,}02\times10^{23}\,\mathrm{mol^{-1}})\times(2{,}70\times10^3\,\mathrm{kg\,m^{-3}})}{26{,}98\times10^{-3}\,\mathrm{kg\,mol^{-1}}} \\
+    &=1{,}81\times10^{29}\,\mathrm{m^{-3}}
+    \end{aligned}
+    \]
 
-        导线的截面积为
-        {: .zh }
+    <strong>2.</strong> Correction. Le courant est uniforme dans le conducteur. On peux donc calculer le module de la densité de courant :
 
-        \[
-        S=\pi r^2=\pi\,(0{,}7\times10^{-3})^2
-        \approx1{,}54\times10^{-6}\ \mathrm{m^2}.
-        \]
+    导体中的电流分布均匀，因此可求出电流密度的大小。
+    {: .zh }
 
-        La densité de courant est alors
+    \[
+    J=\frac IS
+    \]
 
-        于是电流密度为
-        {: .zh }
+    La charge d’un électron est \(q=-e\). Ainsi, on peut calculer le module de la vitesse de dérive :
 
-        \[
-        J=\frac{I}{S}
-        =\frac{10}{1{,}54\times10^{-6}}
-        \approx6{,}50\times10^{6}\ \mathrm{A\,m^{-2}}.
-        \]
+    电子的电荷为 \(q=-e\)，由此可求出漂移速度的大小。
+    {: .zh }
 
-        La vitesse de dérive s'obtient avec \(J=nev_d\) :
+    \[
+    \begin{aligned}
+    J&=nev_d \\
+    v_d&=\frac J{ne} \\
+    &=\frac I{nSe}
+    \end{aligned}
+    \]
 
-        由 \(J=nev_d\) 得到漂移速度：
-        {: .zh }
+    Le fil est cylindrique, donc l’aire de la section est \(S=\pi r^2\). À partir de la vitesse de dérive \(v_{d}\) et de la longueur L du fil, on peut déterminer le temps \(\Delta t\) nécessaire moyen pour un électron pour traverser le fil :
 
-        \[
-        v_d=\frac{J}{ne}
-        =\frac{6{,}50\times10^{6}}{1{,}81\times10^{29}\times1{,}60\times10^{-19}}
-        \approx2{,}25\times10^{-4}\ \mathrm{m\,s^{-1}}.
-        \]
+    导线呈圆柱形，横截面积为 \(S=\pi r^2\)。由漂移速度 \(v_d\) 和导线长度 \(L\) 可求得一个电子穿过导线所需的平均时间 \(\Delta t\)。
+    {: .zh }
 
-        Le temps mis pour parcourir la longueur \(L\) est donc
+    \[
+    \begin{aligned}
+    \Delta t&=\frac L{v_d} \\
+    &=\frac{\pi nr^2 Le}I \\
+    &=\frac{\pi\times(1{,}81\times10^{29}\,\mathrm{m^{-3}})\times(7{,}0\times10^{-4}\,\mathrm m)^2\times(3{,}0\,\mathrm m)\times1{,}6\times10^{-19}\,\mathrm C}{10\,\mathrm A} \\
+    &\approx1{,}3\times10^4\,\mathrm s \\
+    &\approx3{,}6\,\mathrm h
+    \end{aligned}
+    \]
 
-        穿过长度 \(L\) 所需的时间为
-        {: .zh }
+    <strong>3.</strong> Correction. On peut calculer le temps moyen τ entre les collisions à partir de la conductivité σ d’un conducteur métallique :
 
-        \[
-        t=\frac{L}{v_d}
-        =\frac{3}{2{,}25\times10^{-4}}
-        \approx1{,}33\times10^{4}\ \mathrm{s}
-        \simeq1{,}3\times10^4\ \mathrm{s}\approx3{,}6\ \mathrm{h}.
-        \]
+    由金属导体的电导率 \(\sigma\) 可以计算两次碰撞之间的平均时间 \(\tau\)。
+    {: .zh }
 
-        Un électron met donc plusieurs heures pour traverser le fil, ce qui confirme la réponse à la question 2 de l'exercice 1 : l'éclairage instantané d'une ampoule ne vient pas d'un transport rapide des électrons, mais de la propagation quasi instantanée du champ électrique.
+    \[
+    \begin{aligned}
+    \sigma&=\frac{ne^2\tau}{m_e} \\
+    \tau&=\frac{\sigma m_e}{ne^2} \\
+    &=\frac{(3{,}5\times10^7\,\mathrm{S\,m^{-1}})\times(9{,}1\times10^{-31}\,\mathrm{kg})}{(1{,}81\times10^{29}\,\mathrm{m^{-3}})\times(1{,}6\times10^{-19}\,\mathrm C)^2} \\
+    &\approx6{,}9\times10^{-15}\,\mathrm s \\
+    &\approx6{,}9\,\mathrm{fs}
+    \end{aligned}
+    \]
 
-        因此一个电子需要数小时才能穿过导线，这印证了练习 1 第 2 问的回答：灯泡瞬间发光并非因为电子被快速输运，而是因为电场几乎瞬间传播。
-        {: .zh }
+    <strong>4.</strong> Correction. On utilise la loi d’Ohm microscopique pour calculer le module du champ E :
 
-    3. La loi d'Ohm microscopique s'écrit \(J=\sigma E\) et, dans le modèle de Drude, la conductivité vaut
+    用微观欧姆定律计算电场强度 \(E\) 的大小。
+    {: .zh }
 
-        微观欧姆定律为 \(J=\sigma E\)，而在 Drude 模型中电导率为
-        {: .zh }
-
-        \[
-        \sigma=\frac{ne^2\tau}{m_e}.
-        \]
-
-        On en déduit le temps moyen entre deux collisions :
-
-        由此得到两次碰撞之间的平均时间：
-        {: .zh }
-
-        \[
-        \tau=\frac{\sigma m_e}{ne^2}
-        =\frac{3{,}5\times10^{7}\times9{,}11\times10^{-31}}
-               {1{,}81\times10^{29}\times(1{,}60\times10^{-19})^2}
-        \approx6{,}9\times10^{-15}\ \mathrm{s}=6{,}9\ \mathrm{fs}.
-        \]
-
-        On retrouve l'ordre de grandeur habituel des temps de relaxation dans les métaux (\(10^{-14}\) à \(10^{-15}\)&nbsp;s).
-
-        这与金属中常见的弛豫时间量级（\(10^{-14}\) 至 \(10^{-15}\)&nbsp;s）一致。
-        {: .zh }
-
-    4. Le module du champ électrique se déduit de \(J=\sigma E\) :
-
-        电场大小由 \(J=\sigma E\) 得到：
-        {: .zh }
-
-        \[
-        E=\frac{J}{\sigma}
-        =\frac{6{,}50\times10^{6}}{3{,}5\times10^{7}}
-        \approx0{,}19\ \mathrm{V\,m^{-1}}.
-        \]
-
-        Comme \(\vec{J}=\sigma\vec{E}\) avec \(\sigma>0\), le champ électrique est orienté <strong>dans le même sens que la densité de courant</strong>, c'est-à-dire dans le sens conventionnel du courant (du potentiel le plus haut vers le potentiel le plus bas). Il est donc <strong>opposé au mouvement des électrons</strong>.
-
-        由于 \(\vec{J}=\sigma\vec{E}\) 且 \(\sigma>0\)，电场与<strong>电流密度同向</strong>，即沿电流的约定方向（从高电势指向低电势）。因此电场<strong>与电子运动方向相反</strong>。
-        {: .zh }
-
-        <strong>Remarque.</strong> La tension correspondante aux bornes du fil vaut \(U=EL\approx0{,}56\)&nbsp;V ; le champ macroscopique est donc très faible, quoique suffisant pour assurer la dérive des électrons.
-
-        <strong>注。</strong>导线两端的相应电压为 \(U=EL\approx0{,}56\)&nbsp;V；宏观电场很弱，但足以驱动电子漂移。
-        {: .zh }
+    \[
+    \begin{aligned}
+    J&=\sigma E \\
+    E&=\frac J\sigma \\
+    &=\frac I{\pi r^2\sigma} \\
+    &=\frac{10\,\mathrm A}{\pi\times(7{,}0\times10^{-4}\,\mathrm m)^2\times(3{,}5\times10^7\,\mathrm{S\,m^{-1}})} \\
+    &\approx0{,}19\,\mathrm{V\,m^{-1}}
+    \end{aligned}
+    \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 2 核心术语</span>"
 
@@ -285,35 +265,83 @@ Dans un premier temps, on néglige les collisions entre les électrons et le noy
 
 !!! sol ""
 
-    1. La seule force est la force électrique \(\vec{F}=q\vec{E}\) (les collisions sont négligées). Le principe fondamental de la dynamique donne \(m_e\vec{a}=q\vec{E}\), soit
+    <strong>1.</strong> Correction. La force \(\vec F\) exercée par un champ électrique \(\vec E\) sur une charge q est : \(\vec F=q\vec E\). D’après la seconde loi de Newton : \(\vec F=m\vec a\). Donc :
 
-        唯一的力是电场力 \(\vec{F}=q\vec{E}\)（忽略碰撞）。牛顿第二定律给出 \(m_e\vec{a}=q\vec{E}\)，即
-        {: .zh }
+    电场 \(\vec E\) 对电荷 \(q\) 的作用力为 \(\vec F=q\vec E\)。由牛顿第二定律 \(\vec F=m\vec a\)，得
+    {: .zh }
 
-        \[
-        \vec{a}(t)=\frac{q}{m_e}\vec{E}(t)
-        =\frac{qE_0}{m_eT}\,t\,\vec{n}.
-        \]
+    \[
+    \begin{aligned}
+    m_e\vec a&=q\vec E \\
+    \vec a&=\frac{d\vec v}{dt} \\
+    &=\frac{q\vec E}{m_e}
+    \end{aligned}
+    \]
 
-        Avec \(q=-e<0\), l'accélération est opposée à \(\vec{n}\) : les électrons sont accélérés dans le sens opposé au champ.
+    <strong>2.</strong> Correction. On a \(\vec E=E(t)\vec n\). Donc on peut noter \(\vec v=v(t)\vec n\). Pour \(0\le t\le T\) :
 
-        由于 \(q=-e<0\)，加速度与 \(\vec{n}\) 相反：电子沿与电场相反的方向加速。
-        {: .zh }
+    由 \(\vec E=E(t)\vec n\)，可写出 \(\vec v=v(t)\vec n\)。当 \(0\le t\le T\) 时，
+    {: .zh }
 
-    2. En intégrant par rapport au temps et en utilisant la vitesse initiale nulle \(\vec{v}(0)=\vec{0}\) :
+    \[
+    \begin{aligned}
+    \frac{dv(t)}{dt}&=\frac{qE(t)}{m_e} \\
+    &=\frac{qE_0t}{m_eT} \\
+    v(t)&=\frac{qE_0t^2}{2m_eT}+C
+    \end{aligned}
+    \]
 
-        对时间积分，并利用零初速度 \(\vec{v}(0)=\vec{0}\)：
-        {: .zh }
+    La vitesse initiale est nulle. On a v(0) = C = 0. Donc :
 
-        \[
-        \vec{v}(t)=\int_0^t\vec{a}(t')\,\mathrm{d}t'
-        =\frac{qE_0}{2m_eT}\,t^2\,\vec{n}.
-        \]
+    初速度为零，即 \(v(0)=C=0\)，故
+    {: .zh }
 
-        La vitesse croît quadratiquement avec le temps, dans le sens opposé au champ pour un électron.
+    \[
+    v(t)=\frac{qE_0t^2}{2m_eT}
+    \]
 
-        速度随时间二次增长；对电子而言，其方向与电场相反。
-        {: .zh }
+    Pour t > T :
+
+    当 \(t>T\) 时，
+    {: .zh }
+
+    \[
+    \begin{aligned}
+    \frac{dv(t)}{dt}&=\frac{qE(t)}{m_e} \\
+    &=0 \\
+    v(t)&=C
+    \end{aligned}
+    \]
+
+    On calcul C afin que la vitesse v(t) soit continue :
+
+    由速度 \(v(t)\) 连续确定 \(C\)。
+    {: .zh }
+
+    \[
+    \begin{aligned}
+    v(T)&=\frac{qE_0T^2}{2m_eT}=C \\
+    C&=\frac{qE_0T}{2m_e}
+    \end{aligned}
+    \]
+
+    Donc :
+
+    因此
+    {: .zh }
+
+    \[
+    v(t)=\frac{qE_0T}{2m_e}
+    \]
+
+    Finalement :
+
+    最终得到
+    {: .zh }
+
+    \[
+    v(t)=\begin{cases}\frac{qE_0t^2}{2m_eT},&0\le t\le T,\\\frac{qE_0T}{2m_e},&t>T.\end{cases}
+    \]
 
 ### 3.2　Modèle de Drude <span class="heading-zh">Drude 模型</span>
 
@@ -354,155 +382,174 @@ Dans un métal réel, les électrons subissent des collisions avec le noyau des 
 
 !!! sol ""
 
-    **3.** En présence de collisions, on ajoute la force de frottement \(\Gamma\vec{v}\), opposée au mouvement. Le principe fondamental de la dynamique s'écrit
+    <strong>3.</strong> Correction. La force de frottement \(\Gamma\vec v\) s’oppose à la force exercée par le champ électrique \(\vec E\). Donc :
 
-    **3.** 考虑碰撞时，加入与运动方向相反的摩擦力 \(\Gamma\vec{v}\)。牛顿第二定律写作
+    摩擦力 \(\Gamma\vec v\) 与电场 \(\vec E\) 施加的力方向相反，故
     {: .zh }
 
     \[
-    m_e\frac{\mathrm{d}\vec{v}}{\mathrm{d}t}
-    =q\vec{E}(t)-\Gamma\vec{v}.
+    \begin{aligned}
+    m_e\frac{d\vec v}{dt}&=q\vec E-\Gamma\vec v \\
+    m_e\frac{dv(t)}{dt}&=qE(t)-\Gamma v(t)
+    \end{aligned}
     \]
 
-    En divisant par \(m_e\) et en posant \(\tau=m_e/\Gamma\), on obtient l'équation différentielle du premier ordre demandée :
+    On obtient donc l’équation différentielle suivante :
 
-    除以 \(m_e\) 并令 \(\tau=m_e/\Gamma\)，得到所要求的一阶微分方程：
+    由此得到以下微分方程。
     {: .zh }
 
     \[
-    \frac{\mathrm{d}\vec{v}}{\mathrm{d}t}+\frac{1}{\tau}\vec{v}
-    =\frac{q}{m_e}\vec{E}(t).
+    \begin{aligned}
+    \frac{dv(t)}{dt}+\frac{\Gamma}{m_e}v(t)&=\frac{qE(t)}{m_e} \\
+    \frac{dv(t)}{dt}+\frac1\tau v(t)&=\frac{qE(t)}{m_e}
+    \end{aligned}
     \]
 
-    Projetée sur \(\vec{n}\), elle prend bien la forme \(v'(t)+a(t)v(t)=b(t)\) avec
+    On note que le coefficient a(t) est constant : \(a(t)=\frac1\tau\), et que le second membre b(t) dépend de t : \(b(t)=\frac{qE(t)}{m_e}\).
 
-    将其投影到 \(\vec{n}\) 上，确实具有 \(v'(t)+a(t)v(t)=b(t)\) 的形式，其中
+    系数 \(a(t)=1/\tau\) 为常数，右端项 \(b(t)=qE(t)/m_e\) 随时间 \(t\) 变化。
+    {: .zh }
+
+    <strong>4 (a).</strong> Correction. L’équation homogène équivalente est :
+
+    相应的齐次方程为
     {: .zh }
 
     \[
-    a(t)=\frac{1}{\tau},
-    \qquad
-    b(t)=\frac{qE_0}{m_eT}\,t.
+    \frac{dv_h(t)}{dt}+\frac1\tau v_h(t)=0
     \]
 
-    **4. (a)** L'équation homogène est \(v_h'+\dfrac{v_h}{\tau}=0\), dont la solution est
+    Le coefficient a(t) est constant. La solution homogène est donc :
 
-    **4.（a）** 齐次方程为 \(v_h'+\dfrac{v_h}{\tau}=0\)，其解为
+    系数 \(a(t)\) 为常数，故齐次解为
     {: .zh }
 
     \[
-    v_h(t)=C\,e^{-t/\tau},
+    v_h(t)=ke^{-t/\tau}
     \]
 
-    où \(C\) est une constante arbitraire.
+    avec k une constante arbitraire.
 
-    其中 \(C\) 为任意常数。
+    其中 \(k\) 为任意常数。
     {: .zh }
 
-    **(b)** On cherche une solution particulière linéaire \(v_p(t)=A+Bt\). En la reportant dans l'équation :
+    <strong>4 (b).</strong> Correction. La solution particulière \(v_p(t)\) étant linéaire, on a : \(v_p(t)=A+Bt\) et \(\frac{dv_p(t)}{dt}=B\). Donc :
 
-    **（b）** 寻求线性特解 \(v_p(t)=A+Bt\)。代入方程得
+    特解 \(v_p(t)\) 是线性的，故 \(v_p(t)=A+Bt\)，且 \(dv_p(t)/dt=B\)。因此
     {: .zh }
 
     \[
-    B+\frac{A+Bt}{\tau}=\frac{qE_0}{m_eT}\,t.
+    \begin{aligned}
+    B+\frac1\tau v_p(t)&=\frac{qE_0t}{m_eT} \\
+    v_p(t)&=\frac{qE_0\tau}{m_eT}t-B\tau
+    \end{aligned}
     \]
 
-    En identifiant les coefficients en \(t^0\) et en \(t^1\) :
+    On en déduit :
 
-    比较 \(t^0\) 与 \(t^1\) 的系数：
+    由此得
     {: .zh }
 
     \[
-    \frac{B}{\tau}=\frac{qE_0}{m_eT}
-    \ \Longrightarrow\
-    B=\frac{qE_0\tau}{m_eT},
-    \qquad
-    B+\frac{A}{\tau}=0
-    \ \Longrightarrow\
-    A=-\frac{qE_0\tau^2}{m_eT}.
+    B=\frac{qE_0\tau}{m_eT}\quad\text{et}\quad A=-B\tau=-\frac{qE_0\tau^2}{m_eT}
     \]
 
-    Donc
+    Finalement :
 
-    因此
+    最终得到
     {: .zh }
 
     \[
-    v_p(t)=\frac{qE_0\tau}{m_eT}\,(t-\tau).
+    \begin{aligned}
+    v_p(t)&=\frac{qE_0\tau}{m_eT}t-\frac{qE_0\tau^2}{m_eT} \\
+    &=\frac{qE_0\tau}{m_eT}(t-\tau)
+    \end{aligned}
     \]
 
-    <strong>(c)</strong> La solution générale est \(v=v_h+v_p\) :
+    <strong>4 (c).</strong> Correction. La solution générale est :
 
-    **（c）** 通解为 \(v=v_h+v_p\)：
+    通解为
     {: .zh }
 
     \[
-    v(t)=C\,e^{-t/\tau}+\frac{qE_0\tau}{m_eT}\,(t-\tau).
+    \begin{aligned}
+    v(t)&=v_h(t)+v_p(t) \\
+    &=ke^{-t/\tau}+\frac{qE_0\tau}{m_eT}(t-\tau)
+    \end{aligned}
     \]
 
-    La condition initiale \(v(0)=0\) donne
+    Nous utilisons la condition initiale v(0) = 0 pour déterminer la constante inconnue k :
 
-    初始条件 \(v(0)=0\) 给出
+    利用初始条件 \(v(0)=0\) 确定未知常数 \(k\)。
     {: .zh }
 
     \[
-    0=C-\frac{qE_0\tau^2}{m_eT}
-    \ \Longrightarrow\
-    C=\frac{qE_0\tau^2}{m_eT}.
+    \begin{aligned}
+    k-\frac{qE_0\tau^2}{m_eT}&=0 \\
+    k&=\frac{qE_0\tau^2}{m_eT}
+    \end{aligned}
     \]
 
-    Finalement, pour \(0\leqslant t\leqslant T\) :
+    Finalement, la solution v(t) est :
 
-    最终，对 \(0\leqslant t\leqslant T\)：
+    最终得到解 \(v(t)\)。
     {: .zh }
 
     \[
-    v(t)=\frac{qE_0\tau}{m_eT}
-    \left[t-\tau\left(1-e^{-t/\tau}\right)\right].
+    \begin{aligned}
+    v(t)&=\frac{qE_0\tau^2}{m_eT}e^{-t/\tau}+\frac{qE_0\tau}{m_eT}(t-\tau) \\
+    &=\frac{qE_0\tau^2}{m_eT}\left(\frac t\tau+e^{-t/\tau}-1\right)
+    \end{aligned}
     \]
 
-    On vérifie que pour \(t\ll\tau\) (collisions négligeables), un développement limité redonne \(v(t)\simeq\dfrac{qE_0}{2m_eT}t^2\), en accord avec la question 2.
+    <strong>5.</strong> Correction. Pour t > T, on a :
 
-    可以验证：当 \(t\ll\tau\)（碰撞可忽略）时，泰勒展开给出 \(v(t)\simeq\dfrac{qE_0}{2m_eT}t^2\)，与第 2 问一致。
-    {: .zh }
-
-    **5.** Pour \(t>T\), le champ est nul : l'équation devient \(v'+\dfrac{v}{\tau}=0\), donc
-
-    **5.** 当 \(t>T\) 时电场为零：方程变为 \(v'+\dfrac{v}{\tau}=0\)，因此
+    当 \(t>T\) 时，有
     {: .zh }
 
     \[
-    v(t)=C'\,e^{-t/\tau}.
+    \frac{dv(t)}{dt}+\frac1\tau v(t)=0
     \]
 
-    La vitesse est continue à \(t=T\) (la force reste finie, il n'y a pas d'impulsion infinie), donc \(v(T^-)=v(T^+)\). En notant
+    La solution de cette équation homogène est :
 
-    速度在 \(t=T\) 处连续（力保持有限，不存在无穷大冲量），故 \(v(T^-)=v(T^+)\)。记
+    这一齐次方程的解为
     {: .zh }
 
     \[
-    v(T)=\frac{qE_0\tau}{m_eT}
-    \left[T-\tau\left(1-e^{-T/\tau}\right)\right],
+    v(t)=ke^{-(t-T)/\tau}
     \]
 
-    on obtient \(C'=v(T)\,e^{T/\tau}\), soit
+    avec k une constante arbitraire. La valeur initiale de t étant T dans ce cas, on retarde t de T. La vitesse doit être continue pour toute valeur de t. La condition initiale \(v_{T}\) à t = T est donc :
 
-    得到 \(C'=v(T)\,e^{T/\tau}\)，即
+    其中 \(k\) 为任意常数。此时初始时刻为 \(T\)，所以把时间变量 \(t\) 平移 \(T\)。速度在所有时刻都必须连续，故 \(t=T\) 时的初值 \(v_T\) 为
     {: .zh }
 
     \[
-    v(t)=v(T)\,e^{-(t-T)/\tau}
-    =\frac{qE_0\tau}{m_eT}
-    \left[T-\tau\left(1-e^{-T/\tau}\right)\right]
-    e^{-(t-T)/\tau},
-    \qquad t\geqslant T.
+    v_T=\frac{qE_0\tau^2}{m_eT}\left(\frac T\tau+e^{-T/\tau}-1\right)
     \]
 
-    La vitesse décroît exponentiellement vers zéro : après l'arrêt du champ, le frottement dissipe la quantité de mouvement acquise par les électrons.
+    On peut donc déterminer k :
 
-    速度指数衰减趋于零：电场消失后，摩擦力耗散了电子所获得的动量。
+    于是可确定 \(k\)。
     {: .zh }
+
+    \[
+    \begin{aligned}
+    v(T)&=v_T=k \\
+    k&=\frac{qE_0\tau^2}{m_eT}\left(\frac T\tau+e^{-T/\tau}-1\right)
+    \end{aligned}
+    \]
+
+    Finalement, la solution v(t) est :
+
+    最终得到解 \(v(t)\)。
+    {: .zh }
+
+    \[
+    v(t)=\frac{qE_0\tau^2}{m_eT}\left(\frac T\tau+e^{-T/\tau}-1\right)e^{-(t-T)/\tau}
+    \]
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 3 核心术语</span>"
 
@@ -546,85 +593,122 @@ Tolman–Stewart 实验旨在验证电子确实是参与金属导电的可移动
 
 !!! sol ""
 
-    1. Après l'arrêt brutal de l'anneau à \(t=0\), le réseau cristallin est immobile dans le référentiel du laboratoire. Par inertie, les électrons conservent à \(t=0\) la vitesse tangentielle qu'ils avaient avec l'anneau, soit \(v(0)=a\omega\). Pour \(t>0\), la seule force agissant sur eux dans le référentiel du laboratoire est la force de frottement de Drude \(-\Gamma\vec{v}\) (il n'y a plus de champ électrique appliqué). Le principe fondamental de la dynamique s'écrit
+    <strong>1.</strong> Correction. Dans le modèle de Drude, en considérant les porteurs de charge q et de masse m, en l’absence de champ électrique \(\vec E\) imposé, chaque porteur vérifie l’équation du mouvement :
 
-        在 \(t=0\) 环被突然制动后，晶格在实验室参考系中静止。由于惯性，电子在 \(t=0\) 时保留其随环运动时的切向速度，即 \(v(0)=a\omega\)。对 \(t>0\)，在实验室参考系中作用在电子上的唯一力是 Drude 摩擦力 \(-\Gamma\vec{v}\)（不再有外加电场）。牛顿第二定律写作
-        {: .zh }
+    在 Drude 模型中，考虑电荷为 \(q\)、质量为 \(m\) 的载流子。没有外加电场 \(\vec E\) 时，每个载流子都满足运动方程
+    {: .zh }
 
-        \[
-        m_e\frac{\mathrm{d}v}{\mathrm{d}t}=-\Gamma v
-        \ \Longrightarrow\
-        \frac{\mathrm{d}v}{\mathrm{d}t}+\frac{v}{\tau}=0
-        \ \Longrightarrow\
-        v(t)=a\omega\,e^{-t/\tau}.
-        \]
+    \[
+    \frac{d\vec v}{dt}+\frac1\tau\vec v=\vec 0
+    \]
 
-        La vitesse est tangente à l'anneau, dans le sens de la rotation initiale, et décroît exponentiellement avec la constante de temps \(\tau\).
+    soit :
 
-        速度沿环的切线方向，指向初始旋转方向，并以时间常数 \(\tau\) 指数衰减。
-        {: .zh }
+    即
+    {: .zh }
 
-    2. La densité de courant s'écrit \(\vec{J}=nq\vec{v}\) avec \(q=-e<0\). L'intensité du courant circulant dans l'anneau vaut donc
+    \[
+    \vec v=\vec k e^{-t/\tau}
+    \]
 
-        电流密度为 \(\vec{J}=nq\vec{v}\)，其中 \(q=-e<0\)。因此环中电流的大小为
-        {: .zh }
+    De plus à t = 0, la vitesse initiale des porteurs de charge est :
 
-        \[
-        i(t)=neS\,v(t)=neSa\omega\,e^{-t/\tau}.
-        \]
+    此外，\(t=0\) 时载流子的初速度为
+    {: .zh }
 
-        Son sens est opposé au mouvement des électrons, c'est-à-dire opposé au sens de rotation initial de l'anneau. Le courant décroît exponentiellement et s'annule lorsque les électrons ont été freinés par le réseau.
+    \[
+    \vec v_0=a\omega\vec e_\theta
+    \]
 
-        其方向与电子运动方向相反，即与环的初始旋转方向相反。电流指数衰减，当电子被晶格制动后趋于零。
-        {: .zh }
+    Donc :
 
-    3. La charge totale ayant traversé une section de l'anneau est
+    因此
+    {: .zh }
 
-        穿过环某一截面的总电荷为
-        {: .zh }
+    \[
+    \vec v=a\omega e^{-t/\tau}\vec e_\theta
+    \]
 
-        \[
-        Q=\int_0^{+\infty}i(t)\,\mathrm{d}t
-        =neSa\omega\int_0^{+\infty}e^{-t/\tau}\,\mathrm{d}t
-        =neSa\omega\,\tau.
-        \]
+    soit :
 
-        La conductivité de Drude s'écrit \(\sigma=\dfrac{nq^2\tau}{m}\) ; avec \(q=-e\), elle donne \(ne\tau=\dfrac{\sigma m}{e}\). En reportant :
+    即
+    {: .zh }
 
-        Drude 电导率为 \(\sigma=\dfrac{nq^2\tau}{m}\)；对 \(q=-e\)，它给出 \(ne\tau=\dfrac{\sigma m}{e}\)。代入得
-        {: .zh }
+    \[
+    v(t)=a\omega e^{-t/\tau}
+    \]
 
-        \[
-        Q=\frac{\sigma m}{e}\,Sa\omega.
-        \]
+    <strong>2.</strong> Correction. La densité volumique de courant au sein de l’anneau est :
 
-        Plus généralement, en gardant la charge algébrique \(q\) du porteur (\(q=-e\) pour l'électron), \(\sigma=\dfrac{nq^2\tau}{m}\) donne \(nq\tau=\dfrac{\sigma m}{q}\), d'où
+    环内的体电流密度为
+    {: .zh }
 
-        更一般地，保留载流子的代数值电荷 \(q\)（电子 \(q=-e\)），由 \(\sigma=\dfrac{nq^2\tau}{m}\) 得 \(nq\tau=\dfrac{\sigma m}{q}\)，于是
-        {: .zh }
+    \[
+    \begin{aligned}
+    \vec j&=nqa\omega e^{-t/\tau}\vec e_\theta \\
+    &=j\vec e_\theta
+    \end{aligned}
+    \]
 
-        \[
-        Q=nqSa\omega\tau=\frac{\sigma m}{q}\,Sa\omega
-        \qquad\Longrightarrow\qquad
-        \frac{Q}{aS\omega}=nq\tau=\frac{\sigma m}{q}.
-        \]
+    et le courant i circulant dans l’anneau est égal au flux de j à travers une section S. Comme \(\vec j\) est uniforme sur une section de l’anneau :
 
-        Le rapport \(Q/(aS\omega)\) ne dépend que de \(n\), \(q\), \(\tau\) et \(m\), c'est-à-dire de caractéristiques intrinsèques des porteurs de charge ; il est indépendant de la géométrie de l'anneau et de sa vitesse de rotation. La mesure de \(Q\), \(a\), \(S\), \(\omega\) et \(\sigma\) permet donc de déterminer le rapport \(q/m\) : c'est ainsi que Tolman et Stewart ont confirmé que les porteurs sont des électrons.
+    环中的电流 \(i\) 等于 \(j\) 通过截面 \(S\) 的通量。由于 \(\vec j\) 在环的一个截面上均匀分布，故
+    {: .zh }
 
-        比值 \(Q/(aS\omega)\) 只依赖于 \(n\)、\(q\)、\(\tau\)、\(m\)，即载流子的内禀特性；它与环的几何尺寸和转速无关。因此，测量 \(Q\)、\(a\)、\(S\)、\(\omega\)、\(\sigma\) 即可确定荷质比 \(q/m\)：Tolman 和 Stewart 正是由此确认载流子是电子。
-        {: .zh }
+    \[
+    \begin{aligned}
+    i&=jS \\
+    &=nqaS\omega e^{-t/\tau}
+    \end{aligned}
+    \]
 
-        Application numérique pour le cuivre (en valeur absolue) :
+    <strong>3.</strong> Correction. La charge dQ traversant la surface S pendant dt est dQ = idt donc :
 
-        铜的数值计算（取绝对值）：
-        {: .zh }
+    在 \(dt\) 内通过截面 \(S\) 的电荷量为 \(dQ=i\,dt\)，故
+    {: .zh }
 
-        \[
-        \frac{|Q|}{aS\omega}
-        =\frac{\sigma m_e}{e}
-        =\frac{5{,}9\times10^{7}\times9{,}11\times10^{-31}}{1{,}60\times10^{-19}}
-        \approx3{,}4\times10^{-4}\ \mathrm{C\,s\,m^{-3}}.
-        \]
+    \[
+    \begin{aligned}
+    Q&=\int_0^{+\infty}dQ \\
+    &=\int_0^{+\infty}nqa\omega S e^{-t/\tau}\,dt \\
+    &=nqa\omega S\tau
+    \end{aligned}
+    \]
+
+    De plus dans le modèle de Drude, la conductivité σ de l’anneau est :
+
+    此外，在 Drude 模型中，环的电导率 \(\sigma\) 为
+    {: .zh }
+
+    \[
+    \sigma=\frac{nq^2\tau}m
+    \]
+
+    donc :
+
+    因此
+    {: .zh }
+
+    \[
+    \begin{aligned}
+    Q&=nqa\omega S\frac{m\sigma}{nq^2} \\
+    &=\frac{aS\omega m\sigma}q
+    \end{aligned}
+    \]
+
+    Finalement :
+
+    最终得到
+    {: .zh }
+
+    \[
+    \frac{Q}{\sigma aS\omega}=\frac mq
+    \]
+
+    L’expérience de Tolman et Stewart a permis de vérifier que ce rapport correspondait bien à celui de l’électron.
+
+    Tolman 和 Stewart 的实验证实，这一比值确实与电子的质量电荷比相符。
+    {: .zh }
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 4 核心术语</span>"
 
@@ -696,124 +780,94 @@ Drude 模型的基本参数是碰撞时间 \(\tau\)（或弛豫时间），表�
 
 !!! sol ""
 
-    1. Soit \(P(t)\) la probabilité qu'un électron n'ait subi aucune collision avant l'instant \(t\). Pendant l'intervalle infinitésimal \([t,t+\mathrm{d}t]\), la probabilité conditionnelle de subir une collision (sachant qu'aucune n'a eu lieu avant \(t\)) vaut \(\mathrm{d}t/\tau\). On a donc
+    <strong>1.</strong> Correction. La probabilité P(t + dt) de ne pas subir de collision avant l’instant t + dt correspond à l’événement ”ne pas avoir subi de collision avant t et ne pas en subir entre t et t + dt” donc :
 
-        设 \(P(t)\) 为电子在 \(t\) 之前未发生任何碰撞的概率。在无穷小区间 \([t,t+\mathrm{d}t]\) 内，发生碰撞的条件概率（已知 \(t\) 之前未发生碰撞）为 \(\mathrm{d}t/\tau\)。因此
-        {: .zh }
+    在 \(t+dt\) 前未发生碰撞的概率 \(P(t+dt)\)，对应于“在 \(t\) 前未发生碰撞，且在 \(t\) 与 \(t+dt\) 之间也未发生碰撞”这一事件，故
+    {: .zh }
 
-        \[
-        P(t+\mathrm{d}t)=P(t)\left(1-\frac{\mathrm{d}t}{\tau}\right).
-        \]
+    \[
+    \begin{aligned}
+    P(t+dt)&=P(t)\left(1-\frac{dt}\tau\right) \\
+    P(t+dt)-P(t)&=-P(t)\frac{dt}\tau \\
+    \frac{dP}{dt}dt&=-P(t)\frac{dt}\tau \\
+    \frac{dP}{dt}+\frac1\tau P(t)&=0
+    \end{aligned}
+    \]
 
-        En développant au premier ordre, on obtient l'équation différentielle
+    Donc :
 
-        展开到一阶，得到微分方程
-        {: .zh }
+    因此
+    {: .zh }
 
-        \[
-        \frac{\mathrm{d}P}{\mathrm{d}t}=-\frac{P(t)}{\tau}.
-        \]
+    \[
+    P(t)=P(0)e^{-t/\tau}
+    \]
 
-        Avec la condition initiale \(P(0)=1\) (aucune collision à l'instant initial), la solution est
+    Comme l’électron a subi une collision à t = 0, P(0) = 1. Finalement :
 
-        结合初始条件 \(P(0)=1\)（初始时刻尚未碰撞），解为
-        {: .zh }
+    电子在 \(t=0\) 时刚经历一次碰撞，故 \(P(0)=1\)。最终得到
+    {: .zh }
 
-        \[
-        P(t)=e^{-t/\tau}.
-        \]
+    \[
+    P(t)=e^{-t/\tau}
+    \]
 
-    2. Pour que la prochaine collision ait lieu entre \(t\) et \(t+\mathrm{d}t\), l'électron doit (i) ne pas collisionner jusqu'à l'instant \(t\), puis (ii) collisionner pendant \(\mathrm{d}t\). Ces deux événements sont indépendants, donc
+    <strong>2.</strong> Correction. Cette probabilité correspond à l’événement ”ne pas avoir subi de collision avant t et en subir une entre t et t + dt”, donc :
 
-        要使下一次碰撞发生在 \(t\) 与 \(t+\mathrm{d}t\) 之间，电子必须 (i) 直到 \(t\) 都未碰撞，然后 (ii) 在 \(\mathrm{d}t\) 内碰撞。这两个事件相互独立，因此
-        {: .zh }
+    这一概率对应于“在 \(t\) 前未发生碰撞，且在 \(t\) 与 \(t+dt\) 之间发生一次碰撞”这一事件，故
+    {: .zh }
 
-        \[
-        \mathrm{d}p(t)=P(t)\,\frac{\mathrm{d}t}{\tau}
-        =\frac{1}{\tau}\,e^{-t/\tau}\,\mathrm{d}t.
-        \]
+    \[
+    \begin{aligned}
+    dp&=P(t)\frac{dt}\tau \\
+    &=\frac{e^{-t/\tau}}\tau dt
+    \end{aligned}
+    \]
 
-        \(\mathrm{d}p(t)\) est la probabilité (différentielle) que la première collision ait lieu entre \(t\) et \(t+\mathrm{d}t\).
+    <strong>3.</strong> Correction. La durée moyenne entre deux collisions est :
 
-        \(\mathrm{d}p(t)\) 即首次碰撞发生在 \(t\) 与 \(t+\mathrm{d}t\) 之间的（微分）概率。
-        {: .zh }
+    两次碰撞之间的平均时间为
+    {: .zh }
 
-    3. La durée moyenne entre deux collisions est l'espérance mathématique de \(t\) :
+    \[
+    \begin{aligned}
+    \int_0^{+\infty}t\,dp&=\int_0^{+\infty}\frac t\tau e^{-t/\tau}dt \\
+    &=\frac1\tau\frac1{1/\tau^2} \\
+    &=\tau
+    \end{aligned}
+    \]
 
-        两次碰撞之间的平均时长是 \(t\) 的数学期望：
-        {: .zh }
+    <strong>4.</strong> Correction. La quantité de mouvement moyenne d’un électron à l’instant t + dt est :
 
-        \[
-        \langle t\rangle=\int_0^{+\infty}t\,\mathrm{d}p(t)
-        =\frac{1}{\tau}\int_0^{+\infty}t\,e^{-t/\tau}\,\mathrm{d}t.
-        \]
+    电子在 \(t+dt\) 时刻的平均动量为
+    {: .zh }
 
-        Avec la formule donnée (\(n=1\), \(a=1/\tau\)) :
+    \[
+    \vec p^*(t+dt)=\frac{dt}\tau m\vec v^*+\left(1-\frac{dt}\tau\right)\left(\vec p^*(t)-e\vec E dt\right)
+    \]
 
-        利用给定公式（\(n=1\)，\(a=1/\tau\)）：
-        {: .zh }
+    \(\vec v^*=\vec0\), donc :
 
-        \[
-        \langle t\rangle
-        =\frac{1}{\tau}\cdot\frac{1!}{(1/\tau)^2}
-        =\tau.
-        \]
+    由于 \(\vec v^*=\vec 0\)，故
+    {: .zh }
 
-        On retrouve bien que \(\tau\) est la durée moyenne entre deux collisions.
+    \[
+    \vec p^*(t+dt)=\vec p^*(t)-e\vec E dt+\frac{dt}\tau\vec p^*(t)-\frac e\tau\vec E(dt)^2
+    \]
 
-        由此确实得到 \(\tau\) 为两次碰撞之间的平均时长。
-        {: .zh }
+    En négligeant l’ordre deux en dt et en divisant par dt on obtient :
 
-    4. Effectuons un bilan de quantité de mouvement pour l'ensemble des \(N_0\) électrons entre \(t\) et \(t+\mathrm{d}t\). Chaque électron subit la force extérieure \(\vec{F}(t)\), ce qui augmente la quantité de mouvement totale de \(N_0\vec{F}(t)\,\mathrm{d}t\). Pendant le même intervalle, une fraction \(\mathrm{d}t/\tau\) des électrons subit une collision : après le choc, leur vitesse a une direction aléatoire, si bien que leur contribution à la quantité de mouvement moyenne dirigée s'annule. La quantité de mouvement totale perdue par collisions est donc \(\vec{p}_{tot}(t)\,\dfrac{\mathrm{d}t}{\tau}\). On obtient ainsi
+    忽略 \(dt\) 的二阶项并除以 \(dt\)，得
+    {: .zh }
 
-        对全部 \(N_0\) 个电子在 \(t\) 与 \(t+\mathrm{d}t\) 之间作动量守恒分析。每个电子受外力 \(\vec{F}(t)\)，使总动量增加 \(N_0\vec{F}(t)\,\mathrm{d}t\)。同一时间间隔内，比例为 \(\mathrm{d}t/\tau\) 的电子发生碰撞：碰撞后速度方向随机，它们对平均定向动量的贡献为零。因此碰撞造成的总动量损失为 \(\vec{p}_{tot}(t)\,\dfrac{\mathrm{d}t}{\tau}\)。于是
-        {: .zh }
+    \[
+    \frac{d\vec p^*}{dt}=-e\vec E-\frac1\tau\vec p^*
+    \]
 
-        \[
-        \vec{p}_{tot}(t+\mathrm{d}t)
-        =\vec{p}_{tot}(t)+N_0\vec{F}(t)\,\mathrm{d}t
-        -\vec{p}_{tot}(t)\,\frac{\mathrm{d}t}{\tau}.
-        \]
+    On retrouve bien la force de frottement introduite par Drude dans son modèle.
 
-        En divisant par \(\mathrm{d}t\) et en passant à la limite :
-
-        除以 \(\mathrm{d}t\) 并取极限：
-        {: .zh }
-
-        \[
-        \frac{\mathrm{d}\vec{p}_{tot}}{\mathrm{d}t}
-        =N_0\vec{F}(t)-\frac{\vec{p}_{tot}(t)}{\tau}.
-        \]
-
-        En divisant par \(N_0\) et en utilisant \(\vec{p}^{\,*}=\vec{p}_{tot}/N_0\) :
-
-        除以 \(N_0\)，并利用 \(\vec{p}^{\,*}=\vec{p}_{tot}/N_0\)：
-        {: .zh }
-
-        \[
-        \frac{\mathrm{d}\vec{p}^{\,*}}{\mathrm{d}t}
-        =\vec{F}(t)-\frac{\vec{p}^{\,*}}{\tau}
-        \qquad\Longleftrightarrow\qquad
-        \frac{\mathrm{d}\vec{v}^{\,*}}{\mathrm{d}t}
-        +\frac{\vec{v}^{\,*}}{\tau}
-        =\frac{\vec{F}(t)}{m}.
-        \]
-
-        C'est l'équation de Drude : le terme de frottement phénoménologique \(-\vec{p}^{\,*}/\tau\) est ici justifié par un raisonnement probabiliste. Pour une force électrique \(\vec{F}=q\vec{E}\), on retrouve
-
-        这就是 Drude 方程：现象学摩擦力项 \(-\vec{p}^{\,*}/\tau\) 在此由概率论证得到。对电场力 \(\vec{F}=q\vec{E}\)，得到
-        {: .zh }
-
-        \[
-        \frac{\mathrm{d}\vec{v}^{\,*}}{\mathrm{d}t}
-        +\frac{\vec{v}^{\,*}}{\tau}
-        =\frac{q}{m}\vec{E}(t).
-        \]
-
-        En régime permanent (\(\vec{F}\) constant, \(\mathrm{d}\vec{v}^{\,*}/\mathrm{d}t=\vec{0}\)), on obtient \(\vec{v}^{\,*}=\dfrac{\tau}{m}\vec{F}\), soit pour une force électrique \(\vec{v}^{\,*}=\dfrac{q\tau}{m}\vec{E}\). La densité de courant vaut alors \(\vec{J}=nq\vec{v}^{\,*}=\dfrac{nq^2\tau}{m}\vec{E}=\sigma\vec{E}\) : la loi d'Ohm microscopique est bien contenue dans ce modèle probabiliste.
-
-        在稳态（\(\vec{F}\) 为常量，\(\mathrm{d}\vec{v}^{\,*}/\mathrm{d}t=\vec{0}\)）下，得到 \(\vec{v}^{\,*}=\dfrac{\tau}{m}\vec{F}\)；对电场力则有 \(\vec{v}^{\,*}=\dfrac{q\tau}{m}\vec{E}\)。此时电流密度为 \(\vec{J}=nq\vec{v}^{\,*}=\dfrac{nq^2\tau}{m}\vec{E}=\sigma\vec{E}\)：微观欧姆定律正包含在这一概率模型中。
-        {: .zh }
+    这就得到了 Drude 在模型中引入的摩擦力。
+    {: .zh }
 
 !!! warning "Vocabulaire clé &nbsp;&nbsp; 重点词汇<br><span class='zh-title'>练习 5 核心术语</span>"
 
