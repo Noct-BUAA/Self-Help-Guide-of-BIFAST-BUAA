@@ -5,11 +5,6 @@ comments: true
 
 # 第一章 逻辑与集合
 
-!!! info "📄 课件下载"
-    点击下方链接下载本课程讲义 PDF 原件：
-    
-    <a href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/01-logic-sets.pdf">📥 下载讲义 PDF（1.0 MB）</a>
-
 !!! abstract "学习目标"
 
     **逻辑部分：**

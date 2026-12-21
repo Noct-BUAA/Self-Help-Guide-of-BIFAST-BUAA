@@ -10,60 +10,17 @@ title: 数理基础法语（1）
 
 课程内容涵盖数字与运算、字母表与拼读、分数幂与根、数集、集合关系、直线与角、多边形与圆七大模块，兼顾法语数学词汇积累与数学基础知识回顾。
 
-## 课程讲义
+## 课程内容
 
-<div class="card-grid card-grid--three">
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-01-chiffres.pdf" target="_blank">
-  <span class="card-num">01</span>
-  <h3>数字与运算</h3>
-  <p>Les chiffres · 法语数字读写、四则运算表达</p>
-  <span class="card-arrow">下载 PDF（4.0 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-02-alphabet.pdf" target="_blank">
-  <span class="card-num">02</span>
-  <h3>字母表与拼读</h3>
-  <p>L'alphabet · 法语字母发音、数学符号读法</p>
-  <span class="card-arrow">下载 PDF（1.2 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-03-fractions-puissances-racines.pdf" target="_blank">
-  <span class="card-num">03</span>
-  <h3>分数、幂与根</h3>
-  <p>Fractions, puissances et racines · 运算规则与化简技巧</p>
-  <span class="card-arrow">下载 PDF（1.9 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-04-ensembles-nombres.pdf" target="_blank">
-  <span class="card-num">04</span>
-  <h3>数集</h3>
-  <p>Les ensembles de nombres · ℕ、ℤ、ℚ、ℝ 的定义与符号</p>
-  <span class="card-arrow">下载 PDF（6.6 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-05-relations-ensembles.pdf" target="_blank">
-  <span class="card-num">05</span>
-  <h3>集合间的关系</h3>
-  <p>Relations entre les ensembles · 子集、交并补的法语表达</p>
-  <span class="card-arrow">下载 PDF（12.6 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-06-droites-angles.pdf" target="_blank">
-  <span class="card-num">06</span>
-  <h3>直线与角</h3>
-  <p>Droites et Angles · 平行垂线、角度度量与分类</p>
-  <span class="card-arrow">下载 PDF（7.9 MB）↓</span>
-</a>
-
-<a class="card" href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/lecon-07-polygones-cercles.pdf" target="_blank">
-  <span class="card-num">07</span>
-  <h3>多边形与圆</h3>
-  <p>Polygones et cercles · 三角形四边形分类、圆的性质</p>
-  <span class="card-arrow">下载 PDF（3.5 MB）↓</span>
-</a>
-
-</div>
+| 主题 | 法语 | 学习要点 |
+| --- | --- | --- |
+| 数字与运算 | Les chiffres | 法语数字读写、四则运算表达 |
+| 字母表与拼读 | L'alphabet | 法语字母发音、数学符号读法 |
+| 分数、幂与根 | Fractions, puissances et racines | 运算规则与化简技巧 |
+| 数集 | Les ensembles de nombres | ℕ、ℤ、ℚ、ℝ 的定义与符号 |
+| 集合间的关系 | Relations entre les ensembles | 子集、交并补的法语表达 |
+| 直线与角 | Droites et Angles | 平行垂线、角度度量与分类 |
+| 多边形与圆 | Polygones et cercles | 三角形四边形分类、圆的性质 |
 
 ## 备考建议
 

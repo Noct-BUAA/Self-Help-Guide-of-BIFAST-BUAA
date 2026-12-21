@@ -5,11 +5,6 @@ comments: true
 
 # 第四章 数学归纳法与数列
 
-!!! info "📄 课件下载"
-    点击下方链接下载本课程讲义 PDF 原件：
-    
-    <a href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/04-induction-sequences.pdf">📥 下载讲义 PDF（1.1 MB）</a>
-
 !!! abstract "学习目标"
 
     **数学归纳法部分：**

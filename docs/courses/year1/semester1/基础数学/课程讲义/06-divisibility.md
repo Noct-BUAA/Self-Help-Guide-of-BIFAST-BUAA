@@ -5,11 +5,6 @@ comments: true
 
 # 第六章 整除关系
 
-!!! info "📄 课件下载"
-    点击下方链接下载本课程讲义 PDF 原件：
-    
-    <a href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/06-divisibility.pdf">📥 下载讲义 PDF（0.8 MB）</a>
-
 !!! abstract "学习目标"
 
     - 整除的定义与性质。

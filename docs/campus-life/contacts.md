@@ -118,5 +118,3 @@ description: 校园常用电话、紧急电话、咨询反馈方式与校园地�
 ---
 
 *资料与照片来源：《校园服务手册》（第一版），杭州北航国际创新研究院（学院），2026 年 6 月。*
-
-原版 PDF：[《校园服务手册》（第一版）](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA/blob/assets/%E6%A0%A1%E5%9B%AD%E6%9C%8D%E5%8A%A1%E6%89%8B%E5%86%8C-V1.pdf)

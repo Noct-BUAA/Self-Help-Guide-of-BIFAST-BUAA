@@ -5,11 +5,6 @@ comments: true
 
 # 第三章 三角函数与复数
 
-!!! info "📄 课件下载"
-    点击下方链接下载本课程讲义 PDF 原件：
-    
-    <a href="https://cdn.jsdelivr.net/gh/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA@assets/03-trig-complex.pdf">📥 下载讲义 PDF（1.7 MB）</a>
-
 !!! abstract "学习目标"
 
     **三角函数与反三角函数部分：**
