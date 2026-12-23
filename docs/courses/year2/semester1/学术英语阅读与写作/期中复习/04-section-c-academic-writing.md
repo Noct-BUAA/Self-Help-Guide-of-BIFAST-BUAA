@@ -15,8 +15,6 @@ comments: true
 
     每段先列英文原文，其下缩进、带深蓝竖条的小字号段落为中文翻译。引用格式示例中的文献条目保留英文原样。
 
-    打印版 PDF：[下载《学术英语阅读与写作 · Unit 1 期中复习讲义》PDF](../../../../../assets/files/学术英语阅读与写作_Unit1_期中复习讲义.pdf)
-
 ## 1. Writing Skills: Avoiding Plagiarism　写作技能：避免抄袭
 
 Plagiarism is the act of using someone else's work, words, or ideas and presenting them as one's own without giving appropriate credit to the original source. It can occur in various forms, such as copying text, failing to cite sources, or even rephrasing someone else's work without attribution. In academic and professional settings, plagiarism undermines integrity and can lead to serious consequences, such as loss of credibility, academic penalties, or legal issues. To avoid plagiarism, it's crucial to master citation skills to cite sources properly.

@@ -33,6 +33,29 @@ jobs:
           test -s site/courses/year1/index.html
           test -s site/courses/year2/index.html
           test -s site/search/search_index.json
+      - name: Check for PDF files and direct links
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import unquote, urlsplit
+
+          class Links(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  for key, value in attrs:
+                      if key in ('href', 'src', 'data') and value:
+                          if unquote(urlsplit(value).path).lower().endswith('.pdf'):
+                              raise SystemExit(f'PDF link in {path}')
+
+          for path in Path('site').rglob('*'):
+              if not path.is_file():
+                  continue
+              with path.open('rb') as stream:
+                  if path.suffix.lower() == '.pdf' or stream.read(5) == b'%PDF-':
+                      raise SystemExit(f'PDF file: {path}')
+              if path.suffix == '.html':
+                  Links().feed(path.read_text(encoding='utf-8'))
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site

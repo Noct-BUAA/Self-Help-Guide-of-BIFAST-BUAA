@@ -496,7 +496,3 @@ b. Selon vous, quelle technologie jouera le rôle le plus important dans l'écon
 | viser (v.) | 以……为目标 |
 | à grande échelle (loc. adv.) | 大规模地 |
 | s'appuyer sur (v.) | 依靠；以……为基础 |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 5 课 中国与低空经济》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第5课_中国与低空经济.pdf)

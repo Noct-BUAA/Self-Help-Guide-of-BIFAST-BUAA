@@ -377,7 +377,3 @@ Les drones vont-ils remplacer complètement les méthodes traditionnelles ? Pour
 | se limiter à (v.) | 局限于 |
 | se cantonner à (v.) | 蛰居；局限于 |
 | optimiser (v.) | 优化 |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 6 课 服务日常生活的无人机》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第6课_服务日常生活的无人机.pdf)

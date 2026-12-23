@@ -24,7 +24,6 @@ title: 学术英语阅读与写作
     - [Part 2 Reading 1 对照翻译](期中复习/02-reading1-sustainable-ai.md)
     - [Part 3 Reading 2 对照翻译](期中复习/03-reading2-ai-writing.md)
     - [Part 4 Section C 学术写作](期中复习/04-section-c-academic-writing.md)
-    - [打印版 PDF](../../../../assets/files/学术英语阅读与写作_Unit1_期中复习讲义.pdf)
 
 !!! warning "期中考试"
 

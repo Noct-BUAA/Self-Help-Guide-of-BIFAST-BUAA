@@ -36,7 +36,7 @@
 
 <a class="card" href="学术英语阅读与写作/">
   <h3>学术英语阅读与写作</h3>
-  <p>Academic Reading and Writing · 围绕人工智能主题训练学术阅读、术语辨析与学术写作。收录 Lecture 0–7 课件讲义、Unit 1 词汇填空、两篇课文逐段对照翻译、Section C 学术写作与打印版 PDF。</p>
+  <p>Academic Reading and Writing · 围绕人工智能主题训练学术阅读、术语辨析与学术写作。收录 Lecture 0–7 课件讲义、Unit 1 词汇填空、两篇课文逐段对照翻译、Section C 学术写作。</p>
   <span class="card-arrow">浏览课程 &rarr;</span>
 </a>
 

@@ -15,8 +15,6 @@ comments: true
 
     每段先列英文原文（段首方括号为对照编号），其下缩进、带深蓝竖条的小字号段落为中文翻译。原文中的文内引用编号（如 [17]）与脚注上标保留原样。
 
-    打印版 PDF：[下载《学术英语阅读与写作 · Unit 1 期中复习讲义》PDF](../../../../../assets/files/学术英语阅读与写作_Unit1_期中复习讲义.pdf)
-
 ## Abstract　摘要
 
 <span class="text-blue">[1]</span> While there is a growing effort towards AI for Sustainability (e.g., towards the sustainable development goals) it is time to move beyond that and to address the sustainability of developing and using AI systems. In this paper I propose a definition of Sustainable AI; Sustainable AI is a movement to foster change in the entire lifecycle of AI products (i.e., idea generation, training, re-tuning, implementation, governance) towards greater ecological integrity and social justice. As such, Sustainable AI is focused on more than AI applications; rather, it addresses the whole sociotechnical system of AI. I have suggested here that Sustainable AI is not about how to sustain the development of AI per say but it is about how to develop AI that is compatible with sustaining environmental resources for current and future generations; economic models for societies; and societal values that are fundamental to a given society. I have articulated that the phrase Sustainable AI be understood as having two branches; AI for sustainability and sustainability of AI (e.g., reduction of carbon emissions and computing power). I propose that Sustainable AI take sustainable development at the core of its definition with three accompanying tensions between AI innovation and equitable resource distribution; inter and intra-generational justice; and, between environment, society, and economy. This paper is not meant to engage with each of the three pillars of sustainability (i.e., social, economic, environment), and as such the pillars of sustainable AI. Rather, this paper is meant to inspire the reader, the policy maker, the AI ethicist, the AI developer to connect with the environment—to remember that there are environmental costs to AI. Further, to direct funding towards sustainable methods of AI.
@@ -197,7 +195,7 @@ Klein [11] 等知名作者论述了气候变化的危险，以及消费者和行
 3. 论文另外两项建议是：“academic researchers need equitable access to computation resources” 与 “researchers should prioritize computationally efficient hardware and algorithms”。（Strubell, Ganesh, and McCallum, 2019: 6）
 4. <https://ec.europa.eu/info/strategy/priorities-2019-2024/european-green-deal-en>（2021-01-28 访问）
 5. <https://www.whitehouse.gov/briefing-room/statements-releases/2021/01/20/paris-climate-agreement/>（2021-01-28 访问）
-6. <https://ec.europa.eu/info/sites/info/files/commission-white-paper-artificial-intelligence-feb2020_en.pdf>；另见 “On Artificial Intelligence—A European approach to excellence and trust”（2021-01-28 访问）
+6. European Commission, “On Artificial Intelligence—A European approach to excellence and trust”（2021-01-28 访问）
 
 !!! note "教材说明"
 

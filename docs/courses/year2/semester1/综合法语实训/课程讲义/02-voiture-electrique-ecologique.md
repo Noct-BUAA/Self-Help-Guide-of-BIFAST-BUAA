@@ -472,7 +472,3 @@ Ses conséquences sont déjà visibles : fonte des glaces, montée des eaux, can
 | permettre de + inf. | 允许…… |
 | éviter de + inf. | 避免…… |
 | malgré tout | 尽管如此 |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 2 课 电动汽车真的更环保吗》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第2课_电动汽车真的更环保吗.pdf)

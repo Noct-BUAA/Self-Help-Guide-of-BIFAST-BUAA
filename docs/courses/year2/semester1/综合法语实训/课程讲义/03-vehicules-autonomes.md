@@ -486,7 +486,3 @@ g. <u>La distraction</u> est l'une des principales causes d'accidents chez les c
 | en une fraction de seconde | 不到一秒钟 |
 | en fonction de | 根据…… |
 | être au cœur de | 处于……的核心 |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 3 课 自动驾驶汽车》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第3课_自动驾驶汽车.pdf)

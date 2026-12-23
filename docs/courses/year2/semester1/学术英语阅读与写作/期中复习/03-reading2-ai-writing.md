@@ -15,8 +15,6 @@ comments: true
 
     每段先列英文原文（段首方括号为对照编号），其下缩进、带深蓝竖条的小字号段落为中文翻译。原书 Table 1–5 与 Figure 1–2 以图片形式保留，图注译为中文。
 
-    打印版 PDF：[下载《学术英语阅读与写作 · Unit 1 期中复习讲义》PDF](../../../../../assets/files/学术英语阅读与写作_Unit1_期中复习讲义.pdf)
-
 ## Abstract　摘要
 
 <span class="text-blue">[1]</span> There has been considerable intrigue surrounding the use of Large Language Model powered AI chatbots such as ChatGPT in research, educational contexts, and beyond. However, most studies have explored such tools' general capabilities and applications for language teaching purposes. The current study advances this discussion to examine issues pertaining to human judgements, accuracy, and research ethics. Specifically, we investigate: (1) the extent to which linguists/reviewers from top journals can distinguish AI-from human-generated writing, (2) what the basis of reviewers' decisions are, and (3) the extent to which editors of top Applied Linguistics journals believe AI tools are ethical for research purposes. In the study, reviewers (N=72) completed a judgement task involving AI-and human-generated research abstracts, and several reviewers participated in follow-up interviews to explain their rationales. Similarly, editors (N=27) completed a survey and interviews to discuss their beliefs. Findings suggest that despite employing multiple rationales to judge texts, reviewers were largely unsuccessful in identifying AI versus human writing, with an overall positive identification rate of only 38.9%. Additionally, many editors believed there are ethical uses of AI tools for facilitating research processes, yet some disagreed. Future research directions are discussed involving AI tools and academic publishing.

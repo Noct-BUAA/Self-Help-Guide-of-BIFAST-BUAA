@@ -510,7 +510,3 @@ b. Imaginez : quelles seraient les autres façons de se déplacer dans le futur 
 | à l'intérieur de | 在……内部 |
 | avec le temps | 随着时间的推移 |
 | d'après + nom | 根据…… |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 4 课 自动驾驶汽车，该害怕吗》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第4课_自动驾驶汽车该害怕吗.pdf)

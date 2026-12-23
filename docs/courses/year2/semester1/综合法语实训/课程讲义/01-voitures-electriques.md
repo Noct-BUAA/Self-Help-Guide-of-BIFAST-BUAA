@@ -445,7 +445,3 @@ En cas d'urgence, il peut même flotter sur l'eau pendant quelques minutes.
 | combler un retard (loc.v.) | 弥补落后 |
 | transformer A en B | 将 A 转变成 B |
 | allier A et B | 结合 A 和 B |
-
-## 打印版 PDF
-
-[下载《综合法语实训 · 第 1 课 电动汽车》中法对照讲义 PDF](../../../../../assets/files/综合法语实训_第1课_电动汽车.pdf)
