@@ -3299,3 +3299,52 @@ body.party-fill-open {
     align-items: flex-start;
   }
 }
+
+/* 数学考试与分科章节导航 */
+.md-typeset .exam-hub {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .85rem;
+  margin: 1.3rem 0;
+}
+.exam-panel {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .55rem;
+  padding: .8rem 1rem .35rem;
+  background: linear-gradient(150deg, rgba(61, 125, 227, .07), transparent 65%);
+}
+.exam-panel > strong {
+  display: block;
+  border-inline-start: .18rem solid var(--md-typeset-a-color);
+  padding-inline-start: .5rem;
+  line-height: 1.2;
+  font-size: .9rem;
+}
+.exam-meta {
+  color: var(--md-default-fg-color--light);
+  font-size: .69rem;
+  margin: .4rem 0 .65rem;
+}
+.md-typeset .exam-panel > a {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  padding: .45rem 0;
+  font-size: .76rem;
+  scroll-margin-top: 6rem;
+}
+.exam-panel > a::after {
+  content: "›";
+  margin-left: auto;
+  font-size: 1rem;
+  line-height: 1;
+}
+.exam-panel > a small {
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+.exam-panel > a:target,
+.exam-panel > a:hover {
+  background: rgba(61, 125, 227, .08);
+}
