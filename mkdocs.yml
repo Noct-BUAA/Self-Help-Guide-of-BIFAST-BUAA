@@ -146,6 +146,8 @@ nav:
       - 学年概览: courses/year2/index.md
       - 大二上学期:
         - 学期概览: courses/year2/semester1/index.md
+        - 数学期末考试通知: courses/year2/semester1/期末考试.md
+        - 期末背诵清单（实分析与工程数学）: courses/year2/semester1/期末背诵清单.md
         - 期中考试信息与复习建议: courses/year2/semester1/期中考试.md
         - 实分析:
           - 课程总览: courses/year2/semester1/实分析/index.md
