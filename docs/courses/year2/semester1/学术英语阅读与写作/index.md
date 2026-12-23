@@ -6,7 +6,7 @@ title: 学术英语阅读与写作
 
 ## 课程简介
 
-学术英语阅读与写作（Academic Reading and Writing）是北航中法未来科技学院大二上学期的英语课程，以英语授课，围绕人工智能（Artificial Intelligence）主题训练学术阅读、术语辨析与学术写作能力。课程不只讨论“AI 好不好”，而是要求用学术英语分析 AI 治理、可持续性、研究伦理与学术发表问题，并通过 Lecture 0–7 训练研究问题、文献查找、数据分析与结果解释。
+学术英语阅读与写作（Academic Reading and Writing）是北航中法未来科技学院大二上学期的英语课程，以英语授课，围绕人工智能（Artificial Intelligence）主题训练学术阅读、术语辨析与学术写作能力。课程不只讨论“AI 好不好”，而是要求用学术英语分析 AI 治理、可持续性、研究伦理与学术发表问题，并通过 Lecture 0–7 训练研究问题、文献查找、数据分析与结果解释。后半学期 Lecture 8–12 继续训练模型验证、主张与证据、hedging、Method 与 Discussion 写作，并结合 QLoRA、Centaur、Brain Alignment、Parallel Control 四篇论文做精读与写作分析。
 
 课程由四个板块组成：
 
@@ -28,6 +28,14 @@ title: 学术英语阅读与写作
 !!! warning "期中考试"
 
     2026 年 11 月 16 日所在周。复习重点是教材 Unit 1 的课文理解、词汇填空、引用规范与 250 词议论文结构。
+
+!!! tip "期末复习讲义"
+
+    期末复习资料包含 Lecture 8–12 课程讲义、整学期词汇（Unit 1 + Unit 3）与四篇论文精读：
+
+    - [期末复习讲义总览](期末复习讲义.md)
+    - [整学期词汇（Unit 1 + Unit 3）](期末复习/00-vocabulary.md)
+    - [QLoRA 论文精读](期末复习/01-qlora.md) · [Human Cognition 论文精读](期末复习/02-human-cognition.md) · [Brain Alignment 论文精读](期末复习/03-brain-alignment.md) · [Parallel Control 论文精读](期末复习/04-parallel-control.md)
 
 ## 课程讲义（中英对照）
 
@@ -79,6 +87,78 @@ title: 学术英语阅读与写作
     <div class="card-num">LECTURE 7</div>
     <h3>分类</h3>
     <p>k-NN、偏差—方差权衡、混淆矩阵与批判性解释</p>
+  </a>
+
+  <a class="card" href="课程讲义/08-model-validation">
+    <div class="card-num">LECTURE 8</div>
+    <h3>模型验证</h3>
+    <p>train-test split、三类数据划分、交叉验证、过拟合与欠拟合的诊断和解决</p>
+  </a>
+
+  <a class="card" href="课程讲义/09-claims-and-evidence">
+    <div class="card-num">LECTURE 9</div>
+    <h3>主张与证据</h3>
+    <p>claim 与 fact、hedging devices、表格与图表描述、Results/Discussion 模板</p>
+  </a>
+
+  <a class="card" href="课程讲义/10-method">
+    <div class="card-num">LECTURE 10</div>
+    <h3>Method</h3>
+    <p>顶刊 Method 对比、公式写作四步法、时态语态与理由句式</p>
+  </a>
+
+  <a class="card" href="课程讲义/11-discussion">
+    <div class="card-num">LECTURE 11</div>
+    <h3>Writing the Discussion</h3>
+    <p>支持/反驳文献匹配、Centaur 讨论结构、让步与局限</p>
+  </a>
+
+  <a class="card" href="课程讲义/12-discussion-alignment">
+    <div class="card-num">LECTURE 12</div>
+    <h3>Discussion II (Alignment)</h3>
+    <p>Gao et al. 工作坊、null result、冲突调和、修辞 Moves 与弱稿改写</p>
+  </a>
+
+</div>
+
+## 期末复习
+
+<div class="card-grid card-grid--three">
+
+  <a class="card" href="期末复习讲义">
+    <div class="card-num">FINAL</div>
+    <h3>期末复习讲义总览</h3>
+    <p>整学期词汇、Lecture 8–12、四篇论文、复习路线与跨文献对照表</p>
+  </a>
+
+  <a class="card" href="期末复习/00-vocabulary">
+    <div class="card-num">VOCABULARY</div>
+    <h3>整学期词汇（Unit 1 + Unit 3）</h3>
+    <p>19 张词汇课件逐页整理：Unit 1 去重补缺，Unit 3 Fog Computing 词表与自测</p>
+  </a>
+
+  <a class="card" href="期末复习/01-qlora">
+    <div class="card-num">PAPER 1</div>
+    <h3>QLoRA 论文精读</h3>
+    <p>NF4、Double Quantization、Paged Optimizers 与 Guanaco 的效果证据</p>
+  </a>
+
+  <a class="card" href="期末复习/02-human-cognition">
+    <div class="card-num">PAPER 2</div>
+    <h3>Human Cognition 论文精读</h3>
+    <p>Centaur：Psych-101、OOD 泛化、神经对齐与模型引导的科学发现</p>
+  </a>
+
+  <a class="card" href="期末复习/03-brain-alignment">
+    <div class="card-num">PAPER 3</div>
+    <h3>Brain Alignment 论文精读</h3>
+    <p>Gao et al.：scaling 与 instruction tuning 谁更能对齐人类眼动和 fMRI</p>
+  </a>
+
+  <a class="card" href="期末复习/04-parallel-control">
+    <div class="card-num">PAPER 4</div>
+    <h3>Parallel Control 论文精读</h3>
+    <p>Wang (2010)：ACP、ATS、PtMS 五组件、Jinan/Taicang 案例与论证方式</p>
   </a>
 
 </div>

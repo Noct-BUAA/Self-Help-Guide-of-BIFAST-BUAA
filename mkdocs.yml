@@ -233,12 +233,24 @@ nav:
             - Lecture 5 回归: courses/year2/semester1/学术英语阅读与写作/课程讲义/05-regression.md
             - Lecture 6 查找与使用文献: courses/year2/semester1/学术英语阅读与写作/课程讲义/06-finding-and-using-sources.md
             - Lecture 7 分类: courses/year2/semester1/学术英语阅读与写作/课程讲义/07-classification.md
+            - Lecture 8 模型验证: courses/year2/semester1/学术英语阅读与写作/课程讲义/08-model-validation.md
+            - Lecture 9 主张与证据: courses/year2/semester1/学术英语阅读与写作/课程讲义/09-claims-and-evidence.md
+            - Lecture 10 Method: courses/year2/semester1/学术英语阅读与写作/课程讲义/10-method.md
+            - Lecture 11 Writing the Discussion: courses/year2/semester1/学术英语阅读与写作/课程讲义/11-discussion.md
+            - Lecture 12 Discussion II (Alignment): courses/year2/semester1/学术英语阅读与写作/课程讲义/12-discussion-alignment.md
           - Unit 1 期中复习讲义: courses/year2/semester1/学术英语阅读与写作/期中复习讲义.md
           - 期中复习:
             - Part 1 词汇填空与释义: courses/year2/semester1/学术英语阅读与写作/期中复习/01-vocabulary-cloze.md
             - Part 2 Reading 1 对照翻译: courses/year2/semester1/学术英语阅读与写作/期中复习/02-reading1-sustainable-ai.md
             - Part 3 Reading 2 对照翻译: courses/year2/semester1/学术英语阅读与写作/期中复习/03-reading2-ai-writing.md
             - Part 4 Section C 学术写作: courses/year2/semester1/学术英语阅读与写作/期中复习/04-section-c-academic-writing.md
+          - 期末复习:
+            - 期末复习总览: courses/year2/semester1/学术英语阅读与写作/期末复习讲义.md
+            - 整学期词汇（Unit 1 + Unit 3）: courses/year2/semester1/学术英语阅读与写作/期末复习/00-vocabulary.md
+            - QLoRA 论文精读: courses/year2/semester1/学术英语阅读与写作/期末复习/01-qlora.md
+            - Human Cognition 论文精读: courses/year2/semester1/学术英语阅读与写作/期末复习/02-human-cognition.md
+            - Brain Alignment 论文精读: courses/year2/semester1/学术英语阅读与写作/期末复习/03-brain-alignment.md
+            - Parallel Control 论文精读: courses/year2/semester1/学术英语阅读与写作/期末复习/04-parallel-control.md
         - 综合法语实训:
           - 课程总览: courses/year2/semester1/综合法语实训/index.md
           - 课程讲义:
