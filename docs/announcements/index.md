@@ -15,6 +15,8 @@ title: 公告归档
 
 ## 2026 年 12 月 23 日
 
+- **新讲义** · [学术英语阅读与写作 · 期末复习讲义](../courses/year2/semester1/学术英语阅读与写作/期末复习讲义.md) — 新增 Lecture 8 模型验证、Lecture 9 主张与证据、Lecture 10 Method、Lecture 11 Writing the Discussion、Lecture 12 Discussion II (Alignment) 五讲课程讲义，整学期词汇（Unit 1 + Unit 3），以及 QLoRA、Centaur、Brain Alignment、Parallel Control 四篇论文精读；含跨文献对照表、原文图表、关键段落双语精读与折叠答案自测，期中讲义保留
+- **新讲义** · [学术英语阅读与写作 · 整学期词汇（Unit 1 + Unit 3）](../courses/year2/semester1/学术英语阅读与写作/期末复习/00-vocabulary.md) — Unit 1 与期中 Part 1 去重（复用 28 词条、新增 11 词条），Unit 3 Fog Computing 按三组整理 50 词条并附 Academic terms 对应表与分组自测；词表在手机端改为逐词卡片布局
 - **[数学期末考试通知](../courses/year2/semester1/期末考试.md)** · 实分析与工程数学分两场，每场 2 小时、满分 100 分。考场与详细范围另行通知。
 - **[背诵清单](../courses/year2/semester1/期末背诵清单.md)** · 两门课共 10 章，按章汇总定义、性质、定理与推论，法中对照。
 
